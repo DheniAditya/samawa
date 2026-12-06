@@ -1,0 +1,205 @@
+<?php
+
+namespace App\Http\Controllers\Admin;
+
+use App\Http\Controllers\Controller;
+use App\Http\Controllers\SiteController;
+use App\Models\Order;
+use App\Models\Package;
+use App\Models\Template;
+use App\Services\SvgImporter;
+use Illuminate\Http\Request;
+use Illuminate\Support\Str;
+
+class TemplateController extends Controller
+{
+    public const CARDS = ['rounded' => 'Membulat', 'arch' => 'Lengkung (arch)', 'square' => 'Kotak', 'double' => 'Bingkai ganda', 'outline' => 'Garis tepi', 'cloud' => 'Awan / tangan'];
+    public const PHOTOS = ['circle' => 'Lingkaran', 'arch' => 'Lengkung', 'rounded' => 'Membulat', 'square' => 'Kotak'];
+    public const FONTS = ['Cormorant Garamond', 'Playfair Display', 'Gelasio', 'EB Garamond', 'IM Fell English', 'Lora', 'Quicksand', 'Montserrat', 'Poppins', 'Jost', 'Great Vibes', 'Pinyon Script', 'Allura', 'Sacramento', 'Parisienne', 'Caveat', 'Dancing Script'];
+
+    public function index()
+    {
+        return view('admin.templates.index', [
+            'templates' => Template::withCount(['orders as active_count' => fn ($q) => $q->where('status', 'aktif')])->orderBy('sort')->orderBy('id')->get(),
+            'packages' => Package::orderBy('sort')->get(),
+        ]);
+    }
+
+    public function create()
+    {
+        return view('admin.templates.create');
+    }
+
+    public function store(Request $request, SvgImporter $importer)
+    {
+        $v = $request->validate([
+            'name' => 'required|string|max:80',
+            'category' => 'required|string|max:40',
+            'description' => 'nullable|string|max:300',
+            'file' => 'required|file|max:20480|mimes:svg,jpg,jpeg,png,webp',
+            'cover_height' => 'nullable|integer|min:300|max:3000',
+            'focus_x' => 'nullable|integer|min:0|max:100',
+        ], ['file.mimes' => 'Gunakan file SVG (disarankan), JPG, atau PNG. PDF belum didukung.']);
+
+        $slug = Str::slug($v['name']);
+        $base = $slug;
+        $i = 2;
+        while (Template::where('slug', $slug)->exists()) {
+            $slug = $base.'-'.$i++;
+        }
+
+        $file = $request->file('file');
+        try {
+            $r = $importer->import($file->getRealPath(), $slug, [
+                'original_name' => $file->getClientOriginalName(),
+                'cover_height' => $v['cover_height'] ?? null,
+                'focus_x' => $v['focus_x'] ?? 50,
+            ]);
+        } catch (\RuntimeException $e) {
+            return back()->withInput()->with('err', $e->getMessage());
+        }
+        // simpan file asli untuk arsip
+        @mkdir(public_path("templates/$slug"), 0775, true);
+        $file->move(public_path("templates/$slug"), 'source.'.strtolower($file->getClientOriginalExtension()));
+
+        $t = Template::create([
+            'name' => $v['name'],
+            'slug' => $slug,
+            'category' => $v['category'],
+            'description' => $v['description'] ?? null,
+            'source_path' => "templates/$slug/source.".strtolower($file->getClientOriginalExtension()),
+            'cover_path' => $r['cover_path'],
+            'thumb_path' => $r['thumb_path'],
+            'tile_path' => $r['tile_path'],
+            'detected' => $r['detected'],
+            'theme' => $this->themeFromDetected($r['detected'], (int) ($v['focus_x'] ?? 50)),
+            'sort' => (int) Template::max('sort') + 1,
+        ]);
+
+        return redirect()->route('admin.templates.edit', $t)->with('ok', 'Desain diunggah. Warna dan font sudah ditebak dari file, silakan rapikan temanya lalu cek demo.');
+    }
+
+    /** Tebakan tema awal dari palet & font desain. */
+    private function themeFromDetected(array $det, int $focusX): array
+    {
+        $pal = $det['palette'] ?? [];
+        $lum = function ($hex) {
+            [$r, $g, $b] = sscanf($hex, '#%02x%02x%02x');
+
+            return 0.2126 * $r + 0.7152 * $g + 0.0722 * $b;
+        };
+        $sat = function ($hex) {
+            [$r, $g, $b] = sscanf($hex, '#%02x%02x%02x');
+
+            return max($r, $g, $b) - min($r, $g, $b);
+        };
+        $light = array_values(array_filter($pal, fn ($c) => $lum($c) > 200));
+        $dark = array_values(array_filter($pal, fn ($c) => $lum($c) < 90));
+        $vivid = $pal;
+        usort($vivid, fn ($a, $b) => $sat($b) <=> $sat($a));
+        $fonts = array_values($det['font_map'] ?? []);
+        $known = array_values(array_intersect($fonts, self::FONTS));
+        $script = array_values(array_intersect($known, ['Great Vibes', 'Pinyon Script', 'Allura', 'Sacramento', 'Parisienne', 'Caveat', 'Dancing Script']));
+        $plain = array_values(array_diff($known, $script));
+
+        return [
+            'dark' => false,
+            'colors' => [
+                'bg' => $light[0] ?? '#FFFFFF', 'alt' => $light[1] ?? '#F7F5F0', 'surface' => '#FFFFFF',
+                'text' => $dark[0] ?? '#2B2B2B', 'muted' => '#6B6B6B',
+                'primary' => $dark[1] ?? ($dark[0] ?? '#333333'), 'on_primary' => '#FFFFFF',
+                'accent' => $vivid[0] ?? '#B39B72', 'line' => $light[2] ?? '#DDDDDD',
+            ],
+            'fonts' => ['heading' => $plain[0] ?? 'Cormorant Garamond', 'script' => $script[0] ?? 'Great Vibes', 'body' => $plain[1] ?? 'Montserrat'],
+            'title' => 'heading', 'title_italic' => false, 'card' => 'rounded', 'photo' => 'circle',
+            'cover' => ['layout' => 'center', 'focus_x' => $focusX, 'text_y' => 50, 'overlay' => 'none', 'text_color' => $dark[0] ?? '#2B2B2B', 'backdrop' => $det['center_color'] ?? ''],
+        ];
+    }
+
+    public function edit(Template $template)
+    {
+        return view('admin.templates.edit', ['t' => $template]);
+    }
+
+    public function update(Request $request, Template $template, SvgImporter $importer)
+    {
+        $hex = 'regex:/^#[0-9A-Fa-f]{6}$/';
+        $v = $request->validate([
+            'name' => 'required|string|max:80',
+            'category' => 'required|string|max:40',
+            'description' => 'nullable|string|max:300',
+            'sort' => 'nullable|integer',
+            'theme.colors.*' => ['required', $hex],
+            'theme.fonts.heading' => 'required|string|max:60',
+            'theme.fonts.script' => 'required|string|max:60',
+            'theme.fonts.body' => 'required|string|max:60',
+            'theme.title' => 'required|in:heading,script',
+            'theme.card' => 'required|in:'.implode(',', array_keys(self::CARDS)),
+            'theme.photo' => 'required|in:'.implode(',', array_keys(self::PHOTOS)),
+            'theme.cover.layout' => 'required|in:center,left',
+            'theme.cover.focus_x' => 'required|integer|min:0|max:100',
+            'theme.cover.text_y' => 'required|integer|min:20|max:85',
+            'theme.cover.overlay' => 'required|in:none,light,dark',
+            'theme.cover.text_color' => ['required', $hex],
+            'theme.cover.backdrop' => ['nullable', $hex],
+            'theme.tile_on' => 'nullable|in:none,alt,all',
+            'cover_file' => 'nullable|file|max:20480|mimes:svg,jpg,jpeg,png,webp',
+            'cover_height' => 'nullable|integer|min:300|max:3000',
+        ]);
+        $theme = $v['theme'];
+        $theme['dark'] = $request->boolean('theme.dark');
+        $theme['cover']['focus_x'] = (int) $theme['cover']['focus_x'];
+        $theme['cover']['text_y'] = (int) $theme['cover']['text_y'];
+        $theme['cover']['backdrop'] = $request->boolean('use_backdrop') ? strtoupper((string) ($theme['cover']['backdrop'] ?? '')) : '';
+        $theme['colors'] = array_map('strtoupper', $theme['colors']);
+        $theme['title_italic'] = $request->boolean('theme.title_italic');
+
+        $data = [
+            'name' => $v['name'], 'category' => $v['category'], 'description' => $v['description'] ?? null,
+            'sort' => $v['sort'] ?? $template->sort, 'theme' => $theme, 'is_active' => $request->boolean('is_active'),
+        ];
+        if ($f = $request->file('cover_file')) {
+            try {
+                $r = $importer->import($f->getRealPath(), $template->slug, [
+                    'original_name' => $f->getClientOriginalName(),
+                    'cover_height' => $v['cover_height'] ?? null,
+                    'focus_x' => $theme['cover']['focus_x'],
+                ]);
+            } catch (\RuntimeException $e) {
+                return back()->with('err', $e->getMessage());
+            }
+            $data += ['cover_path' => $r['cover_path'], 'thumb_path' => $r['thumb_path'], 'detected' => $r['detected']];
+        }
+        $template->update($data);
+
+        return back()->with('ok', 'Template disimpan.');
+    }
+
+    /** "Buat": admin membuat undangan untuk pesanan yang masuk lewat chat. */
+    public function createOrder(Request $request, Template $template)
+    {
+        $v = $request->validate([
+            'package' => 'required|exists:packages,code',
+            'customer_name' => 'required|string|max:80',
+            'customer_wa' => 'required|string|max:20',
+            'dp_paid' => 'nullable|boolean',
+        ]);
+        $package = Package::where('code', $v['package'])->firstOrFail();
+        $dpPaid = $request->boolean('dp_paid');
+        $order = Order::create([
+            'type' => 'template',
+            'template_id' => $template->id,
+            'package_id' => $package->id,
+            'status' => $dpPaid ? 'pengisian_data' : 'menunggu_dp',
+            'customer_name' => $v['customer_name'],
+            'customer_wa' => $v['customer_wa'],
+            'sections' => SiteController::normalizeSections($package, array_keys($package->availableSections())),
+            'data' => Order::starterData(),
+            'price' => $package->price,
+            'dp_amount' => Order::computeDp($package->price),
+            'dp_paid_at' => $dpPaid ? now() : null,
+        ]);
+
+        return redirect()->route('admin.orders.data', $order)->with('ok', 'Pesanan '.$order->code.' dibuat. Isi data undangannya di bawah.');
+    }
+}

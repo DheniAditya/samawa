@@ -1,0 +1,113 @@
+@extends('layouts.admin')
+@use('App\Http\Controllers\Admin\TemplateController as TC')
+@section('title', 'Edit '.$t->name)
+@php
+    $th = $t->theme;
+    $colorLabels = ['bg' => 'Latar', 'alt' => 'Latar selang-seling', 'surface' => 'Kartu', 'text' => 'Teks', 'muted' => 'Teks redup', 'primary' => 'Utama (tombol)', 'on_primary' => 'Teks di tombol', 'accent' => 'Aksen', 'line' => 'Garis'];
+@endphp
+@section('content')
+<div class="main-head">
+    <div><p class="small muted" style="margin:0"><a href="{{ route('admin.templates.index') }}">&larr; Template</a></p><h1>{{ $t->name }}</h1></div>
+    <div class="toolbar">
+        <a class="btn btn-ghost btn-sm" href="{{ route('template.demo', $t) }}?paket=bronze" target="_blank">Demo Bronze</a>
+        <a class="btn btn-ghost btn-sm" href="{{ route('template.demo', $t) }}?paket=platinum" target="_blank">Demo Platinum</a>
+    </div>
+</div>
+
+<div class="layout-2">
+<form method="post" action="{{ route('admin.templates.update', $t) }}" enctype="multipart/form-data">
+    @csrf
+    <div class="card form-grid">
+        <h3 style="margin:0">Informasi</h3>
+        <div class="form-grid two">
+            <div class="field"><label>Nama</label><input class="input" name="name" value="{{ old('name', $t->name) }}" required></div>
+            <div class="field"><label>Kategori</label><select class="input" name="category">@foreach(config('samawa.categories') as $c)<option @selected($t->category === $c)>{{ $c }}</option>@endforeach</select></div>
+        </div>
+        <div class="field"><label>Deskripsi</label><textarea class="input" name="description" rows="2">{{ old('description', $t->description) }}</textarea></div>
+        <div class="form-grid two">
+            <div class="field"><label>Urutan di katalog</label><input class="input" type="number" name="sort" value="{{ $t->sort }}"></div>
+            <label class="check" style="align-self:end"><input type="checkbox" name="is_active" value="1" @checked($t->is_active)> Tampil di katalog</label>
+        </div>
+    </div>
+
+    <div class="card form-grid">
+        <h3 style="margin:0">Warna</h3>
+        @if($pal = data_get($t->detected, 'palette'))
+            <div><span class="small muted">Palet dari file desain (klik untuk menyalin):</span>
+                <div class="swatches" style="margin-top:6px">@foreach($pal as $hex)<button type="button" class="swatch" style="background:{{ $hex }}" title="{{ $hex }}" data-hex="{{ $hex }}"></button>@endforeach</div>
+            </div>
+        @endif
+        <div class="form-grid two">
+            @foreach($colorLabels as $k => $label)
+                <div class="field"><label>{{ $label }}</label>
+                    <div class="color-field"><input type="color" value="{{ $th['colors'][$k] ?? '#ffffff' }}" data-sync="c-{{ $k }}"><input class="input" id="c-{{ $k }}" name="theme[colors][{{ $k }}]" value="{{ $th['colors'][$k] ?? '#FFFFFF' }}" pattern="#[0-9A-Fa-f]{6}" maxlength="7"></div>
+                </div>
+            @endforeach
+        </div>
+        <label class="check"><input type="checkbox" name="theme[dark]" value="1" @checked($th['dark'] ?? false)> Tema gelap</label>
+    </div>
+
+    <div class="card form-grid">
+        <h3 style="margin:0">Font & gaya</h3>
+        @if($fonts = data_get($t->detected, 'fonts'))<p class="small muted" style="margin:0">Font di file desain: {{ implode(', ', $fonts) }}</p>@endif
+        <datalist id="fonts">@foreach(TC::FONTS as $f)<option value="{{ $f }}">@endforeach</datalist>
+        <div class="form-grid two">
+            <div class="field"><label>Judul</label><input class="input" list="fonts" name="theme[fonts][heading]" value="{{ $th['fonts']['heading'] ?? '' }}"></div>
+            <div class="field"><label>Script / tulisan tangan</label><input class="input" list="fonts" name="theme[fonts][script]" value="{{ $th['fonts']['script'] ?? '' }}"></div>
+            <div class="field"><label>Isi</label><input class="input" list="fonts" name="theme[fonts][body]" value="{{ $th['fonts']['body'] ?? '' }}"></div>
+            <div class="field"><label>Font nama mempelai</label><select class="input" name="theme[title]"><option value="heading" @selected(($th['title'] ?? '') === 'heading')>Font judul</option><option value="script" @selected(($th['title'] ?? '') === 'script')>Font script</option></select></div>
+            <div class="field"><label>Gaya kartu</label><select class="input" name="theme[card]">@foreach(TC::CARDS as $k => $l)<option value="{{ $k }}" @selected(($th['card'] ?? '') === $k)>{{ $l }}</option>@endforeach</select></div>
+            <div class="field"><label>Bentuk foto</label><select class="input" name="theme[photo]">@foreach(TC::PHOTOS as $k => $l)<option value="{{ $k }}" @selected(($th['photo'] ?? '') === $k)>{{ $l }}</option>@endforeach</select></div>
+        </div>
+        <label class="check"><input type="checkbox" name="theme[title_italic]" value="1" @checked($th['title_italic'] ?? false)> Judul miring (italic)</label>
+        <p class="small muted" style="margin:0">Nama font mengikuti Google Fonts. Font yang tidak ada di Google Fonts ganti dengan yang mirip.</p>
+    </div>
+
+    <div class="card form-grid">
+        <h3 style="margin:0">Cover</h3>
+        <div class="tcard-img" style="aspect-ratio:16/9"><img src="{{ asset($t->cover_path) }}" alt="" style="object-position:{{ $th['cover']['focus_x'] ?? 50 }}% center"></div>
+        <div class="form-grid two">
+            <div class="field"><label>Tata letak</label><select class="input" name="theme[cover][layout]"><option value="center" @selected(($th['cover']['layout'] ?? '') === 'center')>Teks di tengah</option><option value="left" @selected(($th['cover']['layout'] ?? '') === 'left')>Teks kiri, art kanan</option></select></div>
+            <div class="field"><label>Lapisan</label><select class="input" name="theme[cover][overlay]">@foreach(['none' => 'Tanpa', 'light' => 'Terang', 'dark' => 'Gelap'] as $k => $l)<option value="{{ $k }}" @selected(($th['cover']['overlay'] ?? '') === $k)>{{ $l }}</option>@endforeach</select></div>
+            <div class="field"><label>Fokus horizontal di HP (%)</label><input class="input" type="number" name="theme[cover][focus_x]" value="{{ $th['cover']['focus_x'] ?? 50 }}" min="0" max="100"></div>
+            <div class="field"><label>Posisi vertikal teks (%)</label><input class="input" type="number" name="theme[cover][text_y]" value="{{ $th['cover']['text_y'] ?? 50 }}" min="20" max="85"></div>
+            <div class="field"><label>Warna teks cover</label><div class="color-field"><input type="color" value="{{ $th['cover']['text_color'] ?? '#222222' }}" data-sync="c-cover"><input class="input" id="c-cover" name="theme[cover][text_color]" value="{{ $th['cover']['text_color'] ?? '#222222' }}" maxlength="7"></div></div>
+            <div class="field"><label>Lapisan lembut di belakang nama</label>
+                <div class="color-field"><input type="color" value="{{ ($th['cover']['backdrop'] ?? '') ?: data_get($t->detected, 'center_color', '#FFFFFF') }}" data-sync="c-backdrop"><input class="input" id="c-backdrop" name="theme[cover][backdrop]" value="{{ ($th['cover']['backdrop'] ?? '') ?: data_get($t->detected, 'center_color', '#FFFFFF') }}" maxlength="7"></div>
+                <label class="check" style="border:0;padding:4px 0 0"><input type="checkbox" name="use_backdrop" value="1" @checked(!empty($th['cover']['backdrop']))> Pakai (menutup garis hias dari desain yang menabrak nama)</label>
+            </div>
+            @if($t->tile_path)
+                <div class="field"><label>Tekstur latar</label><select class="input" name="theme[tile_on]">@foreach(['none' => 'Tidak dipakai', 'alt' => 'Section selang-seling', 'all' => 'Semua section'] as $k => $l)<option value="{{ $k }}" @selected(($th['tile_on'] ?? 'none') === $k)>{{ $l }}</option>@endforeach</select></div>
+            @endif
+        </div>
+        <div class="form-grid two">
+            <div class="field"><label>Ganti artwork cover (SVG/JPG/PNG)</label><input type="file" name="cover_file" accept=".svg,.jpg,.jpeg,.png,.webp"></div>
+            <div class="field"><label>Tinggi area cover (px)</label><input class="input" type="number" name="cover_height" value="{{ data_get($t->detected, 'cover_height', 900) }}" min="300" max="3000"></div>
+        </div>
+    </div>
+
+    <div class="card toolbar" style="position:sticky;bottom:12px;justify-content:flex-end;box-shadow:var(--shadow)">
+        <button class="btn btn-primary">Simpan tema</button>
+    </div>
+</form>
+
+<aside class="sticky">
+    <div class="card" style="padding:14px">
+        <div class="toolbar" style="justify-content:space-between;margin-bottom:10px"><b class="small">Pratinjau (setelah disimpan)</b><button type="button" class="btn btn-ghost btn-sm" onclick="document.getElementById('pv').src=document.getElementById('pv').src">Muat ulang</button></div>
+        <div style="background:var(--navy);border-radius:24px;padding:8px"><iframe id="pv" src="{{ route('template.demo', $t) }}?paket=gold" style="width:100%;aspect-ratio:9/17;border:0;border-radius:18px;background:#fff" title="Pratinjau"></iframe></div>
+    </div>
+</aside>
+</div>
+@endsection
+@push('scripts')
+<script>
+document.querySelectorAll('[data-sync]').forEach(function (c) {
+  var t = document.getElementById(c.dataset.sync);
+  c.addEventListener('input', function () { t.value = c.value.toUpperCase(); });
+  t.addEventListener('input', function () { if (/^#[0-9a-f]{6}$/i.test(t.value)) c.value = t.value; });
+});
+document.querySelectorAll('[data-hex]').forEach(function (s) { s.addEventListener('click', function () {
+  if (navigator.clipboard) navigator.clipboard.writeText(s.dataset.hex); s.title = 'Tersalin ' + s.dataset.hex;
+}); });
+</script>
+@endpush

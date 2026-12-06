@@ -1,0 +1,20 @@
+@extends('layouts.admin')
+@section('title', $title)
+@section('content')
+<div class="main-head">
+    <h1>{{ $title }}</h1>
+    <form class="toolbar" method="get">
+        @if(count($statuses) > 1)
+            <select class="input" name="status" style="width:auto" onchange="this.form.submit()">
+                <option value="">Semua status</option>
+                @foreach($statuses as $s)<option value="{{ $s }}" @selected(request('status') === $s)>{{ config('samawa.statuses.'.$s) }}</option>@endforeach
+            </select>
+        @endif
+        <input class="input" name="q" value="{{ request('q') }}" placeholder="Cari kode, nama, link, WA" style="width:240px">
+        <button class="btn btn-ghost">Cari</button>
+    </form>
+</div>
+@if($view === 'active')<p class="muted small">Undangan yang sedang tayang. Buka detail untuk memproses revisi dari klien atau memperpanjang masa tayang.</p>@endif
+@include('admin.orders._table')
+<div style="margin-top:16px">{{ $orders->links('admin._pager') }}</div>
+@endsection

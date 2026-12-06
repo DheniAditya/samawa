@@ -1,0 +1,315 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Arr;
+use Illuminate\Support\Str;
+
+class Order extends Model
+{
+    protected $guarded = [];
+
+    protected $casts = [
+        'sections' => 'array',
+        'data' => 'array',
+        'custom_refs' => 'array',
+        'discount_review' => 'boolean',
+        'discount_asset' => 'boolean',
+        'dp_paid_at' => 'datetime',
+        'full_paid_at' => 'datetime',
+        'published_at' => 'datetime',
+        'active_until' => 'datetime',
+    ];
+
+    public const ACTIVE = ['aktif'];
+    public const HISTORY = ['selesai', 'batal'];
+
+    protected static function booted(): void
+    {
+        static::creating(function (Order $o) {
+            $o->token ??= Str::random(40);
+            $o->code ??= self::nextCode();
+        });
+    }
+
+    public static function nextCode(): string
+    {
+        $prefix = 'SMW-'.now()->format('ym').'-';
+        $last = static::where('code', 'like', $prefix.'%')->orderByDesc('code')->value('code');
+        $n = $last ? ((int) substr($last, -4)) + 1 : 1;
+
+        return $prefix.str_pad((string) $n, 4, '0', STR_PAD_LEFT);
+    }
+
+    // Relasi ---------------------------------------------------------------
+
+    public function template()
+    {
+        return $this->belongsTo(Template::class);
+    }
+
+    public function package()
+    {
+        return $this->belongsTo(Package::class);
+    }
+
+    public function revisions()
+    {
+        return $this->hasMany(OrderRevision::class)->latest();
+    }
+
+    public function rsvps()
+    {
+        return $this->hasMany(Rsvp::class)->latest();
+    }
+
+    public function wishes()
+    {
+        return $this->hasMany(Wish::class)->latest();
+    }
+
+    public function review()
+    {
+        return $this->hasOne(Review::class);
+    }
+
+    // Harga ----------------------------------------------------------------
+
+    public function subtotal(): int
+    {
+        return (int) $this->price + (int) $this->extra_fee;
+    }
+
+    public function discountReviewAmount(): int
+    {
+        return $this->discount_review ? (int) round($this->subtotal() * config('samawa.discount_review') / 100) : 0;
+    }
+
+    public function discountAssetAmount(): int
+    {
+        return $this->discount_asset ? (int) round($this->subtotal() * config('samawa.discount_asset') / 100) : 0;
+    }
+
+    public function total(): int
+    {
+        return max(0, $this->subtotal() - $this->discountReviewAmount() - $this->discountAssetAmount());
+    }
+
+    public function remaining(): int
+    {
+        if ($this->full_paid_at) {
+            return 0;
+        }
+
+        return max(0, $this->total() - ($this->dp_paid_at ? (int) $this->dp_amount : 0));
+    }
+
+    public static function computeDp(int $amount): int
+    {
+        // dibulatkan ke ribuan terdekat
+        return (int) (round($amount * config('samawa.dp_percent') / 100 / 1000) * 1000);
+    }
+
+    public static function rupiah(int $n): string
+    {
+        return 'Rp'.number_format($n, 0, ',', '.');
+    }
+
+    // Revisi ---------------------------------------------------------------
+
+    public function revisionQuota(): int
+    {
+        return (int) ($this->package?->revision_quota ?? 0);
+    }
+
+    public function revisionsLeft(): int
+    {
+        return max(0, $this->revisionQuota() - $this->revisions_used);
+    }
+
+    public function copyRevisionsLeft(): int
+    {
+        return max(0, config('samawa.copywriting_limit') - $this->copy_revisions_used);
+    }
+
+    // Section & fitur ------------------------------------------------------
+
+    public function hasFeature(string $feature): bool
+    {
+        return (bool) $this->package?->has($feature);
+    }
+
+    /** Daftar key section yang tampil, urut sesuai config. */
+    public function sectionKeys(): array
+    {
+        $all = config('samawa.sections');
+        $chosen = $this->sections ?: array_keys($this->package?->availableSections() ?? $all);
+
+        return collect($all)
+            ->filter(fn ($s, $k) => ($s['required'] ?? false) || in_array($k, $chosen, true))
+            ->filter(fn ($s) => empty($s['feature']) || $this->hasFeature($s['feature']))
+            ->keys()->all();
+    }
+
+    // Data undangan ---------------------------------------------------------
+
+    public function d(string $key, $default = null)
+    {
+        $v = data_get($this->data ?? [], $key);
+
+        return ($v === null || $v === '' || $v === []) ? $default : $v;
+    }
+
+    public function coupleTitle(): string
+    {
+        $a = $this->d('mempelai.wanita.panggilan', 'Mempelai');
+        $b = $this->d('mempelai.pria.panggilan', 'Mempelai');
+
+        return $this->d('mempelai.urutan') === 'pria' ? "$b & $a" : "$a & $b";
+    }
+
+    public function firstEvent(): ?array
+    {
+        return Arr::first($this->d('acara', []));
+    }
+
+    // Status ---------------------------------------------------------------
+
+    public function statusLabel(): string
+    {
+        return config('samawa.statuses.'.$this->status, $this->status);
+    }
+
+    public function isLive(): bool
+    {
+        return $this->status === 'aktif' && (! $this->active_until || $this->active_until->isFuture());
+    }
+
+    public function canEditData(): bool
+    {
+        return in_array($this->status, ['pengisian_data', 'pengerjaan', 'preview', 'revisi', 'menunggu_pelunasan', 'aktif'], true);
+    }
+
+    public function publicUrl(): ?string
+    {
+        return $this->slug ? route('invite.show', $this->slug) : null;
+    }
+
+    public function previewUrl(): string
+    {
+        return route('invite.preview', $this->token);
+    }
+
+    public function clientUrl(): string
+    {
+        return route('client.show', $this->token);
+    }
+
+    public function ensureSlug(): void
+    {
+        if ($this->slug) {
+            return;
+        }
+        $base = Str::slug($this->d('mempelai.wanita.panggilan', '').'-'.$this->d('mempelai.pria.panggilan', '')) ?: 'undangan';
+        if (in_array($base, self::reservedSlugs(), true)) {
+            $base .= '-wedding';
+        }
+        $slug = $base;
+        $i = 2;
+        while (static::where('slug', $slug)->where('id', '!=', $this->id)->exists()) {
+            $slug = $base.'-'.$i++;
+        }
+        $this->slug = $slug;
+    }
+
+    public static function reservedSlugs(): array
+    {
+        return ['admin', 'login', 'logout', 'pesan', 'order', 'desain', 'custom', 'u', 'p', 'uploads', 'templates', 'css', 'js', 'img', 'storage', 'up', 'demo'];
+    }
+
+    /** Undangan yang masa tayangnya habis dipindah ke history. */
+    public static function expireDue(): int
+    {
+        return static::where('status', 'aktif')->whereNotNull('active_until')->where('active_until', '<', now())->update(['status' => 'selesai']);
+    }
+
+    public function publish(): void
+    {
+        $this->ensureSlug();
+        $this->status = 'aktif';
+        $this->published_at ??= now();
+        $days = (int) ($this->package?->active_days ?? 30);
+        $this->active_until ??= now()->addDays($days);
+    }
+
+    /** Isian awal untuk pesanan baru: teks standar terisi, data pribadi kosong. */
+    public static function starterData(): array
+    {
+        $d = self::demoData();
+
+        return [
+            'cover' => $d['cover'],
+            'ayat' => $d['ayat'],
+            'mempelai' => [
+                'urutan' => 'wanita',
+                'pembuka' => $d['mempelai']['pembuka'],
+                'wanita' => ['nama' => '', 'panggilan' => '', 'ayah' => '', 'ibu' => '', 'anak_ke' => '', 'instagram' => '', 'foto' => null],
+                'pria' => ['nama' => '', 'panggilan' => '', 'ayah' => '', 'ibu' => '', 'anak_ke' => '', 'instagram' => '', 'foto' => null],
+            ],
+            'acara' => [
+                ['nama' => 'Akad Nikah', 'tanggal' => '', 'mulai' => '', 'selesai' => '', 'tempat' => '', 'alamat' => '', 'maps' => ''],
+                ['nama' => 'Resepsi', 'tanggal' => '', 'mulai' => '', 'selesai' => '', 'tempat' => '', 'alamat' => '', 'maps' => ''],
+            ],
+            'story' => [],
+            'galeri' => [],
+            'gift' => ['pengantar' => $d['gift']['pengantar'], 'rekening' => [], 'alamat_kado' => ''],
+            'rsvp' => ['batas' => '', 'wa' => ''],
+            'terimakasih' => $d['terimakasih'],
+            'musik' => ['youtube' => ''],
+        ];
+    }
+
+    /** Data contoh untuk demo template. */
+    public static function demoData(): array
+    {
+        return [
+            'cover' => ['judul' => 'The Wedding of'],
+            'ayat' => [
+                'arab' => 'وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً',
+                'arti' => 'Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.',
+                'sumber' => 'QS. Ar-Rum: 21',
+            ],
+            'mempelai' => [
+                'urutan' => 'wanita',
+                'pembuka' => 'Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami:',
+                'wanita' => ['nama' => 'Anindya Putri Wijaya', 'panggilan' => 'Anindya', 'ayah' => 'Bapak Hendra Wijaya', 'ibu' => 'Ibu Sari Wulandari', 'anak_ke' => 'Putri pertama', 'instagram' => '', 'foto' => 'img/demo/bride.jpg'],
+                'pria' => ['nama' => 'Raka Pratama Santoso', 'panggilan' => 'Raka', 'ayah' => 'Bapak Agus Santoso', 'ibu' => 'Ibu Dewi Lestari', 'anak_ke' => 'Putra kedua', 'instagram' => '', 'foto' => 'img/demo/groom.jpg'],
+            ],
+            'acara' => [
+                ['nama' => 'Akad Nikah', 'tanggal' => now()->addMonths(2)->format('Y-m-d'), 'mulai' => '08:00', 'selesai' => '10:00', 'tempat' => 'Masjid Al-Hikmah', 'alamat' => 'Jl. Melati No. 12, Banjarsari, Surakarta', 'maps' => 'https://maps.google.com/?q=Surakarta'],
+                ['nama' => 'Resepsi', 'tanggal' => now()->addMonths(2)->format('Y-m-d'), 'mulai' => '11:00', 'selesai' => '14:00', 'tempat' => 'Gedung Graha Mawar', 'alamat' => 'Jl. Anggrek No. 8, Surakarta', 'maps' => 'https://maps.google.com/?q=Surakarta'],
+            ],
+            'story' => [
+                ['waktu' => '2019', 'judul' => 'Awal Bertemu', 'isi' => 'Kami pertama kali bertemu di sebuah kegiatan kampus di Surakarta.'],
+                ['waktu' => '2023', 'judul' => 'Saling Mengenal', 'isi' => 'Perlahan kami saling mengenal dan memantapkan niat.'],
+                ['waktu' => '2025', 'judul' => 'Lamaran', 'isi' => 'Dengan restu kedua keluarga, kami melangsungkan lamaran.'],
+            ],
+            'galeri' => ['img/demo/g1.jpg', 'img/demo/g2.jpg', 'img/demo/g3.jpg', 'img/demo/g4.jpg', 'img/demo/g5.jpg', 'img/demo/g6.jpg'],
+            'gift' => [
+                'pengantar' => 'Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Jika ingin memberikan tanda kasih, dapat melalui:',
+                'rekening' => [
+                    ['bank' => 'BSI', 'nomor' => '7123456789', 'nama' => 'Anindya Putri Wijaya'],
+                    ['bank' => 'BCA', 'nomor' => '8012345678', 'nama' => 'Raka Pratama Santoso'],
+                ],
+                'alamat_kado' => 'Jl. Melati No. 12, Banjarsari, Surakarta',
+            ],
+            'rsvp' => ['batas' => now()->addMonths(2)->subWeek()->format('Y-m-d'), 'wa' => ''],
+            'terimakasih' => [
+                'pesan' => 'Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.',
+                'penutup' => 'Kami yang berbahagia',
+            ],
+            'musik' => ['youtube' => ''],
+        ];
+    }
+}

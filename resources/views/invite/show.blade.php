@@ -1,0 +1,89 @@
+@use('App\Support\Fmt')
+@php
+    /** @var \App\Models\Order $order */
+    $t = $template;
+    $c = $t->theme['colors'] ?? [];
+    $f = $t->theme['fonts'] ?? [];
+    $cover = $t->theme['cover'] ?? [];
+    $print = $mode === 'print';
+    $anim = $order->hasFeature('animation') && ! $print;
+    $tileOn = $t->theme['tile_on'] ?? null;
+    $titleFont = ($t->theme['title'] ?? 'heading') === 'script' ? 'var(--f-script)' : 'var(--f-head)';
+    $ytId = $order->hasFeature('backsong') ? Fmt::youtubeId($order->d('musik.youtube')) : null;
+    $sections = $order->sectionKeys();
+    $title = $order->coupleTitle();
+    $first = $order->firstEvent();
+@endphp
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>The Wedding of {{ $title }}</title>
+<meta property="og:title" content="Undangan Pernikahan {{ $title }}">
+<meta property="og:description" content="{{ $first ? Fmt::date($first['tanggal'] ?? null) : 'Undangan pernikahan digital' }}{{ $guest ? ' · Kepada '.$guest : '' }}">
+<meta property="og:image" content="{{ Fmt::img($order->d('mempelai.wanita.foto')) ?? asset($t->thumb_path) }}">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="{{ $c['bg'] ?? '#ffffff' }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{{ $t->googleFontsUrl() }}">
+<link rel="stylesheet" href="{{ asset('css/invite.css') }}?v=1">
+<style>
+:root{
+  --bg:{{ $c['bg'] ?? '#fff' }}; --alt:{{ $c['alt'] ?? '#f7f7f7' }}; --surface:{{ $c['surface'] ?? '#fff' }};
+  --text:{{ $c['text'] ?? '#222' }}; --muted:{{ $c['muted'] ?? '#666' }}; --primary:{{ $c['primary'] ?? '#333' }};
+  --on-primary:{{ $c['on_primary'] ?? '#fff' }}; --accent:{{ $c['accent'] ?? '#999' }}; --line:{{ $c['line'] ?? '#ddd' }};
+  --f-head:'{{ $f['heading'] ?? 'Cormorant Garamond' }}', Georgia, serif;
+  --f-script:'{{ $f['script'] ?? 'Great Vibes' }}', cursive;
+  --f-body:'{{ $f['body'] ?? 'Montserrat' }}', system-ui, sans-serif;
+  --f-title:{!! $titleFont !!};
+  --title-style:{{ ($t->theme['title_italic'] ?? false) ? 'italic' : 'normal' }};
+  --cover-text:{{ $cover['text_color'] ?? ($c['text'] ?? '#222') }};
+  --cover-x:{{ $cover['focus_x'] ?? 50 }}%;
+  --cover-backdrop:{{ ($cover['backdrop'] ?? '') ?: 'transparent' }};
+  --cover-dy:{{ (($cover["text_y"] ?? 50) - 50) }}vh;
+  @if($t->tile_path) --tile:url('{{ asset($t->tile_path) }}'); @endif
+}
+</style>
+</head>
+<body class="inv card-{{ $t->theme['card'] ?? 'rounded' }} photo-{{ $t->theme['photo'] ?? 'circle' }} {{ ($t->theme['dark'] ?? false) ? 'is-dark' : '' }} {{ $anim ? 'is-anim' : '' }} {{ $print ? 'is-print' : 'is-locked' }} tile-{{ $t->tile_path ? ($tileOn ?? 'none') : 'none' }} cover-{{ $cover['layout'] ?? 'center' }} overlay-{{ $cover['overlay'] ?? 'none' }}">
+
+@if(in_array($mode, ['preview', 'demo'], true))
+    <div class="inv-ribbon">{{ $mode === 'demo' ? 'Contoh desain '.$t->name.' · paket '.$order->package?->name : 'Preview · belum tayang' }}</div>
+@endif
+
+<main id="top">
+@foreach($sections as $i => $key)
+    @include('invite.sections.'.$key, ['alt' => $i % 2 === 1])
+@endforeach
+</main>
+
+@unless($print)
+    @if($ytId)
+        <button type="button" class="music-btn" id="musicBtn" aria-label="Putar/jeda musik" hidden>
+            <svg viewBox="0 0 24 24" class="ic-play"><path d="M8 5v14l11-7z"/></svg>
+            <svg viewBox="0 0 24 24" class="ic-pause"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+        </button>
+    @endif
+    @if($anim)<canvas id="petals" aria-hidden="true"></canvas>@endif
+    <div class="toast" id="toast" role="status"></div>
+@endunless
+
+<script>
+window.INV = {
+  yt: @json($ytId),
+  rsvpUrl: @json($mode === 'live' ? route('invite.rsvp', $order->slug) : null),
+  wishUrl: @json($mode === 'live' ? route('invite.wish', $order->slug) : null),
+  csrf: @json(csrf_token()),
+  mode: @json($mode),
+  eventAt: @json($first ? (($first['tanggal'] ?? '').'T'.(($first['mulai'] ?? '') ?: '08:00').':00+07:00') : null),
+  anim: @json($anim),
+  petal: @json($c['accent'] ?? '#ffffff'),
+};
+</script>
+@unless($print)<script src="{{ asset('js/invite.js') }}?v=1" defer></script>@endunless
+@if($print)<script>window.addEventListener('load',()=>setTimeout(()=>window.print(),600));</script>@endif
+</body>
+</html>

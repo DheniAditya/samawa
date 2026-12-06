@@ -1,0 +1,25 @@
+@use('App\Support\Fmt')
+<section class="sec sec-cover" id="cover" style="--cover-img:url('{{ asset($template->cover_path) }}')">
+    <div class="cover-art" aria-hidden="true"></div>
+    <div class="cover-shade" aria-hidden="true"></div>
+    <div class="cover-body">
+        <p class="eyebrow">{{ $order->d('cover.judul', 'The Wedding of') }}</p>
+        <h1 class="cover-names">
+            @php [$n1, $n2] = array_pad(explode(' & ', $order->coupleTitle(), 2), 2, ''); @endphp
+            <span>{{ $n1 }}</span><span class="amp">&amp;</span><span>{{ $n2 }}</span>
+        </h1>
+        @if($first)
+            <p class="cover-date">{{ Fmt::date($first['tanggal'] ?? null) }}</p>
+        @endif
+        @unless($mode === 'print')
+            <div class="cover-guest">
+                <p class="muted-sm">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+                <p class="guest-name">{{ $guest ?: 'Tamu Undangan' }}</p>
+            </div>
+            <button type="button" class="btn btn-primary" id="openBtn">
+                <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg>
+                Buka Undangan
+            </button>
+        @endunless
+    </div>
+</section>

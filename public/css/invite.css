@@ -1,0 +1,222 @@
+/* Samawa – mesin undangan. Warna & font berasal dari variabel tema di <style> halaman. */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body.inv{margin:0;background:var(--bg);color:var(--text);font-family:var(--f-body);font-size:15px;line-height:1.65;overflow-x:hidden}
+body.is-locked{overflow:hidden;height:100vh;height:100dvh}
+img{max-width:100%;display:block}
+a{color:inherit}
+p{margin:0 0 .6em}
+h1,h2,h3{margin:0;font-weight:500}
+
+.inv-ribbon{position:fixed;z-index:60;top:0;left:0;right:0;background:rgba(15,23,42,.85);color:#fff;font:600 12px/1 system-ui,sans-serif;text-align:center;padding:7px 10px;letter-spacing:.02em}
+
+/* ---------- Section dasar ---------- */
+.sec{position:relative;padding:72px 20px;background:var(--bg)}
+.sec.alt{background:var(--alt)}
+.tile-alt .sec.alt,.tile-all .sec:not(.sec-cover){background-image:var(--tile);background-size:340px;background-repeat:repeat}
+.wrap{max-width:1040px;margin:0 auto;text-align:center}
+.wrap.narrow{max-width:640px}
+.sec-head{margin-bottom:32px}
+.eyebrow{font-family:var(--f-body);font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent);margin:0 0 8px;font-weight:600}
+.sec-title{font-family:var(--f-head);font-size:clamp(30px,7vw,46px);line-height:1.15;color:var(--text);font-style:var(--title-style)}
+.divider{display:inline-flex;align-items:center;gap:10px;margin-top:14px;color:var(--accent)}
+.divider::before,.divider::after{content:"";width:46px;height:1px;background:currentColor;opacity:.6}
+.divider i{width:7px;height:7px;transform:rotate(45deg);border:1px solid currentColor}
+.lead{max-width:620px;margin:0 auto 28px;color:var(--muted)}
+.muted-sm{font-size:13px;color:var(--muted)}
+
+/* ---------- Kartu (varian tema) ---------- */
+.card{background:var(--surface);color:var(--text);padding:28px 22px;border:1px solid var(--line);position:relative}
+.card-rounded .card{border-radius:18px;box-shadow:0 10px 30px -18px rgba(0,0,0,.25)}
+.card-square .card{border-radius:0}
+.card-double .card{border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-7px;border-radius:2px}
+.card-arch .card{border-radius:999px 999px 18px 18px;padding-top:56px;box-shadow:0 14px 34px -22px rgba(0,0,0,.3)}
+.card-arch .moment,.card-arch .gift-card{border-radius:140px 140px 18px 18px;padding-top:40px}
+.card-arch .ayat-card,.card-arch .form,.card-arch .wish,.card-arch .place{border-radius:22px;padding-top:28px}
+.card-outline .card{background:transparent;border:1px solid var(--line);border-radius:14px}
+.card-cloud .card{border:2px solid var(--line);border-radius:34px 28px 38px 30px/30px 36px 28px 34px;box-shadow:4px 5px 0 rgba(29,63,110,.18)}
+
+/* ---------- Tombol ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--primary);background:var(--primary);color:var(--on-primary);font:600 13px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;padding:13px 22px;border-radius:999px;cursor:pointer;text-decoration:none;transition:transform .15s,opacity .15s}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.btn-ghost{background:transparent;color:var(--primary)}
+.btn-sm{padding:9px 16px;font-size:11px}
+.card-square .btn,.card-double .btn{border-radius:2px}
+
+/* ---------- Cover ---------- */
+.sec-cover{min-height:100vh;min-height:100dvh;padding:0;display:grid;place-items:center;overflow:hidden;background:var(--bg)}
+.cover-art{position:absolute;inset:0;background:var(--cover-img) var(--cover-x) center/cover no-repeat}
+.cover-shade{position:absolute;inset:0;pointer-events:none}
+.overlay-dark .cover-shade{background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.55))}
+.overlay-light .cover-shade{background:rgba(255,255,255,.45)}
+.cover-body{position:relative;z-index:2;text-align:center;color:var(--cover-text);padding:24px 28px;max-width:330px;transform:translateY(var(--cover-dy,0))}
+.cover-body::before{content:"";position:absolute;inset:-6% -10%;z-index:-1;background:radial-gradient(closest-side,var(--cover-backdrop) 72%,transparent);pointer-events:none}
+.cover-body .eyebrow{color:var(--cover-text);opacity:.85}
+.cover-names{font-family:var(--f-title);font-style:var(--title-style);font-size:clamp(40px,11vw,64px);line-height:1.02;display:flex;flex-direction:column;align-items:center;color:var(--cover-text);margin:6px 0 10px;word-break:break-word}
+.cover-names .amp{font-family:var(--f-script);font-size:.55em;color:var(--accent);margin:2px 0;font-style:normal}
+.is-dark .cover-names .amp,.overlay-dark .cover-names .amp{color:var(--primary)}
+.cover-date{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;margin-bottom:18px}
+.cover-guest{margin:0 0 16px}
+.cover-guest .muted-sm{color:var(--cover-text);opacity:.8;margin:0}
+.guest-name{font-family:var(--f-head);font-size:20px;font-weight:600;margin:2px 0 0}
+.overlay-dark .btn-primary{background:#fff;color:#111;border-color:#fff}
+
+/* Cover tata letak "kiri" (art di kanan): di HP art di atas, teks di bawah */
+.cover-left .sec-cover{align-items:end}
+.cover-left .cover-art{bottom:38%}
+.cover-left .cover-shade{background:linear-gradient(180deg,transparent 40%,var(--bg) 62%)}
+.cover-left .cover-body{transform:none;padding-bottom:48px;max-width:420px}
+
+/* ---------- Ayat ---------- */
+.arab{font-family:'Amiri',serif;font-size:24px;line-height:2;margin-bottom:14px;color:var(--text)}
+.ayat-arti{font-family:var(--f-head);font-style:italic;font-size:17px;color:var(--text)}
+
+/* ---------- Mempelai ---------- */
+.couple{display:grid;gap:18px;align-items:center;max-width:820px;margin:0 auto}
+.couple-amp{font-family:var(--f-script);font-size:56px;color:var(--accent);line-height:1}
+.person{padding-bottom:30px}
+.photo{width:180px;height:180px;margin:0 auto 18px;overflow:hidden;background:var(--alt);display:grid;place-items:center;border:4px solid var(--surface);box-shadow:0 0 0 1px var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo-ph{font-family:var(--f-head);font-size:64px;color:var(--accent)}
+.photo-circle .photo{border-radius:50%}
+.photo-arch .photo{border-radius:999px 999px 14px 14px;height:230px;width:170px}
+.photo-rounded .photo{border-radius:22px;height:220px;width:180px}
+.photo-square .photo{border-radius:0;height:230px;width:180px}
+.person-nick{font-family:var(--f-title);font-style:var(--title-style);font-size:42px;line-height:1.1;color:var(--primary)}
+.is-dark .person-nick{color:var(--text)}
+.person-name{font-weight:600;margin:6px 0 8px}
+.person-parent{font-size:13px;color:var(--muted);line-height:1.6}
+.ig{font-size:13px;color:var(--accent);text-decoration:none}
+
+/* ---------- Acara ---------- */
+.countdown{display:flex;justify-content:center;gap:10px;margin:0 auto 30px}
+.countdown div{min-width:66px;padding:12px 6px;border:1px solid var(--line);background:var(--surface);border-radius:12px}
+.card-square .countdown div,.card-double .countdown div{border-radius:0}
+.countdown b{display:block;font-family:var(--f-head);font-size:28px;line-height:1;color:var(--primary)}
+.is-dark .countdown b{color:var(--accent)}
+.countdown span{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.events,.places,.gifts{display:grid;gap:18px}
+.event-name{font-family:var(--f-head);font-size:28px;font-style:var(--title-style);margin-bottom:8px}
+.event-day{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin:0}
+.event-date{font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 6px}
+.event-date span{display:block;font-family:var(--f-head);font-size:54px;line-height:1.05;color:var(--primary);letter-spacing:0}
+.is-dark .event-date span{color:var(--accent)}
+.event-time{font-weight:600;font-size:14px}
+.event-place{font-size:14px;color:var(--muted);margin-bottom:16px}
+.event-place strong{color:var(--text)}
+
+/* ---------- Lokasi ---------- */
+.map{margin:-8px -6px 18px;height:220px;overflow:hidden;border-radius:12px;background:var(--alt)}
+.card-square .map,.card-double .map{border-radius:0}
+.map iframe{width:100%;height:100%;border:0;filter:saturate(.85)}
+.place-name{font-family:var(--f-head);font-size:26px;font-style:var(--title-style)}
+.place-addr{color:var(--muted);font-size:14px;margin:6px 0 16px}
+
+/* ---------- Story ---------- */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.moment-when{font-family:var(--f-head);font-size:34px;line-height:1;color:var(--primary);margin-bottom:6px}
+.is-dark .moment-when{color:var(--accent)}
+.moment-title{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;margin-bottom:8px}
+.moment p:last-child{color:var(--muted);font-size:14px;margin:0}
+
+/* ---------- Galeri ---------- */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.g-item{display:block;aspect-ratio:3/4;overflow:hidden;background:var(--alt)}
+.g-item:nth-child(3n+1){grid-column:span 2;aspect-ratio:4/3}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.g-item:hover img{transform:scale(1.04)}
+.card-rounded .g-item,.card-arch .g-item,.card-cloud .g-item{border-radius:14px}
+.lightbox{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.9);display:grid;place-items:center;padding:20px}
+.lightbox[hidden]{display:none}
+.lightbox img{max-height:88vh;width:auto}
+.lightbox button{position:absolute;top:12px;right:16px;font-size:36px;color:#fff;background:none;border:0;cursor:pointer}
+
+/* ---------- Gift ---------- */
+.gift-no{font-family:var(--f-head);font-size:28px;letter-spacing:.04em;margin:2px 0}
+.gift-addr{margin:6px 0 12px}
+.gift-card .btn{margin-top:10px}
+
+/* ---------- Form (ucapan & RSVP) ---------- */
+.form{text-align:left;display:grid;gap:14px}
+.form label{display:grid;gap:6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.form input,.form textarea,.form select{font:inherit;font-size:15px;letter-spacing:0;text-transform:none;font-weight:400;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 13px;width:100%}
+.is-dark .form input,.is-dark .form textarea,.is-dark .form select{background:rgba(255,255,255,.04)}
+.form input:focus,.form textarea:focus,.form select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.choice{border:0;padding:0;margin:0;display:flex;gap:18px}
+.choice label{display:flex;align-items:center;gap:8px;text-transform:none;letter-spacing:0;font-size:15px;color:var(--text);font-weight:500}
+.choice input{width:auto}
+.wish-count{margin:22px 0 10px}
+.wishes{list-style:none;padding:0;margin:0;display:grid;gap:10px;text-align:left;max-height:520px;overflow:auto}
+.wish{padding:16px 18px}
+.wish b{display:block}
+.wish p{margin:4px 0;font-size:14px;color:var(--text)}
+.wish time{font-size:11px;color:var(--muted)}
+.card-arch .wish{border-radius:16px}
+
+/* ---------- Terima kasih ---------- */
+.thanks-names{font-family:var(--f-title);font-style:var(--title-style);font-size:clamp(38px,10vw,56px);color:var(--primary);line-height:1.1;margin-top:6px}
+.is-dark .thanks-names{color:var(--text)}
+.now-playing{margin:36px auto 0;max-width:240px}
+.yt-frame{width:200px;height:200px;margin:8px auto 0;border-radius:12px;overflow:hidden;background:#000}
+.yt-frame iframe{width:100%;height:100%;border:0}
+.credit{margin-top:40px;font-size:12px;color:var(--muted)}
+
+/* ---------- Musik & toast ---------- */
+.music-btn{position:fixed;z-index:50;right:16px;bottom:18px;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--primary);display:grid;place-items:center;box-shadow:0 8px 24px -10px rgba(0,0,0,.4);cursor:pointer}
+.music-btn svg{width:20px;height:20px;fill:currentColor}
+.music-btn .ic-pause{display:none}
+.music-btn.playing .ic-play{display:none}
+.music-btn.playing .ic-pause{display:block}
+.music-btn.playing{animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.toast{position:fixed;z-index:90;left:50%;bottom:80px;transform:translateX(-50%) translateY(20px);background:rgba(15,23,42,.92);color:#fff;font:500 13px/1.4 system-ui,sans-serif;padding:10px 16px;border-radius:10px;opacity:0;pointer-events:none;transition:.25s}
+.toast.show{opacity:1;transform:translateX(-50%)}
+
+/* ---------- Animasi ---------- */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.is-print .reveal{opacity:1;transform:none}
+.is-anim .cover-art{animation:kenburns 22s ease-in-out infinite alternate;transform-origin:var(--cover-x) 50%}
+.is-anim .divider i{animation:twinkle 2.4s ease-in-out infinite}
+.is-anim .couple-amp,.is-anim .cover-names .amp{animation:float 4s ease-in-out infinite;display:inline-block}
+.is-anim .photo{animation:breathe 6s ease-in-out infinite}
+.is-anim .orn{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08) translateY(-1%)}}
+@keyframes twinkle{50%{transform:rotate(45deg) scale(1.5);opacity:.5}}
+@keyframes float{50%{transform:translateY(-6px)}}
+@keyframes breathe{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 25%,transparent)}}
+@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.is-anim *{animation:none!important}#petals{display:none}}
+
+/* ---------- Layar lebar ---------- */
+@media (min-width:760px){
+  body.inv{font-size:16px}
+  .sec{padding:96px 32px}
+  .couple{grid-template-columns:1fr auto 1fr;gap:26px}
+  .events,.places{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .events .card,.places .card{max-width:440px;justify-self:center;width:100%}
+  .gifts{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .timeline{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .gallery{grid-template-columns:repeat(3,1fr);gap:12px}
+  .g-item:nth-child(3n+1){grid-column:auto;aspect-ratio:3/4}
+  .g-item:nth-child(6n+1){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+  .cover-body{max-width:440px}
+  .cover-left .sec-cover{align-items:center;justify-items:start}
+  .cover-left .cover-art{bottom:0}
+  .cover-left .cover-shade{background:linear-gradient(90deg,var(--bg) 30%,transparent 62%)}
+  .cover-left .cover-body{text-align:left;margin-left:8vw;padding-bottom:24px}
+  .cover-left .cover-names{align-items:flex-start}
+  .map{height:260px}
+}
+
+/* ---------- Cetak / PDF ---------- */
+@media print{
+  @page{size:A4;margin:0}
+  body.inv{font-size:12pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sec{page-break-inside:avoid;break-inside:avoid;padding:36px 28px}
+  .sec-cover{min-height:100vh;page-break-after:always}
+  .inv-ribbon,.music-btn,.toast,#petals,.btn{display:none!important}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .card{box-shadow:none!important}
+}
