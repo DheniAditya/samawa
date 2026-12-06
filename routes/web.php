@@ -42,10 +42,15 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::get('/templates/{template}', [Admin\TemplateController::class, 'edit'])->name('templates.edit');
         Route::post('/templates/{template}', [Admin\TemplateController::class, 'update'])->name('templates.update');
         Route::post('/templates/{template}/buat', [Admin\TemplateController::class, 'createOrder'])->name('templates.order');
+        Route::post('/templates/{template}/hapus', [Admin\TemplateController::class, 'destroy'])->name('templates.destroy');
 
         Route::get('/orders', [Admin\OrderController::class, 'index'])->name('orders.index');
         Route::get('/tayang', [Admin\OrderController::class, 'active'])->name('orders.active');
         Route::get('/history', [Admin\OrderController::class, 'history'])->name('orders.history');
+        Route::get('/full-custom', [Admin\OrderController::class, 'custom'])->name('orders.custom');
+        Route::post('/orders/{order}/hapus', [Admin\OrderController::class, 'destroy'])->name('orders.destroy');
+        Route::get('/pengaturan/full-custom', [Admin\SettingController::class, 'custom'])->name('settings.custom');
+        Route::post('/pengaturan/full-custom', [Admin\SettingController::class, 'customUpdate'])->name('settings.custom.update');
         Route::get('/orders/{order}', [Admin\OrderController::class, 'show'])->name('orders.show');
         Route::post('/orders/{order}', [Admin\OrderController::class, 'update'])->name('orders.update');
         Route::post('/orders/{order}/aksi', [Admin\OrderController::class, 'action'])->name('orders.action');

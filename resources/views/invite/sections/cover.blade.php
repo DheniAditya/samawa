@@ -1,6 +1,14 @@
 @use('App\Support\Fmt')
+@php $live = $anim && $template->orn_path; @endphp
 <section class="sec sec-cover" id="cover" style="--cover-img:url('{{ asset($template->cover_path) }}')">
-    <div class="cover-art" aria-hidden="true"></div>
+    @if($live)
+        <div class="cover-art cover-layers" aria-hidden="true">
+            <img class="cover-bg" src="{{ asset($template->bg_path) }}" alt="">
+            <img class="cover-orn" src="{{ asset($template->orn_path) }}" alt="">
+        </div>
+    @else
+        <div class="cover-art" aria-hidden="true"></div>
+    @endif
     <div class="cover-shade" aria-hidden="true"></div>
     <div class="cover-body">
         <p class="eyebrow">{{ $order->d('cover.judul', 'The Wedding of') }}</p>

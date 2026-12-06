@@ -1,6 +1,8 @@
 /* Samawa – mesin undangan. Warna & font berasal dari variabel tema di <style> halaman. */
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scrollbar-width:none}
+html::-webkit-scrollbar,body::-webkit-scrollbar,.wishes::-webkit-scrollbar{display:none;width:0;height:0}
+.wishes{scrollbar-width:none}
 body.inv{margin:0;background:var(--bg);color:var(--text);font-family:var(--f-body);font-size:15px;line-height:1.65;overflow-x:hidden}
 body.is-locked{overflow:hidden;height:100vh;height:100dvh}
 img{max-width:100%;display:block}
@@ -156,8 +158,9 @@ h1,h2,h3{margin:0;font-weight:500}
 /* ---------- Terima kasih ---------- */
 .thanks-names{font-family:var(--f-title);font-style:var(--title-style);font-size:clamp(38px,10vw,56px);color:var(--primary);line-height:1.1;margin-top:6px}
 .is-dark .thanks-names{color:var(--text)}
-.now-playing{margin:36px auto 0;max-width:240px}
-.yt-frame{width:200px;height:200px;margin:8px auto 0;border-radius:12px;overflow:hidden;background:#000}
+.now-playing{margin:36px auto 0;max-width:420px}
+.yt-frame{width:100%;min-width:356px;max-width:420px;aspect-ratio:16/9;min-height:200px;margin:8px auto 0;border-radius:12px;overflow:hidden;background:#000}
+@media (max-width:400px){.yt-frame{min-width:0}}
 .yt-frame iframe{width:100%;height:100%;border:0}
 .credit{margin-top:40px;font-size:12px;color:var(--muted)}
 
@@ -172,11 +175,35 @@ h1,h2,h3{margin:0;font-weight:500}
 .toast{position:fixed;z-index:90;left:50%;bottom:80px;transform:translateX(-50%) translateY(20px);background:rgba(15,23,42,.92);color:#fff;font:500 13px/1.4 system-ui,sans-serif;padding:10px 16px;border-radius:10px;opacity:0;pointer-events:none;transition:.25s}
 .toast.show{opacity:1;transform:translateX(-50%)}
 
+/* ---------- Cover berlapis (ornamen hidup) ---------- */
+.cover-layers{background:none}
+.cover-layers img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--cover-x) center}
+.cover-left .cover-layers{bottom:38%}
+@media (min-width:760px){.cover-left .cover-layers{bottom:0}}
+.has-orn.is-anim .cover-art{animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.01)}to{transform:scale(1.04) translateY(-.6%)}}
+
+/* ---------- Hiasan sudut section ---------- */
+.sec{isolation:isolate}
+.sec > .wrap{position:relative;z-index:1}
+.corner{position:absolute;z-index:0;pointer-events:none;width:auto;height:auto;max-width:clamp(80px,22vw,190px);max-height:min(40vh,260px);opacity:.92}
+.corner-l{left:0;top:0;transform-origin:0 0}
+.corner-r{right:0;bottom:0;transform-origin:100% 100%}
+.sec:nth-of-type(4n+1) .corner-l{top:auto;bottom:0}
+.sec:nth-of-type(4n+3) .corner-r{bottom:auto;top:0}
+@media (max-width:759px){.corner{max-width:64px;max-height:120px;opacity:.75}}
+
+/* ---------- Petunjuk scroll ---------- */
+.scroll-hint{position:fixed;z-index:70;left:50%;bottom:28px;transform:translate(-50%,16px);background:rgba(15,23,42,.88);color:#fff;font:600 13px/1.3 system-ui,sans-serif;padding:11px 16px;border-radius:999px;display:flex;align-items:center;gap:8px;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;white-space:nowrap}
+.scroll-hint span{display:inline-block;animation:bob 1s ease-in-out infinite}
+.scroll-hint.show{opacity:1;transform:translate(-50%,0)}
+@keyframes bob{50%{transform:translateY(4px)}}
+
 /* ---------- Animasi ---------- */
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
 .reveal.in{opacity:1;transform:none}
 .is-print .reveal{opacity:1;transform:none}
-.is-anim .cover-art{animation:kenburns 22s ease-in-out infinite alternate;transform-origin:var(--cover-x) 50%}
+.is-anim:not(.has-orn) .cover-art{animation:kenburns 22s ease-in-out infinite alternate;transform-origin:var(--cover-x) 50%}
 .is-anim .divider i{animation:twinkle 2.4s ease-in-out infinite}
 .is-anim .couple-amp,.is-anim .cover-names .amp{animation:float 4s ease-in-out infinite;display:inline-block}
 .is-anim .photo{animation:breathe 6s ease-in-out infinite}
@@ -187,7 +214,7 @@ h1,h2,h3{margin:0;font-weight:500}
 @keyframes breathe{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 25%,transparent)}}
 @keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
 #petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.is-anim *{animation:none!important}#petals{display:none}}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.is-anim *{animation:none!important}#petals{display:none}.scroll-hint span{animation:none}}
 
 /* ---------- Layar lebar ---------- */
 @media (min-width:760px){
@@ -216,7 +243,7 @@ h1,h2,h3{margin:0;font-weight:500}
   body.inv{font-size:12pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .sec{page-break-inside:avoid;break-inside:avoid;padding:36px 28px}
   .sec-cover{min-height:100vh;page-break-after:always}
-  .inv-ribbon,.music-btn,.toast,#petals,.btn{display:none!important}
+  .inv-ribbon,.music-btn,.toast,#petals,.btn,.scroll-hint,.corner{display:none!important}
   .gallery{grid-template-columns:repeat(3,1fr)}
   .card{box-shadow:none!important}
 }

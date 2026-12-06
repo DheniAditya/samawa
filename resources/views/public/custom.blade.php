@@ -2,10 +2,11 @@
 @section('title', 'Full Custom · '.config('samawa.brand'))
 
 @section('content')
-<div class="container page" style="max-width:820px">
+<div class="container page">
     <h1 class="page-title">Full Custom</h1>
     <p class="muted">Kirim contoh, sketsa, atau poster yang kamu suka. Kami hitung biayanya per revisi dan fitur, lalu menghubungimu lewat WhatsApp dengan penawaran harga.</p>
     @include('partials.flash')
+    <div class="layout-2">
     <form method="post" action="{{ route('custom.store') }}" enctype="multipart/form-data" class="card">
         @csrf
         <div class="form-grid two">
@@ -31,5 +32,7 @@
         </div>
         <button class="btn btn-primary" type="submit" style="margin-top:20px">Kirim Permintaan</button>
     </form>
+    <aside class="sticky">@include('public._estimator')</aside>
+    </div>
 </div>
 @endsection

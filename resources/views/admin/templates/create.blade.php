@@ -7,6 +7,7 @@
     @csrf
     <div class="field"><label>Nama desain</label><input class="input" name="name" value="{{ old('name') }}" required maxlength="80"></div>
     <div class="field"><label>Kategori</label><select class="input" name="category">@foreach(config('samawa.categories') as $c)<option @selected(old('category') === $c)>{{ $c }}</option>@endforeach</select></div>
+    <div class="field"><label>Hashtag</label><input class="input" name="tags" value="{{ old('tags') }}" placeholder="#floral #islami #pastel"><span class="hint">Dipakai untuk pencarian dan filter di katalog.</span></div>
     <div class="field"><label>Deskripsi singkat</label><textarea class="input" name="description" rows="2" maxlength="300">{{ old('description') }}</textarea></div>
     <div class="field">
         <label>File desain</label>
@@ -25,7 +26,7 @@
     <h3 style="margin-top:18px">Konvensi layer (Figma)</h3>
     <ul class="small" style="padding-left:18px;margin:0">
         <li><code>txt_…</code> teks contoh, selalu dibuang</li>
-        <li><code>orn_…</code> ornamen yang dianimasikan di paket Platinum</li>
+        <li><code>orn_…</code> ornamen hidup (paket Gold ke atas). Jenis gerak bisa ditulis di nama: <code>orn_swing_…</code> (berayun dari atas), <code>orn_sway-l_…</code>/<code>orn_sway-r_…</code> (bergoyang dari sisi), <code>orn_grow_…</code> (tumbuh dari bawah), <code>orn_float_…</code> (melayang), <code>orn_draw_…</code> (garis tergambar)</li>
         <li><code>sec_cover</code> persegi panjang penanda tinggi cover</li>
     </ul>
     <p class="small muted" style="margin-top:12px">Dari file yang diunggah, sistem menebak palet warna dan font. Setelah itu kamu bisa merapikan tema di halaman edit.</p>

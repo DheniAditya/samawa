@@ -3,10 +3,12 @@
     $nav = [
         ['admin.dashboard', 'Dashboard', null],
         ['admin.templates.index', 'Template', null],
+        ['admin.orders.custom', 'Full Custom', Order::where('type', 'custom')->where('status', 'konsultasi')->count()],
         ['admin.orders.index', 'Order berjalan', Order::whereNotIn('status', [...Order::ACTIVE, ...Order::HISTORY])->count()],
         ['admin.orders.active', 'Sedang tayang', Order::where('status', 'aktif')->count()],
         ['admin.orders.history', 'History', null],
         ['admin.packages.index', 'Paket', null],
+        ['admin.settings.custom', 'Harga Full Custom', null],
         ['admin.reviews.index', 'Ulasan', null],
     ];
 @endphp

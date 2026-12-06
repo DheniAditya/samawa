@@ -49,17 +49,24 @@
 }
 </style>
 </head>
-<body class="inv card-{{ $t->theme['card'] ?? 'rounded' }} photo-{{ $t->theme['photo'] ?? 'circle' }} {{ ($t->theme['dark'] ?? false) ? 'is-dark' : '' }} {{ $anim ? 'is-anim' : '' }} {{ $print ? 'is-print' : 'is-locked' }} tile-{{ $t->tile_path ? ($tileOn ?? 'none') : 'none' }} cover-{{ $cover['layout'] ?? 'center' }} overlay-{{ $cover['overlay'] ?? 'none' }}">
+<body class="inv card-{{ $t->theme['card'] ?? 'rounded' }} photo-{{ $t->theme['photo'] ?? 'circle' }} {{ ($t->theme['dark'] ?? false) ? 'is-dark' : '' }} {{ $anim ? 'is-anim' : '' }} {{ ($anim && $t->orn_path) ? 'has-orn' : '' }} {{ $print ? 'is-print' : 'is-locked' }} tile-{{ $t->tile_path ? ($tileOn ?? 'none') : 'none' }} cover-{{ $cover['layout'] ?? 'center' }} overlay-{{ $cover['overlay'] ?? 'none' }}">
 
 @if(in_array($mode, ['preview', 'demo'], true))
     <div class="inv-ribbon">{{ $mode === 'demo' ? 'Contoh desain '.$t->name.' · paket '.$order->package?->name : 'Preview · belum tayang' }}</div>
 @endif
 
+@php $corners = ($anim && $t->corners) ? $t->corners : []; @endphp
 <main id="top">
 @foreach($sections as $i => $key)
     @include('invite.sections.'.$key, ['alt' => $i % 2 === 1])
 @endforeach
 </main>
+@if($corners)
+    <template id="cornerTpl">
+        @if(!empty($corners['l']))<img class="corner corner-l" src="{{ asset($corners['l']) }}" alt="" aria-hidden="true">@endif
+        @if(!empty($corners['r']))<img class="corner corner-r" src="{{ asset($corners['r']) }}" alt="" aria-hidden="true">@endif
+    </template>
+@endif
 
 @unless($print)
     @if($ytId)
@@ -70,6 +77,7 @@
     @endif
     @if($anim)<canvas id="petals" aria-hidden="true"></canvas>@endif
     <div class="toast" id="toast" role="status"></div>
+    <div class="scroll-hint" id="scrollHint" aria-hidden="true">Geser ke bawah untuk melihat selengkapnya<span>&darr;</span></div>
 @endunless
 
 <script>

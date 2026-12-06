@@ -14,6 +14,7 @@
         <button class="btn btn-ghost">Cari</button>
     </form>
 </div>
+@if($view === 'custom')<p class="muted small">Permintaan Full Custom. Yang berstatus <b>Konsultasi</b> perlu dihubungi dan diberi penawaran harga. Atur harga kalkulator di <a href="{{ route('admin.settings.custom') }}">Harga Full Custom</a>.</p>@endif
 @if($view === 'active')<p class="muted small">Undangan yang sedang tayang. Buka detail untuk memproses revisi dari klien atau memperpanjang masa tayang.</p>@endif
 @include('admin.orders._table')
 <div style="margin-top:16px">{{ $orders->links('admin._pager') }}</div>

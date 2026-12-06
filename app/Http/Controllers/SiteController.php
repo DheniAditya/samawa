@@ -13,8 +13,14 @@ class SiteController extends Controller
 {
     public function home()
     {
+        $templates = Template::where('is_active', true)->orderBy('sort')->orderBy('id')->get();
+        $isShowcase = fn ($t) => (bool) array_intersect($t->tagList(), ['fullcustom', 'custom']);
+
         return view('public.home', [
-            'templates' => Template::where('is_active', true)->orderBy('sort')->orderBy('id')->get(),
+            'templates' => $templates->reject($isShowcase)->values(),
+            'customShowcase' => $templates->filter($isShowcase)->values(),
+            'popularTags' => $templates->flatMap(fn ($t) => $t->tagList())->countBy()->sortDesc()->keys()->take(10)->all(),
+            'pricing' => \App\Models\Setting::customPricing(),
             'packages' => Package::where('is_active', true)->orderBy('sort')->get(),
             'categories' => config('samawa.categories'),
             'reviews' => Review::where('is_published', true)->latest()->limit(6)->get(),
@@ -78,7 +84,7 @@ class SiteController extends Controller
 
     public function customCreate()
     {
-        return view('public.custom', ['packages' => Package::where('is_active', true)->orderBy('sort')->get()]);
+        return view('public.custom', ['packages' => Package::where('is_active', true)->orderBy('sort')->get(), 'pricing' => \App\Models\Setting::customPricing()]);
     }
 
     public function customStore(Request $request)

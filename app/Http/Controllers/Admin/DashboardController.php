@@ -23,6 +23,7 @@ class DashboardController extends Controller
                 'Pendapatan bulan ini' => Order::rupiah((int) Order::whereNotNull('full_paid_at')->where('full_paid_at', '>=', now()->startOfMonth())->get()->sum(fn ($o) => $o->total())),
             ],
             'todo' => (clone $running)->with('template', 'package')->latest('updated_at')->limit(10)->get(),
+            'customs' => Order::where('type', 'custom')->where('status', 'konsultasi')->latest()->limit(5)->get(),
             'ending' => Order::where('status', 'aktif')->where('active_until', '<', now()->addDays(7))->orderBy('active_until')->limit(5)->get(),
         ]);
     }

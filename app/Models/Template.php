@@ -8,7 +8,7 @@ class Template extends Model
 {
     protected $guarded = [];
 
-    protected $casts = ['theme' => 'array', 'detected' => 'array', 'is_active' => 'boolean'];
+    protected $casts = ['theme' => 'array', 'detected' => 'array', 'tags' => 'array', 'corners' => 'array', 'is_active' => 'boolean'];
 
     public function getRouteKeyName(): string
     {
@@ -18,6 +18,24 @@ class Template extends Model
     public function orders()
     {
         return $this->hasMany(Order::class);
+    }
+
+    public function hasLiveOrnaments(): bool
+    {
+        return (bool) $this->orn_path;
+    }
+
+    public function tagList(): array
+    {
+        return array_values(array_filter((array) $this->tags));
+    }
+
+    /** Teks "#floral #islami" -> ['floral', 'islami'] */
+    public static function parseTags(?string $text): array
+    {
+        preg_match_all('/#?([\p{L}\p{N}][\p{L}\p{N}_-]*)/u', mb_strtolower((string) $text), $m);
+
+        return array_values(array_unique(array_slice($m[1], 0, 12)));
     }
 
     public function asset(?string $path): ?string

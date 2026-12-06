@@ -10,7 +10,8 @@
     <div><p class="small muted" style="margin:0"><a href="{{ route('admin.templates.index') }}">&larr; Template</a></p><h1>{{ $t->name }}</h1></div>
     <div class="toolbar">
         <a class="btn btn-ghost btn-sm" href="{{ route('template.demo', $t) }}?paket=bronze" target="_blank">Demo Bronze</a>
-        <a class="btn btn-ghost btn-sm" href="{{ route('template.demo', $t) }}?paket=platinum" target="_blank">Demo Platinum</a>
+        <a class="btn btn-ghost btn-sm" href="{{ route('template.demo', $t) }}?paket=gold" target="_blank">Demo Gold (animasi)</a>
+        <form method="post" action="{{ route('admin.templates.destroy', $t) }}" class="inline-form" onsubmit="return confirm('Hapus template {{ $t->name }}?')">@csrf<button class="btn btn-danger btn-sm">Hapus</button></form>
     </div>
 </div>
 
@@ -24,6 +25,7 @@
             <div class="field"><label>Kategori</label><select class="input" name="category">@foreach(config('samawa.categories') as $c)<option @selected($t->category === $c)>{{ $c }}</option>@endforeach</select></div>
         </div>
         <div class="field"><label>Deskripsi</label><textarea class="input" name="description" rows="2">{{ old('description', $t->description) }}</textarea></div>
+        <div class="field"><label>Hashtag</label><input class="input" name="tags" value="{{ old('tags', collect($t->tagList())->map(fn ($x) => '#'.$x)->implode(' ')) }}" placeholder="#floral #islami #pastel"><span class="hint">Pisahkan dengan spasi. Dipakai untuk pencarian dan filter di katalog.</span></div>
         <div class="form-grid two">
             <div class="field"><label>Urutan di katalog</label><input class="input" type="number" name="sort" value="{{ $t->sort }}"></div>
             <label class="check" style="align-self:end"><input type="checkbox" name="is_active" value="1" @checked($t->is_active)> Tampil di katalog</label>
@@ -84,6 +86,15 @@
             <div class="field"><label>Ganti artwork cover (SVG/JPG/PNG)</label><input type="file" name="cover_file" accept=".svg,.jpg,.jpeg,.png,.webp"></div>
             <div class="field"><label>Tinggi area cover (px)</label><input class="input" type="number" name="cover_height" value="{{ data_get($t->detected, 'cover_height', 900) }}" min="300" max="3000"></div>
         </div>
+    </div>
+
+    <div class="card form-grid">
+        <h3 style="margin:0">Ornamen hidup</h3>
+        @if($t->orn_path)
+            <p class="small" style="margin:0">Aktif. Ornamen di cover bergerak{{ $t->corners ? ' dan dipakai sebagai hiasan sudut di setiap section' : '' }} untuk paket dengan fitur animasi (Gold ke atas).</p>
+        @else
+            <p class="small muted" style="margin:0">Belum ada. Desain berbasis foto memakai efek kamera bergerak dan kelopak jatuh. Untuk ornamen bergerak, unggah ulang SVG dengan layer <code>orn_…</code>.</p>
+        @endif
     </div>
 
     <div class="card toolbar" style="position:sticky;bottom:12px;justify-content:flex-end;box-shadow:var(--shadow)">

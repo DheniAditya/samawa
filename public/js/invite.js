@@ -17,7 +17,7 @@
   if (C.yt) {
     window.onYouTubeIframeAPIReady = function () {
       player = new YT.Player('ytPlayer', {
-        width: 200, height: 200, videoId: C.yt,
+        width: '100%', height: '100%', videoId: C.yt,
         playerVars: { autoplay: 0, controls: 1, loop: 1, playlist: C.yt, playsinline: 1, rel: 0, modestbranding: 1 },
         events: {
           onReady: function () { ready = true; if (wantPlay) player.playVideo(); },
@@ -39,12 +39,24 @@
     if (ready) player.playVideo();
   }
 
+  /* ---------- Hiasan sudut (ornamen dari desain) ---------- */
+  var ct = $('#cornerTpl');
+  if (ct) $$('.sec:not(.sec-cover)').forEach(function (sec) { sec.insertBefore(ct.content.cloneNode(true), sec.firstChild); });
+
+  /* ---------- Petunjuk scroll ---------- */
+  function scrollHint() {
+    var h = $('#scrollHint'); if (!h) return;
+    setTimeout(function () { h.classList.add('show'); }, 450);
+    setTimeout(function () { h.classList.remove('show'); }, 2450);
+  }
+
   /* ---------- Buka undangan ---------- */
   var open = $('#openBtn');
   if (open) open.addEventListener('click', function () {
     document.body.classList.remove('is-locked');
     open.hidden = true;
     startMusic();
+    scrollHint();
     var next = $('#cover') && $('#cover').nextElementSibling;
     if (next) next.scrollIntoView({ behavior: 'smooth' });
   });
@@ -137,7 +149,7 @@
     var ctx = cv.getContext('2d'), W, H, ps = [];
     var resize = function () { W = cv.width = innerWidth; H = cv.height = innerHeight; };
     resize(); addEventListener('resize', resize);
-    for (var i = 0; i < 18; i++) ps.push({ x: Math.random() * W, y: Math.random() * H, r: 4 + Math.random() * 6, s: .4 + Math.random() * .8, a: Math.random() * 6.28, w: .01 + Math.random() * .02 });
+    for (var i = 0; i < (document.body.classList.contains('has-orn') ? 9 : 18); i++) ps.push({ x: Math.random() * W, y: Math.random() * H, r: 4 + Math.random() * 6, s: .4 + Math.random() * .8, a: Math.random() * 6.28, w: .01 + Math.random() * .02 });
     ctx.fillStyle = C.petal;
     (function loop() {
       ctx.clearRect(0, 0, W, H);

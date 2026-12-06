@@ -19,6 +19,33 @@ use RuntimeException;
  */
 class SvgImporter
 {
+    /** CSS animasi ornamen hidup (sama dengan pipeline desain bawaan). */
+    public const ORN_CSS = <<<'CSS'
+.orn{transform-box:fill-box;animation-fill-mode:both}
+.orn-swing{transform-origin:50% 0;animation:o-in 1.6s ease-out both,o-swing 6s ease-in-out infinite alternate}
+.orn-grow{transform-origin:50% 100%;animation:o-grow 1.8s cubic-bezier(.2,.7,.2,1) both,o-breathe 7s ease-in-out infinite alternate}
+.orn-sway-l{transform-origin:0 100%;animation:o-in 1.6s ease-out both,o-sway 6.5s ease-in-out infinite alternate}
+.orn-sway-r{transform-origin:100% 100%;animation:o-in 1.6s ease-out both,o-sway-r 6.5s ease-in-out infinite alternate}
+.orn-breathe{transform-origin:50% 50%;animation:o-in 1.6s ease-out both,o-breathe 6s ease-in-out infinite alternate}
+.orn-top{animation:none}
+.orn-still{animation:o-in .8s ease-out both}
+.orn-soft{transform-origin:50% 50%;animation:o-in .7s ease-out both,o-soft 8s ease-in-out infinite alternate}
+.orn-float{transform-origin:50% 50%;animation:o-in 1.2s ease-out both,o-float 4.5s ease-in-out infinite alternate}
+.orn-draw path,.orn-draw rect,.orn-draw line,.orn-draw polyline,.orn-draw circle,.orn-draw ellipse{stroke-dasharray:1;stroke-dashoffset:1;animation:o-draw 4s ease-in-out forwards}
+@keyframes o-in{from{opacity:0}to{opacity:1}}
+@keyframes o-grow{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@keyframes o-swing{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+@keyframes o-sway{from{transform:rotate(-1.8deg)}to{transform:rotate(1.6deg)}}
+@keyframes o-sway-r{from{transform:rotate(1.8deg)}to{transform:rotate(-1.6deg)}}
+@keyframes o-breathe{from{transform:scale(1)}to{transform:scale(1.035)}}
+@keyframes o-float{from{transform:translateY(0) rotate(0)}to{transform:translateY(-6px) rotate(4deg)}}
+@keyframes o-soft{from{transform:scale(1)}to{transform:scale(1.012)}}
+@keyframes o-draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.orn,.orn *{animation:none!important;stroke-dasharray:none!important}}
+CSS;
+
+    public const ORN_TYPES = ['swing', 'sway-l', 'sway-r', 'grow', 'breathe', 'soft', 'float', 'draw', 'still'];
+
     public function __construct(private string $publicRoot = '') {}
 
     public function import(string $sourceFile, string $slug, array $opt = []): array
@@ -89,6 +116,9 @@ class SvgImporter
         // Artwork penuh tanpa teks (untuk tekstur latar)
         $full = $doc->saveXML();
 
+        // Lapisan ornamen hidup dari layer orn_* (opsional)
+        $ornXml = $this->buildOrnamentLayers($doc, $w, $coverH, $abs, $dir);
+
         // Potong ke area cover
         $root->setAttribute('viewBox', "0 0 $w $coverH");
         $root->setAttribute('width', (string) $w);
@@ -96,7 +126,13 @@ class SvgImporter
         $root->setAttribute('preserveAspectRatio', 'xMidYMid slice');
         file_put_contents("$abs/cover.svg", $doc->saveXML());
 
-        $result = ['detected' => $detected, 'cover_path' => "$dir/cover.svg", 'thumb_path' => "$dir/cover.svg", 'tile_path' => null];
+        $result = ['detected' => $detected, 'cover_path' => "$dir/cover.svg", 'thumb_path' => "$dir/cover.svg", 'tile_path' => null,
+            'bg_path' => $ornXml ? "$dir/bg.svg" : null, 'orn_path' => $ornXml ? "$dir/orn.svg" : null];
+        if ($ornXml && $this->canRasterize() && $this->rsvg("$abs/bg.svg", "$abs/bg.png", 1440) && is_file("$abs/bg.png")) {
+            $this->toJpeg("$abs/bg.png", "$abs/bg.jpg", 1440, 84);
+            @unlink("$abs/bg.png");
+            $result['bg_path'] = "$dir/bg.jpg";
+        }
 
         // Raster bila rsvg-convert tersedia (server lokal/VPS). Di shared hosting tetap pakai SVG.
         if ($this->canRasterize()) {
@@ -139,6 +175,98 @@ class SvgImporter
             'thumb_path' => "$dir/thumb.jpg",
             'tile_path' => null,
         ];
+    }
+
+    /**
+     * Pisahkan elemen ber-id orn_* menjadi orn.svg (beranimasi) dan sisanya bg.svg.
+     * Jenis gerak dari nama: orn_swing_bunga, orn_grow_kiri, orn_draw_cincin; tanpa jenis = soft.
+     */
+    private function buildOrnamentLayers(DOMDocument $doc, float $w, int $h, string $abs, string $dir): ?string
+    {
+        $xp = new DOMXPath($doc);
+        if (! $xp->query('//*[starts-with(@id,"orn_")]')->length) {
+            return null;
+        }
+        $vb = "0 0 $w $h";
+
+        // bg: buang ornamen
+        $bg = $doc->cloneNode(true);
+        $bx = new DOMXPath($bg);
+        foreach (iterator_to_array($bx->query('//*[starts-with(@id,"orn_")]')) as $n) {
+            $n->parentNode?->removeChild($n);
+        }
+        $bg->documentElement->setAttribute('viewBox', $vb);
+        $bg->documentElement->setAttribute('height', (string) $h);
+        file_put_contents("$abs/bg.svg", $bg->saveXML());
+
+        // orn: sisakan ornamen beserta leluhurnya, buang foto
+        $orn = $doc->cloneNode(true);
+        $ox = new DOMXPath($orn);
+        $nodes = iterator_to_array($ox->query('//*[starts-with(@id,"orn_")]'));
+        $keep = new \SplObjectStorage;
+        foreach ($nodes as $n) {
+            for ($a = $n; $a && $a instanceof \DOMElement; $a = $a->parentNode) {
+                $keep->attach($a);
+            }
+        }
+        $isInside = function ($el) use ($nodes) {
+            foreach ($nodes as $n) {
+                for ($a = $el; $a; $a = $a->parentNode) {
+                    if ($a === $n) {
+                        return true;
+                    }
+                }
+            }
+
+            return false;
+        };
+        foreach (iterator_to_array($ox->query('//*')) as $el) {
+            if (in_array($el->localName, ['svg', 'defs', 'style', 'linearGradient', 'radialGradient', 'stop', 'clipPath', 'mask', 'filter', 'pattern', 'symbol'], true)) {
+                continue;
+            }
+            if ($el->parentNode && ! $keep->contains($el) && ! $isInside($el) && ! $this->insideDefs($el)) {
+                $el->parentNode->removeChild($el);
+            }
+        }
+        foreach (iterator_to_array($ox->query('//*[local-name()="image"]')) as $im) {
+            $im->parentNode?->removeChild($im);
+        }
+        $i = 0;
+        foreach ($nodes as $n) {
+            preg_match('/^orn_([a-z]+(?:-[lr])?)/', $n->getAttribute('id'), $m);
+            $type = in_array($m[1] ?? '', self::ORN_TYPES, true) ? $m[1] : 'soft';
+            $g = $orn->createElementNS('http://www.w3.org/2000/svg', 'g');
+            $cls = $type === 'draw' ? 'orn orn-still orn-draw' : 'orn orn-'.$type;
+            $g->setAttribute('class', $cls);
+            $delay = min($i++ * 0.3, 1.5);
+            $g->setAttribute('style', sprintf('animation-delay:%.2fs,%.2fs', $delay, $delay + 1.8));
+            $n->parentNode->insertBefore($g, $n);
+            $g->appendChild($n);
+            if ($type === 'draw') {
+                foreach ((new DOMXPath($orn))->query('.//*[local-name()="path" or local-name()="line" or local-name()="polyline" or local-name()="circle" or local-name()="ellipse"]', $n) as $pth) {
+                    $pth->setAttribute('pathLength', '1');
+                }
+            }
+        }
+        $style = $orn->createElementNS('http://www.w3.org/2000/svg', 'style', self::ORN_CSS);
+        $orn->documentElement->insertBefore($style, $orn->documentElement->firstChild);
+        $orn->documentElement->setAttribute('viewBox', $vb);
+        $orn->documentElement->setAttribute('height', (string) $h);
+        $xml = $orn->saveXML();
+        file_put_contents("$abs/orn.svg", $xml);
+
+        return $xml;
+    }
+
+    private function insideDefs(\DOMNode $el): bool
+    {
+        for ($a = $el->parentNode; $a; $a = $a->parentNode) {
+            if ($a instanceof \DOMElement && $a->localName === 'defs') {
+                return true;
+            }
+        }
+
+        return false;
     }
 
     /** Palet warna (urut kemunculan terbanyak) dan font dari isi SVG. */
@@ -235,7 +363,7 @@ class SvgImporter
     }
 
     /** Potongan potret 9:16 untuk kartu katalog. */
-    private function thumb(string $in, string $out, float $focusX): void
+    public function thumb(string $in, string $out, float $focusX): void
     {
         $src = $this->load($in);
         $w = imagesx($src);

@@ -85,9 +85,10 @@
                 </div>
                 @break
         @endswitch
-        @unless(in_array($order->status, ['batal', 'selesai', 'aktif'], true))
-            <div style="margin-top:14px">{!! $act('cancel', 'Batalkan pesanan', 'btn-danger', 'Batalkan pesanan ini?') !!}</div>
-        @endunless
+        <div class="toolbar" style="margin-top:14px">
+            @unless(in_array($order->status, ['batal', 'selesai', 'aktif'], true)){!! $act('cancel', 'Batalkan pesanan', 'btn-ghost', 'Batalkan pesanan ini?') !!}@endunless
+            <form method="post" action="{{ route('admin.orders.destroy', $order) }}" class="inline-form" onsubmit="return confirm('Hapus pesanan {{ $order->code }} permanen? Foto, RSVP, ucapan, dan ulasannya ikut terhapus{{ $order->status === 'aktif' ? ', dan link undangannya langsung mati' : '' }}.')">@csrf<button class="btn btn-danger btn-sm">Hapus permanen</button></form>
+        </div>
     </div>
 
     {{-- Revisi --}}

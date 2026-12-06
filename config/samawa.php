@@ -5,7 +5,7 @@ return [
     'brand' => env('SAMAWA_BRAND', 'samawa.com'),
 
     // Nomor WhatsApp admin (format internasional tanpa +), dipakai untuk tombol konsultasi.
-    'admin_wa' => env('SAMAWA_ADMIN_WA', '6281234567890'),
+    'admin_wa' => env('SAMAWA_ADMIN_WA', '6285198215605'),
 
     // Rekening tujuan pembayaran DP & pelunasan.
     'bank_accounts' => [

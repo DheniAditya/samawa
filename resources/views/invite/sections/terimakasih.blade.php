@@ -9,7 +9,7 @@
             <p class="thanks-names">{{ $order->coupleTitle() }}</p>
         </div>
         @if(!empty($ytId) && $mode !== 'print')
-            <div class="now-playing reveal">
+            <div class="now-playing">
                 <p class="muted-sm">Lagu pengiring</p>
                 <div class="yt-frame"><div id="ytPlayer"></div></div>
             </div>

@@ -263,3 +263,73 @@ table.table{width:100%;border-collapse:collapse;font-size:14px}
 .tthumb-text i{font-family:var(--tsf),cursive;font-style:normal;color:var(--ta);font-size:8cqw;margin:1% 0}
 .tthumb.is-left .tthumb-text{background:linear-gradient(180deg,transparent,var(--tbd) 30%);left:0;right:0;padding-bottom:10%}
 .tthumb.is-darkov img{filter:brightness(.62)}
+
+/* ---------- Pembaruan Des 2026 ---------- */
+/* Dua jalur di hero */
+.paths{display:grid;gap:12px;margin-top:26px}
+@media(min-width:560px){.paths{grid-template-columns:1fr 1fr}}
+.path{display:grid;gap:4px;padding:18px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(191,219,254,.25);color:#fff;text-decoration:none;transition:background .2s,transform .2s}
+.path:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.path b{font-size:20px;letter-spacing:-.01em}
+.path-kicker{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sky)}
+.path-sub{font-size:13px;color:#CBD5E1}
+.path-cta{margin-top:8px;font-size:13px;font-weight:700;color:var(--sky)}
+.path-custom{background:linear-gradient(135deg,var(--blue),var(--blue-dark));border-color:transparent}
+.path-custom:hover{background:linear-gradient(135deg,#1576E0,var(--blue))}
+.path-custom .path-kicker,.path-custom .path-cta{color:#fff}
+.nav a.nav-hl{color:#fff;background:rgba(11,107,211,.35);padding:6px 12px;border-radius:999px}
+
+/* Pencarian katalog */
+.catalog-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:12px}
+.search{flex:1;min-width:240px;max-width:460px;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--border);border-radius:12px;padding:0 14px;color:var(--muted)}
+.search:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px rgba(11,107,211,.15)}
+.search input{border:0;outline:0;font:inherit;font-size:15px;padding:12px 0;width:100%;background:none;color:var(--ink)}
+.tagline{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 20px}
+.hashtag{border:0;background:none;color:var(--sec-text);font:600 13px 'Plus Jakarta Sans',sans-serif;cursor:pointer;padding:2px 4px;border-radius:6px}
+.hashtag:hover{background:var(--sky-3)}
+.empty-search{text-align:center;max-width:560px;margin:10px auto 0}
+.empty-search .toolbar{justify-content:center}
+
+/* Kartu Full Custom di katalog */
+.tcard-custom{text-decoration:none;border:2px solid var(--blue)}
+.custom-face{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:10px;padding:16px;color:#fff;background:radial-gradient(400px 260px at 80% 0,rgba(11,107,211,.55),transparent 60%),linear-gradient(180deg,var(--navy),var(--navy-2))}
+.custom-face span{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}
+.custom-face b{font-size:clamp(20px,3.2vw,28px);line-height:1.15;letter-spacing:-.02em}
+.custom-face small{font-size:12px;color:#CBD5E1;max-width:170px}
+.custom-face em{font-style:normal;font-size:12px;font-weight:700;background:#fff;color:var(--navy);padding:7px 12px;border-radius:999px}
+
+/* Langkah 5 & kartu WA */
+@media(min-width:1000px){.steps-5{grid-template-columns:repeat(5,1fr)}}
+.step-wa{border-color:#A7F3D0;background:var(--green-bg)}
+.step-wa::before{background:#D1FAE5;color:var(--green-dark)}
+
+/* Paket + kartu Full Custom */
+@media(min-width:1100px){.packages{grid-template-columns:repeat(5,1fr)}}
+.pkg-custom{background:linear-gradient(180deg,var(--navy),var(--navy-2));border-color:transparent;color:#fff}
+.pkg-custom h3,.pkg-custom .pkg-price{color:#fff}
+.pkg-custom .pkg-price{font-size:22px}
+.pkg-custom .pkg-badge{background:#fff;color:var(--navy)}
+.pkg-custom li::before{background-color:rgba(191,219,254,.2)}
+
+/* Section Full Custom */
+.custom-wrap{display:grid;gap:28px;align-items:start}
+@media(min-width:960px){.custom-wrap{grid-template-columns:1.1fr .9fr}}
+.custom-steps{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px;counter-reset:c}
+.custom-steps li{display:grid;grid-template-columns:34px 1fr;gap:2px 12px;align-items:start}
+.custom-steps li::before{counter-increment:c;content:counter(c);grid-row:span 2;width:30px;height:30px;border-radius:50%;background:var(--sky-2);color:var(--sec-text);font-weight:700;display:grid;place-items:center;font-size:14px}
+.custom-steps span{color:var(--muted);font-size:14px}
+.estimator{border:2px solid var(--sky-2)}
+.est-total{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed var(--border);margin-top:14px;padding-top:12px}
+.est-total b{font-size:26px;letter-spacing:-.02em;color:var(--navy)}
+
+/* Tombol WA mengambang */
+.wa-float{position:fixed;z-index:50;right:18px;bottom:18px;display:flex;align-items:center;gap:10px;background:#16A34A;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:12px 16px;border-radius:999px;box-shadow:0 14px 30px -10px rgba(22,163,74,.6)}
+.wa-float:hover{background:#15803D}
+@media(max-width:600px){.wa-float span{display:none}.wa-float{padding:14px}}
+
+/* Jendela pratinjau: HP 20% lebih pendek & tanpa scrollbar */
+.modal-box{scrollbar-width:none}
+.modal-box::-webkit-scrollbar{display:none}
+.modal-phone .frame{width:auto;max-width:none;height:min(528px,calc(100vh - 120px));aspect-ratio:9/18}
+@media(min-width:860px){.modal-box{grid-template-columns:auto 1fr;width:min(940px,100%)}}
+@media(max-width:859px){.modal-phone .frame{height:min(440px,60vh)}}

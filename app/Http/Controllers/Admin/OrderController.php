@@ -167,6 +167,41 @@ class OrderController extends Controller
         return 'Masa tayang diperpanjang sampai '.$order->active_until->locale('id')->translatedFormat('j F Y').'.';
     }
 
+    /** Hapus pesanan permanen beserta unggahan, RSVP, ucapan, dan ulasannya. */
+    public function destroy(Order $order)
+    {
+        $dir = public_path('uploads/orders/'.$order->code);
+        if ($order->code && is_dir($dir)) {
+            \Illuminate\Support\Facades\File::deleteDirectory($dir);
+        }
+        $code = $order->code;
+        $back = match (true) {
+            $order->status === 'aktif' => route('admin.orders.active'),
+            in_array($order->status, Order::HISTORY, true) => route('admin.orders.history'),
+            $order->type === 'custom' && $order->status === 'konsultasi' => route('admin.orders.custom'),
+            default => route('admin.orders.index'),
+        };
+        $order->delete();
+
+        return redirect(request('back') && str_starts_with(request('back'), url('/admin')) ? request('back') : $back)->with('ok', "Pesanan $code dihapus permanen.");
+    }
+
+    public function custom(Request $r)
+    {
+        Order::expireDue();
+        $q = Order::with('template', 'package')->where('type', 'custom');
+        if ($s = $r->query('status')) {
+            $q->where('status', $s);
+        }
+
+        return view('admin.orders.index', [
+            'orders' => $q->orderByRaw("CASE WHEN status = 'konsultasi' THEN 0 ELSE 1 END")->latest('updated_at')->paginate(25)->withQueryString(),
+            'statuses' => array_keys(config('samawa.statuses')),
+            'title' => 'Full Custom',
+            'view' => 'custom',
+        ]);
+    }
+
     public function dataEdit(Order $order)
     {
         return view('admin.orders.data', ['order' => $order, 'action' => route('admin.orders.data.update', $order), 'back' => route('admin.orders.show', $order), 'isAdmin' => true]);

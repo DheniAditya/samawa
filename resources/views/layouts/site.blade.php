@@ -21,7 +21,7 @@
             <a href="{{ url('/') }}#katalog">Katalog</a>
             <a href="{{ url('/') }}#cara-pesan">Cara Pesan</a>
             <a href="{{ url('/') }}#paket">Paket</a>
-            <a href="{{ route('custom.create') }}">Full Custom</a>
+            <a href="{{ url('/') }}#full-custom" class="nav-hl">Full Custom</a>
         </nav>
         <a class="btn btn-primary btn-sm" href="{{ url('/') }}#katalog">Mulai Rp100rb</a>
     </div>
@@ -33,6 +33,12 @@
         <a href="https://wa.me/{{ config('samawa.admin_wa') }}" target="_blank" rel="noopener">Hubungi kami via WhatsApp</a>
     </div>
 </footer>
+@unless(View::hasSection('noindex'))
+<a class="wa-float" href="{{ \App\Support\Fmt::waLink(config('samawa.admin_wa'), 'Halo admin samawa, saya ingin konsultasi Full Custom.') }}" target="_blank" rel="noopener" aria-label="Konsultasi Full Custom via WhatsApp">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+    <span>Konsultasi Full Custom</span>
+</a>
+@endunless
 @stack('scripts')
 </body>
 </html>

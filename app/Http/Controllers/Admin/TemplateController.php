@@ -36,6 +36,7 @@ class TemplateController extends Controller
             'name' => 'required|string|max:80',
             'category' => 'required|string|max:40',
             'description' => 'nullable|string|max:300',
+            'tags' => 'nullable|string|max:300',
             'file' => 'required|file|max:20480|mimes:svg,jpg,jpeg,png,webp',
             'cover_height' => 'nullable|integer|min:300|max:3000',
             'focus_x' => 'nullable|integer|min:0|max:100',
@@ -71,6 +72,9 @@ class TemplateController extends Controller
             'cover_path' => $r['cover_path'],
             'thumb_path' => $r['thumb_path'],
             'tile_path' => $r['tile_path'],
+            'bg_path' => $r['bg_path'] ?? null,
+            'orn_path' => $r['orn_path'] ?? null,
+            'tags' => Template::parseTags($v['tags'] ?? ''),
             'detected' => $r['detected'],
             'theme' => $this->themeFromDetected($r['detected'], (int) ($v['focus_x'] ?? 50)),
             'sort' => (int) Template::max('sort') + 1,
@@ -128,6 +132,7 @@ class TemplateController extends Controller
             'name' => 'required|string|max:80',
             'category' => 'required|string|max:40',
             'description' => 'nullable|string|max:300',
+            'tags' => 'nullable|string|max:300',
             'sort' => 'nullable|integer',
             'theme.colors.*' => ['required', $hex],
             'theme.fonts.heading' => 'required|string|max:60',
@@ -157,6 +162,7 @@ class TemplateController extends Controller
         $data = [
             'name' => $v['name'], 'category' => $v['category'], 'description' => $v['description'] ?? null,
             'sort' => $v['sort'] ?? $template->sort, 'theme' => $theme, 'is_active' => $request->boolean('is_active'),
+            'tags' => Template::parseTags($v['tags'] ?? ''),
         ];
         if ($f = $request->file('cover_file')) {
             try {
@@ -168,11 +174,29 @@ class TemplateController extends Controller
             } catch (\RuntimeException $e) {
                 return back()->with('err', $e->getMessage());
             }
-            $data += ['cover_path' => $r['cover_path'], 'thumb_path' => $r['thumb_path'], 'detected' => $r['detected']];
+            $data += ['cover_path' => $r['cover_path'], 'thumb_path' => $r['thumb_path'], 'detected' => $r['detected'],
+                'bg_path' => $r['bg_path'] ?? null, 'orn_path' => $r['orn_path'] ?? null, 'corners' => null];
         }
         $template->update($data);
 
         return back()->with('ok', 'Template disimpan.');
+    }
+
+    /** Hapus template. Ditolak bila masih dipakai pesanan (sarankan nonaktifkan). */
+    public function destroy(Template $template)
+    {
+        $used = $template->orders()->count();
+        if ($used) {
+            return back()->with('err', "Template {$template->name} masih dipakai $used pesanan, jadi tidak bisa dihapus. Nonaktifkan saja agar tidak tampil di katalog.");
+        }
+        $dir = public_path('templates/'.$template->slug);
+        if (is_dir($dir) && str_starts_with(realpath($dir), realpath(public_path('templates')))) {
+            \Illuminate\Support\Facades\File::deleteDirectory($dir);
+        }
+        $name = $template->name;
+        $template->delete();
+
+        return redirect()->route('admin.templates.index')->with('ok', "Template $name dihapus.");
     }
 
     /** "Buat": admin membuat undangan untuk pesanan yang masuk lewat chat. */

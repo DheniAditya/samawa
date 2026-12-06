@@ -1,4 +1,6 @@
 @extends('layouts.site')
+@use('App\Models\Order')
+@use('App\Support\Fmt')
 
 @push('head')
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?{{ $templates->flatMap(fn ($t) => array_values($t->theme['fonts'] ?? []))->unique()->map(fn ($f) => 'family='.str_replace(' ', '+', $f).':ital@0;1')->implode('&') }}&display=swap">
@@ -8,17 +10,22 @@
 <section class="hero">
     <div class="container">
         <div>
-            <span class="hero-kicker">Mulai {{ $packages->first()?->priceLabel() }} · terima beres</span>
-            <h1>Undangan pernikahan digital yang siap kamu bagikan.</h1>
-            <p class="lead">Pilih desain, kirim data mempelai, kami yang menyusun. Tamu cukup buka satu tautan: lokasi, RSVP, amplop digital, dan doa restu ada di sana.</p>
-            <div class="hero-actions">
-                <a class="btn btn-light" href="#katalog">Lihat Desain</a>
-                <a class="btn btn-outline-light" href="{{ route('custom.create') }}">Pesan Full Custom</a>
-            </div>
-            <div class="hero-meta">
-                <span><b>{{ $templates->count() }}</b>desain siap pakai</span>
-                <span><b>11</b>section undangan</span>
-                <span><b>3–10x</b>revisi gratis</span>
+            <span class="hero-kicker">Undangan pernikahan digital · terima beres</span>
+            <h1>Undangan digital yang siap kamu bagikan.</h1>
+            <p class="lead">Pilih desain siap pakai atau wujudkan desain impianmu sendiri. Tamu cukup buka satu tautan: lokasi, RSVP, amplop digital, dan doa restu ada di sana.</p>
+            <div class="paths">
+                <a class="path" href="#katalog">
+                    <span class="path-kicker">Desain siap pakai</span>
+                    <b>Mulai {{ $packages->first()?->priceLabel() }}</b>
+                    <span class="path-sub">{{ $templates->count() }} desain, tinggal isi data</span>
+                    <span class="path-cta">Lihat katalog &rarr;</span>
+                </a>
+                <a class="path path-custom" href="#full-custom">
+                    <span class="path-kicker">Full Custom</span>
+                    <b>Desainmu sendiri</b>
+                    <span class="path-sub">Dari contoh, sketsa, atau poster favoritmu</span>
+                    <span class="path-cta">Wujudkan kreasimu &rarr;</span>
+                </a>
             </div>
         </div>
         <div class="phones" aria-hidden="true">
@@ -37,6 +44,12 @@
                 <h2>Pilih desain yang kamu suka</h2>
                 <p class="section-sub">Klik desain untuk melihat contoh undangannya dan memilih paket.</p>
             </div>
+        </div>
+        <div class="catalog-tools">
+            <label class="search">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <input type="search" id="q" placeholder="Cari desain, warna, atau hashtag (mis. pink, #islami)" autocomplete="off">
+            </label>
             <div class="chips" role="tablist">
                 <button class="chip active" data-filter="all" type="button">Semua</button>
                 @foreach($categories as $cat)
@@ -44,13 +57,25 @@
                 @endforeach
             </div>
         </div>
-        <div class="catalog">
+        @if($popularTags)
+            <div class="tagline">@foreach($popularTags as $tag)<button type="button" class="hashtag" data-tag="{{ $tag }}">#{{ $tag }}</button>@endforeach</div>
+        @endif
+        <div class="catalog" id="catalog">
+            <a class="tcard tcard-custom" href="#full-custom" data-cat="*" data-search="full custom desain sendiri custom">
+                <div class="tcard-img"><div class="custom-face"><span>Full Custom</span><b>Desainmu<br>di sini</b><small>Kirim contoh yang kamu suka, kita wujudkan.</small><em>Mulai konsultasi &rarr;</em></div></div>
+                <div class="tcard-meta"><span class="tcard-name">Full Custom</span><span class="tag">Andalan</span></div>
+            </a>
             @foreach($templates as $t)
-                <button type="button" class="tcard" data-cat="{{ $t->category }}" data-slug="{{ $t->slug }}" data-name="{{ $t->name }}" data-desc="{{ $t->description }}" data-demo="{{ route('template.demo', $t) }}" data-order="{{ route('order.create', $t) }}">
+                <button type="button" class="tcard" data-cat="{{ $t->category }}" data-search="{{ mb_strtolower($t->name.' '.$t->category.' '.$t->description.' '.collect($t->tagList())->map(fn ($x) => '#'.$x.' '.$x)->implode(' ')) }}" data-slug="{{ $t->slug }}" data-name="{{ $t->name }}" data-desc="{{ $t->description }}" data-tags="{{ collect($t->tagList())->map(fn ($x) => '#'.$x)->implode(' ') }}" data-demo="{{ route('template.demo', $t) }}" data-order="{{ route('order.create', $t) }}" data-cat-label="{{ $t->category }}">
                     @include('partials.tthumb')
                     <div class="tcard-meta"><span class="tcard-name">{{ $t->name }}</span><span class="tag">{{ $t->category }}</span></div>
                 </button>
             @endforeach
+        </div>
+        <div class="empty-search card" id="emptySearch" hidden>
+            <h3 style="margin:0 0 6px">Desain yang kamu cari belum ada</h3>
+            <p class="muted" style="margin:0 0 14px">Tidak masalah. Ceritakan desain impianmu dan kami buatkan khusus lewat Full Custom.</p>
+            <div class="toolbar"><a class="btn btn-primary" href="#full-custom">Coba Full Custom</a><a class="btn btn-ghost" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin samawa, saya mencari desain undangan: ') }}">Tanya admin</a></div>
         </div>
     </div>
 </section>
@@ -59,8 +84,10 @@
     <div class="container">
         <p class="kicker">Cara pesan</p>
         <h2 style="margin-bottom:24px">Dari pilih desain sampai dibagikan</h2>
-        <div class="steps">
-            <div class="step"><h3>Pilih desain & paket</h3><p>Tentukan desain, paket, dan section yang ingin ditampilkan.</p></div>
+        <div class="steps steps-5">
+            <div class="step"><h3>Pilih desain & paket</h3><p>Lihat contoh tiap desain, lalu tentukan paket dan section yang ingin ditampilkan.</p></div>
+            <div class="step step-wa"><h3>Hubungi admin</h3><p>Konfirmasi pesananmu ke admin lewat WhatsApp. Kami bantu jika ada yang ingin ditanyakan.</p>
+                <a class="btn btn-success btn-sm" style="margin-top:12px" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin samawa, saya ingin memesan undangan digital.') }}">WhatsApp {{ preg_replace('/^62/', '0', config('samawa.admin_wa')) }}</a></div>
             <div class="step"><h3>Bayar DP {{ config('samawa.dp_percent') }}%</h3><p>Transfer DP lalu unggah buktinya di halaman pesananmu.</p></div>
             <div class="step"><h3>Kirim data & preview</h3><p>Isi nama, tanggal, lokasi, foto, dan lagu. Lihat preview, revisi gratis sesuai paket.</p></div>
             <div class="step"><h3>Pelunasan & tayang</h3><p>Setelah lunas, undangan tayang dan siap dibagikan ke tamu.</p></div>
@@ -83,17 +110,60 @@
                     <a class="btn {{ $p->code === 'gold' ? 'btn-primary' : 'btn-secondary' }} btn-block" href="#katalog">Pilih desain</a>
                 </div>
             @endforeach
+            <div class="pkg pkg-custom">
+                <span class="pkg-badge">Andalan kami</span>
+                <h3>Full Custom</h3>
+                <div class="pkg-price">{{ $pricing['base'] > 0 ? 'Mulai '.Order::rupiah($pricing['base']) : 'Sesuai kebutuhan' }}</div>
+                <ul>
+                    <li>Desain dibuat khusus dari contohmu</li>
+                    <li>Semua section & fitur bisa dipilih</li>
+                    <li>Dihitung per revisi dan fitur</li>
+                    <li>Diskon {{ config('samawa.discount_asset') }}% bila boleh dijadikan aset</li>
+                </ul>
+                <a class="btn btn-light btn-block" href="#full-custom">Konsultasi gratis</a>
+            </div>
         </div>
         <div class="notes">
             <div class="note"><b>Ganti kalimat tidak memotong kuota.</b> Perubahan copywriting atau ayat tidak dihitung revisi (maksimal {{ config('samawa.copywriting_limit') }}x per pesanan).</div>
             <div class="note"><b>Diskon {{ config('samawa.discount_review') }}% untuk ulasan.</b> Tulis ulasan jujur minimal {{ config('samawa.review_min_sentences') }} kalimat sebelum pelunasan.</div>
-            <div class="note"><b>Full custom dihitung per revisi & fitur.</b> Potongan {{ config('samawa.discount_asset') }}% jika desainnya boleh kami jadikan aset katalog.</div>
+            <div class="note"><b>Ornamen hidup mulai paket Gold.</b> Bunga dan hiasan di desain bergerak lembut seperti undangan animasi.</div>
         </div>
     </div>
 </section>
 
+<section class="section white" id="full-custom">
+    <div class="container">
+        <div class="custom-wrap">
+            <div>
+                <p class="kicker">Full Custom · andalan kami</p>
+                <h2>Punya contoh desain, sketsa, atau poster yang kamu suka?</h2>
+                <p class="section-sub">Kirim referensinya, kita wujudkan kreasimu menjadi undangan digital yang hidup. Konsultasi gratis, harga dihitung per revisi dan fitur.</p>
+                <ol class="custom-steps">
+                    <li><b>Kirim referensi</b><span>Contoh, sketsa, warna, atau tema dekorasimu.</span></li>
+                    <li><b>Terima penawaran</b><span>Admin menghubungimu via WhatsApp dengan harga final.</span></li>
+                    <li><b>Desain & revisi</b><span>Kami buatkan, kamu cek preview dan revisi.</span></li>
+                    <li><b>Hemat {{ config('samawa.discount_asset') }}%</b><span>Jika desainnya boleh kami jadikan aset katalog.</span></li>
+                </ol>
+                <div class="toolbar" style="margin-top:20px">
+                    <a class="btn btn-primary" href="{{ route('custom.create') }}">Kirim referensi</a>
+                    <a class="btn btn-success" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin samawa, saya ingin konsultasi undangan Full Custom.') }}">Konsultasi via WhatsApp</a>
+                </div>
+            </div>
+            <div>@include('public._estimator')</div>
+        </div>
+        @if($customShowcase->isNotEmpty())
+            <h3 style="margin:40px 0 16px">Hasil Full Custom</h3>
+            <div class="catalog">
+                @foreach($customShowcase as $t)
+                    <a class="tcard" href="{{ route('template.demo', $t) }}?paket=gold" target="_blank">@include('partials.tthumb')<div class="tcard-meta"><span class="tcard-name">{{ $t->name }}</span><span class="tag">Custom</span></div></a>
+                @endforeach
+            </div>
+        @endif
+    </div>
+</section>
+
 @if($reviews->isNotEmpty())
-<section class="section white">
+<section class="section">
     <div class="container">
         <p class="kicker">Ulasan</p>
         <h2 style="margin-bottom:24px">Kata mereka</h2>
@@ -106,17 +176,6 @@
 </section>
 @endif
 
-<section class="section">
-    <div class="container">
-        <div class="cta">
-            <p class="kicker" style="color:var(--sky)">Full custom</p>
-            <h2>Punya contoh desain atau poster yang kamu suka?</h2>
-            <p>Kirim referensinya, kita wujudkan kreasimu. Dapat potongan {{ config('samawa.discount_asset') }}% di akhir jika desainnya boleh dijadikan aset.</p>
-            <a class="btn btn-light" href="{{ route('custom.create') }}">Mulai Full Custom</a>
-        </div>
-    </div>
-</section>
-
 {{-- Pratinjau mengambang --}}
 <div class="modal" id="preview" hidden role="dialog" aria-modal="true" aria-labelledby="pvName">
     <div class="modal-box">
@@ -125,21 +184,23 @@
         <div class="modal-info">
             <span class="tag" id="pvCat"></span>
             <h2 id="pvName" style="margin:10px 0 6px;font-size:26px"></h2>
-            <p class="muted" id="pvDesc"></p>
+            <p class="muted" id="pvDesc" style="margin-bottom:4px"></p>
+            <p class="small" id="pvTags" style="color:var(--sec-text)"></p>
             <form id="pvForm" method="get">
-                <p class="label" style="margin-top:18px">Pilih paket</p>
+                <p class="label" style="margin-top:14px">Pilih paket</p>
                 <div class="pkg-pick">
                     @foreach($packages as $p)
                         <label class="pkg-opt">
-                            <input type="radio" name="paket" value="{{ $p->code }}" {{ $p->code === 'gold' ? 'checked' : '' }}>
-                            <span style="flex:1"><b><span>{{ $p->name }}</span><span>{{ $p->priceLabel() }}</span></b><small>{{ implode(' · ', array_slice($p->featureList(), 0, 4)) }}</small></span>
+                            <input type="radio" name="paket" value="{{ $p->code }}" data-name="{{ $p->name }}" data-price="{{ $p->priceLabel() }}" {{ $p->code === 'gold' ? 'checked' : '' }}>
+                            <span style="flex:1"><b><span>{{ $p->name }}</span><span>{{ $p->priceLabel() }}</span></b><small>{{ implode(' · ', array_slice($p->featureList(), 0, 6)) }}</small></span>
                         </label>
                     @endforeach
                 </div>
                 <div class="toolbar">
-                    <button class="btn btn-primary" type="submit">Pesan desain ini</button>
-                    <a class="btn btn-ghost" id="pvOpen" target="_blank" rel="noopener">Buka contoh penuh</a>
+                    <a class="btn btn-success" id="pvWa" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+                    <button class="btn btn-primary" type="submit">Pesan di website</button>
                 </div>
+                <a class="small" id="pvOpen" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px">Buka contoh undangan di tab baru &rarr;</a>
             </form>
         </div>
     </div>
@@ -149,27 +210,45 @@
 @push('scripts')
 <script>
 (function () {
-  var chips = document.querySelectorAll('.chip'), cards = document.querySelectorAll('.tcard');
+  var cards = [].slice.call(document.querySelectorAll('#catalog .tcard')), chips = document.querySelectorAll('.chip');
+  var q = document.getElementById('q'), cat = 'all', empty = document.getElementById('emptySearch');
+  function apply() {
+    var terms = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean), shown = 0;
+    cards.forEach(function (k) {
+      var isCustom = k.dataset.cat === '*';
+      var okCat = cat === 'all' || k.dataset.cat === cat || isCustom;
+      var okQ = terms.every(function (t) { return k.dataset.search.indexOf(t.replace(/^#/, '')) !== -1; });
+      var vis = isCustom ? (cat === 'all' && !terms.length) || (terms.length && okQ) : okCat && okQ;
+      k.style.display = vis ? '' : 'none'; if (vis && !isCustom) shown++;
+    });
+    empty.hidden = shown > 0;
+  }
   chips.forEach(function (c) { c.addEventListener('click', function () {
-    chips.forEach(function (x) { x.classList.toggle('active', x === c); });
-    var f = c.dataset.filter;
-    cards.forEach(function (k) { k.style.display = (f === 'all' || k.dataset.cat === f) ? '' : 'none'; });
+    chips.forEach(function (x) { x.classList.toggle('active', x === c); }); cat = c.dataset.filter; apply();
   }); });
+  q.addEventListener('input', apply);
+  document.querySelectorAll('.hashtag').forEach(function (h) { h.addEventListener('click', function () { q.value = '#' + h.dataset.tag; apply(); q.focus(); }); });
 
-  var m = document.getElementById('preview'), frame = document.getElementById('pvFrame'), form = document.getElementById('pvForm');
-  function demoUrl(base) { var p = form.querySelector('input[name=paket]:checked'); return base + '?paket=' + (p ? p.value : 'gold'); }
-  var current = null;
-  cards.forEach(function (k) { k.addEventListener('click', function () {
+  var m = document.getElementById('preview'), frame = document.getElementById('pvFrame'), form = document.getElementById('pvForm'), current = null;
+  var waBase = @json(\App\Support\Fmt::waLink(config('samawa.admin_wa')));
+  function pkg() { return form.querySelector('input[name=paket]:checked'); }
+  function sync() {
+    if (!current) return;
+    var p = pkg(), url = current.dataset.demo + '?paket=' + (p ? p.value : 'gold');
+    frame.src = url; document.getElementById('pvOpen').href = url;
+    var msg = 'Halo admin samawa, saya tertarik dengan desain ' + current.dataset.name + ' paket ' + (p ? p.dataset.name + ' (' + p.dataset.price + ')' : '') + '. Bisa dibantu prosesnya?';
+    document.getElementById('pvWa').href = waBase + '?text=' + encodeURIComponent(msg);
+  }
+  cards.forEach(function (k) { if (k.dataset.cat === '*') return; k.addEventListener('click', function () {
     current = k;
     document.getElementById('pvName').textContent = k.dataset.name;
     document.getElementById('pvDesc').textContent = k.dataset.desc;
-    document.getElementById('pvCat').textContent = k.dataset.cat;
-    form.action = k.dataset.order;
-    frame.src = demoUrl(k.dataset.demo);
-    document.getElementById('pvOpen').href = demoUrl(k.dataset.demo);
+    document.getElementById('pvCat').textContent = k.dataset.catLabel;
+    document.getElementById('pvTags').textContent = k.dataset.tags;
+    form.action = k.dataset.order; sync();
     m.hidden = false; document.body.style.overflow = 'hidden';
   }); });
-  form.addEventListener('change', function () { if (!current) return; frame.src = demoUrl(current.dataset.demo); document.getElementById('pvOpen').href = demoUrl(current.dataset.demo); });
+  form.addEventListener('change', sync);
   function close() { m.hidden = true; frame.src = 'about:blank'; document.body.style.overflow = ''; }
   m.addEventListener('click', function (e) { if (e.target === m || e.target.hasAttribute('data-close')) close(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
