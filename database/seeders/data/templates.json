@@ -1535,5 +1535,97 @@
    "center_color": "#FAF6EB",
    "center_color_m": "#FAF6EB"
   }
+ },
+ {
+  "slug": "velvet-rose",
+  "name": "Velvet Rosé",
+  "category": "Elegan",
+  "description": "Velvet burgundy, mawar merah, lilin, dan aksen emas dengan latar foto dekorasi pelaminan. Mewah dan hangat.",
+  "sort": 19,
+  "tags": [
+   "merah",
+   "burgundy",
+   "mawar",
+   "mewah",
+   "foto",
+   "velvet"
+  ],
+  "cover_path": "templates/velvet-rose/cover.jpg",
+  "thumb_path": "templates/velvet-rose/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/velvet-rose/bg.jpg",
+  "orn_path": "templates/velvet-rose/orn.svg",
+  "corners": {
+   "l": "templates/velvet-rose/corner-l.svg",
+   "r": "templates/velvet-rose/corner-r.svg"
+  },
+  "cover_m_path": "templates/velvet-rose/cover-m.jpg",
+  "bg_m_path": "templates/velvet-rose/bg-m.jpg",
+  "orn_m_path": "templates/velvet-rose/orn-m.svg",
+  "theme": {
+   "dark": true,
+   "colors": {
+    "bg": "#4A0712",
+    "alt": "#5E0B15",
+    "surface": "#6A0E1C",
+    "text": "#F6F0E7",
+    "muted": "#D9C6B8",
+    "primary": "#DCC392",
+    "on_primary": "#3A060D",
+    "accent": "#DCC392",
+    "line": "#8A2A3A"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Great Vibes",
+    "body": "Jost"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "double",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 56,
+    "overlay": "none",
+    "text_color": "#F6F0E7",
+    "backdrop": "",
+    "m_text_y": 54,
+    "m_pos": "top",
+    "thumb_text_y": 56
+   },
+   "tile_on": "none"
+  },
+  "detected": {
+   "palette": [
+    "#FFFFFF",
+    "#DCC392",
+    "#B8925A",
+    "#EBDFCC",
+    "#F6F0E7",
+    "#2A0409",
+    "#7D1128",
+    "#7A0F24",
+    "#3A0A10",
+    "#3E0610"
+   ],
+   "fonts": [
+    "Cormorant Garamond",
+    "Great Vibes",
+    "Amiri"
+   ],
+   "font_map": {
+    "Cormorant Garamond": "Cormorant Garamond",
+    "Great Vibes": "Great Vibes",
+    "Amiri": "Amiri"
+   },
+   "width": 1440,
+   "height": 9470,
+   "cover_height": 900,
+   "ornaments": 26,
+   "center_color": "#3F1D18",
+   "center_color_m": "#3C1B17"
+  }
  }
 ]

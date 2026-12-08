@@ -89,7 +89,7 @@ Konvensi layer di Figma (opsional, tapi membuat hasil impor lebih rapi):
 
 Saat impor, semua `<text>`, tombol contoh, dan garis aksen pendek dibuang, lalu bagian atas desain dipotong menjadi artwork cover. Jika server punya `rsvg-convert`, cover dan thumbnail diubah ke JPG; jika tidak, SVG dipakai langsung. Setelah impor, rapikan warna dan font di **Edit tema**.
 
-Desain awal (18 desain; 6 di antaranya punya artwork versi HP: `cover-m.jpg`, `bg-m.jpg`, `orn-m.svg`) sudah termasuk di `public/templates` (cover, latar, lapisan ornamen `orn.svg`, hiasan sudut), dengan datanya di `database/seeders/data/templates.json`. Lapisan ornamennya dibuat dengan skrip analisis berbasis Chrome; untuk desain baru gunakan konvensi `orn_…` di atas.
+Desain awal (19 desain; 7 di antaranya punya artwork versi HP: `cover-m.jpg`, `bg-m.jpg`, `orn-m.svg`) sudah termasuk di `public/templates` (cover, latar, lapisan ornamen `orn.svg`, hiasan sudut), dengan datanya di `database/seeders/data/templates.json`. Lapisan ornamennya dibuat dengan skrip analisis berbasis Chrome; untuk desain baru gunakan konvensi `orn_…` di atas.
 
 ## Catatan backsong YouTube
 
