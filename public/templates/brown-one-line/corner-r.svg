@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="161" height="305" viewBox="1009 683 161 305"><defs><style>@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&amp;family=Josefin+Sans:wght@400;600&amp;family=Cormorant+Garamond:ital,wght@0,500;1,400&amp;family=Amiri&amp;display=swap');</style>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#3b2a20" flood-opacity=".22"/></filter>
+<filter id="weave" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.4 .35" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .6 -.2"/></filter>
+</defs><style>
+.orn{transform-box:fill-box;animation-fill-mode:both}
+.orn-swing{transform-origin:50% 0;animation:o-in 1.6s ease-out both,o-swing 6s ease-in-out infinite alternate}
+.orn-grow{transform-origin:50% 100%;animation:o-grow 1.8s cubic-bezier(.2,.7,.2,1) both,o-breathe 7s ease-in-out infinite alternate}
+.orn-sway-l{transform-origin:0 100%;animation:o-in 1.6s ease-out both,o-sway 6.5s ease-in-out infinite alternate}
+.orn-sway-r{transform-origin:100% 100%;animation:o-in 1.6s ease-out both,o-sway-r 6.5s ease-in-out infinite alternate}
+.orn-breathe{transform-origin:50% 50%;animation:o-in 1.6s ease-out both,o-breathe 6s ease-in-out infinite alternate}
+.orn-top{animation:none}
+.orn-still{animation:o-in .8s ease-out both}
+.orn-soft{transform-origin:50% 50%;animation:o-in .7s ease-out both,o-soft 8s ease-in-out infinite alternate}
+.orn-float{transform-origin:50% 50%;animation:o-in 1.2s ease-out both,o-float 4.5s ease-in-out infinite alternate}
+.orn-draw path,.orn-draw rect,.orn-draw line,.orn-draw polyline,.orn-draw circle,.orn-draw ellipse{stroke-dasharray:1;stroke-dashoffset:1;animation:o-draw 4s ease-in-out forwards}
+@keyframes o-in{from{opacity:0}to{opacity:1}}
+@keyframes o-grow{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@keyframes o-swing{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+@keyframes o-sway{from{transform:rotate(-1.8deg)}to{transform:rotate(1.6deg)}}
+@keyframes o-sway-r{from{transform:rotate(1.8deg)}to{transform:rotate(-1.6deg)}}
+@keyframes o-breathe{from{transform:scale(1)}to{transform:scale(1.035)}}
+@keyframes o-float{from{transform:translateY(0) rotate(0)}to{transform:translateY(-6px) rotate(4deg)}}
+@keyframes o-soft{from{transform:scale(1)}to{transform:scale(1.012)}}
+@keyframes o-draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.orn,.orn *{animation:none!important;stroke-dasharray:none!important}}
+</style><g class="orn orn-grow" data-zone="br" style="animation-delay:0s,1.8s"><g class="orn-draw"><path d="M1180 980 Q1090.6022857118628 738.9321978126353 985.2 497.9" stroke="#b39d7e" stroke-width="1.5" fill="none" pathLength="1"/></g><g><path d="M1073.7 716.8 L1034.8 706.9" stroke="#b39d7e" stroke-width="0.9"/></g><g><path d="M1072.6 714.2 L1041.9 703.3" stroke="#b39d7e" stroke-width="0.9"/></g><g><path d="M1081.7 736.8 L1051.2 706.0" stroke="#b39d7e" stroke-width="0.9"/></g><g class="orn-draw"><path d="M1150 980 Q1118.0609191366061 753.4942168071922 1070.1 527.0" stroke="#b39d7e" stroke-width="1.4" fill="none" pathLength="1"/></g><g><path d="M1109.8 751.9 L1089.8 738.2" stroke="#b39d7e" stroke-width="0.8"/></g><g><path d="M1119.7 808.3 L1094.2 785.2" stroke="#b39d7e" stroke-width="0.8"/></g><g class="orn-draw"><path d="M1210 980 Q1097.5489483662802 807.9780706993117 969.1 636.0" stroke="#b39d7e" stroke-width="1.4" fill="none" pathLength="1"/></g><g><path d="M1052.2 754.7 L1026.9 742.4" stroke="#b39d7e" stroke-width="0.8"/></g><g><path d="M1093.6 813.8 L1102.2 783.0" stroke="#b39d7e" stroke-width="0.8"/></g><g><path d="M1111.4 839.2 L1087.5 821.3" stroke="#b39d7e" stroke-width="0.8"/></g><g><path d="M1079.7 793.9 L1088.2 764.2" stroke="#b39d7e" stroke-width="0.8"/></g></g></svg>

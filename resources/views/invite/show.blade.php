@@ -45,11 +45,13 @@
   --cover-x:{{ $cover['focus_x'] ?? 50 }}%;
   --cover-backdrop:{{ ($cover['backdrop'] ?? '') ?: 'transparent' }};
   --cover-dy:{{ (($cover["text_y"] ?? 50) - 50) }}vh;
+  --cover-m-pos:{{ $cover['m_pos'] ?? 'top' }};
+  --cover-dy-m:{{ (($cover["m_text_y"] ?? ($cover["text_y"] ?? 50)) - 50) }}vh;
   @if($t->tile_path) --tile:url('{{ asset($t->tile_path) }}'); @endif
 }
 </style>
 </head>
-<body class="inv card-{{ $t->theme['card'] ?? 'rounded' }} photo-{{ $t->theme['photo'] ?? 'circle' }} {{ ($t->theme['dark'] ?? false) ? 'is-dark' : '' }} {{ $anim ? 'is-anim' : '' }} {{ ($anim && $t->orn_path) ? 'has-orn' : '' }} {{ $print ? 'is-print' : 'is-locked' }} tile-{{ $t->tile_path ? ($tileOn ?? 'none') : 'none' }} cover-{{ $cover['layout'] ?? 'center' }} overlay-{{ $cover['overlay'] ?? 'none' }}">
+<body class="inv card-{{ $t->theme['card'] ?? 'rounded' }} photo-{{ $t->theme['photo'] ?? 'circle' }} {{ ($t->theme['dark'] ?? false) ? 'is-dark' : '' }} {{ $anim ? 'is-anim' : '' }} {{ ($anim && $t->orn_path) ? 'has-orn' : '' }} {{ $print ? 'is-print' : 'is-locked' }} tile-{{ $t->tile_path ? ($tileOn ?? 'none') : 'none' }} cover-{{ $cover['layout'] ?? 'center' }} {{ $t->cover_m_path ? 'has-mcover' : '' }} overlay-{{ $cover['overlay'] ?? 'none' }} {{ ($cover['shade'] ?? true) === false ? 'noshade' : '' }}">
 
 @if(in_array($mode, ['preview', 'demo'], true))
     <div class="inv-ribbon">{{ $mode === 'demo' ? 'Contoh desain '.$t->name.' · paket '.$order->package?->name : 'Preview · belum tayang' }}</div>

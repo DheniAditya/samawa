@@ -50,13 +50,14 @@ CSS;
 
     public function import(string $sourceFile, string $slug, array $opt = []): array
     {
+        $sfx = (string) ($opt['suffix'] ?? ''); // '' = desktop, '-m' = versi HP
         $dir = 'templates/'.$slug;
         $abs = $this->root().'/'.$dir;
         @mkdir($abs, 0775, true);
 
         $ext = strtolower(pathinfo($opt['original_name'] ?? $sourceFile, PATHINFO_EXTENSION));
         if (in_array($ext, ['jpg', 'jpeg', 'png', 'webp'], true)) {
-            return $this->importRaster($sourceFile, $dir, $opt);
+            return $this->importRaster($sourceFile, $dir, $opt, $sfx);
         }
         if ($ext !== 'svg') {
             throw new RuntimeException('Format belum didukung. Gunakan SVG (disarankan), JPG, atau PNG.');
@@ -117,39 +118,39 @@ CSS;
         $full = $doc->saveXML();
 
         // Lapisan ornamen hidup dari layer orn_* (opsional)
-        $ornXml = $this->buildOrnamentLayers($doc, $w, $coverH, $abs, $dir);
+        $ornXml = $this->buildOrnamentLayers($doc, $w, $coverH, $abs, $dir, $sfx);
 
         // Potong ke area cover
         $root->setAttribute('viewBox', "0 0 $w $coverH");
         $root->setAttribute('width', (string) $w);
         $root->setAttribute('height', (string) $coverH);
         $root->setAttribute('preserveAspectRatio', 'xMidYMid slice');
-        file_put_contents("$abs/cover.svg", $doc->saveXML());
+        file_put_contents("$abs/cover$sfx.svg", $doc->saveXML());
 
-        $result = ['detected' => $detected, 'cover_path' => "$dir/cover.svg", 'thumb_path' => "$dir/cover.svg", 'tile_path' => null,
-            'bg_path' => $ornXml ? "$dir/bg.svg" : null, 'orn_path' => $ornXml ? "$dir/orn.svg" : null];
-        if ($ornXml && $this->canRasterize() && $this->rsvg("$abs/bg.svg", "$abs/bg.png", 1440) && is_file("$abs/bg.png")) {
-            $this->toJpeg("$abs/bg.png", "$abs/bg.jpg", 1440, 84);
-            @unlink("$abs/bg.png");
-            $result['bg_path'] = "$dir/bg.jpg";
+        $result = ['detected' => $detected, 'cover_path' => "$dir/cover$sfx.svg", 'thumb_path' => "$dir/cover$sfx.svg", 'tile_path' => null,
+            'bg_path' => $ornXml ? "$dir/bg$sfx.svg" : null, 'orn_path' => $ornXml ? "$dir/orn$sfx.svg" : null];
+        if ($ornXml && $this->canRasterize() && $this->rsvg("$abs/bg$sfx.svg", "$abs/bg$sfx.png", 1440) && is_file("$abs/bg$sfx.png")) {
+            $this->toJpeg("$abs/bg$sfx.png", "$abs/bg$sfx.jpg", 1440, 84);
+            @unlink("$abs/bg$sfx.png");
+            $result['bg_path'] = "$dir/bg$sfx.jpg";
         }
 
         // Raster bila rsvg-convert tersedia (server lokal/VPS). Di shared hosting tetap pakai SVG.
         if ($this->canRasterize()) {
-            $png = "$abs/cover.png";
-            if ($this->rsvg("$abs/cover.svg", $png, 1440) && is_file($png)) {
-                $this->toJpeg($png, "$abs/cover.jpg", 1440, 82);
-                $this->thumb("$abs/cover.jpg", "$abs/thumb.jpg", (float) ($opt['focus_x'] ?? 50));
-                $result['detected']['center_color'] = $this->centerColor("$abs/cover.jpg");
+            $png = "$abs/cover$sfx.png";
+            if ($this->rsvg("$abs/cover$sfx.svg", $png, 1440) && is_file($png)) {
+                $this->toJpeg($png, "$abs/cover$sfx.jpg", 1440, 82);
+                $this->thumb("$abs/cover$sfx.jpg", "$abs/thumb$sfx.jpg", (float) ($opt['focus_x'] ?? 50));
+                $result['detected']['center_color'] = $this->centerColor("$abs/cover$sfx.jpg");
                 @unlink($png);
-                $result['cover_path'] = "$dir/cover.jpg";
-                $result['thumb_path'] = "$dir/thumb.jpg";
+                $result['cover_path'] = "$dir/cover$sfx.jpg";
+                $result['thumb_path'] = "$dir/thumb$sfx.jpg";
             }
             if (! empty($opt['tile'])) {
                 [$tx, $ty, $tw, $th] = $opt['tile'];
-                $tmp = "$abs/full.svg";
+                $tmp = "$abs/full$sfx.svg";
                 file_put_contents($tmp, $full);
-                $fullPng = "$abs/full.png";
+                $fullPng = "$abs/full$sfx.png";
                 if ($this->rsvg($tmp, $fullPng, (int) $w)) {
                     $this->crop($fullPng, "$abs/tile.jpg", $tx, $ty, $tw, $th);
                     $result['tile_path'] = "$dir/tile.jpg";
@@ -162,17 +163,17 @@ CSS;
         return $result;
     }
 
-    private function importRaster(string $file, string $dir, array $opt): array
+    private function importRaster(string $file, string $dir, array $opt, string $sfx = ''): array
     {
         $abs = $this->root().'/'.$dir;
-        $this->toJpeg($file, "$abs/cover.jpg", 1440, 85);
-        $this->thumb("$abs/cover.jpg", "$abs/thumb.jpg", (float) ($opt['focus_x'] ?? 50));
-        [$w, $h] = getimagesize("$abs/cover.jpg");
+        $this->toJpeg($file, "$abs/cover$sfx.jpg", 1440, 85);
+        $this->thumb("$abs/cover$sfx.jpg", "$abs/thumb$sfx.jpg", (float) ($opt['focus_x'] ?? 50));
+        [$w, $h] = getimagesize("$abs/cover$sfx.jpg");
 
         return [
-            'detected' => ['palette' => [], 'fonts' => [], 'width' => $w, 'height' => $h, 'cover_height' => $h, 'ornaments' => 0, 'center_color' => $this->centerColor("$abs/cover.jpg")],
-            'cover_path' => "$dir/cover.jpg",
-            'thumb_path' => "$dir/thumb.jpg",
+            'detected' => ['palette' => [], 'fonts' => [], 'width' => $w, 'height' => $h, 'cover_height' => $h, 'ornaments' => 0, 'center_color' => $this->centerColor("$abs/cover$sfx.jpg")],
+            'cover_path' => "$dir/cover$sfx.jpg",
+            'thumb_path' => "$dir/thumb$sfx.jpg",
             'tile_path' => null,
         ];
     }
@@ -181,7 +182,7 @@ CSS;
      * Pisahkan elemen ber-id orn_* menjadi orn.svg (beranimasi) dan sisanya bg.svg.
      * Jenis gerak dari nama: orn_swing_bunga, orn_grow_kiri, orn_draw_cincin; tanpa jenis = soft.
      */
-    private function buildOrnamentLayers(DOMDocument $doc, float $w, int $h, string $abs, string $dir): ?string
+    private function buildOrnamentLayers(DOMDocument $doc, float $w, int $h, string $abs, string $dir, string $sfx = ''): ?string
     {
         $xp = new DOMXPath($doc);
         if (! $xp->query('//*[starts-with(@id,"orn_")]')->length) {
@@ -197,7 +198,7 @@ CSS;
         }
         $bg->documentElement->setAttribute('viewBox', $vb);
         $bg->documentElement->setAttribute('height', (string) $h);
-        file_put_contents("$abs/bg.svg", $bg->saveXML());
+        file_put_contents("$abs/bg$sfx.svg", $bg->saveXML());
 
         // orn: sisakan ornamen beserta leluhurnya, buang foto
         $orn = $doc->cloneNode(true);
@@ -253,7 +254,7 @@ CSS;
         $orn->documentElement->setAttribute('viewBox', $vb);
         $orn->documentElement->setAttribute('height', (string) $h);
         $xml = $orn->saveXML();
-        file_put_contents("$abs/orn.svg", $xml);
+        file_put_contents("$abs/orn$sfx.svg", $xml);
 
         return $xml;
     }
@@ -363,15 +364,23 @@ CSS;
     }
 
     /** Potongan potret 9:16 untuk kartu katalog. */
-    public function thumb(string $in, string $out, float $focusX): void
+    public function thumb(string $in, string $out, float $focusX, float $posY = 0.35): void
     {
         $src = $this->load($in);
         $w = imagesx($src);
         $h = imagesy($src);
-        $cw = min($w, (int) round($h * 9 / 16));
-        $cx = (int) max(0, min($w - $cw, $w * $focusX / 100 - $cw / 2));
-        $dst = imagecreatetruecolor(450, 800);
-        imagecopyresampled($dst, $src, 0, 0, $cx, 0, 450, 800, $cw, $h);
+        if ($w / $h < 9 / 16) {
+            // gambar potret (versi HP): potong tinggi ke 9:16, ambil bagian atas-tengah
+            $ch = (int) round($w * 16 / 9);
+            $cy = (int) max(0, min($h - $ch, ($h - $ch) * $posY));
+            $dst = imagecreatetruecolor(450, 800);
+            imagecopyresampled($dst, $src, 0, 0, 0, $cy, 450, 800, $w, $ch);
+        } else {
+            $cw = min($w, (int) round($h * 9 / 16));
+            $cx = (int) max(0, min($w - $cw, $w * $focusX / 100 - $cw / 2));
+            $dst = imagecreatetruecolor(450, 800);
+            imagecopyresampled($dst, $src, 0, 0, $cx, 0, 450, 800, $cw, $h);
+        }
         imagejpeg($dst, $out, 82);
     }
 

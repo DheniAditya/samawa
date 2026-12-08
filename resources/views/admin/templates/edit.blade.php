@@ -74,6 +74,7 @@
             <div class="field"><label>Fokus horizontal di HP (%)</label><input class="input" type="number" name="theme[cover][focus_x]" value="{{ $th['cover']['focus_x'] ?? 50 }}" min="0" max="100"></div>
             <div class="field"><label>Posisi vertikal teks (%)</label><input class="input" type="number" name="theme[cover][text_y]" value="{{ $th['cover']['text_y'] ?? 50 }}" min="20" max="85"></div>
             <div class="field"><label>Warna teks cover</label><div class="color-field"><input type="color" value="{{ $th['cover']['text_color'] ?? '#222222' }}" data-sync="c-cover"><input class="input" id="c-cover" name="theme[cover][text_color]" value="{{ $th['cover']['text_color'] ?? '#222222' }}" maxlength="7"></div></div>
+            <label class="check" style="align-self:end"><input type="checkbox" name="use_shade" value="1" @checked(($th['cover']['shade'] ?? true) !== false)> Gradasi pemudar di sisi teks (tata letak teks kiri)</label>
             <div class="field"><label>Lapisan lembut di belakang nama</label>
                 <div class="color-field"><input type="color" value="{{ ($th['cover']['backdrop'] ?? '') ?: data_get($t->detected, 'center_color', '#FFFFFF') }}" data-sync="c-backdrop"><input class="input" id="c-backdrop" name="theme[cover][backdrop]" value="{{ ($th['cover']['backdrop'] ?? '') ?: data_get($t->detected, 'center_color', '#FFFFFF') }}" maxlength="7"></div>
                 <label class="check" style="border:0;padding:4px 0 0"><input type="checkbox" name="use_backdrop" value="1" @checked(!empty($th['cover']['backdrop']))> Pakai (menutup garis hias dari desain yang menabrak nama)</label>
@@ -81,6 +82,14 @@
             @if($t->tile_path)
                 <div class="field"><label>Tekstur latar</label><select class="input" name="theme[tile_on]">@foreach(['none' => 'Tidak dipakai', 'alt' => 'Section selang-seling', 'all' => 'Semua section'] as $k => $l)<option value="{{ $k }}" @selected(($th['tile_on'] ?? 'none') === $k)>{{ $l }}</option>@endforeach</select></div>
             @endif
+        </div>
+        <div class="form-grid two">
+            <div class="field"><label>Posisi vertikal teks di HP (%)</label><input class="input" type="number" name="theme[cover][m_text_y]" value="{{ $th['cover']['m_text_y'] ?? '' }}" min="15" max="85" placeholder="sama dengan desktop"><span class="hint">{{ $t->cover_m_path ? 'Dipakai untuk artwork versi HP.' : 'Berlaku bila ada artwork versi HP.' }}</span></div>
+            <div class="field"><label>Artwork versi HP</label>
+                @if($t->cover_m_path)<div class="tcard-img" style="aspect-ratio:9/16;max-width:120px"><img src="{{ asset($t->cover_m_path) }}" alt=""></div>@else<span class="hint">Belum ada. Cover di HP memakai potongan versi desktop.</span>@endif
+            </div>
+            <div class="field"><label>Ganti / unggah artwork versi HP</label><input type="file" name="cover_file_m" accept=".svg,.jpg,.jpeg,.png,.webp"></div>
+            <div class="field"><label>Tinggi cover versi HP (px)</label><input class="input" type="number" name="cover_height_m" value="900" min="300" max="3000"></div>
         </div>
         <div class="form-grid two">
             <div class="field"><label>Ganti artwork cover (SVG/JPG/PNG)</label><input type="file" name="cover_file" accept=".svg,.jpg,.jpeg,.png,.webp"></div>

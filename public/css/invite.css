@@ -183,6 +183,19 @@ h1,h2,h3{margin:0;font-weight:500}
 .has-orn.is-anim .cover-art{animation:drift 18s ease-in-out infinite alternate}
 @keyframes drift{from{transform:scale(1.01)}to{transform:scale(1.04) translateY(-.6%)}}
 
+/* ---------- Cover versi HP (desain punya artwork mobile sendiri) ---------- */
+@media (max-width:759px){
+  .has-mcover .cover-art:not(.cover-layers){background-image:var(--cover-img-m);background-position:center var(--cover-m-pos,top)}
+  .has-mcover .cover-layers img{object-position:center var(--cover-m-pos,top)}
+  .has-mcover.cover-left .sec-cover{align-items:center}
+  .has-mcover.cover-left .cover-art,.has-mcover.cover-left .cover-layers{bottom:0}
+  .has-mcover.cover-left .cover-shade{background:none}
+  .has-mcover .cover-body,.has-mcover.cover-left .cover-body{transform:translateY(var(--cover-dy-m,0));padding-bottom:24px}
+}
+
+/* Desain yang sudah punya ruang teks sendiri: tanpa gradasi pemudar */
+.noshade .cover-shade{background:none!important}
+
 /* ---------- Hiasan sudut section ---------- */
 .sec{isolation:isolate}
 .sec > .wrap{position:relative;z-index:1}

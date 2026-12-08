@@ -1,10 +1,11 @@
 @use('App\Support\Fmt')
 @php $live = $anim && $template->orn_path; @endphp
-<section class="sec sec-cover" id="cover" style="--cover-img:url('{{ asset($template->cover_path) }}')">
+@php $m = (bool) $template->cover_m_path; $liveM = $live && $template->orn_m_path; @endphp
+<section class="sec sec-cover" id="cover" style="--cover-img:url('{{ asset($template->cover_path) }}');@if($m)--cover-img-m:url('{{ asset($template->cover_m_path) }}');@endif">
     @if($live)
         <div class="cover-art cover-layers" aria-hidden="true">
-            <img class="cover-bg" src="{{ asset($template->bg_path) }}" alt="">
-            <img class="cover-orn" src="{{ asset($template->orn_path) }}" alt="">
+            <picture>@if($liveM)<source media="(max-width: 759px)" srcset="{{ asset($template->bg_m_path) }}">@elseif($m)<source media="(max-width: 759px)" srcset="{{ asset($template->cover_m_path) }}">@endif<img class="cover-bg" src="{{ asset($template->bg_path) }}" alt=""></picture>
+            <picture>@if($liveM)<source media="(max-width: 759px)" srcset="{{ asset($template->orn_m_path) }}">@elseif($m)<source media="(max-width: 759px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">@endif<img class="cover-orn" src="{{ asset($template->orn_path) }}" alt=""></picture>
         </div>
     @else
         <div class="cover-art" aria-hidden="true"></div>

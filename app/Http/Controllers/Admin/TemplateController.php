@@ -38,9 +38,11 @@ class TemplateController extends Controller
             'description' => 'nullable|string|max:300',
             'tags' => 'nullable|string|max:300',
             'file' => 'required|file|max:20480|mimes:svg,jpg,jpeg,png,webp',
+            'file_m' => 'nullable|file|max:20480|mimes:svg,jpg,jpeg,png,webp',
             'cover_height' => 'nullable|integer|min:300|max:3000',
+            'cover_height_m' => 'nullable|integer|min:300|max:3000',
             'focus_x' => 'nullable|integer|min:0|max:100',
-        ], ['file.mimes' => 'Gunakan file SVG (disarankan), JPG, atau PNG. PDF belum didukung.']);
+        ], ['file.mimes' => 'Gunakan file SVG (disarankan), JPG, atau PNG. PDF belum didukung.', 'file_m.mimes' => 'File versi HP: gunakan SVG, JPG, atau PNG.']);
 
         $slug = Str::slug($v['name']);
         $base = $slug;
@@ -59,6 +61,14 @@ class TemplateController extends Controller
         } catch (\RuntimeException $e) {
             return back()->withInput()->with('err', $e->getMessage());
         }
+        $mob = [];
+        if ($fm = $request->file('file_m')) {
+            try {
+                $mob = $importer->import($fm->getRealPath(), $slug, ['original_name' => $fm->getClientOriginalName(), 'cover_height' => $v['cover_height_m'] ?? 900, 'suffix' => '-m']);
+            } catch (\RuntimeException $e) {
+                return back()->withInput()->with('err', 'File versi HP: '.$e->getMessage());
+            }
+        }
         // simpan file asli untuk arsip
         @mkdir(public_path("templates/$slug"), 0775, true);
         $file->move(public_path("templates/$slug"), 'source.'.strtolower($file->getClientOriginalExtension()));
@@ -70,8 +80,11 @@ class TemplateController extends Controller
             'description' => $v['description'] ?? null,
             'source_path' => "templates/$slug/source.".strtolower($file->getClientOriginalExtension()),
             'cover_path' => $r['cover_path'],
-            'thumb_path' => $r['thumb_path'],
+            'thumb_path' => $mob['thumb_path'] ?? $r['thumb_path'],
             'tile_path' => $r['tile_path'],
+            'cover_m_path' => $mob['cover_path'] ?? null,
+            'bg_m_path' => $mob['bg_path'] ?? null,
+            'orn_m_path' => $mob['orn_path'] ?? null,
             'bg_path' => $r['bg_path'] ?? null,
             'orn_path' => $r['orn_path'] ?? null,
             'tags' => Template::parseTags($v['tags'] ?? ''),
@@ -150,11 +163,25 @@ class TemplateController extends Controller
             'theme.tile_on' => 'nullable|in:none,alt,all',
             'cover_file' => 'nullable|file|max:20480|mimes:svg,jpg,jpeg,png,webp',
             'cover_height' => 'nullable|integer|min:300|max:3000',
+            'cover_file_m' => 'nullable|file|max:20480|mimes:svg,jpg,jpeg,png,webp',
+            'cover_height_m' => 'nullable|integer|min:300|max:3000',
+            'theme.cover.m_text_y' => 'nullable|integer|min:15|max:85',
         ]);
         $theme = $v['theme'];
         $theme['dark'] = $request->boolean('theme.dark');
         $theme['cover']['focus_x'] = (int) $theme['cover']['focus_x'];
         $theme['cover']['text_y'] = (int) $theme['cover']['text_y'];
+        if (isset($theme['cover']['m_text_y']) && $theme['cover']['m_text_y'] !== null && $theme['cover']['m_text_y'] !== '') {
+            $theme['cover']['m_text_y'] = (int) $theme['cover']['m_text_y'];
+        } else {
+            unset($theme['cover']['m_text_y']);
+        }
+        $theme['cover']['shade'] = $request->boolean('use_shade');
+        foreach (['thumb_text_y', 'm_pos'] as $keep) {
+            if (isset($template->theme['cover'][$keep])) {
+                $theme['cover'][$keep] = $template->theme['cover'][$keep];
+            }
+        }
         $theme['cover']['backdrop'] = $request->boolean('use_backdrop') ? strtoupper((string) ($theme['cover']['backdrop'] ?? '')) : '';
         $theme['colors'] = array_map('strtoupper', $theme['colors']);
         $theme['title_italic'] = $request->boolean('theme.title_italic');
@@ -176,6 +203,14 @@ class TemplateController extends Controller
             }
             $data += ['cover_path' => $r['cover_path'], 'thumb_path' => $r['thumb_path'], 'detected' => $r['detected'],
                 'bg_path' => $r['bg_path'] ?? null, 'orn_path' => $r['orn_path'] ?? null, 'corners' => null];
+        }
+        if ($fm = $request->file('cover_file_m')) {
+            try {
+                $mob = $importer->import($fm->getRealPath(), $template->slug, ['original_name' => $fm->getClientOriginalName(), 'cover_height' => $v['cover_height_m'] ?? 900, 'suffix' => '-m']);
+            } catch (\RuntimeException $e) {
+                return back()->with('err', 'File versi HP: '.$e->getMessage());
+            }
+            $data += ['cover_m_path' => $mob['cover_path'], 'bg_m_path' => $mob['bg_path'] ?? null, 'orn_m_path' => $mob['orn_path'] ?? null, 'thumb_path' => $mob['thumb_path']];
         }
         $template->update($data);
 

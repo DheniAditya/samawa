@@ -14,6 +14,12 @@
         <div class="dropzone"><input type="file" name="file" accept=".svg,.jpg,.jpeg,.png,.webp" required></div>
         <span class="hint">SVG disarankan. Teks contoh di dalam file dibuang otomatis dan diganti data klien.</span>
     </div>
+    <div class="field">
+        <label>File versi HP (opsional, disarankan)</label>
+        <div class="dropzone"><input type="file" name="file_m" accept=".svg,.jpg,.jpeg,.png,.webp"></div>
+        <span class="hint">Desain mobile (lebar 390). Jika ada, cover di HP memakai artwork ini, bukan potongan versi desktop.</span>
+    </div>
+    <div class="field"><label>Tinggi cover versi HP (px)</label><input class="input" type="number" name="cover_height_m" value="{{ old('cover_height_m', 900) }}" min="300" max="3000"></div>
     <div class="form-grid two">
         <div class="field"><label>Tinggi area cover (px pada desain)</label><input class="input" type="number" name="cover_height" value="{{ old('cover_height', 900) }}" min="300" max="3000"><span class="hint">Bagian atas desain yang dipakai sebagai cover.</span></div>
         <div class="field"><label>Titik fokus horizontal (%)</label><input class="input" type="number" name="focus_x" value="{{ old('focus_x', 50) }}" min="0" max="100"><span class="hint">Bagian art yang tetap terlihat di layar HP. 50 = tengah.</span></div>

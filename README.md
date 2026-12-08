@@ -85,9 +85,11 @@ Konvensi layer di Figma (opsional, tapi membuat hasil impor lebih rapi):
 | `orn_…` | ornamen hidup (Gold & Platinum). Jenis gerak: `orn_swing_…`, `orn_sway-l_…`, `orn_sway-r_…`, `orn_grow_…`, `orn_float_…`, `orn_draw_…`, `orn_breathe_…` |
 | `sec_cover` | persegi panjang penanda tinggi area cover |
 
+**Versi HP (disarankan):** unggah juga file desain mobile (lebar 390) di kolom *File versi HP*. Cover di HP lalu memakai artwork mobile asli, bukan potongan versi desktop. Posisi teks di HP diatur lewat *Posisi vertikal teks di HP*.
+
 Saat impor, semua `<text>`, tombol contoh, dan garis aksen pendek dibuang, lalu bagian atas desain dipotong menjadi artwork cover. Jika server punya `rsvg-convert`, cover dan thumbnail diubah ke JPG; jika tidak, SVG dipakai langsung. Setelah impor, rapikan warna dan font di **Edit tema**.
 
-Desain awal (12 desain) sudah termasuk di `public/templates` (cover, latar, lapisan ornamen `orn.svg`, hiasan sudut), dengan datanya di `database/seeders/data/templates.json`. Lapisan ornamennya dibuat dengan skrip analisis berbasis Chrome; untuk desain baru gunakan konvensi `orn_…` di atas.
+Desain awal (18 desain; 6 di antaranya punya artwork versi HP: `cover-m.jpg`, `bg-m.jpg`, `orn-m.svg`) sudah termasuk di `public/templates` (cover, latar, lapisan ornamen `orn.svg`, hiasan sudut), dengan datanya di `database/seeders/data/templates.json`. Lapisan ornamennya dibuat dengan skrip analisis berbasis Chrome; untuk desain baru gunakan konvensi `orn_…` di atas.
 
 ## Catatan backsong YouTube
 

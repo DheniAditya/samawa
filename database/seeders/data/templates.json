@@ -1,983 +1,1539 @@
 [
-    {
-        "slug": "etsa-botani",
-        "name": "Etsa Botani",
-        "category": "Elegan",
-        "description": "Ilustrasi etsa botani monokrom dengan bingkai ganda klasik. Tenang dan berkelas.",
-        "sort": 1,
-        "cover_path": "templates/etsa-botani/cover.jpg",
-        "thumb_path": "templates/etsa-botani/thumb.jpg",
-        "tile_path": "templates/etsa-botani/tile.jpg",
-        "theme": {
-            "dark": false,
-            "colors": {
-                "bg": "#F2F0EB",
-                "alt": "#E8E6E0",
-                "surface": "#F7F6F2",
-                "text": "#3F3F3C",
-                "muted": "#6A6A66",
-                "primary": "#3F3F3C",
-                "on_primary": "#F7F6F2",
-                "accent": "#7B7B76",
-                "line": "#BDBAB2"
-            },
-            "fonts": {
-                "heading": "IM Fell English",
-                "script": "IM Fell English",
-                "body": "EB Garamond"
-            },
-            "title": "heading",
-            "title_italic": true,
-            "card": "double",
-            "photo": "circle",
-            "cover": {
-                "layout": "center",
-                "focus_x": 50,
-                "text_y": 50,
-                "overlay": "none",
-                "text_color": "#3F3F3C",
-                "backdrop": "#F1F0EB"
-            },
-            "tile_on": "alt"
-        },
-        "detected": {
-            "palette": [
-                "#6A6A66",
-                "#F2F0EB",
-                "#3F3F3C",
-                "#E8E6E0",
-                "#7B7B76"
-            ],
-            "fonts": [
-                "EB Garamond",
-                "IM Fell English SC",
-                "IM Fell English",
-                "Amiri",
-                "Scheherazade New",
-                "Noto Naskh Arabic"
-            ],
-            "font_map": {
-                "EB Garamond": "EB Garamond",
-                "IM Fell English SC": "IM Fell English SC",
-                "IM Fell English": "IM Fell English",
-                "Amiri": "Amiri",
-                "Scheherazade New": "Scheherazade New",
-                "Noto Naskh Arabic": "Noto Naskh Arabic"
-            },
-            "width": 1440,
-            "height": 7360,
-            "cover_height": 860,
-            "ornaments": 0,
-            "center_color": "#F1F0EB"
-        },
-        "bg_path": "templates/etsa-botani/bg.jpg",
-        "orn_path": "templates/etsa-botani/orn.svg",
-        "corners": {
-            "l": "templates/etsa-botani/corner-l.svg",
-            "r": "templates/etsa-botani/corner-r.svg"
-        },
-        "tags": [
-            "klasik",
-            "monokrom",
-            "botani"
-        ]
-    },
-    {
-        "slug": "fine-line-rose",
-        "name": "Fine Line Rose",
-        "category": "Minimalis",
-        "description": "Mawar garis tipis di atas latar putih bersih, aksen mauve yang lembut.",
-        "sort": 2,
-        "cover_path": "templates/fine-line-rose/cover.jpg",
-        "thumb_path": "templates/fine-line-rose/thumb.jpg",
-        "tile_path": null,
-        "theme": {
-            "dark": false,
-            "colors": {
-                "bg": "#FFFFFF",
-                "alt": "#F7F2F0",
-                "surface": "#FFFFFF",
-                "text": "#3D3535",
-                "muted": "#6E6262",
-                "primary": "#7A5E5E",
-                "on_primary": "#FFFFFF",
-                "accent": "#7A5E5E",
-                "line": "#D9CCC8"
-            },
-            "fonts": {
-                "heading": "Gelasio",
-                "script": "Sacramento",
-                "body": "Poppins"
-            },
-            "title": "heading",
-            "title_italic": false,
-            "card": "rounded",
-            "photo": "circle",
-            "cover": {
-                "layout": "center",
-                "focus_x": 50,
-                "text_y": 48,
-                "overlay": "none",
-                "text_color": "#7A5E5E",
-                "backdrop": "#FFFFFF"
-            }
-        },
-        "detected": {
-            "palette": [
-                "#3D3535",
-                "#FFFFFF",
-                "#D9CCC8",
-                "#7A5E5E",
-                "#6E6262",
-                "#F7F2F0"
-            ],
-            "fonts": [
-                "Pagella",
-                "Chorus",
-                "Poppins"
-            ],
-            "font_map": {
-                "Pagella": "Gelasio",
-                "Chorus": "Sacramento",
-                "Poppins": "Poppins"
-            },
-            "width": 1440,
-            "height": 7718,
-            "cover_height": 1110,
-            "ornaments": 0,
-            "center_color": "#FFFFFF"
-        },
-        "bg_path": "templates/fine-line-rose/bg.jpg",
-        "orn_path": "templates/fine-line-rose/orn.svg",
-        "corners": {
-            "l": "templates/fine-line-rose/corner-l.svg",
-            "r": "templates/fine-line-rose/corner-r.svg"
-        },
-        "tags": [
-            "minimalis",
-            "mawar",
-            "lineart"
-        ]
-    },
-    {
-        "slug": "garden-white",
-        "name": "Garden White",
-        "category": "Floral",
-        "description": "Gerbang bunga putih dan tirai lampu hangat, nuansa garden party.",
-        "sort": 3,
-        "cover_path": "templates/garden-white/cover.jpg",
-        "thumb_path": "templates/garden-white/thumb.jpg",
-        "tile_path": null,
-        "theme": {
-            "dark": false,
-            "colors": {
-                "bg": "#FAF6EE",
-                "alt": "#F3EEE2",
-                "surface": "#FFFFFF",
-                "text": "#2F3A2F",
-                "muted": "#6B6B5E",
-                "primary": "#2F4A33",
-                "on_primary": "#FFFFFF",
-                "accent": "#C9A24B",
-                "line": "#DCD5C4"
-            },
-            "fonts": {
-                "heading": "Gelasio",
-                "script": "Sacramento",
-                "body": "Gelasio"
-            },
-            "title": "heading",
-            "title_italic": false,
-            "card": "arch",
-            "photo": "arch",
-            "cover": {
-                "layout": "center",
-                "focus_x": 50,
-                "text_y": 54,
-                "overlay": "none",
-                "text_color": "#44514A",
-                "backdrop": "#FBF8F0"
-            }
-        },
-        "detected": {
-            "palette": [
-                "#FFFFFF",
-                "#DCD5C4",
-                "#E0E3D4",
-                "#C9D4B2",
-                "#F6CF6A",
-                "#D9A33A",
-                "#E2DCCD",
-                "#3F6142",
-                "#86A577",
-                "#668A5C"
-            ],
-            "fonts": [
-                "Pagella",
-                "Chorus",
-                "Palatino Linotype"
-            ],
-            "font_map": {
-                "Pagella": "Gelasio",
-                "Chorus": "Sacramento",
-                "Palatino Linotype": "Palatino Linotype"
-            },
-            "width": 1440,
-            "height": 7356,
-            "cover_height": 1110,
-            "ornaments": 0,
-            "center_color": "#FBF8F0"
-        },
-        "bg_path": "templates/garden-white/bg.jpg",
-        "orn_path": "templates/garden-white/orn.svg",
-        "corners": {
-            "l": "templates/garden-white/corner-l.svg",
-            "r": "templates/garden-white/corner-r.svg"
-        },
-        "tags": [
-            "garden",
-            "putih",
-            "outdoor"
-        ]
-    },
-    {
-        "slug": "garden-cream",
-        "name": "Garden Cream",
-        "category": "Floral",
-        "description": "Foto taman dengan bingkai lengkung krem dan untaian bunga putih.",
-        "sort": 4,
-        "cover_path": "templates/garden-cream/cover.jpg",
-        "thumb_path": "templates/garden-cream/thumb.jpg",
-        "tile_path": null,
-        "theme": {
-            "dark": false,
-            "colors": {
-                "bg": "#F5F1E8",
-                "alt": "#EFE9DC",
-                "surface": "#FFFFFF",
-                "text": "#2F3A2F",
-                "muted": "#6B6B5E",
-                "primary": "#2F4A33",
-                "on_primary": "#FFFFFF",
-                "accent": "#C8A050",
-                "line": "#DCD5C4"
-            },
-            "fonts": {
-                "heading": "Gelasio",
-                "script": "Sacramento",
-                "body": "Gelasio"
-            },
-            "title": "heading",
-            "title_italic": false,
-            "card": "arch",
-            "photo": "arch",
-            "cover": {
-                "layout": "center",
-                "focus_x": 50,
-                "text_y": 58,
-                "overlay": "none",
-                "text_color": "#2F4A33",
-                "backdrop": "#F3F1EC"
-            }
-        },
-        "detected": {
-            "palette": [
-                "#FFFFFF",
-                "#DCD5C4",
-                "#E2DCCD",
-                "#E0E3D4",
-                "#C9D4B2",
-                "#2F4A33",
-                "#668A5C",
-                "#86A577",
-                "#A7BF98",
-                "#4E7148"
-            ],
-            "fonts": [
-                "Pagella",
-                "Chorus",
-                "Palatino Linotype"
-            ],
-            "font_map": {
-                "Pagella": "Gelasio",
-                "Chorus": "Sacramento",
-                "Palatino Linotype": "Palatino Linotype"
-            },
-            "width": 1440,
-            "height": 7666,
-            "cover_height": 1110,
-            "ornaments": 0,
-            "center_color": "#F3F1EC"
-        },
-        "bg_path": "templates/garden-cream/bg.jpg",
-        "orn_path": "templates/garden-cream/orn.svg",
-        "corners": null,
-        "tags": [
-            "garden",
-            "krem",
-            "foto"
-        ]
-    },
-    {
-        "slug": "green-army-line-art",
-        "name": "Green Army Line Art",
-        "category": "Elegan",
-        "description": "Hijau tua dengan cincin garis tunggal berwarna krem. Elegan dan modern.",
-        "sort": 5,
-        "cover_path": "templates/green-army-line-art/cover.jpg",
-        "thumb_path": "templates/green-army-line-art/thumb.jpg",
-        "tile_path": null,
-        "theme": {
-            "dark": true,
-            "colors": {
-                "bg": "#0A3426",
-                "alt": "#062A1E",
-                "surface": "#0F3D2D",
-                "text": "#F3EEE4",
-                "muted": "#A9B8AE",
-                "primary": "#CDB680",
-                "on_primary": "#062A1E",
-                "accent": "#CDB680",
-                "line": "#2E5A48"
-            },
-            "fonts": {
-                "heading": "Cormorant Garamond",
-                "script": "Pinyon Script",
-                "body": "Jost"
-            },
-            "title": "heading",
-            "title_italic": true,
-            "card": "outline",
-            "photo": "arch",
-            "cover": {
-                "layout": "center",
-                "focus_x": 50,
-                "text_y": 72,
-                "overlay": "none",
-                "text_color": "#F3EEE4",
-                "backdrop": ""
-            }
-        },
-        "detected": {
-            "palette": [
-                "#F3EEE4",
-                "#A9B8AE",
-                "#CDB680",
-                "#0A3426",
-                "#062A1E"
-            ],
-            "fonts": [
-                "Cormorant Garamond",
-                "Jost",
-                "Helvetica Neue",
-                "Amiri",
-                "Scheherazade New",
-                "Traditional Arabic",
-                "Noto Naskh Arabic"
-            ],
-            "font_map": {
-                "Cormorant Garamond": "Cormorant Garamond",
-                "Jost": "Jost",
-                "Helvetica Neue": "Helvetica Neue",
-                "Amiri": "Amiri",
-                "Scheherazade New": "Scheherazade New",
-                "Traditional Arabic": "Traditional Arabic",
-                "Noto Naskh Arabic": "Noto Naskh Arabic"
-            },
-            "width": 1440,
-            "height": 8476,
-            "cover_height": 900,
-            "ornaments": 0,
-            "center_color": "#0C2F23"
-        },
-        "bg_path": "templates/green-army-line-art/bg.jpg",
-        "orn_path": "templates/green-army-line-art/orn.svg",
-        "corners": null,
-        "tags": [
-            "hijau",
-            "lineart",
-            "modern"
-        ]
-    },
-    {
-        "slug": "grey-monoline",
-        "name": "Grey Monoline",
-        "category": "Minimalis",
-        "description": "Abu-abu lembut dengan huruf tulisan tangan monoline yang playful.",
-        "sort": 6,
-        "cover_path": "templates/grey-monoline/cover.jpg",
-        "thumb_path": "templates/grey-monoline/thumb.jpg",
-        "tile_path": null,
-        "theme": {
-            "dark": false,
-            "colors": {
-                "bg": "#ECEBE9",
-                "alt": "#F6F5F3",
-                "surface": "#FFFFFF",
-                "text": "#333333",
-                "muted": "#5E5E5E",
-                "primary": "#333333",
-                "on_primary": "#FFFFFF",
-                "accent": "#333333",
-                "line": "#D6D4D0"
-            },
-            "fonts": {
-                "heading": "Gelasio",
-                "script": "Sacramento",
-                "body": "Poppins"
-            },
-            "title": "script",
-            "title_italic": false,
-            "card": "rounded",
-            "photo": "rounded",
-            "cover": {
-                "layout": "center",
-                "focus_x": 50,
-                "text_y": 50,
-                "overlay": "none",
-                "text_color": "#333333",
-                "backdrop": "#ECEBE9"
-            }
-        },
-        "detected": {
-            "palette": [
-                "#333333",
-                "#5E5E5E",
-                "#ECEBE9",
-                "#F6F5F3",
-                "#FFFFFF"
-            ],
-            "fonts": [
-                "Poppins",
-                "Pagella"
-            ],
-            "font_map": {
-                "Poppins": "Poppins",
-                "Pagella": "Gelasio"
-            },
-            "width": 1440,
-            "height": 8160,
-            "cover_height": 910,
-            "ornaments": 0,
-            "center_color": "#ECEBE9"
-        },
-        "bg_path": "templates/grey-monoline/bg.jpg",
-        "orn_path": "templates/grey-monoline/orn.svg",
-        "corners": {
-            "l": "templates/grey-monoline/corner-l.svg",
-            "r": "templates/grey-monoline/corner-r.svg"
-        },
-        "tags": [
-            "minimalis",
-            "abu",
-            "playful"
-        ]
-    },
-    {
-        "slug": "pink-carnation",
-        "name": "Pink Carnation",
-        "category": "Ceria",
-        "description": "Bunga anyelir pink dan ungu yang cerah dengan aksen tosca.",
-        "sort": 7,
-        "cover_path": "templates/pink-carnation/cover.jpg",
-        "thumb_path": "templates/pink-carnation/thumb.jpg",
-        "tile_path": null,
-        "theme": {
-            "dark": false,
-            "colors": {
-                "bg": "#FBF7EE",
-                "alt": "#FCE8F1",
-                "surface": "#FFFFFF",
-                "text": "#4A2140",
-                "muted": "#7A5A6E",
-                "primary": "#D8458F",
-                "on_primary": "#FFFFFF",
-                "accent": "#5CC2BD",
-                "line": "#F6B3D2"
-            },
-            "fonts": {
-                "heading": "Quicksand",
-                "script": "Great Vibes",
-                "body": "Quicksand"
-            },
-            "title": "heading",
-            "title_italic": false,
-            "card": "rounded",
-            "photo": "circle",
-            "cover": {
-                "layout": "left",
-                "focus_x": 74,
-                "text_y": 50,
-                "overlay": "none",
-                "text_color": "#4A2140",
-                "backdrop": ""
-            }
-        },
-        "detected": {
-            "palette": [
-                "#FFFFFF",
-                "#5CC2BD",
-                "#F6B3D2",
-                "#7A5A6E",
-                "#4A2140",
-                "#D8458F",
-                "#3FA9A3",
-                "#EC5CA6",
-                "#F490C0",
-                "#CF93D1"
-            ],
-            "fonts": [
-                "Great Vibes",
-                "Dancing Script",
-                "Quicksand",
-                "Trebuchet MS"
-            ],
-            "font_map": {
-                "Great Vibes": "Great Vibes",
-                "Dancing Script": "Dancing Script",
-                "Quicksand": "Quicksand",
-                "Trebuchet MS": "Trebuchet MS"
-            },
-            "width": 1440,
-            "height": 7510,
-            "cover_height": 900,
-            "ornaments": 0,
-            "center_color": "#F2E3E8"
-        },
-        "bg_path": "templates/pink-carnation/bg.jpg",
-        "orn_path": "templates/pink-carnation/orn.svg",
-        "corners": {
-            "r": "templates/pink-carnation/corner-r.svg"
-        },
-        "tags": [
-            "pink",
-            "ceria",
-            "bunga"
-        ]
-    },
-    {
-        "slug": "blue-purple-garden",
-        "name": "Blue & Purple Garden",
-        "category": "Floral",
-        "description": "Taman bunga biru-ungu berbayang lembut dengan bingkai lengkung.",
-        "sort": 8,
-        "cover_path": "templates/blue-purple-garden/cover.jpg",
-        "thumb_path": "templates/blue-purple-garden/thumb.jpg",
-        "tile_path": null,
-        "theme": {
-            "dark": false,
-            "colors": {
-                "bg": "#FBF7F2",
-                "alt": "#F0EBE3",
-                "surface": "#FBF7F2",
-                "text": "#3B4A40",
-                "muted": "#8D8177",
-                "primary": "#4C5F4F",
-                "on_primary": "#FFFFFF",
-                "accent": "#C98A9E",
-                "line": "#DDD6C8"
-            },
-            "fonts": {
-                "heading": "Cormorant Garamond",
-                "script": "Pinyon Script",
-                "body": "Montserrat"
-            },
-            "title": "heading",
-            "title_italic": false,
-            "card": "arch",
-            "photo": "arch",
-            "cover": {
-                "layout": "center",
-                "focus_x": 50,
-                "text_y": 54,
-                "overlay": "none",
-                "text_color": "#3B4A40",
-                "backdrop": "#F0EEE8"
-            }
-        },
-        "detected": {
-            "palette": [
-                "#7F9480",
-                "#4C5F4F",
-                "#E7B7C6",
-                "#3B4A40",
-                "#FBF7F2",
-                "#8D8177",
-                "#B9708F",
-                "#9AAE98",
-                "#FFFFFF",
-                "#33433A"
-            ],
-            "fonts": [
-                "Pinyon Script",
-                "Great Vibes",
-                "Montserrat",
-                "Helvetica Neue",
-                "Cormorant Garamond",
-                "Amiri",
-                "Scheherazade New",
-                "Noto Naskh Arabic"
-            ],
-            "font_map": {
-                "Pinyon Script": "Pinyon Script",
-                "Great Vibes": "Great Vibes",
-                "Montserrat": "Montserrat",
-                "Helvetica Neue": "Helvetica Neue",
-                "Cormorant Garamond": "Cormorant Garamond",
-                "Amiri": "Amiri",
-                "Scheherazade New": "Scheherazade New",
-                "Noto Naskh Arabic": "Noto Naskh Arabic"
-            },
-            "width": 1440,
-            "height": 8500,
-            "cover_height": 910,
-            "ornaments": 0,
-            "center_color": "#F0EEE8"
-        },
-        "bg_path": "templates/blue-purple-garden/bg.jpg",
-        "orn_path": "templates/blue-purple-garden/orn.svg",
-        "corners": null,
-        "tags": [
-            "garden",
-            "ungu",
-            "pastel"
-        ]
-    },
-    {
-        "slug": "garden-lilac",
-        "name": "Garden Lilac",
-        "category": "Floral",
-        "description": "Lengkung krem di depan dekorasi lilac, aksen ungu dan emas.",
-        "sort": 9,
-        "cover_path": "templates/garden-lilac/cover.jpg",
-        "thumb_path": "templates/garden-lilac/thumb.jpg",
-        "tile_path": null,
-        "theme": {
-            "dark": false,
-            "colors": {
-                "bg": "#FFFFFF",
-                "alt": "#F6F1FA",
-                "surface": "#FFFFFF",
-                "text": "#4A3B5A",
-                "muted": "#7A6E85",
-                "primary": "#8A63B8",
-                "on_primary": "#FFFFFF",
-                "accent": "#C9A24B",
-                "line": "#DDD6E8"
-            },
-            "fonts": {
-                "heading": "Cormorant Garamond",
-                "script": "Pinyon Script",
-                "body": "Montserrat"
-            },
-            "title": "heading",
-            "title_italic": false,
-            "card": "arch",
-            "photo": "arch",
-            "cover": {
-                "layout": "center",
-                "focus_x": 50,
-                "text_y": 62,
-                "overlay": "none",
-                "text_color": "#8A63B8",
-                "backdrop": "#F6F4EC"
-            }
-        },
-        "detected": {
-            "palette": [
-                "#DDD6C8",
-                "#E0508A",
-                "#D12A4A",
-                "#5B8A45",
-                "#3D6A37",
-                "#B8195A",
-                "#FFFFFF",
-                "#E6E1D6",
-                "#F0E2A6",
-                "#8A63B3"
-            ],
-            "fonts": [
-                "Pinyon Script",
-                "Montserrat",
-                "Cormorant Garamond"
-            ],
-            "font_map": {
-                "Pinyon Script": "Pinyon Script",
-                "Montserrat": "Montserrat",
-                "Cormorant Garamond": "Cormorant Garamond"
-            },
-            "width": 1440,
-            "height": 5634,
-            "cover_height": 900,
-            "ornaments": 0,
-            "center_color": "#F6F4EC"
-        },
-        "bg_path": "templates/garden-lilac/bg.jpg",
-        "orn_path": "templates/garden-lilac/orn.svg",
-        "corners": null,
-        "tags": [
-            "lilac",
-            "ungu",
-            "elegan"
-        ]
-    },
-    {
-        "slug": "white-full-of-flowers",
-        "name": "White Full of Flowers",
-        "category": "Elegan",
-        "description": "Lorong bunga putih yang megah, tipografi italic hitam-putih.",
-        "sort": 10,
-        "cover_path": "templates/white-full-of-flowers/cover.jpg",
-        "thumb_path": "templates/white-full-of-flowers/thumb.jpg",
-        "tile_path": null,
-        "theme": {
-            "dark": false,
-            "colors": {
-                "bg": "#F7F5F0",
-                "alt": "#FFFFFF",
-                "surface": "#FFFFFF",
-                "text": "#1C1C1C",
-                "muted": "#7D786F",
-                "primary": "#1C1C1C",
-                "on_primary": "#FFFFFF",
-                "accent": "#B39B72",
-                "line": "#DCD8CF"
-            },
-            "fonts": {
-                "heading": "Playfair Display",
-                "script": "Pinyon Script",
-                "body": "Montserrat"
-            },
-            "title": "heading",
-            "title_italic": true,
-            "card": "square",
-            "photo": "square",
-            "cover": {
-                "layout": "center",
-                "focus_x": 50,
-                "text_y": 50,
-                "overlay": "dark",
-                "text_color": "#FFFFFF",
-                "backdrop": ""
-            }
-        },
-        "detected": {
-            "palette": [
-                "#1C1C1C",
-                "#FFFFFF",
-                "#7D786F",
-                "#5D6B4F",
-                "#B39B72",
-                "#F7F5F0",
-                "#000000",
-                "#4A4740",
-                "#EFEBE3"
-            ],
-            "fonts": [
-                "Playfair Display",
-                "Didot",
-                "Montserrat",
-                "Helvetica Neue",
-                "Cormorant Garamond"
-            ],
-            "font_map": {
-                "Playfair Display": "Playfair Display",
-                "Didot": "Didot",
-                "Montserrat": "Montserrat",
-                "Helvetica Neue": "Helvetica Neue",
-                "Cormorant Garamond": "Cormorant Garamond"
-            },
-            "width": 1440,
-            "height": 7740,
-            "cover_height": 900,
-            "ornaments": 0,
-            "center_color": "#737569"
-        },
-        "bg_path": "templates/white-full-of-flowers/bg.jpg",
-        "orn_path": "templates/white-full-of-flowers/orn.svg",
-        "corners": null,
-        "tags": [
-            "putih",
-            "foto",
-            "mewah"
-        ]
-    },
-    {
-        "slug": "white-rose",
-        "name": "White Rose",
-        "category": "Minimalis",
-        "description": "Mawar putih ilustratif dengan tata letak editorial yang bersih.",
-        "sort": 11,
-        "cover_path": "templates/white-rose/cover.jpg",
-        "thumb_path": "templates/white-rose/thumb.jpg",
-        "tile_path": null,
-        "theme": {
-            "dark": false,
-            "colors": {
-                "bg": "#FFFEFB",
-                "alt": "#F7F8F5",
-                "surface": "#FFFFFF",
-                "text": "#161616",
-                "muted": "#5A5A5A",
-                "primary": "#161616",
-                "on_primary": "#FFFFFF",
-                "accent": "#1D4A26",
-                "line": "#CFCFCF"
-            },
-            "fonts": {
-                "heading": "Cormorant Garamond",
-                "script": "Allura",
-                "body": "Cormorant Garamond"
-            },
-            "title": "heading",
-            "title_italic": false,
-            "card": "square",
-            "photo": "square",
-            "cover": {
-                "layout": "left",
-                "focus_x": 80,
-                "text_y": 50,
-                "overlay": "none",
-                "text_color": "#161616",
-                "backdrop": ""
-            }
-        },
-        "detected": {
-            "palette": [
-                "#161616",
-                "#FFFEFB",
-                "#1D4A26",
-                "#1E3D1F",
-                "#2F5E2E",
-                "#F7F8F5",
-                "#333333",
-                "#E7EAE9",
-                "#262618",
-                "#E8E23C"
-            ],
-            "fonts": [
-                "Cormorant Garamond",
-                "Allura",
-                "Brush Script MT",
-                "Amiri",
-                "Traditional Arabic",
-                "Noto Naskh Arabic"
-            ],
-            "font_map": {
-                "Cormorant Garamond": "Cormorant Garamond",
-                "Allura": "Allura",
-                "Brush Script MT": "Brush Script MT",
-                "Amiri": "Amiri",
-                "Traditional Arabic": "Traditional Arabic",
-                "Noto Naskh Arabic": "Noto Naskh Arabic"
-            },
-            "width": 1440,
-            "height": 7281,
-            "cover_height": 850,
-            "ornaments": 0,
-            "center_color": "#FDFBF7"
-        },
-        "bg_path": "templates/white-rose/bg.jpg",
-        "orn_path": "templates/white-rose/orn.svg",
-        "corners": {
-            "r": "templates/white-rose/corner-r.svg"
-        },
-        "tags": [
-            "mawar",
-            "putih",
-            "editorial"
-        ]
-    },
-    {
-        "slug": "blue-crayon",
-        "name": "Blue Crayon",
-        "category": "Ceria",
-        "description": "Tekstur krayon biru dan bunga kuning, ceria seperti gambar tangan.",
-        "sort": 12,
-        "cover_path": "templates/blue-crayon/cover.jpg",
-        "thumb_path": "templates/blue-crayon/thumb.jpg",
-        "tile_path": "templates/blue-crayon/tile.jpg",
-        "theme": {
-            "dark": false,
-            "colors": {
-                "bg": "#8DBCE6",
-                "alt": "#8DBCE6",
-                "surface": "#FFFDF5",
-                "text": "#1D3F6E",
-                "muted": "#4A6A90",
-                "primary": "#F2C230",
-                "on_primary": "#1D3F6E",
-                "accent": "#5F9236",
-                "line": "#1D3F6E"
-            },
-            "fonts": {
-                "heading": "Quicksand",
-                "script": "Caveat",
-                "body": "Quicksand"
-            },
-            "title": "heading",
-            "title_italic": false,
-            "card": "cloud",
-            "photo": "rounded",
-            "cover": {
-                "layout": "center",
-                "focus_x": 50,
-                "text_y": 44,
-                "overlay": "none",
-                "text_color": "#1D3F6E",
-                "backdrop": "#FBFAF5"
-            },
-            "tile_on": "all"
-        },
-        "detected": {
-            "palette": [
-                "#1D3F6E",
-                "#5F9236",
-                "#3F6B22",
-                "#7AA648",
-                "#4F7F2C",
-                "#6FB7E6",
-                "#FFFFFF",
-                "#5AA8DF",
-                "#4C9AD6",
-                "#D6EEFA"
-            ],
-            "fonts": [
-                "Caveat",
-                "Comic Sans MS",
-                "Quicksand",
-                "Trebuchet MS",
-                "Amiri",
-                "Scheherazade New",
-                "Traditional Arabic",
-                "Noto Naskh Arabic"
-            ],
-            "font_map": {
-                "Caveat": "Caveat",
-                "Comic Sans MS": "Comic Sans MS",
-                "Quicksand": "Quicksand",
-                "Trebuchet MS": "Trebuchet MS",
-                "Amiri": "Amiri",
-                "Scheherazade New": "Scheherazade New",
-                "Traditional Arabic": "Traditional Arabic",
-                "Noto Naskh Arabic": "Noto Naskh Arabic"
-            },
-            "width": 1440,
-            "height": 8320,
-            "cover_height": 900,
-            "ornaments": 0,
-            "center_color": "#FBFAF5"
-        },
-        "bg_path": "templates/blue-crayon/bg.jpg",
-        "orn_path": "templates/blue-crayon/orn.svg",
-        "corners": {
-            "l": "templates/blue-crayon/corner-l.svg",
-            "r": "templates/blue-crayon/corner-r.svg"
-        },
-        "tags": [
-            "krayon",
-            "biru",
-            "ceria"
-        ]
-    }
+ {
+  "slug": "etsa-botani",
+  "name": "Etsa Botani",
+  "category": "Elegan",
+  "description": "Ilustrasi etsa botani monokrom dengan bingkai ganda klasik. Tenang dan berkelas.",
+  "sort": 1,
+  "cover_path": "templates/etsa-botani/cover.jpg",
+  "thumb_path": "templates/etsa-botani/thumb.jpg",
+  "tile_path": "templates/etsa-botani/tile.jpg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F2F0EB",
+    "alt": "#E8E6E0",
+    "surface": "#F7F6F2",
+    "text": "#3F3F3C",
+    "muted": "#6A6A66",
+    "primary": "#3F3F3C",
+    "on_primary": "#F7F6F2",
+    "accent": "#7B7B76",
+    "line": "#BDBAB2"
+   },
+   "fonts": {
+    "heading": "IM Fell English",
+    "script": "IM Fell English",
+    "body": "EB Garamond"
+   },
+   "title": "heading",
+   "title_italic": true,
+   "card": "double",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#3F3F3C",
+    "backdrop": "#F1F0EB"
+   },
+   "tile_on": "alt"
+  },
+  "detected": {
+   "palette": [
+    "#6A6A66",
+    "#F2F0EB",
+    "#3F3F3C",
+    "#E8E6E0",
+    "#7B7B76"
+   ],
+   "fonts": [
+    "EB Garamond",
+    "IM Fell English SC",
+    "IM Fell English",
+    "Amiri",
+    "Scheherazade New",
+    "Noto Naskh Arabic"
+   ],
+   "font_map": {
+    "EB Garamond": "EB Garamond",
+    "IM Fell English SC": "IM Fell English SC",
+    "IM Fell English": "IM Fell English",
+    "Amiri": "Amiri",
+    "Scheherazade New": "Scheherazade New",
+    "Noto Naskh Arabic": "Noto Naskh Arabic"
+   },
+   "width": 1440,
+   "height": 7360,
+   "cover_height": 860,
+   "ornaments": 0,
+   "center_color": "#F1F0EB"
+  },
+  "bg_path": "templates/etsa-botani/bg.jpg",
+  "orn_path": "templates/etsa-botani/orn.svg",
+  "corners": {
+   "l": "templates/etsa-botani/corner-l.svg",
+   "r": "templates/etsa-botani/corner-r.svg"
+  },
+  "tags": [
+   "klasik",
+   "monokrom",
+   "botani"
+  ]
+ },
+ {
+  "slug": "fine-line-rose",
+  "name": "Fine Line Rose",
+  "category": "Minimalis",
+  "description": "Mawar garis tipis di atas latar putih bersih, aksen mauve yang lembut.",
+  "sort": 2,
+  "cover_path": "templates/fine-line-rose/cover.jpg",
+  "thumb_path": "templates/fine-line-rose/thumb.jpg",
+  "tile_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFFFFF",
+    "alt": "#F7F2F0",
+    "surface": "#FFFFFF",
+    "text": "#3D3535",
+    "muted": "#6E6262",
+    "primary": "#7A5E5E",
+    "on_primary": "#FFFFFF",
+    "accent": "#7A5E5E",
+    "line": "#D9CCC8"
+   },
+   "fonts": {
+    "heading": "Gelasio",
+    "script": "Sacramento",
+    "body": "Poppins"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 48,
+    "overlay": "none",
+    "text_color": "#7A5E5E",
+    "backdrop": "#FFFFFF"
+   }
+  },
+  "detected": {
+   "palette": [
+    "#3D3535",
+    "#FFFFFF",
+    "#D9CCC8",
+    "#7A5E5E",
+    "#6E6262",
+    "#F7F2F0"
+   ],
+   "fonts": [
+    "Pagella",
+    "Chorus",
+    "Poppins"
+   ],
+   "font_map": {
+    "Pagella": "Gelasio",
+    "Chorus": "Sacramento",
+    "Poppins": "Poppins"
+   },
+   "width": 1440,
+   "height": 7718,
+   "cover_height": 1110,
+   "ornaments": 0,
+   "center_color": "#FFFFFF"
+  },
+  "bg_path": "templates/fine-line-rose/bg.jpg",
+  "orn_path": "templates/fine-line-rose/orn.svg",
+  "corners": {
+   "l": "templates/fine-line-rose/corner-l.svg",
+   "r": "templates/fine-line-rose/corner-r.svg"
+  },
+  "tags": [
+   "minimalis",
+   "mawar",
+   "lineart"
+  ]
+ },
+ {
+  "slug": "garden-white",
+  "name": "Garden White",
+  "category": "Floral",
+  "description": "Gerbang bunga putih dan tirai lampu hangat, nuansa garden party.",
+  "sort": 3,
+  "cover_path": "templates/garden-white/cover.jpg",
+  "thumb_path": "templates/garden-white/thumb.jpg",
+  "tile_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FAF6EE",
+    "alt": "#F3EEE2",
+    "surface": "#FFFFFF",
+    "text": "#2F3A2F",
+    "muted": "#6B6B5E",
+    "primary": "#2F4A33",
+    "on_primary": "#FFFFFF",
+    "accent": "#C9A24B",
+    "line": "#DCD5C4"
+   },
+   "fonts": {
+    "heading": "Gelasio",
+    "script": "Sacramento",
+    "body": "Gelasio"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 54,
+    "overlay": "none",
+    "text_color": "#44514A",
+    "backdrop": "#FBF8F0"
+   }
+  },
+  "detected": {
+   "palette": [
+    "#FFFFFF",
+    "#DCD5C4",
+    "#E0E3D4",
+    "#C9D4B2",
+    "#F6CF6A",
+    "#D9A33A",
+    "#E2DCCD",
+    "#3F6142",
+    "#86A577",
+    "#668A5C"
+   ],
+   "fonts": [
+    "Pagella",
+    "Chorus",
+    "Palatino Linotype"
+   ],
+   "font_map": {
+    "Pagella": "Gelasio",
+    "Chorus": "Sacramento",
+    "Palatino Linotype": "Palatino Linotype"
+   },
+   "width": 1440,
+   "height": 7356,
+   "cover_height": 1110,
+   "ornaments": 0,
+   "center_color": "#FBF8F0"
+  },
+  "bg_path": "templates/garden-white/bg.jpg",
+  "orn_path": "templates/garden-white/orn.svg",
+  "corners": {
+   "l": "templates/garden-white/corner-l.svg",
+   "r": "templates/garden-white/corner-r.svg"
+  },
+  "tags": [
+   "garden",
+   "putih",
+   "outdoor"
+  ]
+ },
+ {
+  "slug": "garden-cream",
+  "name": "Garden Cream",
+  "category": "Floral",
+  "description": "Foto taman dengan bingkai lengkung krem dan untaian bunga putih.",
+  "sort": 4,
+  "cover_path": "templates/garden-cream/cover.jpg",
+  "thumb_path": "templates/garden-cream/thumb.jpg",
+  "tile_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F5F1E8",
+    "alt": "#EFE9DC",
+    "surface": "#FFFFFF",
+    "text": "#2F3A2F",
+    "muted": "#6B6B5E",
+    "primary": "#2F4A33",
+    "on_primary": "#FFFFFF",
+    "accent": "#C8A050",
+    "line": "#DCD5C4"
+   },
+   "fonts": {
+    "heading": "Gelasio",
+    "script": "Sacramento",
+    "body": "Gelasio"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 58,
+    "overlay": "none",
+    "text_color": "#2F4A33",
+    "backdrop": "#F3F1EC"
+   }
+  },
+  "detected": {
+   "palette": [
+    "#FFFFFF",
+    "#DCD5C4",
+    "#E2DCCD",
+    "#E0E3D4",
+    "#C9D4B2",
+    "#2F4A33",
+    "#668A5C",
+    "#86A577",
+    "#A7BF98",
+    "#4E7148"
+   ],
+   "fonts": [
+    "Pagella",
+    "Chorus",
+    "Palatino Linotype"
+   ],
+   "font_map": {
+    "Pagella": "Gelasio",
+    "Chorus": "Sacramento",
+    "Palatino Linotype": "Palatino Linotype"
+   },
+   "width": 1440,
+   "height": 7666,
+   "cover_height": 1110,
+   "ornaments": 0,
+   "center_color": "#F3F1EC"
+  },
+  "bg_path": "templates/garden-cream/bg.jpg",
+  "orn_path": "templates/garden-cream/orn.svg",
+  "corners": null,
+  "tags": [
+   "garden",
+   "krem",
+   "foto"
+  ]
+ },
+ {
+  "slug": "green-army-line-art",
+  "name": "Green Army Line Art",
+  "category": "Elegan",
+  "description": "Hijau tua dengan cincin garis tunggal berwarna krem. Elegan dan modern.",
+  "sort": 5,
+  "cover_path": "templates/green-army-line-art/cover.jpg",
+  "thumb_path": "templates/green-army-line-art/thumb.jpg",
+  "tile_path": null,
+  "theme": {
+   "dark": true,
+   "colors": {
+    "bg": "#0A3426",
+    "alt": "#062A1E",
+    "surface": "#0F3D2D",
+    "text": "#F3EEE4",
+    "muted": "#A9B8AE",
+    "primary": "#CDB680",
+    "on_primary": "#062A1E",
+    "accent": "#CDB680",
+    "line": "#2E5A48"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Pinyon Script",
+    "body": "Jost"
+   },
+   "title": "heading",
+   "title_italic": true,
+   "card": "outline",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 72,
+    "overlay": "none",
+    "text_color": "#F3EEE4",
+    "backdrop": ""
+   }
+  },
+  "detected": {
+   "palette": [
+    "#F3EEE4",
+    "#A9B8AE",
+    "#CDB680",
+    "#0A3426",
+    "#062A1E"
+   ],
+   "fonts": [
+    "Cormorant Garamond",
+    "Jost",
+    "Helvetica Neue",
+    "Amiri",
+    "Scheherazade New",
+    "Traditional Arabic",
+    "Noto Naskh Arabic"
+   ],
+   "font_map": {
+    "Cormorant Garamond": "Cormorant Garamond",
+    "Jost": "Jost",
+    "Helvetica Neue": "Helvetica Neue",
+    "Amiri": "Amiri",
+    "Scheherazade New": "Scheherazade New",
+    "Traditional Arabic": "Traditional Arabic",
+    "Noto Naskh Arabic": "Noto Naskh Arabic"
+   },
+   "width": 1440,
+   "height": 8476,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#0C2F23"
+  },
+  "bg_path": "templates/green-army-line-art/bg.jpg",
+  "orn_path": "templates/green-army-line-art/orn.svg",
+  "corners": null,
+  "tags": [
+   "hijau",
+   "lineart",
+   "modern"
+  ]
+ },
+ {
+  "slug": "grey-monoline",
+  "name": "Grey Monoline",
+  "category": "Minimalis",
+  "description": "Abu-abu lembut dengan huruf tulisan tangan monoline yang playful.",
+  "sort": 6,
+  "cover_path": "templates/grey-monoline/cover.jpg",
+  "thumb_path": "templates/grey-monoline/thumb.jpg",
+  "tile_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#ECEBE9",
+    "alt": "#F6F5F3",
+    "surface": "#FFFFFF",
+    "text": "#333333",
+    "muted": "#5E5E5E",
+    "primary": "#333333",
+    "on_primary": "#FFFFFF",
+    "accent": "#333333",
+    "line": "#D6D4D0"
+   },
+   "fonts": {
+    "heading": "Gelasio",
+    "script": "Sacramento",
+    "body": "Poppins"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#333333",
+    "backdrop": "#ECEBE9"
+   }
+  },
+  "detected": {
+   "palette": [
+    "#333333",
+    "#5E5E5E",
+    "#ECEBE9",
+    "#F6F5F3",
+    "#FFFFFF"
+   ],
+   "fonts": [
+    "Poppins",
+    "Pagella"
+   ],
+   "font_map": {
+    "Poppins": "Poppins",
+    "Pagella": "Gelasio"
+   },
+   "width": 1440,
+   "height": 8160,
+   "cover_height": 910,
+   "ornaments": 0,
+   "center_color": "#ECEBE9"
+  },
+  "bg_path": "templates/grey-monoline/bg.jpg",
+  "orn_path": "templates/grey-monoline/orn.svg",
+  "corners": {
+   "l": "templates/grey-monoline/corner-l.svg",
+   "r": "templates/grey-monoline/corner-r.svg"
+  },
+  "tags": [
+   "minimalis",
+   "abu",
+   "playful"
+  ]
+ },
+ {
+  "slug": "pink-carnation",
+  "name": "Pink Carnation",
+  "category": "Ceria",
+  "description": "Bunga anyelir pink dan ungu yang cerah dengan aksen tosca.",
+  "sort": 7,
+  "cover_path": "templates/pink-carnation/cover.jpg",
+  "thumb_path": "templates/pink-carnation/thumb.jpg",
+  "tile_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF7EE",
+    "alt": "#FCE8F1",
+    "surface": "#FFFFFF",
+    "text": "#4A2140",
+    "muted": "#7A5A6E",
+    "primary": "#D8458F",
+    "on_primary": "#FFFFFF",
+    "accent": "#5CC2BD",
+    "line": "#F6B3D2"
+   },
+   "fonts": {
+    "heading": "Quicksand",
+    "script": "Great Vibes",
+    "body": "Quicksand"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "left",
+    "focus_x": 74,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#4A2140",
+    "backdrop": ""
+   }
+  },
+  "detected": {
+   "palette": [
+    "#FFFFFF",
+    "#5CC2BD",
+    "#F6B3D2",
+    "#7A5A6E",
+    "#4A2140",
+    "#D8458F",
+    "#3FA9A3",
+    "#EC5CA6",
+    "#F490C0",
+    "#CF93D1"
+   ],
+   "fonts": [
+    "Great Vibes",
+    "Dancing Script",
+    "Quicksand",
+    "Trebuchet MS"
+   ],
+   "font_map": {
+    "Great Vibes": "Great Vibes",
+    "Dancing Script": "Dancing Script",
+    "Quicksand": "Quicksand",
+    "Trebuchet MS": "Trebuchet MS"
+   },
+   "width": 1440,
+   "height": 7510,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#F2E3E8"
+  },
+  "bg_path": "templates/pink-carnation/bg.jpg",
+  "orn_path": "templates/pink-carnation/orn.svg",
+  "corners": {
+   "r": "templates/pink-carnation/corner-r.svg"
+  },
+  "tags": [
+   "pink",
+   "ceria",
+   "bunga"
+  ]
+ },
+ {
+  "slug": "blue-purple-garden",
+  "name": "Blue & Purple Garden",
+  "category": "Floral",
+  "description": "Taman bunga biru-ungu berbayang lembut dengan bingkai lengkung.",
+  "sort": 8,
+  "cover_path": "templates/blue-purple-garden/cover.jpg",
+  "thumb_path": "templates/blue-purple-garden/thumb.jpg",
+  "tile_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF7F2",
+    "alt": "#F0EBE3",
+    "surface": "#FBF7F2",
+    "text": "#3B4A40",
+    "muted": "#8D8177",
+    "primary": "#4C5F4F",
+    "on_primary": "#FFFFFF",
+    "accent": "#C98A9E",
+    "line": "#DDD6C8"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Pinyon Script",
+    "body": "Montserrat"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 54,
+    "overlay": "none",
+    "text_color": "#3B4A40",
+    "backdrop": "#F0EEE8"
+   }
+  },
+  "detected": {
+   "palette": [
+    "#7F9480",
+    "#4C5F4F",
+    "#E7B7C6",
+    "#3B4A40",
+    "#FBF7F2",
+    "#8D8177",
+    "#B9708F",
+    "#9AAE98",
+    "#FFFFFF",
+    "#33433A"
+   ],
+   "fonts": [
+    "Pinyon Script",
+    "Great Vibes",
+    "Montserrat",
+    "Helvetica Neue",
+    "Cormorant Garamond",
+    "Amiri",
+    "Scheherazade New",
+    "Noto Naskh Arabic"
+   ],
+   "font_map": {
+    "Pinyon Script": "Pinyon Script",
+    "Great Vibes": "Great Vibes",
+    "Montserrat": "Montserrat",
+    "Helvetica Neue": "Helvetica Neue",
+    "Cormorant Garamond": "Cormorant Garamond",
+    "Amiri": "Amiri",
+    "Scheherazade New": "Scheherazade New",
+    "Noto Naskh Arabic": "Noto Naskh Arabic"
+   },
+   "width": 1440,
+   "height": 8500,
+   "cover_height": 910,
+   "ornaments": 0,
+   "center_color": "#F0EEE8"
+  },
+  "bg_path": "templates/blue-purple-garden/bg.jpg",
+  "orn_path": "templates/blue-purple-garden/orn.svg",
+  "corners": null,
+  "tags": [
+   "garden",
+   "ungu",
+   "pastel"
+  ]
+ },
+ {
+  "slug": "garden-lilac",
+  "name": "Garden Lilac",
+  "category": "Floral",
+  "description": "Lengkung krem di depan dekorasi lilac, aksen ungu dan emas.",
+  "sort": 9,
+  "cover_path": "templates/garden-lilac/cover.jpg",
+  "thumb_path": "templates/garden-lilac/thumb.jpg",
+  "tile_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFFFFF",
+    "alt": "#F6F1FA",
+    "surface": "#FFFFFF",
+    "text": "#4A3B5A",
+    "muted": "#7A6E85",
+    "primary": "#8A63B8",
+    "on_primary": "#FFFFFF",
+    "accent": "#C9A24B",
+    "line": "#DDD6E8"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Pinyon Script",
+    "body": "Montserrat"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 62,
+    "overlay": "none",
+    "text_color": "#8A63B8",
+    "backdrop": "#F6F4EC"
+   }
+  },
+  "detected": {
+   "palette": [
+    "#DDD6C8",
+    "#E0508A",
+    "#D12A4A",
+    "#5B8A45",
+    "#3D6A37",
+    "#B8195A",
+    "#FFFFFF",
+    "#E6E1D6",
+    "#F0E2A6",
+    "#8A63B3"
+   ],
+   "fonts": [
+    "Pinyon Script",
+    "Montserrat",
+    "Cormorant Garamond"
+   ],
+   "font_map": {
+    "Pinyon Script": "Pinyon Script",
+    "Montserrat": "Montserrat",
+    "Cormorant Garamond": "Cormorant Garamond"
+   },
+   "width": 1440,
+   "height": 5634,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#F6F4EC"
+  },
+  "bg_path": "templates/garden-lilac/bg.jpg",
+  "orn_path": "templates/garden-lilac/orn.svg",
+  "corners": null,
+  "tags": [
+   "lilac",
+   "ungu",
+   "elegan"
+  ]
+ },
+ {
+  "slug": "white-full-of-flowers",
+  "name": "White Full of Flowers",
+  "category": "Elegan",
+  "description": "Lorong bunga putih yang megah, tipografi italic hitam-putih.",
+  "sort": 10,
+  "cover_path": "templates/white-full-of-flowers/cover.jpg",
+  "thumb_path": "templates/white-full-of-flowers/thumb.jpg",
+  "tile_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F7F5F0",
+    "alt": "#FFFFFF",
+    "surface": "#FFFFFF",
+    "text": "#1C1C1C",
+    "muted": "#7D786F",
+    "primary": "#1C1C1C",
+    "on_primary": "#FFFFFF",
+    "accent": "#B39B72",
+    "line": "#DCD8CF"
+   },
+   "fonts": {
+    "heading": "Playfair Display",
+    "script": "Pinyon Script",
+    "body": "Montserrat"
+   },
+   "title": "heading",
+   "title_italic": true,
+   "card": "square",
+   "photo": "square",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "dark",
+    "text_color": "#FFFFFF",
+    "backdrop": ""
+   }
+  },
+  "detected": {
+   "palette": [
+    "#1C1C1C",
+    "#FFFFFF",
+    "#7D786F",
+    "#5D6B4F",
+    "#B39B72",
+    "#F7F5F0",
+    "#000000",
+    "#4A4740",
+    "#EFEBE3"
+   ],
+   "fonts": [
+    "Playfair Display",
+    "Didot",
+    "Montserrat",
+    "Helvetica Neue",
+    "Cormorant Garamond"
+   ],
+   "font_map": {
+    "Playfair Display": "Playfair Display",
+    "Didot": "Didot",
+    "Montserrat": "Montserrat",
+    "Helvetica Neue": "Helvetica Neue",
+    "Cormorant Garamond": "Cormorant Garamond"
+   },
+   "width": 1440,
+   "height": 7740,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#737569"
+  },
+  "bg_path": "templates/white-full-of-flowers/bg.jpg",
+  "orn_path": "templates/white-full-of-flowers/orn.svg",
+  "corners": null,
+  "tags": [
+   "putih",
+   "foto",
+   "mewah"
+  ]
+ },
+ {
+  "slug": "white-rose",
+  "name": "White Rose",
+  "category": "Minimalis",
+  "description": "Mawar putih ilustratif dengan tata letak editorial yang bersih.",
+  "sort": 11,
+  "cover_path": "templates/white-rose/cover.jpg",
+  "thumb_path": "templates/white-rose/thumb.jpg",
+  "tile_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFFEFB",
+    "alt": "#F7F8F5",
+    "surface": "#FFFFFF",
+    "text": "#161616",
+    "muted": "#5A5A5A",
+    "primary": "#161616",
+    "on_primary": "#FFFFFF",
+    "accent": "#1D4A26",
+    "line": "#CFCFCF"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Allura",
+    "body": "Cormorant Garamond"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "square",
+   "photo": "square",
+   "cover": {
+    "layout": "left",
+    "focus_x": 80,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#161616",
+    "backdrop": ""
+   }
+  },
+  "detected": {
+   "palette": [
+    "#161616",
+    "#FFFEFB",
+    "#1D4A26",
+    "#1E3D1F",
+    "#2F5E2E",
+    "#F7F8F5",
+    "#333333",
+    "#E7EAE9",
+    "#262618",
+    "#E8E23C"
+   ],
+   "fonts": [
+    "Cormorant Garamond",
+    "Allura",
+    "Brush Script MT",
+    "Amiri",
+    "Traditional Arabic",
+    "Noto Naskh Arabic"
+   ],
+   "font_map": {
+    "Cormorant Garamond": "Cormorant Garamond",
+    "Allura": "Allura",
+    "Brush Script MT": "Brush Script MT",
+    "Amiri": "Amiri",
+    "Traditional Arabic": "Traditional Arabic",
+    "Noto Naskh Arabic": "Noto Naskh Arabic"
+   },
+   "width": 1440,
+   "height": 7281,
+   "cover_height": 850,
+   "ornaments": 0,
+   "center_color": "#FDFBF7"
+  },
+  "bg_path": "templates/white-rose/bg.jpg",
+  "orn_path": "templates/white-rose/orn.svg",
+  "corners": {
+   "r": "templates/white-rose/corner-r.svg"
+  },
+  "tags": [
+   "mawar",
+   "putih",
+   "editorial"
+  ]
+ },
+ {
+  "slug": "blue-crayon",
+  "name": "Blue Crayon",
+  "category": "Ceria",
+  "description": "Tekstur krayon biru dan bunga kuning, ceria seperti gambar tangan.",
+  "sort": 12,
+  "cover_path": "templates/blue-crayon/cover.jpg",
+  "thumb_path": "templates/blue-crayon/thumb.jpg",
+  "tile_path": "templates/blue-crayon/tile.jpg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#8DBCE6",
+    "alt": "#8DBCE6",
+    "surface": "#FFFDF5",
+    "text": "#1D3F6E",
+    "muted": "#4A6A90",
+    "primary": "#F2C230",
+    "on_primary": "#1D3F6E",
+    "accent": "#5F9236",
+    "line": "#1D3F6E"
+   },
+   "fonts": {
+    "heading": "Quicksand",
+    "script": "Caveat",
+    "body": "Quicksand"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "cloud",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 44,
+    "overlay": "none",
+    "text_color": "#1D3F6E",
+    "backdrop": "#FBFAF5"
+   },
+   "tile_on": "all"
+  },
+  "detected": {
+   "palette": [
+    "#1D3F6E",
+    "#5F9236",
+    "#3F6B22",
+    "#7AA648",
+    "#4F7F2C",
+    "#6FB7E6",
+    "#FFFFFF",
+    "#5AA8DF",
+    "#4C9AD6",
+    "#D6EEFA"
+   ],
+   "fonts": [
+    "Caveat",
+    "Comic Sans MS",
+    "Quicksand",
+    "Trebuchet MS",
+    "Amiri",
+    "Scheherazade New",
+    "Traditional Arabic",
+    "Noto Naskh Arabic"
+   ],
+   "font_map": {
+    "Caveat": "Caveat",
+    "Comic Sans MS": "Comic Sans MS",
+    "Quicksand": "Quicksand",
+    "Trebuchet MS": "Trebuchet MS",
+    "Amiri": "Amiri",
+    "Scheherazade New": "Scheherazade New",
+    "Traditional Arabic": "Traditional Arabic",
+    "Noto Naskh Arabic": "Noto Naskh Arabic"
+   },
+   "width": 1440,
+   "height": 8320,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#FBFAF5"
+  },
+  "bg_path": "templates/blue-crayon/bg.jpg",
+  "orn_path": "templates/blue-crayon/orn.svg",
+  "corners": {
+   "l": "templates/blue-crayon/corner-l.svg",
+   "r": "templates/blue-crayon/corner-r.svg"
+  },
+  "tags": [
+   "krayon",
+   "biru",
+   "ceria"
+  ]
+ },
+ {
+  "slug": "beach-sunset",
+  "name": "Beach Sunset",
+  "category": "Elegan",
+  "description": "Pelaminan di tepi pantai saat senja, nuansa krem dan coklat hangat.",
+  "sort": 13,
+  "tags": [
+   "pantai",
+   "sunset",
+   "foto",
+   "outdoor"
+  ],
+  "cover_path": "templates/beach-sunset/cover.jpg",
+  "thumb_path": "templates/beach-sunset/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/beach-sunset/bg.jpg",
+  "orn_path": "templates/beach-sunset/orn.svg",
+  "corners": {
+   "l": "templates/beach-sunset/corner-l.svg"
+  },
+  "cover_m_path": "templates/beach-sunset/cover-m.jpg",
+  "bg_m_path": "templates/beach-sunset/bg-m.jpg",
+  "orn_m_path": "templates/beach-sunset/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F4EEE6",
+    "alt": "#EDE4D8",
+    "surface": "#FFFFFF",
+    "text": "#3A3029",
+    "muted": "#7D6F63",
+    "primary": "#5A4030",
+    "on_primary": "#FFFFFF",
+    "accent": "#C77B2C",
+    "line": "#D9CBB9"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Allura",
+    "body": "Jost"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "square",
+   "cover": {
+    "layout": "left",
+    "focus_x": 62,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#3A3029",
+    "backdrop": "",
+    "m_text_y": 75,
+    "m_pos": "top",
+    "thumb_text_y": 75,
+    "shade": false
+   }
+  },
+  "detected": {
+   "palette": [
+    "#3A3029",
+    "#FBF8F3",
+    "#2B2622",
+    "#C77B2C",
+    "#5A4030",
+    "#7D6F63",
+    "#CBB9A6",
+    "#7A8D63",
+    "#EFE6DA",
+    "#1D2A33"
+   ],
+   "fonts": [
+    "Cormorant Garamond",
+    "Jost",
+    "Allura"
+   ],
+   "font_map": {
+    "Cormorant Garamond": "Cormorant Garamond",
+    "Jost": "Jost",
+    "Allura": "Allura"
+   },
+   "width": 1440,
+   "height": 5300,
+   "cover_height": 950,
+   "ornaments": 0,
+   "center_color": "#C2B7A9",
+   "center_color_m": "#BDB2A9"
+  }
+ },
+ {
+  "slug": "blossom-line",
+  "name": "Blossom Line",
+  "category": "Floral",
+  "description": "Bunga garis tangan dengan aksen terakota di atas krem lembut.",
+  "sort": 14,
+  "tags": [
+   "lineart",
+   "bunga",
+   "terakota",
+   "minimalis"
+  ],
+  "cover_path": "templates/blossom-line/cover.jpg",
+  "thumb_path": "templates/blossom-line/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/blossom-line/bg.jpg",
+  "orn_path": "templates/blossom-line/orn.svg",
+  "corners": {
+   "l": "templates/blossom-line/corner-l.svg",
+   "r": "templates/blossom-line/corner-r.svg"
+  },
+  "cover_m_path": "templates/blossom-line/cover-m.jpg",
+  "bg_m_path": "templates/blossom-line/bg-m.jpg",
+  "orn_m_path": "templates/blossom-line/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF6EE",
+    "alt": "#F4E9E2",
+    "surface": "#FFFCF7",
+    "text": "#2B2421",
+    "muted": "#7C6B63",
+    "primary": "#2B2421",
+    "on_primary": "#FFFFFF",
+    "accent": "#D4887A",
+    "line": "#EADDD7"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Great Vibes",
+    "body": "Jost"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 54,
+    "overlay": "none",
+    "text_color": "#2B2421",
+    "backdrop": "#FBF7F1",
+    "m_text_y": 63,
+    "m_pos": "top",
+    "thumb_text_y": 64
+   }
+  },
+  "detected": {
+   "palette": [
+    "#2B2421",
+    "#D4887A",
+    "#B4604F",
+    "#EADDD7",
+    "#7C6B63",
+    "#FFFCF7",
+    "#FBF6EE",
+    "#F4E9E2",
+    "#B3A59D",
+    "#FFFFFF"
+   ],
+   "fonts": [
+    "Allura",
+    "Great Vibes",
+    "Jost",
+    "Montserrat",
+    "Cormorant Garamond"
+   ],
+   "font_map": {
+    "Allura": "Allura",
+    "Great Vibes": "Great Vibes",
+    "Jost": "Jost",
+    "Montserrat": "Montserrat",
+    "Cormorant Garamond": "Cormorant Garamond"
+   },
+   "width": 1440,
+   "height": 5020,
+   "cover_height": 995,
+   "ornaments": 0,
+   "center_color": "#FBF7EE",
+   "center_color_m": "#FBF7EE"
+  }
+ },
+ {
+  "slug": "blue-orchid",
+  "name": "Blue Orchid",
+  "category": "Floral",
+  "description": "Anggrek biru bergaya garis tangan, segar dan modern.",
+  "sort": 15,
+  "tags": [
+   "lineart",
+   "biru",
+   "anggrek",
+   "bunga"
+  ],
+  "cover_path": "templates/blue-orchid/cover.jpg",
+  "thumb_path": "templates/blue-orchid/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/blue-orchid/bg.jpg",
+  "orn_path": "templates/blue-orchid/orn.svg",
+  "corners": {
+   "l": "templates/blue-orchid/corner-l.svg",
+   "r": "templates/blue-orchid/corner-r.svg"
+  },
+  "cover_m_path": "templates/blue-orchid/cover-m.jpg",
+  "bg_m_path": "templates/blue-orchid/bg-m.jpg",
+  "orn_m_path": "templates/blue-orchid/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF7EE",
+    "alt": "#EEF3FB",
+    "surface": "#FFFDF8",
+    "text": "#1F1D1E",
+    "muted": "#66676D",
+    "primary": "#1F1D1E",
+    "on_primary": "#FFFFFF",
+    "accent": "#5F8BD1",
+    "line": "#CFDCF1"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Great Vibes",
+    "body": "Jost"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 54,
+    "overlay": "none",
+    "text_color": "#1F1D1E",
+    "backdrop": "#FBF7EF",
+    "m_text_y": 63,
+    "m_pos": "top",
+    "thumb_text_y": 64
+   }
+  },
+  "detected": {
+   "palette": [
+    "#1F1D1E",
+    "#3E5688",
+    "#3D7480",
+    "#5F8BD1",
+    "#CFDCF1",
+    "#66676D",
+    "#FFFDF8",
+    "#FBF7EE",
+    "#EDF1F5",
+    "#B3A59D"
+   ],
+   "fonts": [
+    "Allura",
+    "Great Vibes",
+    "Jost",
+    "Montserrat",
+    "Cormorant Garamond"
+   ],
+   "font_map": {
+    "Allura": "Allura",
+    "Great Vibes": "Great Vibes",
+    "Jost": "Jost",
+    "Montserrat": "Montserrat",
+    "Cormorant Garamond": "Cormorant Garamond"
+   },
+   "width": 1440,
+   "height": 5020,
+   "cover_height": 990,
+   "ornaments": 0,
+   "center_color": "#FBF7EE",
+   "center_color_m": "#FBF7EE"
+  }
+ },
+ {
+  "slug": "boho-cream",
+  "name": "Boho & Cream",
+  "category": "Minimalis",
+  "description": "Gaya boho dengan bentuk organik dan buket kering berwarna hangat.",
+  "sort": 16,
+  "tags": [
+   "boho",
+   "krem",
+   "modern",
+   "terakota"
+  ],
+  "cover_path": "templates/boho-cream/cover.jpg",
+  "thumb_path": "templates/boho-cream/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/boho-cream/bg.jpg",
+  "orn_path": "templates/boho-cream/orn.svg",
+  "corners": {
+   "l": "templates/boho-cream/corner-l.svg",
+   "r": "templates/boho-cream/corner-r.svg"
+  },
+  "cover_m_path": "templates/boho-cream/cover-m.jpg",
+  "bg_m_path": "templates/boho-cream/bg-m.jpg",
+  "orn_m_path": "templates/boho-cream/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FAF6F1",
+    "alt": "#F3EEE7",
+    "surface": "#FFFFFF",
+    "text": "#2A2522",
+    "muted": "#6E625B",
+    "primary": "#B5594D",
+    "on_primary": "#FFFFFF",
+    "accent": "#B5594D",
+    "line": "#E6DAD0"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Mrs Saint Delafield",
+    "body": "Jost"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "arch",
+   "cover": {
+    "layout": "left",
+    "focus_x": 60,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#2A2522",
+    "backdrop": "",
+    "m_text_y": 72,
+    "m_pos": "bottom",
+    "thumb_text_y": 70,
+    "shade": false
+   }
+  },
+  "detected": {
+   "palette": [
+    "#D3A03C",
+    "#2A2522",
+    "#B5594D",
+    "#5A1D18",
+    "#46706A",
+    "#6E625B",
+    "#E2C3B4",
+    "#FAF6F1",
+    "#CFCDCA",
+    "#E6E0D8"
+   ],
+   "fonts": [
+    "Mrs Saint Delafield",
+    "Allura",
+    "Jost",
+    "Helvetica Neue",
+    "Cormorant Garamond",
+    "Amiri",
+    "Scheherazade New",
+    "Noto Naskh Arabic"
+   ],
+   "font_map": {
+    "Mrs Saint Delafield": "Mrs Saint Delafield",
+    "Allura": "Allura",
+    "Jost": "Jost",
+    "Helvetica Neue": "Helvetica Neue",
+    "Cormorant Garamond": "Cormorant Garamond",
+    "Amiri": "Amiri",
+    "Scheherazade New": "Scheherazade New",
+    "Noto Naskh Arabic": "Noto Naskh Arabic"
+   },
+   "width": 1440,
+   "height": 4600,
+   "cover_height": 990,
+   "ornaments": 0,
+   "center_color": "#F6EDE6",
+   "center_color_m": "#EFE9E3"
+  }
+ },
+ {
+  "slug": "brown-one-line",
+  "name": "Brown One Line",
+  "category": "Minimalis",
+  "description": "Ilustrasi cincin satu garis di atas kartu, nuansa coklat hangat.",
+  "sort": 17,
+  "tags": [
+   "lineart",
+   "coklat",
+   "cincin",
+   "modern"
+  ],
+  "cover_path": "templates/brown-one-line/cover.jpg",
+  "thumb_path": "templates/brown-one-line/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/brown-one-line/bg.jpg",
+  "orn_path": "templates/brown-one-line/orn.svg",
+  "corners": {
+   "r": "templates/brown-one-line/corner-r.svg"
+  },
+  "cover_m_path": "templates/brown-one-line/cover-m.jpg",
+  "bg_m_path": "templates/brown-one-line/bg-m.jpg",
+  "orn_m_path": "templates/brown-one-line/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#EFE9E0",
+    "alt": "#FBF9F5",
+    "surface": "#FFFFFF",
+    "text": "#1C1C1C",
+    "muted": "#6E655D",
+    "primary": "#6B4A3A",
+    "on_primary": "#FFFFFF",
+    "accent": "#6B4A3A",
+    "line": "#D8C3A5"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Dancing Script",
+    "body": "Josefin Sans"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "square",
+   "photo": "square",
+   "cover": {
+    "layout": "left",
+    "focus_x": 62,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#1C1C1C",
+    "backdrop": "",
+    "m_text_y": 79,
+    "m_pos": "bottom",
+    "thumb_text_y": 73,
+    "shade": false
+   }
+  },
+  "detected": {
+   "palette": [
+    "#D8C3A5",
+    "#1C1C1C",
+    "#B39D7E",
+    "#6B4A3A",
+    "#6E655D",
+    "#FBF9F5",
+    "#FFFFFF",
+    "#EFE9E0",
+    "#A59C93",
+    "#4A423C"
+   ],
+   "fonts": [
+    "Dancing Script",
+    "Josefin Sans",
+    "Cormorant Garamond"
+   ],
+   "font_map": {
+    "Dancing Script": "Dancing Script",
+    "Josefin Sans": "Josefin Sans",
+    "Cormorant Garamond": "Cormorant Garamond"
+   },
+   "width": 1440,
+   "height": 6340,
+   "cover_height": 980,
+   "ornaments": 0,
+   "center_color": "#EFEFEF",
+   "center_color_m": "#DDDAD8"
+  }
+ },
+ {
+  "slug": "daisy-ungu",
+  "name": "Daisy Ungu",
+  "category": "Ceria",
+  "description": "Bunga daisy ungu-magenta yang ceria dengan tipografi italic.",
+  "sort": 18,
+  "tags": [
+   "ungu",
+   "pink",
+   "bunga",
+   "ceria"
+  ],
+  "cover_path": "templates/daisy-ungu/cover.jpg",
+  "thumb_path": "templates/daisy-ungu/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/daisy-ungu/bg.jpg",
+  "orn_path": "templates/daisy-ungu/orn.svg",
+  "corners": {
+   "l": "templates/daisy-ungu/corner-l.svg",
+   "r": "templates/daisy-ungu/corner-r.svg"
+  },
+  "cover_m_path": "templates/daisy-ungu/cover-m.jpg",
+  "bg_m_path": "templates/daisy-ungu/bg-m.jpg",
+  "orn_m_path": "templates/daisy-ungu/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF6EC",
+    "alt": "#F3EADA",
+    "surface": "#FBF6EC",
+    "text": "#2F2C78",
+    "muted": "#625D8E",
+    "primary": "#B4449F",
+    "on_primary": "#FFFFFF",
+    "accent": "#C95FB8",
+    "line": "#E6D5EA"
+   },
+   "fonts": {
+    "heading": "Gelasio",
+    "script": "Sacramento",
+    "body": "Poppins"
+   },
+   "title": "heading",
+   "title_italic": true,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 56,
+    "overlay": "none",
+    "text_color": "#2F2C78",
+    "backdrop": "#FBF6EC",
+    "m_text_y": 57,
+    "m_pos": "top",
+    "thumb_text_y": 58
+   }
+  },
+  "detected": {
+   "palette": [
+    "#F5C23A",
+    "#C95FB8",
+    "#3A3285",
+    "#D77CC8",
+    "#2F2C78",
+    "#B4449F",
+    "#F3EADA",
+    "#625D8E",
+    "#FAF6EC"
+   ],
+   "fonts": [
+    "Pagella",
+    "Chorus",
+    "Poppins",
+    "Amiri",
+    "DejaVu Sans"
+   ],
+   "font_map": {
+    "Pagella": "Gelasio",
+    "Chorus": "Sacramento",
+    "Poppins": "Poppins",
+    "Amiri": "Amiri",
+    "DejaVu Sans": "DejaVu Sans"
+   },
+   "width": 1440,
+   "height": 5040,
+   "cover_height": 960,
+   "ornaments": 0,
+   "center_color": "#FAF6EB",
+   "center_color_m": "#FAF6EB"
+  }
+ }
 ]
