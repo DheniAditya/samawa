@@ -1627,5 +1627,93 @@
    "center_color": "#3F1D18",
    "center_color_m": "#3C1B17"
   }
+ },
+ {
+  "slug": "ivory-panel",
+  "name": "Ivory Panel",
+  "category": "Elegan",
+  "description": "Panel putih bertingkat, tirai gading, dan rangkaian anggrek putih menjuntai — mewah dan bersih.",
+  "sort": 20,
+  "tags": [
+   "putih",
+   "anggrek",
+   "panel",
+   "elegan",
+   "foto"
+  ],
+  "cover_path": "templates/ivory-panel/cover.jpg",
+  "thumb_path": "templates/ivory-panel/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/ivory-panel/bg.jpg",
+  "orn_path": "templates/ivory-panel/orn.svg",
+  "corners": {
+   "l": "templates/ivory-panel/corner-l.svg",
+   "r": "templates/ivory-panel/corner-r.svg"
+  },
+  "cover_m_path": "templates/ivory-panel/cover-m.jpg",
+  "bg_m_path": "templates/ivory-panel/bg-m.jpg",
+  "orn_m_path": "templates/ivory-panel/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F7F3EC",
+    "alt": "#F1EBE1",
+    "surface": "#FDFBF7",
+    "text": "#34312D",
+    "muted": "#7C756C",
+    "primary": "#4E5E3F",
+    "on_primary": "#FFFFFF",
+    "accent": "#B39468",
+    "line": "#E4DACC"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Pinyon Script",
+    "body": "Jost"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "square",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 53,
+    "overlay": "none",
+    "text_color": "#34312D",
+    "backdrop": "",
+    "m_text_y": 54,
+    "m_pos": "top",
+    "thumb_text_y": 54,
+    "shade": false
+   }
+  },
+  "detected": {
+   "palette": [
+    "#F7F3EC",
+    "#FDFBF7",
+    "#D9CBB8",
+    "#6F7F5C",
+    "#4E5E3F",
+    "#34312D",
+    "#B39468"
+   ],
+   "fonts": [
+    "Cormorant Garamond",
+    "Pinyon Script",
+    "Jost"
+   ],
+   "font_map": {
+    "Cormorant Garamond": "Cormorant Garamond",
+    "Pinyon Script": "Pinyon Script",
+    "Jost": "Jost"
+   },
+   "width": 1440,
+   "height": 5380,
+   "cover_height": 900,
+   "ornaments": 4,
+   "center_color": "#FDF9F0",
+   "center_color_m": "#FDF9EF"
+  }
  }
 ]

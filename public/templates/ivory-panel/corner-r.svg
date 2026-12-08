@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="150" viewBox="0 0 260 150"><defs>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#5b4a33" flood-opacity=".16"/></filter>
+<filter id="blur6" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="7"/></filter>
+<linearGradient id="panelShade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".85" stop-color="#FBF8F2"/><stop offset="1" stop-color="#EFE8DC"/></linearGradient>
+<linearGradient id="veil" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F7F3EC" stop-opacity=".35"/><stop offset=".7" stop-color="#F7F3EC" stop-opacity=".55"/><stop offset="1" stop-color="#F7F3EC" stop-opacity=".96"/></linearGradient>
+<linearGradient id="veilSide" x1="0" x2="1"><stop offset="0" stop-color="#F7F3EC" stop-opacity=".92"/><stop offset=".5" stop-color="#F7F3EC" stop-opacity=".55"/><stop offset="1" stop-color="#F7F3EC" stop-opacity=".25"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#FFF6E5" stop-opacity=".9"/><stop offset="1" stop-color="#FFF6E5" stop-opacity="0"/></radialGradient>
+<g id="orchid">
+  <path d="M0-20C7-20 11-11 6-4 2 1-2 1-6-4-11-11-7-20 0-20Z" fill="#fff" stroke="#E6DED2" stroke-width=".8"/>
+  <path d="M-19-6C-16-14-6-13-3-6-1-1-4 3-10 3-17 2-21-1-19-6Z" fill="#fff" stroke="#E6DED2" stroke-width=".8"/>
+  <path d="M19-6C16-14 6-13 3-6 1-1 4 3 10 3 17 2 21-1 19-6Z" fill="#fff" stroke="#E6DED2" stroke-width=".8"/>
+  <path d="M-13 14C-15 6-8 0-2 4 1 7 0 12-5 16-9 19-12 18-13 14Z" fill="#FDFCFA" stroke="#E6DED2" stroke-width=".8"/>
+  <path d="M13 14C15 6 8 0 2 4-1 7 0 12 5 16 9 19 12 18 13 14Z" fill="#FDFCFA" stroke="#E6DED2" stroke-width=".8"/>
+  <path d="M-4 1C-4-4 4-4 4 1 4 7 2 11 0 12-2 11-4 7-4 1Z" fill="#F4E7EA" stroke="#E2CDD2" stroke-width=".7"/>
+  <circle cx="0" cy="-1" r="1.6" fill="#D9B46A"/>
+</g>
+<g id="bud"><path d="M0-7C4-7 5-2 3 2 1 5-1 5-3 2-5-2-4-7 0-7Z" fill="#fff" stroke="#E2DACD" stroke-width=".8"/></g>
+<g id="leaf"><path d="M0 0C14-10 40-12 58-2 40 6 16 8 0 0Z" fill="#6F7F5C"/><path d="M2 0C20-3 38-3 56-2" stroke="#4E5E3F" stroke-width="1" fill="none" opacity=".6"/></g>
+<g id="fern"><path d="M0 0C10 30 12 70 6 110" stroke="#6F7F5C" stroke-width="1.6" fill="none"/><path d="M3.0 8c-8-2-14 2-18 8M4.0 10c8-3 14 0 17 6" stroke="#6F7F5C" stroke-width="1.4" fill="none"/><path d="M3.5 18c-8-2-14 2-18 8M4.4 20c8-3 14 0 17 6" stroke="#6F7F5C" stroke-width="1.4" fill="none"/><path d="M4.0 28c-8-2-14 2-18 8M4.8 30c8-3 14 0 17 6" stroke="#6F7F5C" stroke-width="1.4" fill="none"/><path d="M4.5 38c-8-2-14 2-18 8M5.2 40c8-3 14 0 17 6" stroke="#6F7F5C" stroke-width="1.4" fill="none"/><path d="M5.0 48c-8-2-14 2-18 8M5.6 50c8-3 14 0 17 6" stroke="#6F7F5C" stroke-width="1.4" fill="none"/><path d="M5.5 58c-8-2-14 2-18 8M6.0 60c8-3 14 0 17 6" stroke="#6F7F5C" stroke-width="1.4" fill="none"/><path d="M6.0 68c-8-2-14 2-18 8M6.4 70c8-3 14 0 17 6" stroke="#6F7F5C" stroke-width="1.4" fill="none"/><path d="M6.5 78c-8-2-14 2-18 8M6.8 80c8-3 14 0 17 6" stroke="#6F7F5C" stroke-width="1.4" fill="none"/><path d="M7.0 88c-8-2-14 2-18 8M7.2 90c8-3 14 0 17 6" stroke="#6F7F5C" stroke-width="1.4" fill="none"/><path d="M7.5 98c-8-2-14 2-18 8M7.6 100c8-3 14 0 17 6" stroke="#6F7F5C" stroke-width="1.4" fill="none"/></g>
+<g id="hydra"><circle cx="0.0" cy="0.0" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="9.0" cy="0.0" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="4.5" cy="7.8" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="-4.5" cy="7.8" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="-9.0" cy="0.0" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="-4.5" cy="-7.8" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="4.5" cy="-7.8" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="17.0" cy="0.0" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="13.8" cy="10.0" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="5.3" cy="16.2" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="-5.3" cy="16.2" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="-13.8" cy="10.0" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="-17.0" cy="0.0" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="-13.8" cy="-10.0" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="-5.3" cy="-16.2" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="5.3" cy="-16.2" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/><circle cx="13.8" cy="-10.0" r="5.5" fill="#fff" stroke="#E7E0D5" stroke-width=".7"/></g>
+</defs><use href="#leaf" transform="translate(33.1 119.3) rotate(-56) scale(0.71)"/>
+<use href="#leaf" transform="translate(44.9 119.3) rotate(-78) scale(0.73)"/>
+<use href="#leaf" transform="translate(10.4 119.3) rotate(-33) scale(0.99)"/>
+<use href="#hydra" transform="translate(2.6 124.0) scale(0.79)"/>
+<use href="#hydra" transform="translate(13.1 98.1) scale(1.02)"/>
+<use href="#hydra" transform="translate(30.0 88.2) scale(0.89)"/>
+<use href="#hydra" transform="translate(46.9 98.1) scale(0.81)"/>
+<use href="#hydra" transform="translate(57.4 124.0) scale(0.86)"/>
+<circle cx="44.8" cy="123.3" r="8.0" fill="#EBC3BF"/><path d="M40.8 123.3a4.0 4.0 0 1 1 4.0 3.2" stroke="#D49C97" stroke-width="1.0" fill="none"/>
+<circle cx="12.0" cy="105.9" r="7.2" fill="#EBC3BF"/><path d="M8.4 105.9a3.6 3.6 0 1 1 3.6 2.9" stroke="#D49C97" stroke-width="1.0" fill="none"/>
+<use href="#orchid" transform="translate(43.0 77.4) rotate(0) scale(1.08)"/>
+<use href="#leaf" transform="translate(84.3 124.9) rotate(-74) scale(0.64)"/>
+<use href="#leaf" transform="translate(89.7 124.9) rotate(-105) scale(0.85)"/>
+<use href="#leaf" transform="translate(87.9 124.9) rotate(-163) scale(0.94)"/>
+<use href="#hydra" transform="translate(75.9 128.3) scale(0.86)"/>
+<use href="#hydra" transform="translate(86.4 109.4) scale(1.07)"/>
+<use href="#hydra" transform="translate(103.3 102.2) scale(1.05)"/>
+<use href="#hydra" transform="translate(120.3 109.4) scale(0.88)"/>
+<use href="#hydra" transform="translate(130.7 128.3) scale(0.91)"/>
+<circle cx="109.0" cy="117.4" r="7.8" fill="#EBC3BF"/><path d="M105.1 117.4a3.9 3.9 0 1 1 3.9 3.1" stroke="#D49C97" stroke-width="1.0" fill="none"/>
+<circle cx="108.1" cy="110.8" r="7.7" fill="#EBC3BF"/><path d="M104.3 110.8a3.8 3.8 0 1 1 3.8 3.1" stroke="#D49C97" stroke-width="1.0" fill="none"/>
+<use href="#orchid" transform="translate(109.3 91.4) rotate(-10) scale(0.89)"/>
+<use href="#leaf" transform="translate(177.6 118.6) rotate(-82) scale(0.63)"/>
+<use href="#leaf" transform="translate(172.9 118.6) rotate(-77) scale(0.64)"/>
+<use href="#leaf" transform="translate(181.9 118.6) rotate(-69) scale(0.65)"/>
+<use href="#hydra" transform="translate(149.3 123.5) scale(0.96)"/>
+<use href="#hydra" transform="translate(159.7 96.7) scale(0.91)"/>
+<use href="#hydra" transform="translate(176.7 86.5) scale(0.98)"/>
+<use href="#hydra" transform="translate(193.6 96.7) scale(0.88)"/>
+<use href="#hydra" transform="translate(204.1 123.5) scale(0.99)"/>
+<circle cx="157.7" cy="122.3" r="8.1" fill="#EBC3BF"/><path d="M153.7 122.3a4.1 4.1 0 1 1 4.1 3.3" stroke="#D49C97" stroke-width="1.0" fill="none"/>
+<circle cx="195.0" cy="117.2" r="7.5" fill="#EBC3BF"/><path d="M191.2 117.2a3.8 3.8 0 1 1 3.8 3.0" stroke="#D49C97" stroke-width="1.0" fill="none"/>
+<use href="#orchid" transform="translate(171.8 75.7) rotate(-5) scale(0.89)"/>
+<use href="#leaf" transform="translate(254.3 124.3) rotate(-122) scale(0.77)"/>
+<use href="#leaf" transform="translate(262.3 124.3) rotate(-166) scale(0.83)"/>
+<use href="#leaf" transform="translate(260.6 124.3) rotate(-120) scale(0.71)"/>
+<use href="#hydra" transform="translate(222.6 127.9) scale(1.02)"/>
+<use href="#hydra" transform="translate(233.1 108.3) scale(0.84)"/>
+<use href="#hydra" transform="translate(250.0 100.8) scale(0.82)"/>
+<use href="#hydra" transform="translate(266.9 108.3) scale(0.90)"/>
+<use href="#hydra" transform="translate(277.4 127.9) scale(0.98)"/>
+<circle cx="254.0" cy="109.6" r="8.1" fill="#EBC3BF"/><path d="M249.9 109.6a4.1 4.1 0 1 1 4.1 3.2" stroke="#D49C97" stroke-width="1.0" fill="none"/></svg>
