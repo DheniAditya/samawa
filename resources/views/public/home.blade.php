@@ -17,8 +17,8 @@
                     <span class="path-kicker">Pilih desain siap pakai</span>
                     <b>Mulai dari {{ $packages->first()?->priceLabel() }}</b>
                     <span class="path-sub"> Lebih dari {{ $templates->count() - 1 }} desain, lalu order</span>
-                    <span class="path-cta">Lihat katalog
-                        <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <span class="path-cta" style="display:inline-flex;align-items:center;gap:6px">Lihat katalog
+                        <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0">
                             <path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>
                         </svg>
                     </span>
@@ -27,8 +27,8 @@
                     <span class="path-kicker">Full Custom</span>
                     <b>Kreasikan ide kamu</b>
                     <span class="path-sub">Chat admin, konsultasi hingga jadi.</span>
-                    <span class="path-cta">Order sekarang
-                        <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <span class="path-cta" style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap">Order sekarang
+                        <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0">
                             <path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>
                         </svg>
                     </span>
