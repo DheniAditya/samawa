@@ -10,21 +10,28 @@
 <section class="hero">
     <div class="container">
         <div>
-            <span class="hero-kicker">Undangan pernikahan digital · terima beres</span>
-            <h1>Undangan digital yang siap kamu bagikan.</h1>
-            <p class="lead">Pilih desain siap pakai atau wujudkan desain impianmu sendiri. Tamu cukup buka satu tautan: lokasi, RSVP, amplop digital, dan doa restu ada di sana.</p>
+            <h1>Undangan Digital Terima Beres</h1>
+            <p class="lead">Pilih template siap pakai atau kreasikan idemu sendiri. Bebas pilih section: Rangkaian Acara, Ayat-ayat Suci, Lokasi, RSVP, Galeri, Gift dan lain-lain.</p>
             <div class="paths">
                 <a class="path" href="#katalog">
-                    <span class="path-kicker">Desain siap pakai</span>
-                    <b>Mulai {{ $packages->first()?->priceLabel() }}</b>
-                    <span class="path-sub">{{ $templates->count() }} desain, tinggal isi data</span>
-                    <span class="path-cta">Lihat katalog &rarr;</span>
+                    <span class="path-kicker">Pilih desain siap pakai</span>
+                    <b>Mulai dari {{ $packages->first()?->priceLabel() }}</b>
+                    <span class="path-sub"> Lebih dari {{ $templates->count() - 1 }} desain, lalu order</span>
+                    <span class="path-cta">Lihat katalog
+                        <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>
+                        </svg>
+                    </span>
                 </a>
                 <a class="path path-custom" href="#full-custom">
                     <span class="path-kicker">Full Custom</span>
-                    <b>Desainmu sendiri</b>
-                    <span class="path-sub">Dari contoh, sketsa, atau poster favoritmu</span>
-                    <span class="path-cta">Wujudkan kreasimu &rarr;</span>
+                    <b>Kreasikan ide kamu</b>
+                    <span class="path-sub">Chat admin, konsultasi hingga jadi.</span>
+                    <span class="path-cta">Order sekarang
+                        <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>
+                        </svg>
+                    </span>
                 </a>
             </div>
         </div>
