@@ -49,7 +49,6 @@
             <div>
                 <p class="kicker">Katalog desain</p>
                 <h2>Pilih desain yang kamu suka</h2>
-                <p class="section-sub">Klik desain untuk melihat contoh undangannya dan memilih paket.</p>
             </div>
         </div>
         <div class="catalog-tools">
@@ -69,7 +68,14 @@
         @endif
         <div class="catalog" id="catalog">
             <a class="tcard tcard-custom" href="#full-custom" data-cat="*" data-search="full custom desain sendiri custom">
-                <div class="tcard-img"><div class="custom-face"><span>Full Custom</span><b>Desainmu<br>di sini</b><small>Kirim contoh yang kamu suka, kita wujudkan.</small><em>Mulai konsultasi &rarr;</em></div></div>
+                <div class="tcard-img"><div class="custom-face"><span>Full Custom</span><b>Kreasikan<br>ide kamu</b><small>Chat admin lalu kirim contoh yang kamu suka, konsultasi hingga jadi.</small>
+                    <span class="path-cta" style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap">Order sekarang
+                        <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0">
+                            <path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>
+                        </svg>
+                    </span>
+                    </div>
+                </div>
                 <div class="tcard-meta"><span class="tcard-name">Full Custom</span><span class="tag">Andalan</span></div>
             </a>
             @foreach($templates as $t)
@@ -127,7 +133,7 @@
                     <li>Dihitung per revisi dan fitur</li>
                     <li>Diskon {{ config('samawa.discount_asset') }}% bila boleh dijadikan aset</li>
                 </ul>
-                <a class="btn btn-light btn-block" href="#full-custom">Konsultasi gratis</a>
+                <a class="btn btn-light btn-block" href="#full-custom">Gratis konsultasi</a>
             </div>
         </div>
         <div class="notes">
@@ -142,14 +148,14 @@
     <div class="container">
         <div class="custom-wrap">
             <div>
-                <p class="kicker">Full Custom · andalan kami</p>
+                <p class="kicker">Full Custom</p>
                 <h2>Punya contoh desain, sketsa, atau poster yang kamu suka?</h2>
-                <p class="section-sub">Kirim referensinya, kita wujudkan kreasimu menjadi undangan digital yang hidup. Konsultasi gratis, harga dihitung per revisi dan fitur.</p>
+                <p class="section-sub">Kirim referensinya, kita wujudkan ide kamu menjadi undangan digital siap share. Konsultasi gratis, harga dihitung per fitur dan revisi.</p>
                 <ol class="custom-steps">
-                    <li><b>Kirim referensi</b><span>Contoh, sketsa, warna, atau tema dekorasimu.</span></li>
-                    <li><b>Terima penawaran</b><span>Admin menghubungimu via WhatsApp dengan harga final.</span></li>
-                    <li><b>Desain & revisi</b><span>Kami buatkan, kamu cek preview dan revisi.</span></li>
-                    <li><b>Hemat {{ config('samawa.discount_asset') }}%</b><span>Jika desainnya boleh kami jadikan aset katalog.</span></li>
+                    <li><b>Kirim referensi</b><span>Contoh, sketsa, warna, atau tema yang kamu inginkan.</span></li>
+                    <li><b>Konsultasi</b><span>Konsultasikan dengan admin hingga mendapat kalkulasi harga total.</span></li>
+                    <li><b>Desain & revisi</b><span>Kami buatkan, cek preview dan revisi.</span></li>
+                    <li><b>Hemat {{ config('samawa.discount_asset') }}%</b><span>Jika desainnya boleh kami jadikan aset template pada katalog.</span></li>
                 </ol>
                 <div class="toolbar" style="margin-top:20px">
                     <a class="btn btn-primary" href="{{ route('custom.create') }}">Kirim referensi</a>
@@ -207,7 +213,7 @@
                     <a class="btn btn-success" id="pvWa" target="_blank" rel="noopener">Pesan via WhatsApp</a>
                     <button class="btn btn-primary" type="submit">Pesan di website</button>
                 </div>
-                <a class="small" id="pvOpen" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px">Buka contoh undangan di tab baru &rarr;</a>
+                <a class="small" id="pvOpen" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px">Buka preview di tab baru</a>
             </form>
         </div>
     </div>

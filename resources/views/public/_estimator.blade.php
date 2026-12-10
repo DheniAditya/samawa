@@ -45,9 +45,8 @@
     @endpush
 @else
     <div class="card estimator estimator-empty">
-        <p class="kicker" style="margin:0 0 4px">Konsultasi gratis</p>
-        <h3 style="margin:0 0 8px">Harga mengikuti tingkat kerumitan desain</h3>
-        <p class="muted">Kirim contoh atau ceritakan desain impianmu. Admin akan membalas dengan penawaran harga yang jelas sebelum pengerjaan.</p>
-        <a class="btn btn-success btn-block" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin samawa, saya ingin konsultasi Full Custom.') }}">Chat admin sekarang</a>
+        <p class="kicker" style="margin:0 0 4px">Konsultasi sepuasnya tanpa ada pungutan biaya</p>
+        <h3 style="margin:0 0 8px">Harga mengikuti kerumitan desain dan request fitur</h3>
+        <p class="muted">Kirim contoh atau ceritakan imajinasi kamu. Admin akan memberitahu harga total sebelum pengerjaan.</p>
     </div>
 @endif
