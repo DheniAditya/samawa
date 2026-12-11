@@ -21,7 +21,7 @@
             <a href="{{ url('/') }}#katalog">Katalog</a>
             <a href="{{ url('/') }}#cara-pesan">Cara Pesan</a>
             <a href="{{ url('/') }}#paket">Paket</a>
-            <a href="{{ url('/') }}#full-custom" class="nav-hl">Full Custom</a>
+            <a href="{{ url('/') }}#full-custom" >Full Custom</a>
         </nav>
     </div>
 </header>

@@ -25,7 +25,7 @@
                 </a>
                 <a class="path path-custom" href="#full-custom">
                     <span class="path-kicker">Full Custom</span>
-                    <b>Kreasikan ide kamu</b>
+                    <b>Kreasikan idemu</b>
                     <span class="path-sub">Chat admin, konsultasi hingga jadi.</span>
                     <span class="path-cta" style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap">Order sekarang
                         <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0">
@@ -71,7 +71,7 @@
         @endif
         <div class="catalog" id="catalog">
             <a class="tcard tcard-custom" href="#full-custom" data-cat="*" data-search="full custom desain sendiri custom">
-                <div class="tcard-img"><div class="custom-face"><span>Full Custom</span><b>Kreasikan<br>ide kamu</b><small>Chat admin lalu kirim contoh yang kamu suka, konsultasi hingga jadi.</small>
+                <div class="tcard-img"><div class="custom-face"><span>Full Custom</span><b>Kreasikan<br>idemu</b><small>Chat admin lalu kirim contoh yang kamu suka, konsultasi hingga jadi.</small>
                     <span class="path-cta" style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap">Order sekarang
                         <svg class="cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;flex-shrink:0">
                             <path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>
@@ -104,18 +104,18 @@
             <div class="step"><h3>Pilih desain & paket</h3><p>Pilih desain di katalog, lalu tentukan paket dan section yang ingin ditampilkan.</p></div>
             <div class="step step-wa"><h3>Order</h3><p>Klik order via website atau lewat chat admin. Free konsultasi hingga jadi.</p>
                 <a class="btn btn-success btn-sm" style="margin-top:12px" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin samawa, saya ingin memesan undangan digital.') }}">Chat Admin</a></div>
-            <div class="step"><h3>Bayar DP {{ config('samawa.dp_percent') }}%</h3><p>Transfer DP lalu unggah buktinya di halaman pesananmu.</p></div>
-            <div class="step"><h3>Kirim data & preview</h3><p>Isi nama, tanggal, lokasi, foto, dan lagu. Lihat preview, revisi gratis sesuai paket.</p></div>
-            <div class="step"><h3>Pelunasan & tayang</h3><p>Setelah lunas, undangan tayang dan siap dibagikan ke tamu.</p></div>
+            <div class="step"><h3>Bayar DP {{ config('samawa.dp_percent') }}%</h3><p>Unggah bukti pembayaran di halaman pesanan atau chat admin.</p></div>
+            <div class="step"><h3>Kirim data lalu review</h3><p>Isi nama, tanggal, lokasi, foto, dan lagu. Lihat preview, revisi jika diperlukan.</p></div>
+            <div class="step"><h3>Pelunasan</h3><p>Unggah bukti pelunasan di halaman pesanan atau chat admin. Link undangan siap dibagikan.</p></div>
         </div>
     </div>
 </section>
 
 <section class="section" id="paket">
     <div class="container">
-        <p class="kicker">Paket</p>
-        <h2>Harga jelas, fitur bertambah di tiap paket</h2>
-        <p class="section-sub" style="margin-bottom:28px">Semua paket sudah termasuk backsong dengan tombol play dan versi PDF bila diperlukan.</p>
+        <p class="kicker">Pilihan Paket</p>
+        <h2>Harga jelas, Order mudah, Hasil berkualitas</h2>
+        <p></p><br>
         <div class="packages">
             @foreach($packages as $p)
                 <div class="pkg {{ $p->code === 'gold' ? 'featured' : '' }}">
@@ -127,9 +127,8 @@
                 </div>
             @endforeach
             <div class="pkg pkg-custom">
-                <span class="pkg-badge">Andalan kami</span>
                 <h3>Full Custom</h3>
-                <div class="pkg-price">{{ $pricing['base'] > 0 ? 'Mulai '.Order::rupiah($pricing['base']) : 'Sesuai kebutuhan' }}</div>
+                <div class="pkg-price">{{ $pricing['base'] > 0 ? 'Mulai '.Order::rupiah($pricing['base']) : 'Start From Rp150rb' }}</div>
                 <ul>
                     <li>Desain dibuat khusus dari contohmu</li>
                     <li>Semua section & fitur bisa dipilih</li>
@@ -139,11 +138,11 @@
                 <a class="btn btn-light btn-block" href="#full-custom">Gratis konsultasi</a>
             </div>
         </div>
-        <div class="notes">
+        <!-- <div class="notes">
             <div class="note"><b>Ganti kalimat tidak memotong kuota.</b> Perubahan copywriting atau ayat tidak dihitung revisi (maksimal {{ config('samawa.copywriting_limit') }}x per pesanan).</div>
             <div class="note"><b>Diskon {{ config('samawa.discount_review') }}% untuk ulasan.</b> Tulis ulasan jujur minimal {{ config('samawa.review_min_sentences') }} kalimat sebelum pelunasan.</div>
             <div class="note"><b>Ornamen hidup mulai paket Gold.</b> Bunga dan hiasan di desain bergerak lembut seperti undangan animasi.</div>
-        </div>
+        </div> -->
     </div>
 </section>
 
@@ -153,12 +152,12 @@
             <div>
                 <p class="kicker">Full Custom</p>
                 <h2>Punya contoh desain, sketsa, atau poster yang kamu suka?</h2>
-                <p class="section-sub">Kirim referensinya, kita wujudkan ide kamu menjadi undangan digital siap share. Konsultasi gratis, harga dihitung per fitur dan revisi.</p>
+                <p class="section-sub">Kirim referensinya, kita wujudkan idemu menjadi undangan yang hingga siap dibagikan. Konsultasi gratis, harga dihitung per section dan revisi.</p>
                 <ol class="custom-steps">
                     <li><b>Kirim referensi</b><span>Contoh, sketsa, warna, atau tema yang kamu inginkan.</span></li>
-                    <li><b>Konsultasi</b><span>Konsultasikan dengan admin hingga mendapat kalkulasi harga total.</span></li>
-                    <li><b>Desain & revisi</b><span>Kami buatkan, cek preview dan revisi.</span></li>
-                    <li><b>Hemat {{ config('samawa.discount_asset') }}%</b><span>Jika desainnya boleh kami jadikan aset template pada katalog.</span></li>
+                    <li><b>Konsultasi</b><span>Konsultasikan dengan admin sepuasnya.</span></li>
+                    <li><b>Desain & revisi</b><span>Tunggu hasilnya, review, revisi jika diperlukan.</span></li>
+                    <li><b>Diskon {{ config('samawa.discount_asset') }}%</b><span>Jika desainnya boleh dijadikan aset di katalog kami.</span></li>
                 </ol>
                 <div class="toolbar" style="margin-top:20px">
                     <a class="btn btn-primary" href="{{ route('custom.create') }}">Kirim referensi</a>

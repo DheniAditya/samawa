@@ -46,7 +46,7 @@
 @else
     <div class="card estimator estimator-empty">
         <p class="kicker" style="margin:0 0 4px">Konsultasi sepuasnya tanpa ada pungutan biaya</p>
-        <h3 style="margin:0 0 8px">Harga mengikuti kerumitan desain dan request fitur</h3>
+        <h3 style="margin:0 0 8px"> Harga mengikuti kerumitan desain dan request fitur</h3>
         <p class="muted">Kirim contoh atau ceritakan imajinasi kamu. Admin akan memberitahu harga total sebelum pengerjaan.</p>
     </div>
 @endif
