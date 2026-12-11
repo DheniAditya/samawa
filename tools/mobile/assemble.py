@@ -1,13 +1,15 @@
 import json,os,shutil,re
 from PIL import Image,ImageFilter,ImageDraw
 M=json.load(open('mids.json'))
-NEW=['pink-lily','ivory-hibiscus','pink-one-line','terracotta','white-peony','scribble-rose','aisyah-rafi']
+NEW=['yellow-riso-flower','yellow-red-crayon','pink-lily','ivory-hibiscus','pink-one-line','terracotta','white-peony','scribble-rose','aisyah-rafi']
 REPO='/home/claude/samawa/public/templates'
 info={}
 def center_color(im):
     w,h=im.size; c=im.crop((int(w*.3),int(h*.4),int(w*.7),int(h*.6))).resize((1,1),Image.LANCZOS).getpixel((0,0))
     return '#%02X%02X%02X'%c[:3]
+ONLY=os.environ.get('ONLY','').split()
 for s,d in M.items():
+    if ONLY and s not in ONLY: continue
     H=d['H']; src=f'final/{s}'; dst=f'{REPO}/{s}'; os.makedirs(dst,exist_ok=True)
     cov=Image.open(f'{src}/cover-m.jpg').convert('RGB')
     # cover-m, bg-m, orn-m
@@ -57,4 +59,5 @@ for s,d in M.items():
             c=f'split_out/{s}/corner-{side}.svg'
             if os.path.exists(c): shutil.copy(c,f'{dst}/corner-{side}.svg')
         info[s]['corners']={side:f'templates/{s}/corner-{side}.svg' for side in 'lr' if os.path.exists(f'{dst}/corner-{side}.svg')}
-json.dump(info,open('info.json','w'),indent=1); print(json.dumps(info))
+old=json.load(open('info.json')) if os.path.exists('info.json') else {}
+old.update(info); json.dump(old,open('info.json','w'),indent=1); print(json.dumps(info))

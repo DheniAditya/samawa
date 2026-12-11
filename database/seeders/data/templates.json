@@ -822,7 +822,11 @@
     "text_y": 50,
     "overlay": "dark",
     "text_color": "#FFFFFF",
-    "backdrop": ""
+    "backdrop": "",
+    "m_text_y": 60,
+    "m_pos": "top",
+    "thumb_text_y": 64,
+    "thumb_y": 35
    }
   },
   "detected": {
@@ -855,7 +859,8 @@
    "height": 7740,
    "cover_height": 900,
    "ornaments": 0,
-   "center_color": "#737569"
+   "center_color": "#737569",
+   "center_color_m": "#707367"
   },
   "bg_path": "templates/white-full-of-flowers/bg.jpg",
   "orn_path": "templates/white-full-of-flowers/orn.svg",
@@ -864,7 +869,10 @@
    "putih",
    "foto",
    "mewah"
-  ]
+  ],
+  "cover_m_path": "templates/white-full-of-flowers/cover-m.jpg",
+  "bg_m_path": "templates/white-full-of-flowers/bg-m.jpg",
+  "orn_m_path": "templates/white-full-of-flowers/orn-m.svg"
  },
  {
   "slug": "white-rose",
@@ -2304,5 +2312,155 @@
   "cover_m_path": "templates/blue-ribbon/cover-m.jpg",
   "bg_m_path": "templates/blue-ribbon/bg-m.jpg",
   "orn_m_path": "templates/blue-ribbon/orn-m.svg"
+ },
+ {
+  "slug": "yellow-riso-flower",
+  "name": "Yellow Riso Flower",
+  "category": "Ceria",
+  "description": "Bunga kuning-oranye bergaya cetak riso di atas kertas krem bertekstur, hangat dan retro.",
+  "sort": 28,
+  "tags": [
+   "kuning",
+   "oranye",
+   "bunga",
+   "retro",
+   "riso"
+  ],
+  "cover_path": "templates/yellow-riso-flower/cover.jpg",
+  "thumb_path": "templates/yellow-riso-flower/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/yellow-riso-flower/bg.jpg",
+  "orn_path": "templates/yellow-riso-flower/orn.svg",
+  "corners": {
+   "l": "templates/yellow-riso-flower/corner-l.svg",
+   "r": "templates/yellow-riso-flower/corner-r.svg"
+  },
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FAF6EE",
+    "alt": "#FFF9EC",
+    "surface": "#FFFFFF",
+    "text": "#3D3329",
+    "muted": "#7A6B5B",
+    "primary": "#D1312E",
+    "on_primary": "#FAF6EE",
+    "accent": "#EAAD1F",
+    "line": "#F6DC93"
+   },
+   "fonts": {
+    "heading": "Fraunces",
+    "script": "Fraunces",
+    "body": "DM Sans"
+   },
+   "title": "heading",
+   "title_italic": true,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 70,
+    "overlay": "none",
+    "text_color": "#1F5E43",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 66,
+    "m_pos": "bottom",
+    "thumb_text_y": 70,
+    "thumb_y": 70
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Fraunces",
+    "DM Sans"
+   ],
+   "width": 390,
+   "height": 970,
+   "cover_height": 970,
+   "ornaments": 0,
+   "center_color": "#EAE7D2",
+   "center_color_m": "#EAE7D2"
+  },
+  "cover_m_path": "templates/yellow-riso-flower/cover-m.jpg",
+  "bg_m_path": "templates/yellow-riso-flower/bg-m.jpg",
+  "orn_m_path": "templates/yellow-riso-flower/orn-m.svg"
+ },
+ {
+  "slug": "yellow-red-crayon",
+  "name": "Yellow & Red Crayon",
+  "category": "Ceria",
+  "description": "Gambar krayon pasangan di jalan menuju rumah, di atas kertas bergaris. Lucu dan personal.",
+  "sort": 29,
+  "tags": [
+   "crayon",
+   "kartun",
+   "biru",
+   "kuning",
+   "lucu"
+  ],
+  "cover_path": "templates/yellow-red-crayon/cover.jpg",
+  "thumb_path": "templates/yellow-red-crayon/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/yellow-red-crayon/bg.jpg",
+  "orn_path": "templates/yellow-red-crayon/orn.svg",
+  "corners": {
+   "l": "templates/yellow-red-crayon/corner-l.svg",
+   "r": "templates/yellow-red-crayon/corner-r.svg"
+  },
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF7EC",
+    "alt": "#EFE6C8",
+    "surface": "#FFFFFF",
+    "text": "#164E66",
+    "muted": "#4F6F7C",
+    "primary": "#1C6584",
+    "on_primary": "#FFFFFF",
+    "accent": "#B97E66",
+    "line": "#DCC88A"
+   },
+   "fonts": {
+    "heading": "Lora",
+    "script": "Lora",
+    "body": "Courier Prime"
+   },
+   "title": "heading",
+   "title_italic": true,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 31,
+    "overlay": "none",
+    "text_color": "#1C6584",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 31,
+    "m_pos": "top",
+    "thumb_text_y": 30,
+    "thumb_y": 35
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Lora",
+    "Courier Prime"
+   ],
+   "width": 390,
+   "height": 844,
+   "cover_height": 844,
+   "ornaments": 0,
+   "center_color": "#D1DBDA",
+   "center_color_m": "#D1DBDA"
+  },
+  "cover_m_path": "templates/yellow-red-crayon/cover-m.jpg",
+  "bg_m_path": "templates/yellow-red-crayon/bg-m.jpg",
+  "orn_m_path": "templates/yellow-red-crayon/orn-m.svg"
  }
 ]

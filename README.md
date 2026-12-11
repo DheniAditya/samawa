@@ -93,9 +93,9 @@ Konvensi layer di Figma (opsional, tapi membuat hasil impor lebih rapi):
 
 Saat impor, semua `<text>`, tombol contoh, dan garis aksen pendek dibuang, lalu bagian atas desain dipotong menjadi artwork cover. Jika server punya `rsvg-convert`, cover dan thumbnail diubah ke JPG; jika tidak, SVG dipakai langsung. Setelah impor, rapikan warna dan font di **Edit tema**.
 
-Desain awal (27 desain; 24 di antaranya punya artwork versi HP, semua kecuali Garden Cream, White Full of Flowers, dan Blue Crayon: `cover-m.jpg`, `bg-m.jpg`, `orn-m.svg`) sudah termasuk di `public/templates` (cover, latar, lapisan ornamen `orn.svg`, hiasan sudut), dengan datanya di `database/seeders/data/templates.json`. Lapisan ornamennya dibuat dengan skrip analisis berbasis Chrome; untuk desain baru gunakan konvensi `orn_…` di atas. Pipeline artwork HP dari file desain HP lengkap ada di `tools/mobile/`.
+Desain awal (29 desain; 27 di antaranya punya artwork versi HP, semua kecuali Garden Cream dan Blue Crayon: `cover-m.jpg`, `bg-m.jpg`, `orn-m.svg`) sudah termasuk di `public/templates` (cover, latar, lapisan ornamen `orn.svg`, hiasan sudut), dengan datanya di `database/seeders/data/templates.json`. Lapisan ornamennya dibuat dengan skrip analisis berbasis Chrome; untuk desain baru gunakan konvensi `orn_…` di atas. Pipeline artwork HP dari file desain HP lengkap ada di `tools/mobile/`.
 
-Tujuh desain (Pink Lily, Ivory Hibiscus, Pink One Line, Terracotta, White Peony, Scribble Rose, Blue Ribbon) baru punya file HP. Tampilan laptopnya sementara memakai artwork HP di tengah dengan latar blur; ganti lewat Admin → Template → Edit bila file desktop sudah ada.
+Sembilan desain (Pink Lily, Ivory Hibiscus, Pink One Line, Terracotta, White Peony, Scribble Rose, Blue Ribbon, Yellow Riso Flower, Yellow & Red Crayon) baru punya file HP. Tampilan laptopnya sementara memakai artwork HP di tengah dengan latar blur; ganti lewat Admin → Template → Edit bila file desktop sudah ada.
 
 ## Bekerja bersama (Deni + Claude)
 
