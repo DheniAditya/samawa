@@ -43,7 +43,7 @@ class Package extends Model
             ? $this->section_quota.' section pilihan' : 'Semua section';
         if ($this->has('backsong')) $f[] = 'Backsong + tombol play';
         if ($this->has('pdf')) $f[] = 'Versi PDF';
-        if ($this->has('rsvp')) $f[] = $this->has('rsvp_table') ? 'RSVP + tabel rekap' : 'RSVP ke WhatsApp';
+        if ($this->has('rsvp')) $f[] = $this->has('rsvp_table') ? 'RSVP + tabel rekap' : 'RSVP masuk ke WhatsApp';
         if ($this->has('animation')) $f[] = 'Ornamen animasi hidup';
         if ($this->has('video')) $f[] = 'Versi video';
         $f[] = $this->revision_quota.'x free revisi';

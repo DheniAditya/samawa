@@ -54,7 +54,7 @@
         <div class="catalog-tools">
             <label class="search">
                 <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-                <input type="search" id="q" placeholder="Cari desain, warna, atau hashtag (mis. pink, #islami)" autocomplete="off">
+                <input type="search" id="q" placeholder="Cari desain, warna, atau hashtag" autocomplete="off">
             </label>
             <div class="chips" role="tablist">
                 <button class="chip active" data-filter="all" type="button">Semua</button>
@@ -96,11 +96,11 @@
 <section class="section white" id="cara-pesan">
     <div class="container">
         <p class="kicker">Cara pesan</p>
-        <h2 style="margin-bottom:24px">Dari pilih desain sampai dibagikan</h2>
+        <h2 style="margin-bottom:24px">Dari pilih desain sampai siap dibagikan</h2>
         <div class="steps steps-5">
-            <div class="step"><h3>Pilih desain & paket</h3><p>Lihat contoh tiap desain, lalu tentukan paket dan section yang ingin ditampilkan.</p></div>
-            <div class="step step-wa"><h3>Hubungi admin</h3><p>Konfirmasi pesananmu ke admin lewat WhatsApp. Kami bantu jika ada yang ingin ditanyakan.</p>
-                <a class="btn btn-success btn-sm" style="margin-top:12px" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin samawa, saya ingin memesan undangan digital.') }}">WhatsApp {{ preg_replace('/^62/', '0', config('samawa.admin_wa')) }}</a></div>
+            <div class="step"><h3>Pilih desain & paket</h3><p>Pilih desain di katalog, lalu tentukan paket dan section yang ingin ditampilkan.</p></div>
+            <div class="step step-wa"><h3>Order</h3><p>Klik order via website atau lewat chat admin. Free konsultasi hingga jadi.</p>
+                <a class="btn btn-success btn-sm" style="margin-top:12px" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin samawa, saya ingin memesan undangan digital.') }}">Chat Admin</a></div>
             <div class="step"><h3>Bayar DP {{ config('samawa.dp_percent') }}%</h3><p>Transfer DP lalu unggah buktinya di halaman pesananmu.</p></div>
             <div class="step"><h3>Kirim data & preview</h3><p>Isi nama, tanggal, lokasi, foto, dan lagu. Lihat preview, revisi gratis sesuai paket.</p></div>
             <div class="step"><h3>Pelunasan & tayang</h3><p>Setelah lunas, undangan tayang dan siap dibagikan ke tamu.</p></div>
@@ -211,7 +211,7 @@
                 </div>
                 <div class="toolbar">
                     <a class="btn btn-success" id="pvWa" target="_blank" rel="noopener">Pesan via WhatsApp</a>
-                    <button class="btn btn-primary" type="submit">Pesan di website</button>
+                    <button class="btn btn-primary" type="submit">Pesan via website</button>
                 </div>
                 <a class="small" id="pvOpen" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px">Buka preview di tab baru</a>
             </form>
