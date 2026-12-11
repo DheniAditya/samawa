@@ -144,7 +144,7 @@ h1,h2,h3{margin:0;font-weight:500}
 .form input,.form textarea,.form select{font:inherit;font-size:15px;letter-spacing:0;text-transform:none;font-weight:400;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 13px;width:100%}
 .is-dark .form input,.is-dark .form textarea,.is-dark .form select{background:rgba(255,255,255,.04)}
 .form input:focus,.form textarea:focus,.form select:focus{outline:2px solid var(--accent);outline-offset:1px}
-.choice{border:0;padding:0;margin:0;display:flex;gap:18px}
+.choice{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px 18px}
 .choice label{display:flex;align-items:center;gap:8px;text-transform:none;letter-spacing:0;font-size:15px;color:var(--text);font-weight:500}
 .choice input{width:auto}
 .wish-count{margin:22px 0 10px}
