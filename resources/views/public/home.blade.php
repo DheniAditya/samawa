@@ -37,10 +37,12 @@
         </div>
         <div class="phones" aria-hidden="true">
             @php
-                $heroMain = $templates->firstWhere('slug', 'boho-cream') ?? $templates->first();
-                $heroBack = $templates->first(fn ($x) => $x->id !== $heroMain?->id);
+                // HP depan: White Peony; HP belakang: Boho & Cream (keduanya dengan ornamen hidup)
+                $heroMain = $templates->firstWhere('slug', 'white-peony') ?? $templates->first();
+                $heroBack = $templates->firstWhere('slug', 'boho-cream');
+                if (! $heroBack || $heroBack->id === $heroMain?->id) { $heroBack = $templates->first(fn ($x) => $x->id !== $heroMain?->id); }
             @endphp
-            @if($heroBack)<div class="phone p1">@include('partials.tthumb', ['t' => $heroBack])</div>@endif
+            @if($heroBack)<div class="phone p1">@include('partials.tthumb', ['t' => $heroBack, 'live' => true])</div>@endif
             @if($heroMain)<div class="phone p2">@include('partials.tthumb', ['t' => $heroMain, 'live' => true])</div>@endif
         </div>
     </div>
