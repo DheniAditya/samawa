@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{{ $t->googleFontsUrl() }}">
-<link rel="stylesheet" href="{{ asset('css/invite.css') }}?v=1">
+<link rel="stylesheet" href="{{ asset('css/invite.css') }}?v=2">
 <style>
 :root{
   --bg:{{ $c['bg'] ?? '#fff' }}; --alt:{{ $c['alt'] ?? '#f7f7f7' }}; --surface:{{ $c['surface'] ?? '#fff' }};

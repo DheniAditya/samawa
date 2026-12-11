@@ -36,9 +36,12 @@
             </div>
         </div>
         <div class="phones" aria-hidden="true">
-            @foreach($templates->take(2) as $i => $t)
-                <div class="phone p{{ $i + 1 }}">@include('partials.tthumb')</div>
-            @endforeach
+            @php
+                $heroMain = $templates->firstWhere('slug', 'blue-orchid') ?? $templates->first();
+                $heroBack = $templates->first(fn ($x) => $x->id !== $heroMain?->id);
+            @endphp
+            @if($heroBack)<div class="phone p1">@include('partials.tthumb', ['t' => $heroBack])</div>@endif
+            @if($heroMain)<div class="phone p2">@include('partials.tthumb', ['t' => $heroMain])</div>@endif
         </div>
     </div>
 </section>
@@ -190,10 +193,10 @@
 @endif
 
 {{-- Pratinjau mengambang --}}
-<div class="modal" id="preview" hidden role="dialog" aria-modal="true" aria-labelledby="pvName">
+<div class="modal" id="preview" hidden role="dialog" aria-modal="true" aria-labelledby="pvName" data-wa="{{ Fmt::waLink(config('samawa.admin_wa')) }}">
     <div class="modal-box">
         <button class="modal-close" type="button" aria-label="Tutup" data-close>&times;</button>
-        <div class="modal-phone"><div class="frame"><iframe id="pvFrame" title="Pratinjau desain" loading="lazy"></iframe></div></div>
+        <div class="modal-phone"><div class="frame"><div class="screen"><iframe id="pvFrame" title="Pratinjau desain" loading="lazy"></iframe></div></div></div>
         <div class="modal-info">
             <span class="tag" id="pvCat"></span>
             <h2 id="pvName" style="margin:10px 0 6px;font-size:26px"></h2>
@@ -243,7 +246,7 @@
   document.querySelectorAll('.hashtag').forEach(function (h) { h.addEventListener('click', function () { q.value = '#' + h.dataset.tag; apply(); q.focus(); }); });
 
   var m = document.getElementById('preview'), frame = document.getElementById('pvFrame'), form = document.getElementById('pvForm'), current = null;
-  var waBase = @json(\App\Support\Fmt::waLink(config('samawa.admin_wa')));
+  var waBase = m.dataset.wa;
   function pkg() { return form.querySelector('input[name=paket]:checked'); }
   function sync() {
     if (!current) return;
@@ -259,9 +262,16 @@
     document.getElementById('pvCat').textContent = k.dataset.catLabel;
     document.getElementById('pvTags').textContent = k.dataset.tags;
     form.action = k.dataset.order; sync();
-    m.hidden = false; document.body.style.overflow = 'hidden';
+    m.hidden = false; document.body.style.overflow = 'hidden'; fit();
   }); });
   form.addEventListener('change', sync);
+  var screen = frame.parentNode;
+  function fit() {
+    var w = screen.clientWidth, h = screen.clientHeight; if (!w) return;
+    var k = w / 390;
+    frame.style.height = (h / k) + 'px'; frame.style.transform = 'scale(' + k + ')';
+  }
+  window.addEventListener('resize', function () { if (!m.hidden) fit(); });
   function close() { m.hidden = true; frame.src = 'about:blank'; document.body.style.overflow = ''; }
   m.addEventListener('click', function (e) { if (e.target === m || e.target.hasAttribute('data-close')) close(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });

@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0B2246">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=1">
+<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=2">
 @stack('head')
 </head>
 <body>
@@ -23,7 +23,6 @@
             <a href="{{ url('/') }}#paket">Paket</a>
             <a href="{{ url('/') }}#full-custom" class="nav-hl">Full Custom</a>
         </nav>
-        <a class="btn btn-primary btn-sm" href="{{ url('/') }}#katalog">Mulai Rp100rb</a>
     </div>
 </header>
 @yield('content')
@@ -39,6 +38,25 @@
     <span>Chat Admin</span>
 </a>
 @endunless
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.nav a[href*="#"]'));
+  var items = links.map(function (a) { return { a: a, el: document.getElementById(a.hash.slice(1)) }; }).filter(function (x) { return x.el; });
+  if (!items.length) return;
+  var lock = 0;
+  function set(a) { links.forEach(function (x) { x.classList.toggle('active', x === a); }); }
+  function spy() {
+    if (Date.now() < lock) return;
+    var y = window.scrollY + 120, cur = null;
+    items.forEach(function (x) { if (x.el.getBoundingClientRect().top + window.scrollY <= y) cur = x.a; });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = items[items.length - 1].a;
+    set(cur);
+  }
+  links.forEach(function (a) { a.addEventListener('click', function () { set(a); lock = Date.now() + 900; }); });
+  window.addEventListener('scroll', spy, { passive: true });
+  window.addEventListener('load', spy); spy();
+})();
+</script>
 @stack('scripts')
 </body>
 </html>
