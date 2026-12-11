@@ -6,7 +6,7 @@ Website pemesanan undangan pernikahan digital, dibangun dengan Laravel 12 (PHP 8
 
 **Pengunjung**
 - Katalog desain dengan pencarian (nama, kategori, hashtag), filter kategori, dan pratinjau mengambang (contoh undangan + pilihan paket + Pesan via WhatsApp).
-- Hero dengan dua jalur (desain siap pakai / Full Custom); mockup HP utama memakai desain **Boho & Cream** (`$heroMain` di `resources/views/public/home.blade.php`).
+- Hero dengan dua jalur (desain siap pakai / Full Custom); mockup HP utama memakai desain **Boho & Cream** dengan ornamen hidup versi HP (`$heroMain` di `resources/views/public/home.blade.php`, `partials/tthumb` dengan `live => true`).
 - Navbar rata kanan (Katalog, Cara Pesan, Paket, Full Custom) dengan garis bawah saat diklik dan saat berada di section tersebut.
 - Pratinjau HP di katalog dirender selebar HP asli (390px) lalu diperkecil, jadi form dan tombol undangan tidak terpotong.
 - Full Custom ditonjolkan: jalur di hero, kartu pertama di katalog, kartu di Paket, section khusus dengan kalkulator estimasi, dan tombol WhatsApp mengambang (*Chat Admin*).
@@ -93,7 +93,9 @@ Konvensi layer di Figma (opsional, tapi membuat hasil impor lebih rapi):
 
 Saat impor, semua `<text>`, tombol contoh, dan garis aksen pendek dibuang, lalu bagian atas desain dipotong menjadi artwork cover. Jika server punya `rsvg-convert`, cover dan thumbnail diubah ke JPG; jika tidak, SVG dipakai langsung. Setelah impor, rapikan warna dan font di **Edit tema**.
 
-Desain awal (20 desain; 8 di antaranya punya artwork versi HP: `cover-m.jpg`, `bg-m.jpg`, `orn-m.svg`) sudah termasuk di `public/templates` (cover, latar, lapisan ornamen `orn.svg`, hiasan sudut), dengan datanya di `database/seeders/data/templates.json`. Lapisan ornamennya dibuat dengan skrip analisis berbasis Chrome; untuk desain baru gunakan konvensi `orn_…` di atas.
+Desain awal (27 desain; 24 di antaranya punya artwork versi HP, semua kecuali Garden Cream, White Full of Flowers, dan Blue Crayon: `cover-m.jpg`, `bg-m.jpg`, `orn-m.svg`) sudah termasuk di `public/templates` (cover, latar, lapisan ornamen `orn.svg`, hiasan sudut), dengan datanya di `database/seeders/data/templates.json`. Lapisan ornamennya dibuat dengan skrip analisis berbasis Chrome; untuk desain baru gunakan konvensi `orn_…` di atas. Pipeline artwork HP dari file desain HP lengkap ada di `tools/mobile/`.
+
+Tujuh desain (Pink Lily, Ivory Hibiscus, Pink One Line, Terracotta, White Peony, Scribble Rose, Blue Ribbon) baru punya file HP. Tampilan laptopnya sementara memakai artwork HP di tengah dengan latar blur; ganti lewat Admin → Template → Edit bila file desktop sudah ada.
 
 ## Bekerja bersama (Deni + Claude)
 

@@ -36,7 +36,11 @@
     "text_y": 50,
     "overlay": "none",
     "text_color": "#3F3F3C",
-    "backdrop": "#F1F0EB"
+    "backdrop": "#F1F0EB",
+    "m_text_y": 51,
+    "m_pos": "top",
+    "thumb_text_y": 54,
+    "thumb_y": 35
    },
    "tile_on": "alt"
   },
@@ -68,7 +72,8 @@
    "height": 7360,
    "cover_height": 860,
    "ornaments": 0,
-   "center_color": "#F1F0EB"
+   "center_color": "#F1F0EB",
+   "center_color_m": "#F1F0EB"
   },
   "bg_path": "templates/etsa-botani/bg.jpg",
   "orn_path": "templates/etsa-botani/orn.svg",
@@ -80,7 +85,10 @@
    "klasik",
    "monokrom",
    "botani"
-  ]
+  ],
+  "cover_m_path": "templates/etsa-botani/cover-m.jpg",
+  "bg_m_path": "templates/etsa-botani/bg-m.jpg",
+  "orn_m_path": "templates/etsa-botani/orn-m.svg"
  },
  {
   "slug": "fine-line-rose",
@@ -119,7 +127,11 @@
     "text_y": 48,
     "overlay": "none",
     "text_color": "#7A5E5E",
-    "backdrop": "#FFFFFF"
+    "backdrop": "#FFFFFF",
+    "m_text_y": 54,
+    "m_pos": "top",
+    "thumb_text_y": 57,
+    "thumb_y": 35
    }
   },
   "detected": {
@@ -145,7 +157,8 @@
    "height": 7718,
    "cover_height": 1110,
    "ornaments": 0,
-   "center_color": "#FFFFFF"
+   "center_color": "#FFFFFF",
+   "center_color_m": "#FFFFFF"
   },
   "bg_path": "templates/fine-line-rose/bg.jpg",
   "orn_path": "templates/fine-line-rose/orn.svg",
@@ -157,7 +170,10 @@
    "minimalis",
    "mawar",
    "lineart"
-  ]
+  ],
+  "cover_m_path": "templates/fine-line-rose/cover-m.jpg",
+  "bg_m_path": "templates/fine-line-rose/bg-m.jpg",
+  "orn_m_path": "templates/fine-line-rose/orn-m.svg"
  },
  {
   "slug": "garden-white",
@@ -196,7 +212,11 @@
     "text_y": 54,
     "overlay": "none",
     "text_color": "#44514A",
-    "backdrop": "#FBF8F0"
+    "backdrop": "#FBF8F0",
+    "m_text_y": 59,
+    "m_pos": "top",
+    "thumb_text_y": 63,
+    "thumb_y": 35
    }
   },
   "detected": {
@@ -226,7 +246,8 @@
    "height": 7356,
    "cover_height": 1110,
    "ornaments": 0,
-   "center_color": "#FBF8F0"
+   "center_color": "#FBF8F0",
+   "center_color_m": "#FBF7EF"
   },
   "bg_path": "templates/garden-white/bg.jpg",
   "orn_path": "templates/garden-white/orn.svg",
@@ -238,7 +259,10 @@
    "garden",
    "putih",
    "outdoor"
-  ]
+  ],
+  "cover_m_path": "templates/garden-white/cover-m.jpg",
+  "bg_m_path": "templates/garden-white/bg-m.jpg",
+  "orn_m_path": "templates/garden-white/orn-m.svg"
  },
  {
   "slug": "garden-cream",
@@ -355,7 +379,11 @@
     "text_y": 72,
     "overlay": "none",
     "text_color": "#F3EEE4",
-    "backdrop": ""
+    "backdrop": "",
+    "m_text_y": 71,
+    "m_pos": "top",
+    "thumb_text_y": 70,
+    "thumb_y": 85
    }
   },
   "detected": {
@@ -388,7 +416,8 @@
    "height": 8476,
    "cover_height": 900,
    "ornaments": 0,
-   "center_color": "#0C2F23"
+   "center_color": "#0C2F23",
+   "center_color_m": "#062A1E"
   },
   "bg_path": "templates/green-army-line-art/bg.jpg",
   "orn_path": "templates/green-army-line-art/orn.svg",
@@ -397,7 +426,10 @@
    "hijau",
    "lineart",
    "modern"
-  ]
+  ],
+  "cover_m_path": "templates/green-army-line-art/cover-m.jpg",
+  "bg_m_path": "templates/green-army-line-art/bg-m.jpg",
+  "orn_m_path": "templates/green-army-line-art/orn-m.svg"
  },
  {
   "slug": "grey-monoline",
@@ -436,7 +468,11 @@
     "text_y": 50,
     "overlay": "none",
     "text_color": "#333333",
-    "backdrop": "#ECEBE9"
+    "backdrop": "#ECEBE9",
+    "m_text_y": 53,
+    "m_pos": "top",
+    "thumb_text_y": 56,
+    "thumb_y": 35
    }
   },
   "detected": {
@@ -459,7 +495,8 @@
    "height": 8160,
    "cover_height": 910,
    "ornaments": 0,
-   "center_color": "#ECEBE9"
+   "center_color": "#ECEBE9",
+   "center_color_m": "#ECEBE9"
   },
   "bg_path": "templates/grey-monoline/bg.jpg",
   "orn_path": "templates/grey-monoline/orn.svg",
@@ -471,7 +508,10 @@
    "minimalis",
    "abu",
    "playful"
-  ]
+  ],
+  "cover_m_path": "templates/grey-monoline/cover-m.jpg",
+  "bg_m_path": null,
+  "orn_m_path": null
  },
  {
   "slug": "pink-carnation",
@@ -510,7 +550,11 @@
     "text_y": 50,
     "overlay": "none",
     "text_color": "#4A2140",
-    "backdrop": ""
+    "backdrop": "",
+    "m_text_y": 69,
+    "m_pos": "bottom",
+    "thumb_text_y": 70,
+    "thumb_y": 82
    }
   },
   "detected": {
@@ -542,7 +586,8 @@
    "height": 7510,
    "cover_height": 900,
    "ornaments": 0,
-   "center_color": "#F2E3E8"
+   "center_color": "#F2E3E8",
+   "center_color_m": "#F3E0E7"
   },
   "bg_path": "templates/pink-carnation/bg.jpg",
   "orn_path": "templates/pink-carnation/orn.svg",
@@ -553,7 +598,10 @@
    "pink",
    "ceria",
    "bunga"
-  ]
+  ],
+  "cover_m_path": "templates/pink-carnation/cover-m.jpg",
+  "bg_m_path": "templates/pink-carnation/bg-m.jpg",
+  "orn_m_path": "templates/pink-carnation/orn-m.svg"
  },
  {
   "slug": "blue-purple-garden",
@@ -592,7 +640,11 @@
     "text_y": 54,
     "overlay": "none",
     "text_color": "#3B4A40",
-    "backdrop": "#F0EEE8"
+    "backdrop": "#F0EEE8",
+    "m_text_y": 59,
+    "m_pos": "top",
+    "thumb_text_y": 62,
+    "thumb_y": 35
    }
   },
   "detected": {
@@ -632,7 +684,8 @@
    "height": 8500,
    "cover_height": 910,
    "ornaments": 0,
-   "center_color": "#F0EEE8"
+   "center_color": "#F0EEE8",
+   "center_color_m": "#F1EFE9"
   },
   "bg_path": "templates/blue-purple-garden/bg.jpg",
   "orn_path": "templates/blue-purple-garden/orn.svg",
@@ -641,7 +694,10 @@
    "garden",
    "ungu",
    "pastel"
-  ]
+  ],
+  "cover_m_path": "templates/blue-purple-garden/cover-m.jpg",
+  "bg_m_path": "templates/blue-purple-garden/bg-m.jpg",
+  "orn_m_path": "templates/blue-purple-garden/orn-m.svg"
  },
  {
   "slug": "garden-lilac",
@@ -680,7 +736,11 @@
     "text_y": 62,
     "overlay": "none",
     "text_color": "#8A63B8",
-    "backdrop": "#F6F4EC"
+    "backdrop": "#F6F4EC",
+    "m_text_y": 62,
+    "m_pos": "top",
+    "thumb_text_y": 67,
+    "thumb_y": 35
    }
   },
   "detected": {
@@ -710,7 +770,8 @@
    "height": 5634,
    "cover_height": 900,
    "ornaments": 0,
-   "center_color": "#F6F4EC"
+   "center_color": "#F6F4EC",
+   "center_color_m": "#FBF8F1"
   },
   "bg_path": "templates/garden-lilac/bg.jpg",
   "orn_path": "templates/garden-lilac/orn.svg",
@@ -719,7 +780,10 @@
    "lilac",
    "ungu",
    "elegan"
-  ]
+  ],
+  "cover_m_path": "templates/garden-lilac/cover-m.jpg",
+  "bg_m_path": "templates/garden-lilac/bg-m.jpg",
+  "orn_m_path": "templates/garden-lilac/orn-m.svg"
  },
  {
   "slug": "white-full-of-flowers",
@@ -839,7 +903,11 @@
     "text_y": 50,
     "overlay": "none",
     "text_color": "#161616",
-    "backdrop": ""
+    "backdrop": "",
+    "m_text_y": 70,
+    "m_pos": "bottom",
+    "thumb_text_y": 70,
+    "thumb_y": 78
    }
   },
   "detected": {
@@ -875,7 +943,8 @@
    "height": 7281,
    "cover_height": 850,
    "ornaments": 0,
-   "center_color": "#FDFBF7"
+   "center_color": "#FDFBF7",
+   "center_color_m": "#EBEEE5"
   },
   "bg_path": "templates/white-rose/bg.jpg",
   "orn_path": "templates/white-rose/orn.svg",
@@ -886,7 +955,10 @@
    "mawar",
    "putih",
    "editorial"
-  ]
+  ],
+  "cover_m_path": "templates/white-rose/cover-m.jpg",
+  "bg_m_path": "templates/white-rose/bg-m.jpg",
+  "orn_m_path": "templates/white-rose/orn-m.svg"
  },
  {
   "slug": "blue-crayon",
@@ -1715,5 +1787,522 @@
    "center_color": "#FDF9F0",
    "center_color_m": "#FDF9EF"
   }
+ },
+ {
+  "slug": "pink-lily",
+  "name": "Pink Lily",
+  "category": "Ceria",
+  "description": "Bunga lily merah muda bergaya ilustrasi di atas latar krem, manis dan segar.",
+  "sort": 21,
+  "tags": [
+   "pink",
+   "lily",
+   "bunga",
+   "ceria"
+  ],
+  "cover_path": "templates/pink-lily/cover.jpg",
+  "thumb_path": "templates/pink-lily/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/pink-lily/bg.jpg",
+  "orn_path": "templates/pink-lily/orn.svg",
+  "corners": {
+   "l": "templates/pink-lily/corner-l.svg",
+   "r": "templates/pink-lily/corner-r.svg"
+  },
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF7EE",
+    "alt": "#F8E8EF",
+    "surface": "#FFFFFF",
+    "text": "#57213D",
+    "muted": "#7B5C6A",
+    "primary": "#C8336E",
+    "on_primary": "#FFFFFF",
+    "accent": "#D0457F",
+    "line": "#ECC9DC"
+   },
+   "fonts": {
+    "heading": "Quicksand",
+    "script": "Parisienne",
+    "body": "Quicksand"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 73,
+    "overlay": "none",
+    "text_color": "#57213D",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 69,
+    "m_pos": "bottom",
+    "thumb_text_y": 70,
+    "thumb_y": 82
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Quicksand",
+    "Parisienne"
+   ],
+   "width": 390,
+   "height": 980,
+   "cover_height": 980,
+   "ornaments": 0,
+   "center_color": "#ECE9E1",
+   "center_color_m": "#ECE9E1"
+  },
+  "cover_m_path": "templates/pink-lily/cover-m.jpg",
+  "bg_m_path": "templates/pink-lily/bg-m.jpg",
+  "orn_m_path": "templates/pink-lily/orn-m.svg"
+ },
+ {
+  "slug": "ivory-hibiscus",
+  "name": "Ivory Hibiscus",
+  "category": "Floral",
+  "description": "Kertas gading bertepi sobek dengan rangkaian kembang sepatu merah muda dan daun hijau.",
+  "sort": 22,
+  "tags": [
+   "pink",
+   "hibiscus",
+   "kuning",
+   "bunga",
+   "ceria"
+  ],
+  "cover_path": "templates/ivory-hibiscus/cover.jpg",
+  "thumb_path": "templates/ivory-hibiscus/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/ivory-hibiscus/bg.jpg",
+  "orn_path": "templates/ivory-hibiscus/orn.svg",
+  "corners": {
+   "l": "templates/ivory-hibiscus/corner-l.svg",
+   "r": "templates/ivory-hibiscus/corner-r.svg"
+  },
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFFDF4",
+    "alt": "#FBF6DA",
+    "surface": "#FFFFFF",
+    "text": "#2F4A2C",
+    "muted": "#5E6B57",
+    "primary": "#B83A64",
+    "on_primary": "#FFFFFF",
+    "accent": "#D9507F",
+    "line": "#E9DFB0"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Great Vibes",
+    "body": "Cormorant Garamond"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 72,
+    "overlay": "none",
+    "text_color": "#B83A64",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 72,
+    "m_pos": "top",
+    "thumb_text_y": 70,
+    "thumb_y": 96
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Great Vibes"
+   ],
+   "width": 390,
+   "height": 745,
+   "cover_height": 745,
+   "ornaments": 0,
+   "center_color": "#F0F0CF",
+   "center_color_m": "#F0F0CF"
+  },
+  "cover_m_path": "templates/ivory-hibiscus/cover-m.jpg",
+  "bg_m_path": "templates/ivory-hibiscus/bg-m.jpg",
+  "orn_m_path": "templates/ivory-hibiscus/orn-m.svg"
+ },
+ {
+  "slug": "pink-one-line",
+  "name": "Pink One Line",
+  "category": "Minimalis",
+  "description": "Cincin garis tunggal di atas sapuan warna merah muda dan kelopak transparan.",
+  "sort": 23,
+  "tags": [
+   "pink",
+   "lineart",
+   "cincin",
+   "minimalis"
+  ],
+  "cover_path": "templates/pink-one-line/cover.jpg",
+  "thumb_path": "templates/pink-one-line/thumb.jpg",
+  "tile_path": null,
+  "bg_path": null,
+  "orn_path": null,
+  "corners": {
+   "l": "templates/pink-one-line/corner-l.svg",
+   "r": "templates/pink-one-line/corner-r.svg"
+  },
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFFFFF",
+    "alt": "#FBF1F0",
+    "surface": "#FFFFFF",
+    "text": "#2A2223",
+    "muted": "#6E5A5C",
+    "primary": "#B9636C",
+    "on_primary": "#FFFFFF",
+    "accent": "#E39AA0",
+    "line": "#F6DADB"
+   },
+   "fonts": {
+    "heading": "Gelasio",
+    "script": "Sacramento",
+    "body": "Poppins"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 76,
+    "overlay": "none",
+    "text_color": "#2A2223",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 74,
+    "m_pos": "bottom",
+    "thumb_text_y": 70,
+    "thumb_y": 95
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Gelasio",
+    "Sacramento",
+    "Poppins"
+   ],
+   "width": 390,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#F3D5D6",
+   "center_color_m": "#F3D5D6"
+  },
+  "cover_m_path": "templates/pink-one-line/cover-m.jpg",
+  "bg_m_path": null,
+  "orn_m_path": null
+ },
+ {
+  "slug": "terracotta",
+  "name": "Terracotta",
+  "category": "Elegan",
+  "description": "Foto meja jamuan bernuansa hangat dengan aksen cincin dan warna terakota.",
+  "sort": 24,
+  "tags": [
+   "terracotta",
+   "oranye",
+   "rustic",
+   "foto",
+   "cincin"
+  ],
+  "cover_path": "templates/terracotta/cover.jpg",
+  "thumb_path": "templates/terracotta/thumb.jpg",
+  "tile_path": null,
+  "bg_path": null,
+  "orn_path": null,
+  "corners": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF4EA",
+    "alt": "#F6EBDD",
+    "surface": "#FFFFFF",
+    "text": "#3A2418",
+    "muted": "#6B4E3D",
+    "primary": "#B5552F",
+    "on_primary": "#FFFFFF",
+    "accent": "#E07A35",
+    "line": "#F2B38A"
+   },
+   "fonts": {
+    "heading": "Lora",
+    "script": "Lora",
+    "body": "Gelasio"
+   },
+   "title": "heading",
+   "title_italic": true,
+   "card": "rounded",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 76,
+    "overlay": "dark",
+    "text_color": "#F6EBDD",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 76,
+    "m_pos": "top",
+    "thumb_text_y": 71,
+    "thumb_y": 100
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Lora",
+    "Gelasio"
+   ],
+   "width": 390,
+   "height": 844,
+   "cover_height": 844,
+   "ornaments": 0,
+   "center_color": "#78492D",
+   "center_color_m": "#78492D"
+  },
+  "cover_m_path": "templates/terracotta/cover-m.jpg",
+  "bg_m_path": null,
+  "orn_m_path": null
+ },
+ {
+  "slug": "white-peony",
+  "name": "White Peony",
+  "category": "Elegan",
+  "description": "Taman peony putih dengan bingkai tipis transparan, tenang dan anggun.",
+  "sort": 25,
+  "tags": [
+   "putih",
+   "peony",
+   "foto",
+   "hijau",
+   "elegan"
+  ],
+  "cover_path": "templates/white-peony/cover.jpg",
+  "thumb_path": "templates/white-peony/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/white-peony/bg.jpg",
+  "orn_path": "templates/white-peony/orn.svg",
+  "corners": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F8F7F3",
+    "alt": "#E9EBE6",
+    "surface": "#FFFFFF",
+    "text": "#3A3F3C",
+    "muted": "#7B827D",
+    "primary": "#4F6B5C",
+    "on_primary": "#FFFFFF",
+    "accent": "#C8A96A",
+    "line": "#CDD2CB"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Cormorant Garamond",
+    "body": "Jost"
+   },
+   "title": "heading",
+   "title_italic": true,
+   "card": "square",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 53,
+    "overlay": "none",
+    "text_color": "#3A3F3C",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 53,
+    "m_pos": "top",
+    "thumb_text_y": 56,
+    "thumb_y": 35
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Jost"
+   ],
+   "width": 390,
+   "height": 840,
+   "cover_height": 840,
+   "ornaments": 0,
+   "center_color": "#EFF1EF",
+   "center_color_m": "#EFF1EF"
+  },
+  "cover_m_path": "templates/white-peony/cover-m.jpg",
+  "bg_m_path": "templates/white-peony/bg-m.jpg",
+  "orn_m_path": "templates/white-peony/orn-m.svg"
+ },
+ {
+  "slug": "scribble-rose",
+  "name": "Scribble Rose",
+  "category": "Floral",
+  "description": "Mawar pastel bergaris coretan di atas latar biru gelap dengan aksen emas.",
+  "sort": 26,
+  "tags": [
+   "gelap",
+   "navy",
+   "mawar",
+   "lineart",
+   "emas"
+  ],
+  "cover_path": "templates/scribble-rose/cover.jpg",
+  "thumb_path": "templates/scribble-rose/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/scribble-rose/bg.jpg",
+  "orn_path": "templates/scribble-rose/orn.svg",
+  "corners": {
+   "l": "templates/scribble-rose/corner-l.svg",
+   "r": "templates/scribble-rose/corner-r.svg"
+  },
+  "theme": {
+   "dark": true,
+   "colors": {
+    "bg": "#262B33",
+    "alt": "#2E343D",
+    "surface": "#2E343D",
+    "text": "#F6EEDD",
+    "muted": "#B9B3AC",
+    "primary": "#D9A055",
+    "on_primary": "#262B33",
+    "accent": "#D9A055",
+    "line": "#3E4550"
+   },
+   "fonts": {
+    "heading": "Gelasio",
+    "script": "Sacramento",
+    "body": "Poppins"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 54,
+    "overlay": "none",
+    "text_color": "#F6EEDD",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 54,
+    "m_pos": "top",
+    "thumb_text_y": 58,
+    "thumb_y": 35
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Gelasio",
+    "Sacramento",
+    "Poppins"
+   ],
+   "width": 390,
+   "height": 844,
+   "cover_height": 844,
+   "ornaments": 0,
+   "center_color": "#262A33",
+   "center_color_m": "#262A33"
+  },
+  "cover_m_path": "templates/scribble-rose/cover-m.jpg",
+  "bg_m_path": "templates/scribble-rose/bg-m.jpg",
+  "orn_m_path": "templates/scribble-rose/orn-m.svg"
+ },
+ {
+  "slug": "blue-ribbon",
+  "name": "Blue Ribbon",
+  "category": "Minimalis",
+  "description": "Bingkai oval dengan pita biru di atas foto pantai yang lembut.",
+  "sort": 27,
+  "tags": [
+   "biru",
+   "pita",
+   "pantai",
+   "foto",
+   "soft"
+  ],
+  "cover_path": "templates/blue-ribbon/cover.jpg",
+  "thumb_path": "templates/blue-ribbon/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/blue-ribbon/bg.jpg",
+  "orn_path": "templates/blue-ribbon/orn.svg",
+  "corners": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F6F1E9",
+    "alt": "#EAF4F8",
+    "surface": "#FFFFFF",
+    "text": "#2C4A5E",
+    "muted": "#5C7383",
+    "primary": "#2C4A5E",
+    "on_primary": "#FFFFFF",
+    "accent": "#5FA6C3",
+    "line": "#8FC8DF"
+   },
+   "fonts": {
+    "heading": "Gelasio",
+    "script": "Sacramento",
+    "body": "Poppins"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 43,
+    "overlay": "none",
+    "text_color": "#2C4A5E",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 43,
+    "m_pos": "top",
+    "thumb_text_y": 45,
+    "thumb_y": 35
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Gelasio",
+    "Sacramento",
+    "Poppins"
+   ],
+   "width": 390,
+   "height": 844,
+   "cover_height": 844,
+   "ornaments": 0,
+   "center_color": "#F8F9F9",
+   "center_color_m": "#F8F9F9"
+  },
+  "cover_m_path": "templates/blue-ribbon/cover-m.jpg",
+  "bg_m_path": "templates/blue-ribbon/bg-m.jpg",
+  "orn_m_path": "templates/blue-ribbon/orn-m.svg"
  }
 ]

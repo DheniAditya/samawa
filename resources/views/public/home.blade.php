@@ -41,7 +41,7 @@
                 $heroBack = $templates->first(fn ($x) => $x->id !== $heroMain?->id);
             @endphp
             @if($heroBack)<div class="phone p1">@include('partials.tthumb', ['t' => $heroBack])</div>@endif
-            @if($heroMain)<div class="phone p2">@include('partials.tthumb', ['t' => $heroMain])</div>@endif
+            @if($heroMain)<div class="phone p2">@include('partials.tthumb', ['t' => $heroMain, 'live' => true])</div>@endif
         </div>
     </div>
 </section>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="800" viewBox="0 0 390 800" preserveAspectRatio="xMidYMid slice"><style>
+.orn{transform-box:fill-box;animation-fill-mode:both}
+.orn-swing{transform-origin:50% 0;animation:o-in 1.6s ease-out both,o-swing 6s ease-in-out infinite alternate}
+.orn-grow{transform-origin:50% 100%;animation:o-grow 1.8s cubic-bezier(.2,.7,.2,1) both,o-breathe 7s ease-in-out infinite alternate}
+.orn-sway-l{transform-origin:0 100%;animation:o-in 1.6s ease-out both,o-sway 6.5s ease-in-out infinite alternate}
+.orn-sway-r{transform-origin:100% 100%;animation:o-in 1.6s ease-out both,o-sway-r 6.5s ease-in-out infinite alternate}
+.orn-breathe{transform-origin:50% 50%;animation:o-in 1.6s ease-out both,o-breathe 6s ease-in-out infinite alternate}
+.orn-top{animation:none}
+.orn-still{animation:o-in .8s ease-out both}
+.orn-soft{transform-origin:50% 50%;animation:o-in .7s ease-out both,o-soft 8s ease-in-out infinite alternate}
+.orn-float{transform-origin:50% 50%;animation:o-in 1.2s ease-out both,o-float 4.5s ease-in-out infinite alternate}
+.orn-draw path,.orn-draw rect,.orn-draw line,.orn-draw polyline,.orn-draw circle,.orn-draw ellipse{stroke-dasharray:1;stroke-dashoffset:1;animation:o-draw 4s ease-in-out forwards}
+@keyframes o-in{from{opacity:0}to{opacity:1}}
+@keyframes o-grow{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@keyframes o-swing{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+@keyframes o-sway{from{transform:rotate(-1.8deg)}to{transform:rotate(1.6deg)}}
+@keyframes o-sway-r{from{transform:rotate(1.8deg)}to{transform:rotate(-1.6deg)}}
+@keyframes o-breathe{from{transform:scale(1)}to{transform:scale(1.035)}}
+@keyframes o-float{from{transform:translateY(0) rotate(0)}to{transform:translateY(-6px) rotate(4deg)}}
+@keyframes o-soft{from{transform:scale(1)}to{transform:scale(1.012)}}
+@keyframes o-draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.orn,.orn *{animation:none!important;stroke-dasharray:none!important}}
+</style>
+
+<style>@import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Montserrat:wght@500;600&amp;family=Amiri&amp;display=swap');</style>
+<defs><symbol id="p1" viewBox="0 0 422 750" preserveAspectRatio="xMidYMid slice"/><symbol id="p2" viewBox="0 0 500 889" preserveAspectRatio="xMidYMid slice"/><symbol id="p3" viewBox="0 0 500 889" preserveAspectRatio="xMidYMid slice"/>
+<symbol id="p4" viewBox="0 0 520 659" preserveAspectRatio="xMidYMid slice"/><symbol id="p5" viewBox="0 0 520 658" preserveAspectRatio="xMidYMid slice"/><symbol id="p6" viewBox="0 0 620 781" preserveAspectRatio="xMidYMid slice"/><filter id="b0" x="0" y="0" width="100%" height="100%"><feGaussianBlur stdDeviation="0"/></filter>
+<filter id="b2" x="0" y="0" width="100%" height="100%"><feGaussianBlur stdDeviation="2"/></filter>
+<filter id="b4" x="0" y="0" width="100%" height="100%"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="b6" x="0" y="0" width="100%" height="100%"><feGaussianBlur stdDeviation="6"/></filter>
+<pattern id="lat" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M0 0 L44 44 M44 0 L0 44 M-22 22 L22 -22 M22 66 L66 22 M-22 22 L22 66 M22 -22 L66 22" stroke="#7f9480" stroke-width="3" fill="none"/></pattern>
+<linearGradient id="fadeT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33433a" stop-opacity="0.55"/><stop offset="0.5" stop-color="#33433a" stop-opacity="0.15"/><stop offset="1" stop-color="#33433a" stop-opacity="0.6"/></linearGradient>
+<symbol id="g1" viewBox="0 0 1100 677" preserveAspectRatio="xMidYMid slice"/><symbol id="g2" viewBox="0 0 1066 1100" preserveAspectRatio="xMidYMid slice"/><symbol id="g3" viewBox="0 0 773 858" preserveAspectRatio="xMidYMid slice"/><symbol id="g4" viewBox="0 0 1100 778" preserveAspectRatio="xMidYMid slice"/><symbol id="g5" viewBox="0 0 1100 733" preserveAspectRatio="xMidYMid slice"/><symbol id="g6" viewBox="0 0 1100 733" preserveAspectRatio="xMaxYMid slice"/></defs>
+
+
+<g class="orn orn-still" data-zone="xx" style="animation-delay:0.00s,1.80s"><g class="orn-draw"><path d="M25 720 V280.0 A170.0 170.0 0 0 1 365 280.0 V720 Z" fill="none" stroke="#fbf7f2" stroke-width="1.2" opacity="0.8" pathLength="1"/></g><g class="orn-draw"><path d="M47 720 V280.0 A148.0 148.0 0 0 1 343 280.0 V720 Z" fill="none" stroke="#7f9480" stroke-width="1" pathLength="1"/></g></g><g class="orn orn-grow" data-zone="bc" style="animation-delay:0.30s,2.10s"><g><g transform="translate(108 680) scale(0.75)" fill="none" stroke-linecap="round"><path d="M0 0 C30 -6 60 -4 90 -14" stroke="#4c5f4f" stroke-width="1.6"/><path d="M18 -3 q8 -12 18 -10 q-6 10 -18 10Z" fill="#7f9480" stroke="none"/><path d="M18 -3 q8 12 18 8 q-8 -8 -18 -8Z" fill="#9aae98" stroke="none"/><path d="M40 -4 q8 -12 18 -10 q-6 10 -18 10Z" fill="#7f9480" stroke="none"/><path d="M40 -4 q8 12 18 8 q-8 -8 -18 -8Z" fill="#9aae98" stroke="none"/><path d="M62 -8 q8 -12 18 -10 q-6 10 -18 10Z" fill="#7f9480" stroke="none"/><path d="M62 -8 q8 12 18 8 q-8 -8 -18 -8Z" fill="#9aae98" stroke="none"/><circle cx="92" cy="-15" r="7" fill="#e7b7c6" stroke="none"/><circle cx="92" cy="-15" r="3" fill="#b9708f" stroke="none"/><circle cx="80" cy="-24" r="4" fill="#e7b7c6" stroke="none"/><circle cx="102" cy="-6" r="4" fill="#f3d3dd" stroke="none"/></g></g><g><g transform="translate(282 680) scale(-0.75 0.75)" fill="none" stroke-linecap="round"><path d="M0 0 C30 -6 60 -4 90 -14" stroke="#4c5f4f" stroke-width="1.6"/><path d="M18 -3 q8 -12 18 -10 q-6 10 -18 10Z" fill="#7f9480" stroke="none"/><path d="M18 -3 q8 12 18 8 q-8 -8 -18 -8Z" fill="#9aae98" stroke="none"/><path d="M40 -4 q8 -12 18 -10 q-6 10 -18 10Z" fill="#7f9480" stroke="none"/><path d="M40 -4 q8 12 18 8 q-8 -8 -18 -8Z" fill="#9aae98" stroke="none"/><path d="M62 -8 q8 -12 18 -10 q-6 10 -18 10Z" fill="#7f9480" stroke="none"/><path d="M62 -8 q8 12 18 8 q-8 -8 -18 -8Z" fill="#9aae98" stroke="none"/><circle cx="92" cy="-15" r="7" fill="#e7b7c6" stroke="none"/><circle cx="92" cy="-15" r="3" fill="#b9708f" stroke="none"/><circle cx="80" cy="-24" r="4" fill="#e7b7c6" stroke="none"/><circle cx="102" cy="-6" r="4" fill="#f3d3dd" stroke="none"/></g></g></g><g class="orn orn-top" data-zone="zz" style="animation-delay:0.60s,2.40s"><g><path d="M35 720 V280.0 A160.0 160.0 0 0 1 355 280.0 V720 Z" fill="#fbf7f2" fill-opacity="0.92"/></g></g></svg>
