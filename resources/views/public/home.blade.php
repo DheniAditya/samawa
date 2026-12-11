@@ -37,7 +37,7 @@
         </div>
         <div class="phones" aria-hidden="true">
             @php
-                $heroMain = $templates->firstWhere('slug', 'blue-orchid') ?? $templates->first();
+                $heroMain = $templates->firstWhere('slug', 'boho-cream') ?? $templates->first();
                 $heroBack = $templates->first(fn ($x) => $x->id !== $heroMain?->id);
             @endphp
             @if($heroBack)<div class="phone p1">@include('partials.tthumb', ['t' => $heroBack])</div>@endif
