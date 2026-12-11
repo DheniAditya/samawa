@@ -12,8 +12,8 @@ return [
         ['bank' => env('SAMAWA_BANK_1', 'BSI'), 'number' => env('SAMAWA_BANK_1_NO', '0000000000'), 'name' => env('SAMAWA_BANK_1_NAME', 'Nama Pemilik')],
     ],
 
-    // DP dalam persen dari harga paket.
-    'dp_percent' => (int) env('SAMAWA_DP_PERCENT', 50),
+    // DP minimal dalam persen dari harga (klien boleh membayar lebih; admin mencatat nominal yang diterima saat verifikasi).
+    'dp_percent' => (int) env('SAMAWA_DP_PERCENT', 25),
 
     // Diskon (persen).
     'discount_review' => 5,

@@ -312,7 +312,7 @@ table.table{width:100%;border-collapse:collapse;font-size:14px}
 .pkg-custom h3,.pkg-custom .pkg-price{color:#fff}
 .pkg-custom .pkg-price{font-size:22px}
 .pkg-custom .pkg-badge{background:#fff;color:var(--navy)}
-.pkg-custom li::before{background-color:rgba(191,219,254,.2)}
+.pkg-custom li::before{background-color:#fff}
 
 /* Section Full Custom */
 .custom-wrap{display:grid;gap:28px;align-items:start}

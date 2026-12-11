@@ -93,7 +93,7 @@ class OrderController extends Controller
         $act = $request->input('act');
         $msg = match ($act) {
             'quote' => $this->quote($order),
-            'verify_dp' => $this->verifyDp($order),
+            'verify_dp' => $this->verifyDp($order, (int) $request->input('dp_received', 0)),
             'start' => tap('Status: sedang dikerjakan.', fn () => $order->update(['status' => 'pengerjaan'])),
             'preview' => tap('Preview ditandai siap. Kabari klien lewat WhatsApp.', fn () => $order->update(['status' => 'preview'])),
             'verify_full' => $this->verifyFull($order),
@@ -120,8 +120,15 @@ class OrderController extends Controller
         return 'Penawaran dikirim ke halaman klien. Status: menunggu DP.';
     }
 
-    private function verifyDp(Order $order): string
+    private function verifyDp(Order $order, int $received = 0): string
     {
+        // DP minimal; bila klien membayar lebih, catat nominal yang diterima (sisa pelunasan ikut menyesuaikan).
+        if ($received > 0) {
+            if ($received < $order->dp_amount) {
+                return '!DP yang diterima kurang dari DP minimal '.Order::rupiah($order->dp_amount).'.';
+            }
+            $order->dp_amount = min($received, $order->total());
+        }
         $order->update(['dp_paid_at' => now(), 'status' => in_array($order->status, ['konsultasi', 'menunggu_dp'], true) ? 'pengisian_data' : $order->status]);
 
         return 'DP terverifikasi. Klien sekarang bisa mengisi data.';

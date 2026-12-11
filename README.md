@@ -6,12 +6,16 @@ Website pemesanan undangan pernikahan digital, dibangun dengan Laravel 12 (PHP 8
 
 **Pengunjung**
 - Katalog desain dengan pencarian (nama, kategori, hashtag), filter kategori, dan pratinjau mengambang (contoh undangan + pilihan paket + Pesan via WhatsApp).
-- Full Custom ditonjolkan: jalur di hero, kartu pertama di katalog, kartu di Paket, section khusus dengan kalkulator estimasi, dan tombol WhatsApp mengambang.
+- Hero dengan dua jalur (desain siap pakai / Full Custom); mockup HP utama memakai desain **Boho & Cream** (`$heroMain` di `resources/views/public/home.blade.php`).
+- Navbar rata kanan (Katalog, Cara Pesan, Paket, Full Custom) dengan garis bawah saat diklik dan saat berada di section tersebut.
+- Pratinjau HP di katalog dirender selebar HP asli (390px) lalu diperkecil, jadi form dan tombol undangan tidak terpotong.
+- Full Custom ditonjolkan: jalur di hero, kartu pertama di katalog, kartu di Paket, section khusus dengan kalkulator estimasi, dan tombol WhatsApp mengambang (*Chat Admin*).
 - Pesan desain: pilih paket dan section sesuai kuota, lalu isi kontak.
 - Full Custom: kirim brief dan gambar referensi, dengan opsi "boleh jadi aset" (diskon 25%).
 
 **Klien (tautan rahasia `/order/{token}`, tanpa akun)**
 - Alur: DP → isi data → preview → revisi → pelunasan → tayang.
+- DP **minimal 25%** dari total. Klien boleh membayar lebih; admin mencatat nominal yang diterima saat verifikasi, dan sisa pelunasan ikut menyesuaikan.
 - Unggah bukti transfer DP dan pelunasan.
 - Editor data undangan: mempelai, acara, lokasi, story, galeri, rekening, RSVP, lagu YouTube, dan link undangan.
 - Revisi desain sesuai kuota paket. Ganti kalimat/ayat tidak memotong kuota (maks. 2x).
@@ -31,7 +35,7 @@ Website pemesanan undangan pernikahan digital, dibangun dengan Laravel 12 (PHP 8
 - Template: daftar desain; **Add** (unggah SVG/JPG/PNG → teks contoh dibuang otomatis, palet & font terdeteksi); **Edit tema** dengan pratinjau; **Buat** untuk pesanan yang masuk lewat chat; **hashtag**; **Hapus** (ditolak bila masih dipakai pesanan).
 - Full Custom (permintaan konsultasi), Order berjalan, Sedang tayang (edit untuk revisi, perpanjang masa tayang), History. Semua daftar punya tombol **Hapus** permanen.
 - Harga Full Custom: harga dasar, revisi gratis, harga per revisi, dan fitur tambahan untuk kalkulator.
-- Verifikasi DP/pelunasan, penawaran full custom, proses revisi, moderasi ucapan, rekap RSVP.
+- Verifikasi DP (isi nominal DP yang diterima, minimal sebesar DP minimal) dan pelunasan, penawaran full custom, proses revisi, moderasi ucapan, rekap RSVP.
 - Paket: harga, kuota section/revisi, masa tayang, fitur.
 - Ulasan: tampilkan/sembunyikan di halaman depan.
 
@@ -56,7 +60,7 @@ Buka http://localhost:8000. Admin ada di http://localhost:8000/admin dengan logi
 |---|---|
 | `SAMAWA_ADMIN_WA` | Nomor WA admin, format `62…` (bawaan 6285198215605) |
 | `SAMAWA_BANK_1`, `_NO`, `_NAME` | Rekening tujuan DP & pelunasan |
-| `SAMAWA_DP_PERCENT` | Persen DP (bawaan 50) |
+| `SAMAWA_DP_PERCENT` | Persen DP minimal (bawaan 25). Bila `.env` lama masih berisi `50`, ganti ke `25` lalu `php artisan config:clear` |
 | `APP_URL` | Domain, misalnya `https://samawa.com` |
 
 Aturan lain (diskon, batas ganti kalimat, daftar section, kategori) ada di `config/samawa.php`.
@@ -89,7 +93,16 @@ Konvensi layer di Figma (opsional, tapi membuat hasil impor lebih rapi):
 
 Saat impor, semua `<text>`, tombol contoh, dan garis aksen pendek dibuang, lalu bagian atas desain dipotong menjadi artwork cover. Jika server punya `rsvg-convert`, cover dan thumbnail diubah ke JPG; jika tidak, SVG dipakai langsung. Setelah impor, rapikan warna dan font di **Edit tema**.
 
-Desain awal (19 desain; 7 di antaranya punya artwork versi HP: `cover-m.jpg`, `bg-m.jpg`, `orn-m.svg`) sudah termasuk di `public/templates` (cover, latar, lapisan ornamen `orn.svg`, hiasan sudut), dengan datanya di `database/seeders/data/templates.json`. Lapisan ornamennya dibuat dengan skrip analisis berbasis Chrome; untuk desain baru gunakan konvensi `orn_…` di atas.
+Desain awal (20 desain; 8 di antaranya punya artwork versi HP: `cover-m.jpg`, `bg-m.jpg`, `orn-m.svg`) sudah termasuk di `public/templates` (cover, latar, lapisan ornamen `orn.svg`, hiasan sudut), dengan datanya di `database/seeders/data/templates.json`. Lapisan ornamennya dibuat dengan skrip analisis berbasis Chrome; untuk desain baru gunakan konvensi `orn_…` di atas.
+
+## Bekerja bersama (Deni + Claude)
+
+1. Sebelum mulai mengedit: `git pull`.
+2. Selesai mengedit: `git add .` → `git commit -m "..."` → `git pull --no-rebase` → `git push`. Bila Vim terbuka untuk pesan merge: tekan Esc, ketik `:wq`, Enter.
+3. Bila muncul `CONFLICT`: `git add .` → `git commit -m "Merge (ada conflict)"` → `git push`, lalu minta Claude merapikan.
+4. Setelah ada perubahan dari Claude: `git pull` → `php artisan migrate` → `php artisan db:seed` → refresh browser (Ctrl+F5).
+
+Catatan teknis: di dalam `<script>` pada file Blade, jangan menulis `@json(...)` atau `{{ ... }}` (editor menandainya merah). Oper nilai lewat atribut `data-*` pada elemen HTML, lalu baca dengan `element.dataset`. Untuk menyembunyikan bagian halaman, pakai komentar Blade `{{-- ... --}}`, bukan `<!-- ... -->` (isi komentar HTML tetap diproses dan ikut terkirim ke browser).
 
 ## Catatan backsong YouTube
 

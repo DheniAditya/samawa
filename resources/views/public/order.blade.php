@@ -11,7 +11,7 @@
     <p class="muted">Pilih paket dan section, lalu isi kontakmu. Data undangan (nama, tanggal, foto) diisi setelah DP.</p>
     @include('partials.flash')
 
-    <form method="post" action="{{ route('order.store', $template) }}" class="layout-2" id="orderForm">
+    <form method="post" action="{{ route('order.store', $template) }}" class="layout-2" id="orderForm" data-dp="{{ config('samawa.dp_percent') }}">
         @csrf
         <div>
             <div class="card">
@@ -57,7 +57,7 @@
                         <dt>Desain</dt><dd>{{ $template->name }}</dd>
                         <dt>Paket</dt><dd id="sumPkg">-</dd>
                         <dt>Harga</dt><dd id="sumPrice">-</dd>
-                        <dt>DP {{ config('samawa.dp_percent') }}%</dt><dd id="sumDp">-</dd>
+                        <dt>DP minimal {{ config('samawa.dp_percent') }}%</dt><dd id="sumDp">-</dd>
                     </dl>
                 </div>
                 <label class="check" style="margin:14px 0;border:0;padding:0;background:none;align-items:flex-start">
@@ -74,7 +74,7 @@
 @push('scripts')
 <script>
 (function () {
-  var form = document.getElementById('orderForm'), dpPct = {{ config('samawa.dp_percent') }};
+  var form = document.getElementById('orderForm'), dpPct = +form.dataset.dp;
   var rp = function (n) { return 'Rp' + n.toLocaleString('id-ID'); };
   function sync() {
     var p = form.querySelector('input[name=package]:checked'); if (!p) return;

@@ -41,8 +41,8 @@
 
                 @case('menunggu_dp')
                     <div class="card">
-                        <h3>Bayar DP {{ Order::rupiah($order->dp_amount) }}</h3>
-                        <p>Transfer ke salah satu rekening berikut, lalu unggah bukti transfernya.</p>
+                        <h3>Bayar DP minimal {{ Order::rupiah($order->dp_amount) }}</h3>
+                        <p>Transfer minimal {{ Order::rupiah($order->dp_amount) }} ({{ config('samawa.dp_percent') }}% dari total). Boleh lebih besar, dan sisa pelunasan akan menyesuaikan. Transfer ke salah satu rekening berikut, lalu unggah bukti transfernya.</p>
                         @foreach($banks as $b)
                             <div class="summary" style="margin-bottom:10px"><dl><dt>{{ $b['bank'] }}</dt><dd>{{ $b['number'] }}</dd><dt>Atas nama</dt><dd>{{ $b['name'] }}</dd></dl></div>
                         @endforeach

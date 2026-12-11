@@ -2,7 +2,7 @@
 @use('App\Support\Fmt')
 @php $pricing = $pricing ?? \App\Models\Setting::customPricing(); @endphp
 @if($pricing['base'] > 0)
-    <div class="card estimator" id="estimator" data-base="{{ $pricing['base'] }}" data-rev="{{ $pricing['per_revision'] }}" data-free="{{ $pricing['free_revisions'] }}">
+    <div class="card estimator" id="estimator" data-base="{{ $pricing['base'] }}" data-rev="{{ $pricing['per_revision'] }}" data-free="{{ $pricing['free_revisions'] }}" data-wa="{{ Fmt::waLink(config('samawa.admin_wa')) }}" data-asset="{{ config('samawa.discount_asset') }}">
         <p class="kicker" style="margin:0 0 4px">Kalkulator estimasi</p>
         <h3 style="margin:0 0 14px">Perkiraan biaya Full Custom</h3>
         <div class="summary" style="margin-bottom:12px"><dl><dt>Desain custom (semua section)</dt><dd>{{ Order::rupiah($pricing['base']) }}</dd></dl></div>
@@ -27,7 +27,7 @@
     <script>
     (function () {
       var e = document.getElementById('estimator'); if (!e) return;
-      var wa = @json(Fmt::waLink(config('samawa.admin_wa'))), pct = {{ config('samawa.discount_asset') }};
+      var wa = e.dataset.wa, pct = +e.dataset.asset;
       var rp = function (n) { return 'Rp' + Math.round(n).toLocaleString('id-ID'); };
       function calc() {
         var t = +e.dataset.base, picked = [];
@@ -46,7 +46,7 @@
 @else
     <div class="card estimator estimator-empty">
         <p class="kicker" style="margin:0 0 4px">Konsultasi sepuasnya tanpa ada pungutan biaya</p>
-        <h3 style="margin:0 0 8px"> Harga mengikuti kerumitan desain dan request fitur</h3>
+        <h3 style="margin:0 0 8px">Harga mengikuti kerumitan desain dan request fitur</h3>
         <p class="muted">Kirim contoh atau ceritakan imajinasi kamu. Admin akan memberitahu harga total sebelum pengerjaan.</p>
     </div>
 @endif

@@ -36,12 +36,16 @@
                 @break
             @case('menunggu_dp')
                 @if($order->dp_proof)
-                    <p>Klien mengunggah bukti DP {{ Order::rupiah($order->dp_amount) }}. Cek mutasi rekening lalu verifikasi.</p>
+                    <p>Klien mengunggah bukti DP (minimal {{ Order::rupiah($order->dp_amount) }}). Cek mutasi rekening, isi nominal yang benar-benar diterima, lalu verifikasi.</p>
                     <a href="{{ asset($order->dp_proof) }}" target="_blank"><img src="{{ asset($order->dp_proof) }}" alt="Bukti DP" style="max-height:220px;border-radius:10px;border:1px solid var(--line);margin-bottom:12px"></a>
                 @else
-                    <p>Menunggu klien membayar DP {{ Order::rupiah($order->dp_amount) }}.</p>
+                    <p>Menunggu klien membayar DP minimal {{ Order::rupiah($order->dp_amount) }}.</p>
                 @endif
-                <div class="toolbar">{!! $act('verify_dp', 'Verifikasi DP') !!}</div>
+                <form method="post" action="{{ route('admin.orders.action', $order) }}" class="toolbar" style="align-items:flex-end">
+                    @csrf<input type="hidden" name="act" value="verify_dp">
+                    <div class="field" style="margin:0"><label>DP diterima</label><input class="input" type="number" name="dp_received" value="{{ $order->dp_amount }}" min="{{ $order->dp_amount }}" step="1000" style="max-width:160px"></div>
+                    <button class="btn btn-primary btn-sm">Verifikasi DP</button>
+                </form>
                 @break
             @case('pengisian_data')
                 <p>Klien sedang mengisi data. Kamu juga bisa mengisinya lewat tombol <b>Edit data undangan</b>.</p>

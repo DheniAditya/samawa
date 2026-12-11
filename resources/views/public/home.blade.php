@@ -104,7 +104,7 @@
             <div class="step"><h3>Pilih desain & paket</h3><p>Pilih desain di katalog, lalu tentukan paket dan section yang ingin ditampilkan.</p></div>
             <div class="step step-wa"><h3>Order</h3><p>Klik order via website atau lewat chat admin. Free konsultasi hingga jadi.</p>
                 <a class="btn btn-success btn-sm" style="margin-top:12px" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin samawa, saya ingin memesan undangan digital.') }}">Chat Admin</a></div>
-            <div class="step"><h3>Bayar DP {{ config('samawa.dp_percent') }}%</h3><p>Unggah bukti pembayaran di halaman pesanan atau chat admin.</p></div>
+            <div class="step"><h3>Bayar DP minimal {{ config('samawa.dp_percent') }}%</h3><p>Unggah bukti pembayaran di halaman pesanan atau chat admin.</p></div>
             <div class="step"><h3>Kirim data lalu review</h3><p>Isi nama, tanggal, lokasi, foto, dan lagu. Lihat preview, revisi jika diperlukan.</p></div>
             <div class="step"><h3>Pelunasan</h3><p>Unggah bukti pelunasan di halaman pesanan atau chat admin. Link undangan siap dibagikan.</p></div>
         </div>
@@ -114,8 +114,7 @@
 <section class="section" id="paket">
     <div class="container">
         <p class="kicker">Pilihan Paket</p>
-        <h2>Harga jelas, Order mudah, Hasil berkualitas</h2>
-        <p></p><br>
+        <h2 style="margin-bottom:28px">Harga jelas, Order mudah, Hasil berkualitas</h2>
         <div class="packages">
             @foreach($packages as $p)
                 <div class="pkg {{ $p->code === 'gold' ? 'featured' : '' }}">
@@ -138,11 +137,13 @@
                 <a class="btn btn-light btn-block" href="#full-custom">Gratis konsultasi</a>
             </div>
         </div>
-        <!-- <div class="notes">
+        {{-- Catatan paket (disembunyikan sementara)
+        <div class="notes">
             <div class="note"><b>Ganti kalimat tidak memotong kuota.</b> Perubahan copywriting atau ayat tidak dihitung revisi (maksimal {{ config('samawa.copywriting_limit') }}x per pesanan).</div>
             <div class="note"><b>Diskon {{ config('samawa.discount_review') }}% untuk ulasan.</b> Tulis ulasan jujur minimal {{ config('samawa.review_min_sentences') }} kalimat sebelum pelunasan.</div>
             <div class="note"><b>Ornamen hidup mulai paket Gold.</b> Bunga dan hiasan di desain bergerak lembut seperti undangan animasi.</div>
-        </div> -->
+        </div>
+        --}}
     </div>
 </section>
 
