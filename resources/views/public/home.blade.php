@@ -133,7 +133,7 @@
                 <ul>
                     <li>Desain dibuat khusus dari contohmu</li>
                     <li>Semua section & fitur bisa dipilih</li>
-                    <li>Dihitung per revisi dan fitur</li>
+                    <li>Dihitung per section dan revisi</li>
                     <li>Diskon {{ config('samawa.discount_asset') }}% bila boleh dijadikan aset</li>
                 </ul>
                 <a class="btn btn-light btn-block" href="#full-custom">Gratis konsultasi</a>
@@ -141,8 +141,6 @@
         </div>
         {{-- Catatan paket (disembunyikan sementara)
         <div class="notes">
-            <div class="note"><b>Ganti kalimat tidak memotong kuota.</b> Perubahan copywriting atau ayat tidak dihitung revisi (maksimal {{ config('samawa.copywriting_limit') }}x per pesanan).</div>
-            <div class="note"><b>Diskon {{ config('samawa.discount_review') }}% untuk ulasan.</b> Tulis ulasan jujur minimal {{ config('samawa.review_min_sentences') }} kalimat sebelum pelunasan.</div>
             <div class="note"><b>Ornamen hidup mulai paket Gold.</b> Bunga dan hiasan di desain bergerak lembut seperti undangan animasi.</div>
         </div>
         --}}

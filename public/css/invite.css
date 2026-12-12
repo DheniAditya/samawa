@@ -135,6 +135,8 @@ h1,h2,h3{margin:0;font-weight:500}
 
 /* ---------- Gift ---------- */
 .gift-no{font-family:var(--f-head);font-size:28px;letter-spacing:.04em;margin:2px 0}
+.gift-name{font-family:var(--f-head);font-size:1.15rem;font-weight:600;margin:6px 0 0}
+.gift-hp{margin:2px 0 0}
 .gift-addr{margin:6px 0 12px}
 .gift-card .btn{margin-top:10px}
 
@@ -502,10 +504,3 @@ h1,h2,h3{margin:0;font-weight:500}
 .cover-light.band-art .band .thanks .eyebrow{color:var(--accent-d)}
 /* kartu bergaya garis tepi tetap berlatar terang di atas pola atau section gelap */
 .card-outline.sx-bg-soft .card,.card-outline.sx-altdark .sec.alt:not(.band) .card{background:color-mix(in srgb,var(--surface) 92%,transparent)}
-/* ---------- Tone foto contoh mengikuti tema (12 Des 2026) ----------
-   Foto contoh (img/demo) bernuansa hangat/oranye; di sini diredam lalu diberi warna utama tema.
-   Foto unggahan klien tidak diubah. Warna bisa diganti per tema lewat --ph-tone. */
-.photo:has(img[src*="img/demo/"]),.g-item:has(img[src*="img/demo/"]){position:relative}
-.photo img[src*="img/demo/"],.g-item img[src*="img/demo/"],.lightbox img[src*="img/demo/"]{filter:saturate(.72) contrast(1.03)}
-.photo:has(img[src*="img/demo/"])::after,.g-item:has(img[src*="img/demo/"])::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:var(--ph-tone,var(--primary));mix-blend-mode:color;opacity:.26;border-radius:inherit}
-.photo:has(img[src*="img/demo/"])::before,.g-item:has(img[src*="img/demo/"])::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:var(--ph-tone,var(--primary));mix-blend-mode:multiply;opacity:.08;border-radius:inherit}

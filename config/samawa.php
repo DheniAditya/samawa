@@ -11,22 +11,20 @@ return [
     'default_music' => env('SAMAWA_DEFAULT_MUSIC', 'https://youtu.be/C_xWWQd2zbY'),
 
     // Rekening tujuan pembayaran DP & pelunasan.
+    // Nilai placeholder lama di .env (0000000000 / "Nama Pemilik…") diabaikan agar rekening asli tetap tampil.
     'bank_accounts' => [
-        ['bank' => env('SAMAWA_BANK_1', 'BSI'), 'number' => env('SAMAWA_BANK_1_NO', '0000000000'), 'name' => env('SAMAWA_BANK_1_NAME', 'Nama Pemilik')],
+        [
+            'bank' => env('SAMAWA_BANK_1') ?: 'BSI',
+            'number' => (($n = (string) env('SAMAWA_BANK_1_NO', '')) !== '' && trim($n, '0') !== '') ? $n : '7254527372',
+            'name' => (($nm = (string) env('SAMAWA_BANK_1_NAME', '')) !== '' && ! str_starts_with($nm, 'Nama Pemilik')) ? $nm : 'Deni Aditya Warman',
+        ],
     ],
 
     // DP minimal dalam persen dari harga (klien boleh membayar lebih; admin mencatat nominal yang diterima saat verifikasi).
     'dp_percent' => (int) env('SAMAWA_DP_PERCENT', 25),
 
-    // Diskon (persen).
-    'discount_review' => 5,
+    // Potongan (persen) bila desain Full Custom boleh dijadikan aset katalog (ditawarkan saat pelunasan).
     'discount_asset' => 25,
-
-    // Ganti kalimat/copywriting/ayat tidak memotong kuota revisi, tapi dibatasi.
-    'copywriting_limit' => 2,
-
-    // Minimal kalimat untuk ulasan yang mendapat diskon.
-    'review_min_sentences' => 4,
 
     // Daftar section undangan. "required" = selalu tampil.
     'sections' => [

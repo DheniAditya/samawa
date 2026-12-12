@@ -11,16 +11,16 @@ Website pemesanan undangan pernikahan digital, dibangun dengan Laravel 12 (PHP 8
 - Pratinjau HP di katalog dirender selebar HP asli (390px) lalu diperkecil, jadi form dan tombol undangan tidak terpotong.
 - Full Custom ditonjolkan: jalur di hero, kartu pertama di katalog, kartu di Paket, section khusus dengan kalkulator estimasi, dan tombol WhatsApp mengambang (*Chat Admin*).
 - Pesan desain: pilih paket dan section sesuai kuota, lalu isi kontak.
-- Full Custom: kirim brief dan gambar referensi, dengan opsi "boleh jadi aset" (diskon 25%).
+- Full Custom: kirim brief dan gambar referensi; harga dihitung per section dan revisi. Penawaran "boleh dijadikan aset katalog" (potongan 25%) muncul di tahap pelunasan.
 
 **Klien (tautan rahasia `/order/{token}`, tanpa akun)**
 - Alur: DP → isi data → preview → revisi → pelunasan → tayang.
 - DP **minimal 25%** dari total. Klien boleh membayar lebih; admin mencatat nominal yang diterima saat verifikasi, dan sisa pelunasan ikut menyesuaikan.
 - Unggah bukti transfer DP dan pelunasan.
-- Editor data undangan: mempelai, acara, lokasi, story, galeri, rekening, RSVP, lagu YouTube, dan link undangan.
-- Revisi desain sesuai kuota paket. Ganti kalimat/ayat tidak memotong kuota (maks. 2x).
-- Ulasan minimal 4 kalimat → diskon 5% bila dikirim sebelum pelunasan (tanpa syarat bintang).
-- Setelah tayang: link per tamu (`?to=Nama`), unduh PDF, rekap RSVP + CSV dan link video (Platinum).
+- Editor data undangan: mempelai, acara, lokasi, story, galeri, rekening, alamat kirim kado (nama, nomor HP, alamat), RSVP, lagu YouTube, dan link undangan.
+- Revisi desain sesuai kuota paket.
+- Rating bintang + ulasan (tanpa diskon).
+- Setelah tayang: link per tamu (`?to=Nama`), versi PDF/JPG/PNG untuk keperluan cetak, rekap RSVP + CSV dan link video (Platinum).
 
 **Undangan**
 - Satu mesin responsif untuk semua desain, dengan tema per desain (warna, font, gaya kartu, bentuk foto, artwork cover dari SVG).
@@ -63,7 +63,7 @@ Buka http://localhost:8000. Admin ada di http://localhost:8000/admin dengan logi
 | `SAMAWA_DP_PERCENT` | Persen DP minimal (bawaan 25). Bila `.env` lama masih berisi `50`, ganti ke `25` lalu `php artisan config:clear` |
 | `APP_URL` | Domain, misalnya `https://samawa.com` |
 
-Aturan lain (diskon, batas ganti kalimat, daftar section, kategori) ada di `config/samawa.php`.
+Aturan lain (potongan aset, daftar section, kategori) ada di `config/samawa.php`.
 
 ## Deploy ke shared hosting (cPanel)
 

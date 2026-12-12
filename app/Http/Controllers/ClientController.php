@@ -3,7 +3,6 @@
 namespace App\Http\Controllers;
 
 use App\Models\Order;
-use App\Models\Review;
 use App\Services\InvitationData;
 use App\Support\Uploads;
 use Illuminate\Http\Request;
@@ -70,20 +69,12 @@ class ClientController extends Controller
     {
         $order = $this->order($token);
         abort_unless(in_array($order->status, ['preview', 'revisi', 'menunggu_pelunasan', 'aktif'], true), 403);
-        $v = $request->validate(['kind' => 'required|in:desain,copywriting', 'body' => 'required|string|max:2000']);
-
-        if ($v['kind'] === 'desain') {
-            if ($order->revisionsLeft() < 1) {
-                return back()->with('err', 'Kuota revisi gratis sudah habis. Hubungi admin untuk revisi berbayar.');
-            }
-            $order->revisions_used++;
-        } else {
-            if ($order->copyRevisionsLeft() < 1) {
-                return back()->with('err', 'Batas ganti kalimat/ayat sudah habis. Ajukan sebagai revisi desain.');
-            }
-            $order->copy_revisions_used++;
+        $v = $request->validate(['body' => 'required|string|max:2000']);
+        if ($order->revisionsLeft() < 1) {
+            return back()->with('err', 'Kuota revisi sudah habis. Hubungi admin bila masih ada yang perlu diubah.');
         }
-        $order->revisions()->create(['kind' => $v['kind'], 'body' => $v['body']]);
+        $order->revisions_used++;
+        $order->revisions()->create(['kind' => 'desain', 'body' => $v['body']]);
         if ($order->status !== 'aktif') {
             $order->status = 'revisi';
         }
@@ -106,17 +97,23 @@ class ClientController extends Controller
         $order = $this->order($token);
         abort_if($order->review, 403, 'Ulasan sudah dikirim.');
         abort_unless(in_array($order->status, ['preview', 'revisi', 'menunggu_pelunasan', 'aktif', 'selesai'], true), 403);
-        $v = $request->validate(['rating' => 'required|integer|min:1|max:5', 'body' => 'required|string|max:2000', 'name' => 'required|string|max:80']);
-        $min = config('samawa.review_min_sentences');
-        if (Review::sentenceCount($v['body']) < $min) {
-            return back()->withInput()->with('err', "Ulasan minimal $min kalimat agar mendapat diskon.");
-        }
+        $v = $request->validate(['rating' => 'required|integer|min:1|max:5', 'body' => 'required|string|max:2000', 'name' => 'required|string|max:80'],
+            ['rating.required' => 'Pilih jumlah bintang dulu.']);
         $order->review()->create($v);
-        if (! $order->full_paid_at) {
-            $order->update(['discount_review' => true]);
-        }
 
-        return back()->with('ok', $order->discount_review ? 'Terima kasih atas ulasannya! Diskon '.config('samawa.discount_review').'% sudah dipotong dari pelunasan.' : 'Terima kasih atas ulasannya!');
+        return back()->with('ok', 'Terima kasih atas ulasannya!');
+    }
+
+    /** Penawaran di tahap pelunasan (Full Custom): desain boleh dijadikan aset katalog → potongan. */
+    public function asset(Request $request, string $token)
+    {
+        $order = $this->order($token);
+        abort_unless($order->type === 'custom' && $order->status === 'menunggu_pelunasan' && ! $order->full_paid_at, 403);
+        $order->update(['discount_asset' => $request->boolean('agree')]);
+
+        return back()->with('ok', $order->discount_asset
+            ? 'Terima kasih! Potongan '.config('samawa.discount_asset').'% sudah dihitung di pelunasan.'
+            : 'Penawaran aset dibatalkan. Pelunasan kembali ke harga semula.');
     }
 
     public function rsvpCsv(string $token)

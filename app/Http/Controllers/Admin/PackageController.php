@@ -8,7 +8,7 @@ use Illuminate\Http\Request;
 
 class PackageController extends Controller
 {
-    public const FEATURES = ['backsong' => 'Backsong', 'pdf' => 'PDF', 'rsvp' => 'RSVP', 'rsvp_table' => 'Tabel rekap RSVP', 'animation' => 'Animasi ornamen', 'video' => 'Versi video'];
+    public const FEATURES = ['backsong' => 'Backsong', 'pdf' => 'Versi PDF/JPG/PNG untuk keperluan cetak', 'rsvp' => 'RSVP', 'rsvp_table' => 'Tabel rekap RSVP', 'animation' => 'Animasi ornamen', 'video' => 'Versi video'];
 
     public function index()
     {

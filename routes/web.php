@@ -23,6 +23,7 @@ Route::prefix('order/{token}')->name('client.')->group(function () {
     Route::post('/revisi', [ClientController::class, 'revision'])->name('revision');
     Route::post('/setuju', [ClientController::class, 'approve'])->name('approve');
     Route::post('/ulasan', [ClientController::class, 'review'])->name('review');
+    Route::post('/aset', [ClientController::class, 'asset'])->name('asset');
     Route::get('/rsvp.csv', [ClientController::class, 'rsvpCsv'])->name('rsvp');
 });
 

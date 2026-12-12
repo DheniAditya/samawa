@@ -11,11 +11,18 @@
                     @unless($mode === 'print')<button type="button" class="btn btn-ghost btn-sm" data-copy="{{ $r['nomor'] ?? '' }}">Salin Nomor</button>@endunless
                 </article>
             @endforeach
-            @if($order->d('gift.alamat_kado'))
+            @php
+                $kadoAddr = $order->d('gift.alamat_kado');
+                $kadoHp = $order->d('gift.kado_hp');
+                $kadoNama = $order->d('gift.kado_nama') ?: $order->d('mempelai.wanita.nama');
+            @endphp
+            @if($kadoAddr)
                 <article class="card gift-card reveal">
                     <p class="eyebrow">Kirim Kado</p>
-                    <p class="gift-addr">{{ $order->d('gift.alamat_kado') }}</p>
-                    @unless($mode === 'print')<button type="button" class="btn btn-ghost btn-sm" data-copy="{{ $order->d('gift.alamat_kado') }}">Salin Alamat</button>@endunless
+                    @if($kadoNama)<p class="gift-name">{{ $kadoNama }}</p>@endif
+                    @if($kadoHp)<p class="muted-sm gift-hp">{{ $kadoHp }}</p>@endif
+                    <p class="gift-addr">{{ $kadoAddr }}</p>
+                    @unless($mode === 'print')<button type="button" class="btn btn-ghost btn-sm" data-copy="{{ trim(implode("\n", array_filter([$kadoNama, $kadoHp, $kadoAddr]))) }}">Salin Alamat</button>@endunless
                 </article>
             @endif
         </div>

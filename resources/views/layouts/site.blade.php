@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0B2246">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=4">
+<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=5">
 @stack('head')
 </head>
 <body>
@@ -29,7 +29,6 @@
 <footer class="site-foot">
     <div class="container">
         <span>© {{ date('Y') }} {{ config('samawa.brand') }} · Jasa undangan digital</span>
-        <a href="https://wa.me/{{ config('samawa.admin_wa') }}" target="_blank" rel="noopener">Hubungi kami via WhatsApp</a>
     </div>
 </footer>
 @unless(View::hasSection('noindex'))

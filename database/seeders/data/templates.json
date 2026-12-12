@@ -427,7 +427,8 @@
     "edge": "none",
     "bg": "plain",
     "alt_dark": false
-   }
+   },
+   "photo_set": "green"
   },
   "detected": {
    "palette": [
@@ -715,7 +716,8 @@
     "photo_all": true,
     "photo": "templates/blue-purple-garden/photo.jpg",
     "photo_m": "templates/blue-purple-garden/photo-m.jpg"
-   }
+   },
+   "photo_set": "blue"
   },
   "detected": {
    "palette": [
@@ -1115,7 +1117,8 @@
     "edge": "torn",
     "bg": "plain",
     "alt_dark": false
-   }
+   },
+   "photo_set": "blue"
   },
   "detected": {
    "palette": [
@@ -1433,7 +1436,8 @@
     "edge": "none",
     "bg": "plain",
     "alt_dark": false
-   }
+   },
+   "photo_set": "blue"
   },
   "detected": {
    "palette": [
@@ -2290,7 +2294,8 @@
     "photo_all": true,
     "photo": "templates/terracotta/photo.jpg",
     "photo_m": "templates/terracotta/photo-m.jpg"
-   }
+   },
+   "photo_set": "warm"
   },
   "detected": {
    "palette": [],
@@ -2624,7 +2629,8 @@
     "edge": "hill",
     "bg": "dots",
     "alt_dark": false
-   }
+   },
+   "photo_set": "warm"
   },
   "detected": {
    "palette": [],
@@ -2707,7 +2713,8 @@
     "edge": "hill",
     "bg": "lines",
     "alt_dark": false
-   }
+   },
+   "photo_set": "warm"
   },
   "detected": {
    "palette": [],
@@ -4121,7 +4128,8 @@
     "panel_stroke": "#f26b4f",
     "img": "templates/autumn-pastel/pattern.jpg",
     "img_m": "templates/autumn-pastel/pattern-m.jpg"
-   }
+   },
+   "photo_set": "warm"
   },
   "detected": {
    "palette": [],
@@ -8271,7 +8279,8 @@
     "edge": "none",
     "bg": "wash",
     "alt_dark": false
-   }
+   },
+   "photo_set": "warm"
   },
   "detected": {
    "palette": [],
@@ -8359,7 +8368,8 @@
     "edge": "hill",
     "bg": "paper",
     "alt_dark": false
-   }
+   },
+   "photo_set": "warm"
   },
   "detected": {
    "palette": [],

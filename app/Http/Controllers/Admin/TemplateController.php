@@ -154,6 +154,7 @@ class TemplateController extends Controller
             'theme.title' => 'required|in:heading,script',
             'theme.card' => 'required|in:'.implode(',', array_keys(self::CARDS)),
             'theme.photo' => 'required|in:'.implode(',', array_keys(self::PHOTOS)),
+            'theme.photo_set' => 'nullable|in:'.implode(',', array_keys(Template::PHOTO_SETS)),
             'theme.cover.layout' => 'required|in:center,left',
             'theme.cover.focus_x' => 'required|integer|min:0|max:100',
             'theme.cover.text_y' => 'required|integer|min:20|max:85',
@@ -193,6 +194,9 @@ class TemplateController extends Controller
         $theme['cover']['backdrop'] = $request->boolean('use_backdrop') ? strtoupper((string) ($theme['cover']['backdrop'] ?? '')) : '';
         $theme['colors'] = array_map('strtoupper', $theme['colors']);
         $theme['title_italic'] = $request->boolean('theme.title_italic');
+        if (empty($theme['photo_set'])) {
+            unset($theme['photo_set']);
+        }
         // gaya isi section: simpan pilihan form, pertahankan data aset (pola, panel) yang tidak ada di form
         $sec = array_merge($template->theme['sec'] ?? [], array_filter($v['theme']['sec'] ?? [], fn ($x) => $x !== null));
         $sec['bands'] = array_values($v['theme']['sec']['bands'] ?? []);
