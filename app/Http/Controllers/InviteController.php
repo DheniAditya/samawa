@@ -48,7 +48,7 @@ class InviteController extends Controller
         $order = new Order([
             'customer_name' => 'Demo',
             'customer_wa' => '',
-            'data' => Order::demoData(),
+            'data' => Order::demoData($template),
         ]);
         $order->setRelation('template', $template);
         $order->setRelation('package', $package);

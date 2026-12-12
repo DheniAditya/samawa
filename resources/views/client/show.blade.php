@@ -90,9 +90,23 @@
                             <div class="summary" style="margin-bottom:10px"><dl><dt>{{ $b['bank'] }}</dt><dd>{{ $b['number'] }}</dd><dt>Atas nama</dt><dd>{{ $b['name'] }}</dd></dl></div>
                         @endforeach
                         @include('client._proof', ['type' => 'full', 'current' => $order->full_proof])
-                        <p class="small muted" style="margin-top:12px">Belum menulis ulasan? Tulis di bawah untuk potongan {{ config('samawa.discount_review') }}% sebelum transfer.</p>
-                        <a class="btn btn-ghost btn-sm" href="{{ $order->previewUrl() }}" target="_blank">Buka Preview</a>
+                        <a class="btn btn-ghost btn-sm" style="margin-top:12px" href="{{ $order->previewUrl() }}" target="_blank">Buka Preview</a>
                     </div>
+                    @if($order->type === 'custom')
+                        <div class="card offer-asset">
+                            <h3>Penawaran: potongan {{ config('samawa.discount_asset') }}%</h3>
+                            <p><b>Boleh dijadikan aset katalog</b> — dapat potongan {{ config('samawa.discount_asset') }}% di akhir. Data pribadi dan foto kalian tidak ikut dipakai.</p>
+                            <form method="post" action="{{ route('client.asset', $order->token) }}" class="inline-form">
+                                @csrf
+                                @if($order->discount_asset)
+                                    <p class="small" style="margin:0 0 10px"><span class="badge green">Disetujui</span> Potongan sudah dihitung di pelunasan.</p>
+                                    <button class="btn btn-ghost btn-sm" name="agree" value="0">Batalkan</button>
+                                @else
+                                    <button class="btn btn-success" name="agree" value="1">Ya, boleh dijadikan aset</button>
+                                @endif
+                            </form>
+                        </div>
+                    @endif
                     @include('client._revision')
                     @break
 
@@ -100,7 +114,9 @@
                     <div class="card">
                         <h3>Undanganmu sudah tayang 🎉</h3>
                         <p>Tayang sampai <b>{{ $order->active_until?->locale('id')->translatedFormat('j F Y') }}</b>.</p>
-                        <div class="field"><label>Link undangan</label><input class="input" readonly value="{{ $order->publicUrl() }}" onclick="this.select()"></div>
+                        <div class="field"><label for="liveLink">Link undangan</label>
+                            <div class="copy-row"><input class="input" id="liveLink" readonly value="{{ $order->publicUrl() }}" onclick="this.select()"><button type="button" class="btn btn-secondary" data-copy-target="liveLink">Salin</button></div>
+                        </div>
                         <div class="field" style="margin-top:14px">
                             <label for="guest">Buat link per tamu (nama tampil di cover)</label>
                             <div class="toolbar"><input class="input" id="guest" placeholder="Contoh: Bapak Budi & Keluarga" style="flex:1;min-width:200px"><button type="button" class="btn btn-secondary" id="guestBtn">Salin link</button></div>
@@ -126,7 +142,7 @@
                     @break
 
                 @case('selesai')
-                    <div class="card"><h3>Masa tayang sudah berakhir</h3><p>Ingin memperpanjang? Hubungi kami via WhatsApp.</p><a class="btn btn-primary" href="https://wa.me/{{ config('samawa.admin_wa') }}?text={{ rawurlencode('Halo, saya ingin memperpanjang undangan '.$order->code) }}" target="_blank">Hubungi Admin</a></div>
+                    <div class="card"><h3>Masa tayang sudah berakhir</h3><p>Ingin memperpanjang? Hubungi kami via WhatsApp.</p><a class="btn btn-primary" href="{{ \App\Support\Fmt::waLink(config('samawa.admin_wa'), 'Halo, saya ingin memperpanjang undangan '.$order->code) }}" target="_blank">Hubungi Admin</a></div>
                     @break
 
                 @default
@@ -138,16 +154,16 @@
                 <div class="card">
                     @if($order->review)
                         <h3>Ulasanmu</h3>
-                        <div class="stars" style="color:#F59E0B">{{ str_repeat('★', $order->review->rating) }}</div>
+                        <div class="stars stars-yellow">{{ str_repeat('★', $order->review->rating) }}<span class="off">{{ str_repeat('★', 5 - $order->review->rating) }}</span></div>
                         <p>{{ $order->review->body }}</p>
                     @else
-                        <h3>Tulis ulasan, dapat diskon {{ config('samawa.discount_review') }}%</h3>
-                        <p class="muted small">Ceritakan pengalamanmu dengan jujur, minimal {{ config('samawa.review_min_sentences') }} kalimat. Diskon berlaku jika ulasan dikirim sebelum pelunasan.</p>
+                        <h3>Beri rating & ulasan</h3>
+                        <p class="muted small">Ceritakan pengalamanmu dengan jujur. Ulasanmu membantu calon pengantin lain.</p>
                         <form method="post" action="{{ route('client.review', $order->token) }}" class="form-grid">
                             @csrf
                             <div class="field"><label>Nama yang ditampilkan</label><input class="input" name="name" value="{{ old('name', $order->customer_name) }}" required maxlength="80"></div>
                             <div class="field"><label>Penilaian</label>
-                                <select class="input" name="rating">@for($i = 5; $i >= 1; $i--)<option value="{{ $i }}">{{ str_repeat('★', $i) }} ({{ $i }})</option>@endfor</select>
+                                <div class="star-input" role="radiogroup" aria-label="Penilaian">@for($i = 5; $i >= 1; $i--)<input type="radio" id="rate{{ $i }}" name="rating" value="{{ $i }}" @checked((int) old('rating', 5) === $i)><label for="rate{{ $i }}" title="{{ $i }} bintang">★</label>@endfor</div>
                             </div>
                             <div class="field"><label>Ulasan</label><textarea class="input" name="body" rows="4" required maxlength="2000">{{ old('body') }}</textarea></div>
                             <button class="btn btn-secondary" type="submit">Kirim Ulasan</button>
@@ -161,7 +177,7 @@
                     <h3>Riwayat revisi</h3>
                     @foreach($order->revisions as $r)
                         <div class="summary" style="margin-bottom:10px">
-                            <p class="small" style="margin:0 0 4px"><span class="badge {{ $r->status === 'done' ? 'green' : 'amber' }}">{{ $r->status === 'done' ? 'Selesai' : 'Diproses' }}</span> <span class="tag">{{ $r->kind === 'desain' ? 'Revisi desain' : 'Ganti kalimat' }}</span> <span class="muted">{{ $r->created_at->locale('id')->translatedFormat('j M Y, H.i') }}</span></p>
+                            <p class="small" style="margin:0 0 4px"><span class="badge {{ $r->status === 'done' ? 'green' : 'amber' }}">{{ $r->status === 'done' ? 'Selesai' : 'Diproses' }}</span> <span class="muted">{{ $r->created_at->locale('id')->translatedFormat('j M Y, H.i') }}</span></p>
                             <p style="margin:0">{{ $r->body }}</p>
                             @if($r->admin_reply)<p class="small" style="margin:6px 0 0;color:var(--sec-text)">Admin: {{ $r->admin_reply }}</p>@endif
                         </div>
@@ -181,7 +197,6 @@
                         @if($order->price)
                             <dt>Harga</dt><dd>{{ Order::rupiah($order->price) }}</dd>
                             @if($order->extra_fee)<dt>Biaya tambahan</dt><dd>{{ Order::rupiah($order->extra_fee) }}</dd>@endif
-                            @if($order->discount_review)<dt>Diskon ulasan</dt><dd>−{{ Order::rupiah($order->discountReviewAmount()) }}</dd>@endif
                             @if($order->discount_asset)<dt>Diskon aset</dt><dd>−{{ Order::rupiah($order->discountAssetAmount()) }}</dd>@endif
                             <dt>Total</dt><dd>{{ Order::rupiah($order->total()) }}</dd>
                             <dt>DP</dt><dd>{{ Order::rupiah($order->dp_amount) }} {!! $order->dp_paid_at ? '<span class="badge green">lunas</span>' : '' !!}</dd>
@@ -192,10 +207,9 @@
                     </dl>
                 </div>
                 @if($order->package)
-                    <p class="small" style="margin:14px 0 4px"><b>Revisi desain:</b> sisa {{ $order->revisionsLeft() }} dari {{ $order->revisionQuota() }}</p>
-                    <p class="small" style="margin:0"><b>Ganti kalimat/ayat:</b> sisa {{ $order->copyRevisionsLeft() }} dari {{ config('samawa.copywriting_limit') }}</p>
+                    <p class="small" style="margin:14px 0 0"><b>Revisi:</b> sisa {{ $order->revisionsLeft() }} dari {{ $order->revisionQuota() }}</p>
                 @endif
-                <a class="btn btn-ghost btn-block" style="margin-top:16px" href="https://wa.me/{{ config('samawa.admin_wa') }}?text={{ rawurlencode('Halo admin, saya ingin bertanya tentang pesanan '.$order->code) }}" target="_blank" rel="noopener">Tanya Admin via WhatsApp</a>
+                <a class="btn btn-ghost btn-block" style="margin-top:16px" href="{{ \App\Support\Fmt::waLink(config('samawa.admin_wa'), 'Halo admin, saya ingin bertanya tentang pesanan '.$order->code) }}" target="_blank" rel="noopener">Tanya Admin via WhatsApp</a>
             </div>
         </aside>
     </div>
@@ -204,6 +218,13 @@
 
 @push('scripts')
 <script>
+document.querySelectorAll('[data-copy-target]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var inp = document.getElementById(btn.dataset.copyTarget); inp.select();
+    if (navigator.clipboard) navigator.clipboard.writeText(inp.value); else document.execCommand('copy');
+    var t = btn.textContent; btn.textContent = 'Tersalin!'; setTimeout(function () { btn.textContent = t; }, 1800);
+  });
+});
 (function () {
   var b = document.getElementById('guestBtn'); if (!b) return;
   b.addEventListener('click', function () {

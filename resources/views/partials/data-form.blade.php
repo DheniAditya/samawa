@@ -123,7 +123,12 @@
                 </div>
                 <template id="tpl-rekening">@include('partials.data-row-rekening', ['i' => '__I__', 'r' => []])</template>
                 <button type="button" class="btn btn-secondary btn-sm" data-add="rekening" style="margin:10px 0 12px">+ Tambah rekening / e-wallet</button>
-                <div class="field"><label>Alamat kirim kado (opsional)</label><textarea class="input" name="data[gift][alamat_kado]" rows="2" maxlength="300">{{ $d('gift.alamat_kado') }}</textarea></div>
+                <p class="small muted" style="margin:0 0 6px"><strong>Alamat kirim kado (opsional)</strong></p>
+                <div class="form-grid two">
+                    <div class="field"><label>Nama penerima</label><input class="input" name="data[gift][kado_nama]" maxlength="120" value="{{ $d('gift.kado_nama') }}" placeholder="Kosongkan = nama mempelai wanita"></div>
+                    <div class="field"><label>Nomor HP penerima</label><input class="input" name="data[gift][kado_hp]" maxlength="20" inputmode="tel" value="{{ $d('gift.kado_hp') }}" placeholder="Contoh: 6281234567890"></div>
+                </div>
+                <div class="field"><label>Alamat</label><textarea class="input" name="data[gift][alamat_kado]" rows="2" maxlength="300">{{ $d('gift.alamat_kado') }}</textarea></div>
             </div>
         @endif
 

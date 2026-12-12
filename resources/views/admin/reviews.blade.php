@@ -8,7 +8,7 @@
     <tbody>
     @forelse($reviews as $r)
         <tr>
-            <td>{{ $r->name }}</td><td class="stars" style="color:#F59E0B;white-space:nowrap">{{ str_repeat('★', $r->rating) }}</td>
+            <td>{{ $r->name }}</td><td class="stars" style="color:#FACC15;white-space:nowrap">{{ str_repeat('★', $r->rating) }}</td>
             <td style="max-width:420px">{{ $r->body }}</td>
             <td><a href="{{ route('admin.orders.show', $r->order_id) }}">{{ $r->order?->code }}</a></td>
             <td class="toolbar">

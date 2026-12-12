@@ -44,7 +44,7 @@
                 <div class="form-grid two">
                     <div class="field"><label for="name">Nama</label><input class="input" id="name" name="customer_name" value="{{ old('customer_name') }}" required maxlength="80"></div>
                     <div class="field"><label for="wa">Nomor WhatsApp</label><input class="input" id="wa" name="customer_wa" value="{{ old('customer_wa') }}" required maxlength="20" inputmode="tel" placeholder="08xxxxxxxxxx"></div>
-                    <div class="field" style="grid-column:1/-1"><label for="email">Email (opsional)</label><input class="input" id="email" type="email" name="customer_email" value="{{ old('customer_email') }}" maxlength="120"></div>
+                    <div class="field" style="grid-column:1/-1"><label for="email">Email (opsional)</label><input class="input" id="email" type="text" inputmode="email" autocomplete="email" name="customer_email" value="{{ old('customer_email') }}" maxlength="120" placeholder="Boleh dikosongkan"></div>
                 </div>
             </div>
         </div>
@@ -60,9 +60,13 @@
                         <dt>DP minimal {{ config('samawa.dp_percent') }}%</dt><dd id="sumDp">-</dd>
                     </dl>
                 </div>
+<<<<<<< HEAD
                 <label class="check" style="margin:14px 0;border:0;padding:0;background:none;align-items:flex-start">
                     <input type="checkbox" required style="margin-top:4px"> <span class="small">Saya telah membaca dan memahami rincian paket undangan digital yang saya pilih</span>
                 </label>
+=======
+                <p class="small muted" style="margin:14px 0">Revisi desain mengikuti kuota paket yang dipilih.</p>
+>>>>>>> 8cb7006b4dd39b9212816f1b1b0d1fb6aed6e6da
                 <button class="btn btn-primary btn-block" type="submit">Buat Pesanan</button>
                 <p class="small muted" style="margin:10px 0 0">Setelah pesanan dibuat, kamu mendapat tautan pribadi untuk tahap selanjutnya.</p>
             </div>

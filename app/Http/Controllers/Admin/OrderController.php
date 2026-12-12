@@ -79,7 +79,6 @@ class OrderController extends Controller
         ]);
         $package = Package::findOrFail($v['package_id']);
         $order->fill($v);
-        $order->discount_review = $request->boolean('discount_review');
         $order->discount_asset = $request->boolean('discount_asset');
         $order->sections = SiteController::normalizeSections($package, $v['sections'] ?? []);
         $order->setRelation('package', $package);

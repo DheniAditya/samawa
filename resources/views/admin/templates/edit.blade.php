@@ -60,6 +60,7 @@
             <div class="field"><label>Font nama mempelai</label><select class="input" name="theme[title]"><option value="heading" @selected(($th['title'] ?? '') === 'heading')>Font judul</option><option value="script" @selected(($th['title'] ?? '') === 'script')>Font script</option></select></div>
             <div class="field"><label>Gaya kartu</label><select class="input" name="theme[card]">@foreach(TC::CARDS as $k => $l)<option value="{{ $k }}" @selected(($th['card'] ?? '') === $k)>{{ $l }}</option>@endforeach</select></div>
             <div class="field"><label>Bentuk foto</label><select class="input" name="theme[photo]">@foreach(TC::PHOTOS as $k => $l)<option value="{{ $k }}" @selected(($th['photo'] ?? '') === $k)>{{ $l }}</option>@endforeach</select></div>
+            <div class="field"><label>Foto contoh (demo)</label><select class="input" name="theme[photo_set]"><option value="">Otomatis dari warna utama</option>@foreach(['blue' => 'Biru', 'green' => 'Hijau', 'sage' => 'Sage / teal', 'warm' => 'Hangat (krem, emas, cokelat)', 'pink' => 'Pink / ungu / merah', 'neutral' => 'Netral'] as $k => $l)<option value="{{ $k }}" @selected(($th['photo_set'] ?? '') === $k)>{{ $l }}</option>@endforeach</select></div>
         </div>
         <label class="check"><input type="checkbox" name="theme[title_italic]" value="1" @checked($th['title_italic'] ?? false)> Judul miring (italic)</label>
         <p class="small muted" style="margin:0">Nama font mengikuti Google Fonts. Font yang tidak ada di Google Fonts ganti dengan yang mirip.</p>

@@ -73,7 +73,7 @@
                 <div class="toolbar">{!! $act('verify_full', 'Verifikasi pelunasan & tayangkan') !!}</div>
                 @break
             @case('aktif')
-                <p>Tayang di <a href="{{ $order->publicUrl() }}" target="_blank">{{ $order->publicUrl() }}</a> sampai <b>{{ $order->active_until?->locale('id')->translatedFormat('j F Y') }}</b>.</p>
+                <p>Tayang di <a href="{{ $order->publicUrl() }}" target="_blank">{{ $order->publicUrl() }}</a> <button type="button" class="btn btn-ghost btn-sm" data-url="{{ $order->publicUrl() }}" onclick="navigator.clipboard&&navigator.clipboard.writeText(this.dataset.url);this.textContent='Tersalin!'">Salin link</button> sampai <b>{{ $order->active_until?->locale('id')->translatedFormat('j F Y') }}</b>.</p>
                 <form method="post" action="{{ route('admin.orders.action', $order) }}" class="toolbar">@csrf<input type="hidden" name="act" value="extend">
                     <input class="input" type="number" name="days" value="30" min="1" style="width:100px"><button class="btn btn-secondary btn-sm">Perpanjang (hari)</button>
                 </form>
@@ -97,10 +97,10 @@
 
     {{-- Revisi --}}
     <div class="card">
-        <h3>Revisi <span class="muted small">desain {{ $order->revisions_used }}/{{ $order->revisionQuota() }} · kalimat {{ $order->copy_revisions_used }}/{{ config('samawa.copywriting_limit') }}</span></h3>
+        <h3>Revisi <span class="muted small">desain {{ $order->revisions_used }}/{{ $order->revisionQuota() }}</span></h3>
         @forelse($order->revisions as $r)
             <div class="summary" style="margin-bottom:10px">
-                <p class="small" style="margin:0 0 6px"><span class="badge {{ $r->status === 'done' ? 'green' : 'amber' }}">{{ $r->status === 'done' ? 'Selesai' : 'Terbuka' }}</span> <span class="tag">{{ $r->kind }}</span> <span class="muted">{{ $r->created_at->locale('id')->translatedFormat('j M Y H.i') }}</span></p>
+                <p class="small" style="margin:0 0 6px"><span class="badge {{ $r->status === 'done' ? 'green' : 'amber' }}">{{ $r->status === 'done' ? 'Selesai' : 'Terbuka' }}</span> <span class="muted">{{ $r->created_at->locale('id')->translatedFormat('j M Y H.i') }}</span></p>
                 <p style="margin:0;white-space:pre-line">{{ $r->body }}</p>
                 @if($r->status === 'open')
                     <form method="post" action="{{ route('admin.revisions.done', $r) }}" class="toolbar" style="margin-top:10px">@csrf
@@ -146,7 +146,7 @@
     @if($order->review)
         <div class="card">
             <h3>Ulasan klien</h3>
-            <div class="stars" style="color:#F59E0B">{{ str_repeat('★', $order->review->rating) }}</div>
+            <div class="stars" style="color:#FACC15">{{ str_repeat('★', $order->review->rating) }}</div>
             <p>{{ $order->review->body }}</p>
             <form method="post" action="{{ route('admin.reviews.toggle', $order->review) }}">@csrf<button class="btn btn-ghost btn-sm">{{ $order->review->is_published ? 'Sembunyikan dari situs' : 'Tampilkan di situs' }}</button></form>
         </div>
@@ -160,7 +160,6 @@
         <h3 style="margin:0">Rincian pesanan</h3>
         <div class="summary"><dl>
             <dt>Subtotal</dt><dd>{{ Order::rupiah($order->subtotal()) }}</dd>
-            @if($order->discount_review)<dt>Diskon ulasan</dt><dd>−{{ Order::rupiah($order->discountReviewAmount()) }}</dd>@endif
             @if($order->discount_asset)<dt>Diskon aset</dt><dd>−{{ Order::rupiah($order->discountAssetAmount()) }}</dd>@endif
             <dt>Total</dt><dd>{{ Order::rupiah($order->total()) }}</dd>
             <dt>DP</dt><dd>{{ Order::rupiah($order->dp_amount) }} {!! $order->dp_paid_at ? '<span class="badge green">✓</span>' : '' !!}</dd>
@@ -180,7 +179,6 @@
             <div class="field"><label>Biaya tambahan</label><input class="input" type="number" name="extra_fee" value="{{ $order->extra_fee }}" min="0" step="1000"></div>
         </div>
         <div class="field"><label>Nominal DP</label><input class="input" type="number" name="dp_amount" value="{{ $order->dp_amount }}" min="0" step="1000"></div>
-        <label class="check"><input type="checkbox" name="discount_review" value="1" @checked($order->discount_review)> Diskon ulasan {{ config('samawa.discount_review') }}%</label>
         <label class="check"><input type="checkbox" name="discount_asset" value="1" @checked($order->discount_asset)> Diskon aset {{ config('samawa.discount_asset') }}%</label>
         <div class="field"><label>Section ({{ $order->package?->effectiveQuota() }} kuota)</label>
             <div class="checks" style="grid-template-columns:1fr">

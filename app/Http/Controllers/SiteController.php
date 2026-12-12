@@ -108,7 +108,6 @@ class SiteController extends Controller
             'customer_wa' => $v['customer_wa'],
             'customer_email' => $v['customer_email'] ?? null,
             'custom_brief' => $v['custom_brief'],
-            'discount_asset' => $request->boolean('asset_ok'),
             'sections' => array_keys($package->availableSections()),
             'data' => Order::starterData(),
         ]);

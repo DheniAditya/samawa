@@ -105,4 +105,63 @@ class Template extends Model
 
         return 'https://fonts.googleapis.com/css2?'.$q.'&display=swap';
     }
+
+    /** Set foto contoh (demo) yang senada dengan warna tema. Bisa dipaksa lewat theme.photo_set. */
+    public const PHOTO_SETS = [
+        'blue' => ['w-daisy-lilac', 'm-sea-glasses', 'w-mum-mint', 'm-blazer-city'],
+        'green' => ['w-aodai-green', 'm-grey-garden', 'w-crown-sage', 'm-tux-garden'],
+        'sage' => ['w-mum-mint', 'm-tux-garden', 'w-lily-field', 'm-blazer-city'],
+        'warm' => ['w-daisy-warm', 'm-grey-garden', 'w-daisy-sun', 'm-tux-garden'],
+        'pink' => ['w-pink-bouquet', 'm-tux-garden', 'w-daisy-lilac', 'm-blazer-city'],
+        'neutral' => ['w-lily-field', 'm-blazer-city', 'w-crown-sage', 'm-tux-garden'],
+    ];
+
+    public function photoSet(): string
+    {
+        $set = $this->t('photo_set');
+        if ($set && isset(self::PHOTO_SETS[$set])) {
+            return $set;
+        }
+        $hex = ltrim((string) ($this->t('colors.primary') ?: '#888888'), '#');
+        if (strlen($hex) !== 6) {
+            return 'neutral';
+        }
+        [$r, $g, $b] = array_map(fn ($i) => hexdec(substr($hex, $i, 2)) / 255, [0, 2, 4]);
+        $max = max($r, $g, $b);
+        $min = min($r, $g, $b);
+        $d = $max - $min;
+        $l = ($max + $min) / 2;
+        $sat = $d == 0 ? 0 : $d / (1 - abs(2 * $l - 1));
+        if ($sat < 0.15 || $d < 0.06) {
+            return 'neutral';
+        }
+        $h = match (true) {
+            $max == $r => 60 * fmod((($g - $b) / $d), 6),
+            $max == $g => 60 * ((($b - $r) / $d) + 2),
+            default => 60 * ((($r - $g) / $d) + 4),
+        };
+        $h = $h < 0 ? $h + 360 : $h;
+
+        return match (true) {
+            $h < 18 || $h >= 330 => 'pink',
+            $h < 58 => 'warm',
+            $h < 150 => 'green',
+            $h < 195 => 'sage',
+            $h < 262 => 'blue',
+            default => 'pink',
+        };
+    }
+
+    /** ['wanita' => path, 'pria' => path, 'galeri' => [6 path]] */
+    public function demoPhotos(): array
+    {
+        [$w, $m, $w2, $m2] = self::PHOTO_SETS[$this->photoSet()];
+        $p = fn ($n) => "img/demo/{$n}.jpg";
+
+        return [
+            'wanita' => $p($w),
+            'pria' => $p($m),
+            'galeri' => [$p($w), $p($m), 'img/demo/g1.jpg', $p($w2), 'img/demo/g6.jpg', $p($m2)],
+        ];
+    }
 }
