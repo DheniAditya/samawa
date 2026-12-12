@@ -185,7 +185,7 @@ class TemplateController extends Controller
             unset($theme['cover']['m_text_y']);
         }
         $theme['cover']['shade'] = $request->boolean('use_shade');
-        foreach (['thumb_text_y', 'm_pos'] as $keep) {
+        foreach (['thumb_text_y', 'm_pos', 'light'] as $keep) {
             if (isset($template->theme['cover'][$keep])) {
                 $theme['cover'][$keep] = $template->theme['cover'][$keep];
             }

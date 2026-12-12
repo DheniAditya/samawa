@@ -1,0 +1,21 @@
+.orn{transform-box:fill-box;animation-fill-mode:both}
+.orn-swing{transform-origin:50% 0;animation:o-in 1.6s ease-out both,o-swing 6s ease-in-out infinite alternate}
+.orn-grow{transform-origin:50% 100%;animation:o-grow 1.8s cubic-bezier(.2,.7,.2,1) both,o-breathe 7s ease-in-out infinite alternate}
+.orn-sway-l{transform-origin:0 100%;animation:o-in 1.6s ease-out both,o-sway 6.5s ease-in-out infinite alternate}
+.orn-sway-r{transform-origin:100% 100%;animation:o-in 1.6s ease-out both,o-sway-r 6.5s ease-in-out infinite alternate}
+.orn-breathe{transform-origin:50% 50%;animation:o-in 1.6s ease-out both,o-breathe 6s ease-in-out infinite alternate}
+.orn-top{animation:none}
+.orn-still{animation:o-in .8s ease-out both}
+.orn-soft{transform-origin:50% 50%;animation:o-in .7s ease-out both,o-soft 8s ease-in-out infinite alternate}
+.orn-float{transform-origin:50% 50%;animation:o-in 1.2s ease-out both,o-float 4.5s ease-in-out infinite alternate}
+.orn-draw path,.orn-draw rect,.orn-draw line,.orn-draw polyline,.orn-draw circle,.orn-draw ellipse{stroke-dasharray:1;stroke-dashoffset:1;animation:o-draw 4s ease-in-out forwards}
+@keyframes o-in{from{opacity:0}to{opacity:1}}
+@keyframes o-grow{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@keyframes o-swing{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+@keyframes o-sway{from{transform:rotate(-1.8deg)}to{transform:rotate(1.6deg)}}
+@keyframes o-sway-r{from{transform:rotate(1.8deg)}to{transform:rotate(-1.6deg)}}
+@keyframes o-breathe{from{transform:scale(1)}to{transform:scale(1.035)}}
+@keyframes o-float{from{transform:translateY(0) rotate(0)}to{transform:translateY(-6px) rotate(4deg)}}
+@keyframes o-soft{from{transform:scale(1)}to{transform:scale(1.012)}}
+@keyframes o-draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.orn,.orn *{animation:none!important;stroke-dasharray:none!important}}

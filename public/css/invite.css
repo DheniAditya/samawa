@@ -395,7 +395,7 @@ h1,h2,h3{margin:0;font-weight:500}
 /* artwork cover (ilustrasi): layar penuh seperti cover, teks di tengah */
 .band-art .sec.band{min-height:100vh;min-height:100svh;padding:var(--band-top-m,110px) 22px 96px;background-position:center var(--cover-m-pos,top)}
 @media (min-width:760px){.band-art .sec.band{padding-top:var(--band-top,110px);background-position:var(--cover-x,50%) center}}
-.band-art .band > .wrap{--text:var(--cover-text);color:var(--cover-text);max-width:330px}
+.band-art .band > .wrap{--text:var(--cover-text);color:var(--cover-text);max-width:290px}
 @media (min-width:760px){.band-art .band > .wrap{max-width:560px}}
 .band-art .band > .wrap::before{content:"";position:absolute;z-index:-1;inset:-30px -18px;background:radial-gradient(closest-side,var(--cover-backdrop) 62%,transparent);pointer-events:none}
 .band-art .band .lead,.band-art .band .credit,.band-art .band .muted-sm{color:var(--cover-text);opacity:.82}
@@ -495,3 +495,10 @@ h1,h2,h3{margin:0;font-weight:500}
 @media print{.photo-all::before{display:none}}
 .photo-all.card-arch .band > .wrap{border-radius:220px 220px 26px 26px;padding-top:84px}
 @media (min-width:760px){.photo-all.card-arch .band > .wrap{border-radius:260px 260px 30px 30px/200px 200px 30px 30px}}
+
+/* cover bertulisan terang (mis. Langit Kamomil): tombol & nama penutup ikut terang */
+.cover-light .sec-cover .btn-primary{background:#fff;color:var(--primary);border-color:#fff}
+.cover-light.band-art .band .thanks-names,.cover-light.band-art .band .sec-title{color:var(--cover-text)}
+.cover-light.band-art .band .thanks .eyebrow{color:var(--accent-d)}
+/* kartu bergaya garis tepi tetap berlatar terang di atas pola atau section gelap */
+.card-outline.sx-bg-soft .card,.card-outline.sx-altdark .sec.alt:not(.band) .card{background:color-mix(in srgb,var(--surface) 92%,transparent)}

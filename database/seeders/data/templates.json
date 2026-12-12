@@ -4611,5 +4611,378 @@
    "center_color": "#F6EDDE",
    "center_color_m": "#F6EDDE"
   }
+ },
+ {
+  "slug": "langit-kamomil",
+  "name": "Langit Kamomil",
+  "category": "Floral",
+  "description": "Padang kamomil putih berkuncup kuning tumbuh di bawah langit kobalt; sejuk, segar, dan riang.",
+  "sort": 50,
+  "tags": [
+   "biru",
+   "kobalt",
+   "kamomil",
+   "daisy",
+   "padang bunga",
+   "kuning"
+  ],
+  "cover_path": "templates/langit-kamomil/cover.jpg",
+  "thumb_path": "templates/langit-kamomil/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/langit-kamomil/bg.jpg",
+  "orn_path": "templates/langit-kamomil/orn.svg",
+  "corners": {
+   "l": "templates/langit-kamomil/corner-l.svg",
+   "r": "templates/langit-kamomil/corner-r.svg"
+  },
+  "cover_m_path": "templates/langit-kamomil/cover-m.jpg",
+  "bg_m_path": "templates/langit-kamomil/bg-m.jpg",
+  "orn_m_path": "templates/langit-kamomil/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#EEF3FB",
+    "alt": "#E3EBF8",
+    "surface": "#FFFFFF",
+    "text": "#14275A",
+    "muted": "#55658E",
+    "primary": "#1F4FA8",
+    "on_primary": "#FFFFFF",
+    "accent": "#D9970E",
+    "line": "#D3DDF0"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Pinyon Script",
+    "body": "Jost"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 44,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 45,
+    "m_pos": "center",
+    "thumb_text_y": 45,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "art",
+    "head": "script",
+    "divider": "flower",
+    "edge": "wave",
+    "bg": "plain",
+    "alt_dark": true,
+    "accent_dark": "#F5C042"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Pinyon Script",
+    "Jost"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#2451AC",
+   "center_color_m": "#2451AC"
+  }
+ },
+ {
+  "slug": "marguerite",
+  "name": "Marguerite",
+  "category": "Floral",
+  "description": "Daisy putih besar bergaya lukisan datar di atas biru cerah, dengan panel bundar putih di tengah.",
+  "sort": 51,
+  "tags": [
+   "biru",
+   "daisy",
+   "putih",
+   "cerah",
+   "lukisan",
+   "segar"
+  ],
+  "cover_path": "templates/marguerite/cover.jpg",
+  "thumb_path": "templates/marguerite/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/marguerite/bg.jpg",
+  "orn_path": "templates/marguerite/orn.svg",
+  "corners": {
+   "l": "templates/marguerite/corner-l.svg",
+   "r": "templates/marguerite/corner-r.svg"
+  },
+  "cover_m_path": "templates/marguerite/cover-m.jpg",
+  "bg_m_path": "templates/marguerite/bg-m.jpg",
+  "orn_m_path": "templates/marguerite/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFFFFF",
+    "alt": "#EAF3FD",
+    "surface": "#FFFFFF",
+    "text": "#123A6B",
+    "muted": "#587594",
+    "primary": "#2E7BDA",
+    "on_primary": "#FFFFFF",
+    "accent": "#D9951A",
+    "line": "#CFE1F6"
+   },
+   "fonts": {
+    "heading": "Playfair Display",
+    "script": "Great Vibes",
+    "body": "Poppins"
+   },
+   "title": "head",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#123A6B",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "sun",
+    "edge": "scallop",
+    "bg": "soft",
+    "alt_dark": false,
+    "panel": "circle",
+    "panel_fill": "#ffffff",
+    "panel_stroke": "#2E7BDA",
+    "img": "templates/marguerite/pattern.jpg",
+    "img_m": "templates/marguerite/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Playfair Display",
+    "Great Vibes",
+    "Poppins"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#F9FAFE",
+   "center_color_m": "#F9FAFE"
+  }
+ },
+ {
+  "slug": "delima-bloom",
+  "name": "Delima Bloom",
+  "category": "Floral",
+  "description": "Bunga lima kelopak merah delima dan merah muda bertabur daun teal, ranting kelabu, dan buah beri di atas putih hangat.",
+  "sort": 52,
+  "tags": [
+   "merah",
+   "merah muda",
+   "bunga",
+   "daun teal",
+   "putih",
+   "manis"
+  ],
+  "cover_path": "templates/delima-bloom/cover.jpg",
+  "thumb_path": "templates/delima-bloom/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/delima-bloom/bg.jpg",
+  "orn_path": "templates/delima-bloom/orn.svg",
+  "corners": {
+   "l": "templates/delima-bloom/corner-l.svg",
+   "r": "templates/delima-bloom/corner-r.svg"
+  },
+  "cover_m_path": "templates/delima-bloom/cover-m.jpg",
+  "bg_m_path": "templates/delima-bloom/bg-m.jpg",
+  "orn_m_path": "templates/delima-bloom/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFFFFF",
+    "alt": "#FBF0EE",
+    "surface": "#FFFFFF",
+    "text": "#3A2328",
+    "muted": "#7A5F63",
+    "primary": "#C8202B",
+    "on_primary": "#FFFFFF",
+    "accent": "#2F4A4A",
+    "line": "#F0D4D0"
+   },
+   "fonts": {
+    "heading": "DM Serif Display",
+    "script": "Allura",
+    "body": "Lato"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "square",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#3A2328",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "framed",
+    "divider": "flower",
+    "edge": "wave",
+    "bg": "soft",
+    "alt_dark": false,
+    "panel": "oval",
+    "panel_fill": "#ffffff",
+    "panel_stroke": "#C8202B",
+    "img": "templates/delima-bloom/pattern.jpg",
+    "img_m": "templates/delima-bloom/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "DM Serif Display",
+    "Allura",
+    "Lato"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#FEFEFE",
+   "center_color_m": "#FEFEFE"
+  }
+ },
+ {
+  "slug": "violeta",
+  "name": "Violeta",
+  "category": "Ceria",
+  "description": "Bunga retro ungu tua, ungu, dan lavender bertumpuk di atas krem, dengan panel kotak berbingkai ganda.",
+  "sort": 53,
+  "tags": [
+   "ungu",
+   "lavender",
+   "retro",
+   "bunga",
+   "krem",
+   "groovy"
+  ],
+  "cover_path": "templates/violeta/cover.jpg",
+  "thumb_path": "templates/violeta/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/violeta/bg.jpg",
+  "orn_path": "templates/violeta/orn.svg",
+  "corners": {
+   "l": "templates/violeta/corner-l.svg",
+   "r": "templates/violeta/corner-r.svg"
+  },
+  "cover_m_path": "templates/violeta/cover-m.jpg",
+  "bg_m_path": "templates/violeta/bg-m.jpg",
+  "orn_m_path": "templates/violeta/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF7EE",
+    "alt": "#EEE8F6",
+    "surface": "#FFFFFF",
+    "text": "#2C1B5C",
+    "muted": "#685B88",
+    "primary": "#4A3289",
+    "on_primary": "#FFFFFF",
+    "accent": "#7E63B8",
+    "line": "#DCD3EC"
+   },
+   "fonts": {
+    "heading": "Fraunces",
+    "script": "Sacramento",
+    "body": "Nunito"
+   },
+   "title": "head",
+   "title_italic": true,
+   "card": "outline",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#2C1B5C",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "stacked",
+    "divider": "flower",
+    "edge": "arch",
+    "bg": "soft",
+    "alt_dark": true,
+    "accent_dark": "#D9CCF5",
+    "panel": "rect",
+    "panel_fill": "#FBF7EE",
+    "panel_stroke": "#4A3289",
+    "img": "templates/violeta/pattern.jpg",
+    "img_m": "templates/violeta/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Fraunces",
+    "Sacramento",
+    "Nunito"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#F8F4ED",
+   "center_color_m": "#F8F4ED"
+  }
  }
 ]
