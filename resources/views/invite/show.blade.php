@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{{ $t->googleFontsUrl() }}">
-<link rel="stylesheet" href="{{ asset('css/invite.css') }}?v=3">
+<link rel="stylesheet" href="{{ asset('css/invite.css') }}?v=4">
 <style>
 :root{
   --bg:{{ $c['bg'] ?? '#fff' }}; --alt:{{ $c['alt'] ?? '#f7f7f7' }}; --surface:{{ $c['surface'] ?? '#fff' }};
@@ -94,7 +94,7 @@ window.INV = {
   petal: @json($c['accent'] ?? '#ffffff'),
 };
 </script>
-@unless($print)<script src="{{ asset('js/invite.js') }}?v=2" defer></script>@endunless
+@unless($print)<script src="{{ asset('js/invite.js') }}?v=3" defer></script>@endunless
 @if($print)<script>window.addEventListener('load',()=>setTimeout(()=>window.print(),600));</script>@endif
 </body>
 </html>

@@ -266,6 +266,88 @@ h1,h2,h3{margin:0;font-weight:500}
 /* kilau kecil yang berkelip di tiap section */
 .spark{position:absolute;z-index:0;width:10px;height:10px;pointer-events:none;color:var(--accent);background:currentColor;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);opacity:0;animation:spark 5.5s ease-in-out infinite}
 @keyframes spark{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:.85;transform:scale(var(--s,1)) rotate(45deg) translateY(-6px)}}
+
+/* ---------- Ornamen hidup pada elemen (dibuat invite.js, warna dari tema) ---------- */
+.o-sprig,.o-bloom,.o-heart,.o-drift,.live-ic svg{display:block;width:100%;height:100%;overflow:visible}
+.o-stem{fill:none;stroke:var(--primary);stroke:color-mix(in srgb,var(--primary) 70%,var(--accent));stroke-width:1.6;stroke-linecap:round}
+.o-leaf{fill:var(--primary);fill:color-mix(in srgb,var(--primary) 62%,var(--accent));opacity:.82}
+.o-pet{fill:var(--accent);opacity:.9}
+.o-mid,.o-fl{fill:var(--primary)}
+.is-dark .o-mid{fill:var(--text)}
+.o-ic{fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.is-anim .card{overflow:visible}
+/* pembatas judul: bunga mekar lalu berputar */
+.divider .o-bloom{width:20px;height:20px;transform:scale(0) rotate(-120deg);transition:transform 1.2s cubic-bezier(.3,1.5,.5,1) .35s}
+.sec-head.in .divider .o-bloom,.thanks.in .divider .o-bloom{transform:none}
+.is-anim .sec-head.in .divider .o-bloom,.is-anim .thanks.in .divider .o-bloom{animation:spin 26s linear 1.6s infinite}
+/* ranting di sudut kartu */
+.sprig{position:absolute;z-index:2;width:58px;height:58px;pointer-events:none}
+.sprig svg{transform-origin:5% 95%;transform:scale(0) rotate(-25deg);transition:transform 1.3s cubic-bezier(.2,.8,.3,1.25)}
+.in > .sprig svg,.in .photo-frame .sprig svg{transform:none;animation:twig 6s ease-in-out 1.4s infinite alternate}
+.sprig-a{left:-16px;bottom:-14px}
+.sprig-b{right:-16px;top:-14px;transform:rotate(180deg)}
+.card-arch .sprig-b{top:auto;bottom:-14px;transform:scaleX(-1)}
+.sprig-b svg{animation-delay:2.1s!important}
+@keyframes twig{from{transform:rotate(-4deg)}to{transform:rotate(5deg) scale(1.04)}}
+/* foto mempelai */
+.photo-frame{position:relative;width:max-content;margin:0 auto 18px}
+.photo-frame .photo{margin:0}
+.halo{position:absolute;inset:-11px;border:1.5px dotted var(--accent);border-radius:50%;opacity:0;transition:opacity 1s ease .6s;pointer-events:none}
+.photo-arch .halo{border-radius:999px 999px 22px 22px}
+.photo-rounded .halo{border-radius:30px}
+.photo-square .halo{border-radius:0}
+.in .halo{opacity:.8}
+.is-anim .in .halo{animation:halo 4s ease-in-out 1.2s infinite}
+.photo-circle.is-anim .in .halo{animation:spin 30s linear infinite}
+@keyframes halo{50%{inset:-16px;opacity:.35}}
+.sprig-p1{left:-34px;bottom:-12px;width:70px;height:70px}
+.sprig-p2{right:-34px;top:-12px;width:70px;height:70px;transform:rotate(180deg)}
+.sprig-p2 svg{animation-delay:2s!important}
+/* kisah: hati berdenyut */
+.moment-heart{position:absolute;left:50%;top:-13px;width:26px;height:26px;margin-left:-13px;z-index:2;background:var(--surface);border-radius:50%;padding:4px;box-shadow:0 0 0 1px var(--line)}
+.moment-heart svg{transform:scale(0);transition:transform .8s cubic-bezier(.3,1.6,.5,1) .3s}
+.moment.in .moment-heart svg{transform:none;animation:beat 1.6s ease-in-out 1.2s infinite}
+.card-arch .moment-heart{top:-8px}
+@keyframes beat{0%,60%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(.95)}45%{transform:scale(1.15)}}
+/* ikon kecil hidup */
+.live-ic{display:block;width:30px;height:30px;margin:0 auto 8px}
+.ic-wiggle svg{animation:wiggle 4s ease-in-out 1s infinite;transform-origin:50% 80%}
+.ic-bounce svg{animation:bounce 2.2s cubic-bezier(.3,0,.4,1) infinite;transform-origin:50% 100%}
+@keyframes wiggle{0%,72%,100%{transform:none}78%{transform:rotate(-12deg) scale(1.1)}84%{transform:rotate(10deg) scale(1.1)}90%{transform:rotate(-6deg)}}
+@keyframes bounce{0%,100%{transform:translateY(0) scale(1,1)}45%{transform:translateY(-7px) scale(.96,1.04)}60%{transform:translateY(0) scale(1.08,.92)}}
+/* untaian bunga menggantung */
+.garland{position:absolute;z-index:1;left:0;right:0;top:0;height:0;pointer-events:none}
+.strand{position:absolute;top:0;width:18px;margin-left:-9px;transform-origin:50% 0;animation:swing 4s ease-in-out infinite alternate;opacity:0;transition:opacity 1.2s ease}
+.sec-in .strand{opacity:.9}
+.strand::before{content:"";position:absolute;left:50%;top:0;bottom:14px;width:1px;background:var(--accent);opacity:.55}
+.strand .o-bloom{position:absolute;bottom:0;left:0;width:18px;height:18px}
+.strand-x .o-bloom{width:13px;height:13px;left:2.5px}
+@keyframes swing{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+@media (max-width:759px){.strand:nth-child(2),.strand:nth-child(5){display:none}}
+/* daun melayang */
+.drift{position:absolute;z-index:0;width:18px;height:13px;pointer-events:none;opacity:0;animation:drift-l 16s linear infinite}
+.drift-r{animation-name:drift-r}
+@keyframes drift-l{0%{opacity:0;transform:translate(0,-20px) rotate(0)}12%{opacity:.6}50%{transform:translate(40px,60px) rotate(160deg)}88%{opacity:.5}100%{opacity:0;transform:translate(-10px,150px) rotate(320deg)}}
+@keyframes drift-r{0%{opacity:0;transform:translate(0,-20px) rotate(0) scaleX(-1)}12%{opacity:.6}50%{transform:translate(-40px,60px) rotate(-160deg) scaleX(-1)}88%{opacity:.5}100%{opacity:0;transform:translate(10px,150px) rotate(-320deg) scaleX(-1)}}
+/* penutup */
+.thanks{position:relative;padding-bottom:8px}
+.sprig-t1{left:-4px;bottom:6px;width:80px;height:80px}
+.sprig-t2{right:-4px;bottom:6px;width:80px;height:80px;transform:scaleX(-1)}
+.sprig-t2 svg{animation-delay:2s!important}
+.hearts-up{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:-1}
+.h-up{position:absolute;bottom:-20px;width:16px;height:16px;opacity:0;animation:rise 8s ease-in infinite}
+@keyframes rise{0%{opacity:0;transform:translateY(0) scale(var(--hs,1))}15%{opacity:.45}100%{opacity:0;transform:translateY(-260px) translateX(18px) rotate(20deg) scale(var(--hs,1))}}
+.is-anim .thanks.in .thanks-names{background:linear-gradient(100deg,var(--primary) 40%,var(--accent) 50%,var(--primary) 60%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 6s ease-in-out 1s infinite}
+.is-dark.is-anim .thanks.in .thanks-names{background-image:linear-gradient(100deg,var(--text) 40%,var(--accent) 50%,var(--text) 60%)}
+@keyframes sheen{0%{background-position:100% 0}60%,100%{background-position:0 0}}
+/* hitung mundur: kotak mengapung bergantian */
+.is-anim .countdown.in div{animation:float 4.5s ease-in-out infinite}
+.is-anim .countdown.in div:nth-child(2){animation-delay:-1.1s}
+.is-anim .countdown.in div:nth-child(3){animation-delay:-2.2s}
+.is-anim .countdown.in div:nth-child(4){animation-delay:-3.3s}
+@media (max-width:759px){.sprig{width:46px;height:46px}.sprig-a{left:-10px}.sprig-b{right:-10px}.sprig-p1,.sprig-p2{width:58px;height:58px}.sprig-p1{left:-28px}.sprig-p2{right:-28px}.sprig-t1,.sprig-t2{bottom:-40px;width:60px;height:60px}}
+/* hemat baterai: jeda semua gerak di section yang tidak terlihat */
+.is-anim .sec:not(.sec-cover):not(.sec-vis) *,.is-anim .sec:not(.sec-cover):not(.sec-vis) *::before,.is-anim .sec:not(.sec-cover):not(.sec-vis) *::after{animation-play-state:paused!important}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.is-anim *{animation:none!important}#petals{display:none}.scroll-hint span{animation:none}}
 
 /* ---------- Layar lebar ---------- */
