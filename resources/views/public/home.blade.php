@@ -155,7 +155,7 @@
             <div>
                 <p class="kicker">Full Custom</p>
                 <h2>Punya contoh desain, sketsa, atau poster yang kamu suka?</h2>
-                <p class="section-sub">Kirim referensinya, kita wujudkan idemu menjadi undangan yang hingga siap dibagikan. Konsultasi gratis, harga dihitung per section dan revisi.</p>
+                <p class="section-sub">Kirim referensinya, kita wujudkan idemu menjadi undangan digital dan siap dibagikan. Konsultasi gratis, harga dihitung per section dan revisi.</p>
                 <ol class="custom-steps">
                     <li><b>Kirim referensi</b><span>Contoh, sketsa, warna, atau tema yang kamu inginkan.</span></li>
                     <li><b>Konsultasi</b><span>Konsultasikan dengan admin sepuasnya.</span></li>

@@ -8,7 +8,7 @@
 <div class="container page">
     <a href="{{ url('/') }}#katalog" class="small">&larr; Kembali ke katalog</a>
     <h1 class="page-title" style="margin-top:10px">Pesan desain {{ $template->name }}</h1>
-    <p class="muted">Pilih paket dan section, lalu isi kontakmu. Data undangan (nama, tanggal, foto) diisi setelah DP.</p>
+    
     @include('partials.flash')
 
     <form method="post" action="{{ route('order.store', $template) }}" class="layout-2" id="orderForm" data-dp="{{ config('samawa.dp_percent') }}">
@@ -61,10 +61,10 @@
                     </dl>
                 </div>
                 <label class="check" style="margin:14px 0;border:0;padding:0;background:none;align-items:flex-start">
-                    <input type="checkbox" required style="margin-top:4px"> <span class="small">Saya paham ganti kalimat/ayat tidak memotong kuota revisi (maks {{ config('samawa.copywriting_limit') }}x), dan revisi desain mengikuti kuota paket.</span>
+                    <input type="checkbox" required style="margin-top:4px"> <span class="small">Saya telah membaca dan memahami rincian paket undangan digital yang saya pilih</span>
                 </label>
                 <button class="btn btn-primary btn-block" type="submit">Buat Pesanan</button>
-                <p class="small muted" style="margin:10px 0 0">Setelah pesanan dibuat, kamu mendapat tautan pribadi untuk membayar DP, mengisi data, dan melihat preview.</p>
+                <p class="small muted" style="margin:10px 0 0">Setelah pesanan dibuat, kamu mendapat tautan pribadi untuk tahap selanjutnya.</p>
             </div>
         </aside>
     </form>
@@ -94,7 +94,7 @@
       boxes.forEach(function (b) { var i = b.querySelector('input'); if (!i.disabled && !i.checked && chosen < quota) { i.checked = true; chosen++; } });
     }
     boxes.forEach(function (b) { var i = b.querySelector('input'); if (!i.checked && !b.classList.contains('locked') && !b.classList.contains('disabled')) i.disabled = chosen >= quota; });
-    document.getElementById('quotaText').textContent = 'Kuota paket ' + p.dataset.name + ': ' + quota + ' section (Cover dan Terima Kasih termasuk). Terpilih ' + chosen + '.';
+    document.getElementById('quotaText').textContent = 'Kuota paket ' + p.dataset.name + ': ' + quota + ' section. Terpilih ' + chosen + '.';
     document.getElementById('sumPkg').textContent = p.dataset.name;
     document.getElementById('sumPrice').textContent = rp(+p.dataset.price);
     document.getElementById('sumDp').textContent = rp(Math.round(+p.dataset.price * dpPct / 100 / 1000) * 1000);

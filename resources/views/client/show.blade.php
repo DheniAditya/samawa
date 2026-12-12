@@ -23,7 +23,7 @@
     @if($pos >= 0)
         <ol class="progress">@foreach($steps as $i => $s)<li class="{{ $i < $pos ? 'done' : ($i === $pos ? 'now' : '') }}">{{ $s }}</li>@endforeach</ol>
     @endif
-    <p class="small muted">Simpan tautan halaman ini. Siapa pun yang memegang tautan ini bisa mengurus pesananmu.</p>
+    
     @include('partials.flash')
 
     <div class="layout-2">
@@ -42,7 +42,7 @@
                 @case('menunggu_dp')
                     <div class="card">
                         <h3>Bayar DP minimal {{ Order::rupiah($order->dp_amount) }}</h3>
-                        <p>Transfer minimal {{ Order::rupiah($order->dp_amount) }} ({{ config('samawa.dp_percent') }}% dari total). Boleh lebih besar, dan sisa pelunasan akan menyesuaikan. Transfer ke salah satu rekening berikut, lalu unggah bukti transfernya.</p>
+                        <p></p>
                         @foreach($banks as $b)
                             <div class="summary" style="margin-bottom:10px"><dl><dt>{{ $b['bank'] }}</dt><dd>{{ $b['number'] }}</dd><dt>Atas nama</dt><dd>{{ $b['name'] }}</dd></dl></div>
                         @endforeach
@@ -85,7 +85,7 @@
                 @case('menunggu_pelunasan')
                     <div class="card">
                         <h3>Pelunasan {{ Order::rupiah($order->remaining()) }}</h3>
-                        <p>Transfer sisa pembayaran, lalu unggah buktinya. Undangan tayang setelah pelunasan kami verifikasi.</p>
+                        
                         @foreach($banks as $b)
                             <div class="summary" style="margin-bottom:10px"><dl><dt>{{ $b['bank'] }}</dt><dd>{{ $b['number'] }}</dd><dt>Atas nama</dt><dd>{{ $b['name'] }}</dd></dl></div>
                         @endforeach

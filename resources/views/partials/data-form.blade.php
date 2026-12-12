@@ -154,7 +154,7 @@
                     <label>Link lagu YouTube</label>
                     <input class="input @error('data.musik.youtube') is-invalid @enderror" name="data[musik][youtube]" value="{{ $d('musik.youtube') }}" placeholder="https://youtu.be/..." maxlength="300">
                     @error('data.musik.youtube')<span class="err">{{ $message }}</span>@enderror
-                    <span class="hint">Lagu diputar langsung dari YouTube saat tamu membuka undangan. Pilih video yang mengizinkan diputar di situs lain.</span>
+                    <span class="hint">Lagu diputar langsung dari YouTube saat tamu membuka undangan.</span>
                 </div>
             </div>
         @endif
