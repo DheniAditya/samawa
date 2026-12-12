@@ -395,7 +395,7 @@ h1,h2,h3{margin:0;font-weight:500}
 /* artwork cover (ilustrasi): layar penuh seperti cover, teks di tengah */
 .band-art .sec.band{min-height:100vh;min-height:100svh;padding:var(--band-top-m,110px) 22px 96px;background-position:center var(--cover-m-pos,top)}
 @media (min-width:760px){.band-art .sec.band{padding-top:var(--band-top,110px);background-position:var(--cover-x,50%) center}}
-.band-art .band > .wrap{--text:var(--cover-text);color:var(--cover-text);max-width:290px}
+.band-art .band > .wrap{--text:var(--cover-text);color:var(--cover-text);max-width:262px}
 @media (min-width:760px){.band-art .band > .wrap{max-width:560px}}
 .band-art .band > .wrap::before{content:"";position:absolute;z-index:-1;inset:-30px -18px;background:radial-gradient(closest-side,var(--cover-backdrop) 62%,transparent);pointer-events:none}
 .band-art .band .lead,.band-art .band .credit,.band-art .band .muted-sm{color:var(--cover-text);opacity:.82}
