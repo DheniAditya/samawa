@@ -1,15 +1,12 @@
-# Generator undangan lengkap (batch 12 Des 2026)
+# Generator undangan lengkap (12 Des 2026, batch biru-hijau)
 
-Membuat **satu SVG panjang per desain** (cover + Ayat, Mempelai, Acara, Lokasi, Kisah, Galeri, Amplop Digital, Ucapan, RSVP, Terima Kasih) untuk laptop (1440, cover 1440×900) dan HP (390, cover 390×844), lalu memasang desainnya ke katalog.
+20 desain (Navy Doodle, Sekar Biru, Navy Gold Line, Royal Lilac, Cosmos Senja, Forget Me Not, Kupu Biru, Night Garden, Emerald Bloom, Biru Lukis, Sage Leaf Line, Mint Vine, Teal Panel, Damask Biru, Sky Blossom, Autumn Branch, Teal Cream, Leaf Mosaic, Mint Wildflower, Pink Meadow). Gambar referensi Deni hanya inspirasi motif dan warna; semua motif digambar dengan kode.
 
-Batch pertama: **Langit Kamomil, Marguerite, Delima Bloom, Violeta** (dari 4 gambar referensi Deni; hanya inspirasi motif & warna, semua digambar ulang dengan kode).
+- `motifs2.py`: motif tambahan + `tile()` (ubin pola mulus). Memakai `../patterns/motifs.py`.
+- `layout.py`: undangan lengkap 11 section sebagai satu SVG panjang (`build_page`) dan lapisan cover untuk katalog (`cover_layers`).
+- `specs.py`: 20 desain (warna, font, ubin pola, ornamen hero/kluster/mini, panel, kartu, foto).
+- `build.py [slug…]` → `$OUT/<Nama>-Desktop.svg` (1440) dan `<Nama>-Mobile.svg` (390), file sumber desain lengkap.
+- `install.py [slug…]` → `public/templates/<slug>/` (cover, bg, orn, pattern, corner, thumb; HP DPR 3) + entri `templates.json` dengan `theme.sec` = pola + panel (gaya judul/pembatas/tepi per desain di dict `SEC`).
+- `render.py file.svg…` → PNG pratinjau (Chrome).
 
-- `motifs2.py` — motif baru (daisy padang & kuncup, daisy besar bergaya lukisan, bunga lima kelopak, daun teal, ranting kelabu, beri, bunga retro, starburst); memakai ulang `../patterns/motifs.py`.
-- `layout.py` — kelas `Doc`: primitif (teks, kartu rounded/arch/square/outline, foto circle/arch/rounded, tombol), judul section (classic/script/framed/stacked/badge), latar section, tepi (wave/scallop/arch), ornamen sudut, panel di section band.
-- `sections.py` — isi tiap section + cover.
-- `specs.py` — spesifikasi desain (palet, font, panel cover, gaya kartu & foto, ornamen hidup, `sec` untuk gaya isi section di katalog).
-- `build.py` — `python3 build.py [slug…]` → `out/<Nama_Desain>-Desktop.svg`, `-Mobile.svg`, dan `out/<slug>/` (bg, orn, cover, pattern, corner).
-- `render.py <dpr> in.svg out.png …` — render Chrome.
-- `install.py` — render aset cover, salin ke `public/templates/<slug>/`, tulis entri `templates.json` (termasuk `theme.sec`). Lalu `php artisan db:seed`.
-
-Konvensi layer SVG: `sec_cover` (area cover), `txt_<section>` (teks contoh), `orn_<gerak>_<n>` (sway-l, sway-r, grow, float, swing, draw, breathe; id di `<g>` luar tanpa transform). CSS animasi ada di dalam SVG dan menghormati `prefers-reduced-motion`.
+Konvensi layer file sumber: `sec_cover`, `txt_<section>`, `orn_<gerak>_<n>` (sway-l, sway-r, grow, float); CSS animasi ikut di SVG.
