@@ -7,7 +7,7 @@ return [
     // Nomor WhatsApp admin (format internasional tanpa +), dipakai untuk tombol konsultasi.
     'admin_wa' => env('SAMAWA_ADMIN_WA', '6285198215605'),
 
-    // Lagu bawaan (YouTube) untuk semua undangan & demo katalog bila klien belum mengisi lagu sendiri.
+    // Lagu contoh (YouTube) khusus demo/pratinjau katalog. Undangan klien hanya memakai lagu yang diisi klien.
     'default_music' => env('SAMAWA_DEFAULT_MUSIC', 'https://youtu.be/C_xWWQd2zbY'),
 
     // Rekening tujuan pembayaran DP & pelunasan.

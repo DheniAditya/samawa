@@ -9,7 +9,7 @@
     $anim = $order->hasFeature('animation') && ! $print;
     $tileOn = $t->theme['tile_on'] ?? null;
     $titleFont = ($t->theme['title'] ?? 'heading') === 'script' ? 'var(--f-script)' : 'var(--f-head)';
-    $ytId = $order->hasFeature('backsong') ? Fmt::youtubeId($order->d('musik.youtube') ?: config('samawa.default_music')) : null;
+    $ytId = $order->hasFeature('backsong') ? Fmt::youtubeId($order->d('musik.youtube') ?: ($mode === 'demo' ? config('samawa.default_music') : '')) : null;
     $sections = $order->sectionKeys();
     $title = $order->coupleTitle();
     $first = $order->firstEvent();

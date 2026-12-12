@@ -266,7 +266,7 @@ class Order extends Model
             'gift' => ['pengantar' => $d['gift']['pengantar'], 'rekening' => [], 'alamat_kado' => ''],
             'rsvp' => ['batas' => '', 'wa' => ''],
             'terimakasih' => $d['terimakasih'],
-            'musik' => ['youtube' => config('samawa.default_music')],
+            'musik' => ['youtube' => ''],
         ];
     }
 
