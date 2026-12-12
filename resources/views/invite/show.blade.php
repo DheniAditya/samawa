@@ -11,6 +11,8 @@
     $titleFont = ($t->theme['title'] ?? 'heading') === 'script' ? 'var(--f-script)' : 'var(--f-head)';
     $ytId = $order->hasFeature('backsong') ? Fmt::youtubeId($order->d('musik.youtube') ?: ($mode === 'demo' ? config('samawa.default_music') : '')) : null;
     $sections = $order->sectionKeys();
+    $sec = $t->sec();
+    $bands = $print ? [] : $sec['bands'];
     $title = $order->coupleTitle();
     $first = $order->firstEvent();
 @endphp
@@ -30,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{{ $t->googleFontsUrl() }}">
-<link rel="stylesheet" href="{{ asset('css/invite.css') }}?v=4">
+<link rel="stylesheet" href="{{ asset('css/invite.css') }}?v=5">
 <style>
 :root{
   --bg:{{ $c['bg'] ?? '#fff' }}; --alt:{{ $c['alt'] ?? '#f7f7f7' }}; --surface:{{ $c['surface'] ?? '#fff' }};
@@ -48,19 +50,26 @@
   --cover-m-pos:{{ $cover['m_pos'] ?? 'top' }};
   --cover-dy-m:{{ (($cover["m_text_y"] ?? ($cover["text_y"] ?? 50)) - 50) }}vh;
   @if($t->tile_path) --tile:url('{{ asset($t->tile_path) }}'); @endif
+  @php $mty = $cover['m_text_y'] ?? ($cover['text_y'] ?? 50); @endphp
+  --band-top-m:max(96px, {{ max(0, $mty - 18) }}svh); --band-top:max(96px, {{ max(0, ($cover['text_y'] ?? 50) - 20) }}vh);
+  --text0:var(--text); --muted0:var(--muted); --accent0:var(--accent); --line0:var(--line);
+  --accent-d:{{ $sec['accent_dark'] ?? ($c['on_primary'] ?? '#fff') }};
+  --panel-fill:{{ $sec['panel_fill'] ?? ($c['surface'] ?? '#fff') }}; --panel-stroke:{{ $sec['panel_stroke'] ?? ($c['accent'] ?? '#999') }};
+  @if($sec['img']) --band-img:url('{{ asset($sec['img']) }}'); --band-img-m:url('{{ asset($sec['img_m']) }}'); @endif
 }
 </style>
 </head>
-<body class="inv card-{{ $t->theme['card'] ?? 'rounded' }} photo-{{ $t->theme['photo'] ?? 'circle' }} {{ ($t->theme['dark'] ?? false) ? 'is-dark' : '' }} {{ $anim ? 'is-anim' : '' }} {{ ($anim && $t->orn_path) ? 'has-orn' : '' }} {{ $print ? 'is-print' : 'is-locked' }} tile-{{ $t->tile_path ? ($tileOn ?? 'none') : 'none' }} cover-{{ $cover['layout'] ?? 'center' }} {{ $t->cover_m_path ? 'has-mcover' : '' }} overlay-{{ $cover['overlay'] ?? 'none' }} {{ ($cover['shade'] ?? true) === false ? 'noshade' : '' }}">
+<body class="inv card-{{ $t->theme['card'] ?? 'rounded' }} photo-{{ $t->theme['photo'] ?? 'circle' }} {{ ($t->theme['dark'] ?? false) ? 'is-dark' : '' }} {{ $anim ? 'is-anim' : '' }} {{ ($anim && $t->orn_path) ? 'has-orn' : '' }} {{ $print ? 'is-print' : 'is-locked' }} tile-{{ $t->tile_path ? ($tileOn ?? 'none') : 'none' }} cover-{{ $cover['layout'] ?? 'center' }} {{ $t->cover_m_path ? 'has-mcover' : '' }} overlay-{{ $cover['overlay'] ?? 'none' }} {{ ($cover['shade'] ?? true) === false ? 'noshade' : '' }} band-{{ $sec['band'] }} panel-{{ $sec['panel'] }} sx-head-{{ $sec['head'] }} sx-div-{{ $sec['divider'] }} sx-edge-{{ $sec['edge'] }} sx-bg-{{ $sec['bg'] }} {{ $sec['alt_dark'] ? 'sx-altdark' : '' }}" data-div="{{ $sec['divider'] }}">
 
 @if(in_array($mode, ['preview', 'demo'], true))
     <div class="inv-ribbon">{{ $mode === 'demo' ? 'Contoh desain '.$t->name.' · paket '.$order->package?->name : 'Preview · belum tayang' }}</div>
 @endif
 
-@php $corners = ($anim && $t->corners) ? $t->corners : []; @endphp
+@php $corners = $t->corners ?: []; $k = 0; @endphp
 <main id="top">
-@foreach($sections as $i => $key)
-    @include('invite.sections.'.$key, ['alt' => $i % 2 === 1])
+@foreach($sections as $key)
+    @php $isBand = $key !== 'cover' && in_array($key, $bands, true); @endphp
+    @include('invite.sections.'.$key, ['alt' => ! $isBand && $key !== 'cover' && $k++ % 2 === 1, 'band' => $isBand])
 @endforeach
 </main>
 @if($corners)
@@ -94,7 +103,7 @@ window.INV = {
   petal: @json($c['accent'] ?? '#ffffff'),
 };
 </script>
-@unless($print)<script src="{{ asset('js/invite.js') }}?v=3" defer></script>@endunless
+@unless($print)<script src="{{ asset('js/invite.js') }}?v=4" defer></script>@endunless
 @if($print)<script>window.addEventListener('load',()=>setTimeout(()=>window.print(),600));</script>@endif
 </body>
 </html>

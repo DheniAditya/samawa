@@ -2,7 +2,7 @@
 @php
     $places = collect($order->d('acara', []))->unique(fn ($e) => trim(($e['tempat'] ?? '').($e['alamat'] ?? '')))->values();
 @endphp
-<section class="sec sec-lokasi {{ $alt ? 'alt' : '' }}" id="lokasi">
+<section class="sec sec-lokasi {{ $alt ? 'alt' : '' }}{{ !empty($band) ? ' band' : '' }}" id="lokasi">
     <div class="wrap">
         @include('invite.sections._head', ['eyebrow' => 'Lokasi acara', 'title' => 'Sampai Jumpa di Sini'])
         <div class="places">

@@ -1,5 +1,5 @@
 @use('App\Support\Fmt')
-<section class="sec sec-acara {{ $alt ? 'alt' : '' }}" id="acara">
+<section class="sec sec-acara {{ $alt ? 'alt' : '' }}{{ !empty($band) ? ' band' : '' }}" id="acara">
     <div class="wrap">
         @include('invite.sections._head', ['eyebrow' => 'Save the date', 'title' => 'Rangkaian Acara'])
         @if($first && $mode !== 'print')

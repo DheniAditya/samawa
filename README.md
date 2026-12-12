@@ -97,6 +97,16 @@ Desain awal (49 desain; 47 di antaranya punya artwork versi HP, semua kecuali Ga
 
 Sembilan desain (Pink Lily, Ivory Hibiscus, Pink One Line, Terracotta, White Peony, Scribble Rose, Blue Ribbon, Yellow Riso Flower, Yellow & Red Crayon) baru punya file HP. Tampilan laptopnya sementara memakai artwork HP di tengah dengan latar blur; ganti lewat Admin → Template → Edit bila file desktop sudah ada.
 
+### Gaya isi section (senada dengan cover)
+
+Setiap desain punya `theme.sec` (Admin → Template → Edit → **Gaya isi section**), jadi isi undangan tidak lagi seragam:
+
+- **Section pilihan memakai cover** (bawaan: Ayat & Terima Kasih; desain pola juga Acara): `art` = artwork cover layar penuh dengan teks di posisi teks cover, `photo` = foto cover berkabut + panel kaca, `pattern` = pola cover (`pattern.jpg` / `pattern-m.jpg`) + panel berbingkai ganda sesuai bentuk panel cover (arch/oval/circle/rect).
+- **Section lain:** latar (`plain`, `paper`, `wash`, `dots`, `lines`, `soft` = pola samar), tepi atas (`wave`, `scallop`, `arch`, `cloud`, `zigzag`, `torn`, `hill`), gaya judul (`classic`, `script`, `framed`, `stacked`, `badge`), motif pembatas (daun, bunga, cincin, hati, bintang, daisy, ombak, awan, parang, …), dan opsi section selang-seling gelap memakai warna utama.
+- Hiasan sudut (`corner-*.svg`) kini tampil di semua paket; paket berornamen hidup menambah gerak.
+
+Kode: `Template::sec()`, kelas `band-*`, `sx-*` di `<body>` (`invite/show.blade.php`), CSS di bagian akhir `public/css/invite.css`. Pola untuk 20 desain vektor dirender dari `tools/patterns/pat.py`.
+
 ## Bekerja bersama (Deni + Claude)
 
 1. Sebelum mulai mengedit: `git pull`.

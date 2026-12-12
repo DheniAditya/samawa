@@ -1,4 +1,4 @@
-<section class="sec sec-story {{ $alt ? 'alt' : '' }}" id="story">
+<section class="sec sec-story {{ $alt ? 'alt' : '' }}{{ !empty($band) ? ' band' : '' }}" id="story">
     <div class="wrap">
         @include('invite.sections._head', ['eyebrow' => 'Kisah kami', 'title' => 'Perjalanan Cinta'])
         <ol class="timeline">

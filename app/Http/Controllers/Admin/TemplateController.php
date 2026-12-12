@@ -161,6 +161,14 @@ class TemplateController extends Controller
             'theme.cover.text_color' => ['required', $hex],
             'theme.cover.backdrop' => ['nullable', $hex],
             'theme.tile_on' => 'nullable|in:none,alt,all',
+            'theme.sec.band' => 'nullable|in:'.implode(',', array_keys(Template::SEC_OPTIONS['band'])),
+            'theme.sec.bg' => 'nullable|in:'.implode(',', array_keys(Template::SEC_OPTIONS['bg'])),
+            'theme.sec.head' => 'nullable|in:'.implode(',', array_keys(Template::SEC_OPTIONS['head'])),
+            'theme.sec.divider' => 'nullable|in:'.implode(',', array_keys(Template::SEC_OPTIONS['divider'])),
+            'theme.sec.edge' => 'nullable|in:'.implode(',', array_keys(Template::SEC_OPTIONS['edge'])),
+            'theme.sec.accent_dark' => ['nullable', $hex],
+            'theme.sec.bands' => 'nullable|array',
+            'theme.sec.bands.*' => 'in:'.implode(',', array_keys(config('samawa.sections'))),
             'cover_file' => 'nullable|file|max:20480|mimes:svg,jpg,jpeg,png,webp',
             'cover_height' => 'nullable|integer|min:300|max:3000',
             'cover_file_m' => 'nullable|file|max:20480|mimes:svg,jpg,jpeg,png,webp',
@@ -185,6 +193,14 @@ class TemplateController extends Controller
         $theme['cover']['backdrop'] = $request->boolean('use_backdrop') ? strtoupper((string) ($theme['cover']['backdrop'] ?? '')) : '';
         $theme['colors'] = array_map('strtoupper', $theme['colors']);
         $theme['title_italic'] = $request->boolean('theme.title_italic');
+        // gaya isi section: simpan pilihan form, pertahankan data aset (pola, panel) yang tidak ada di form
+        $sec = array_merge($template->theme['sec'] ?? [], array_filter($v['theme']['sec'] ?? [], fn ($x) => $x !== null));
+        $sec['bands'] = array_values($v['theme']['sec']['bands'] ?? []);
+        $sec['alt_dark'] = $request->boolean('theme.sec.alt_dark');
+        if (! empty($sec['accent_dark'])) {
+            $sec['accent_dark'] = strtoupper($sec['accent_dark']);
+        }
+        $theme['sec'] = $sec;
 
         $data = [
             'name' => $v['name'], 'category' => $v['category'], 'description' => $v['description'] ?? null,

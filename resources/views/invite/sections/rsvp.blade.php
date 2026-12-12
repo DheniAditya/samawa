@@ -3,7 +3,7 @@
     $toTable = $order->hasFeature('rsvp_table');
     $waNo = $order->d('rsvp.wa') ?: $order->customer_wa;
 @endphp
-<section class="sec sec-rsvp {{ $alt ? 'alt' : '' }}" id="rsvp">
+<section class="sec sec-rsvp {{ $alt ? 'alt' : '' }}{{ !empty($band) ? ' band' : '' }}" id="rsvp">
     <div class="wrap narrow">
         @include('invite.sections._head', ['eyebrow' => 'Kehadiran', 'title' => 'Konfirmasi Kehadiran'])
         @if($order->d('rsvp.batas'))<p class="lead reveal">Mohon konfirmasi sebelum {{ Fmt::date($order->d('rsvp.batas')) }}.</p>@endif

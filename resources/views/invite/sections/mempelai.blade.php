@@ -2,7 +2,7 @@
 @php
     $people = $order->d('mempelai.urutan') === 'pria' ? ['pria', 'wanita'] : ['wanita', 'pria'];
 @endphp
-<section class="sec sec-mempelai {{ $alt ? 'alt' : '' }}" id="mempelai">
+<section class="sec sec-mempelai {{ $alt ? 'alt' : '' }}{{ !empty($band) ? ' band' : '' }}" id="mempelai">
     <div class="wrap">
         @include('invite.sections._head', ['eyebrow' => 'Dengan penuh syukur', 'title' => 'Yang Berbahagia'])
         @if($order->d('mempelai.pembuka'))<p class="lead reveal">{{ $order->d('mempelai.pembuka') }}</p>@endif

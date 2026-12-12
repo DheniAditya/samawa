@@ -39,6 +39,10 @@
     if (ready) player.playVideo();
   }
 
+  /* ---------- Motif pembatas judul (ikut desain) ---------- */
+  var DIV = document.body.getAttribute('data-div') || 'diamond';
+  if (DIV !== 'diamond' && DIV !== 'line') $$('.divider i').forEach(function (i) { i.classList.add('motif'); });
+
   /* ---------- Hiasan sudut (ornamen dari desain) ---------- */
   var ct = $('#cornerTpl');
   if (ct) $$('.sec:not(.sec-cover)').forEach(function (sec) { sec.insertBefore(ct.content.cloneNode(true), sec.firstChild); });
@@ -122,7 +126,7 @@
     var add = function (el, cls, html) { var s = document.createElement('span'); s.className = cls; s.setAttribute('aria-hidden', 'true'); s.innerHTML = html; el.appendChild(s); return s; };
 
     // 1. pembatas judul: belah ketupat diganti bunga yang mekar lalu berputar pelan
-    $$('.divider i').forEach(function (i) { i.outerHTML = BLOOM; });
+    if (DIV === 'diamond') $$('.divider i').forEach(function (i) { i.outerHTML = BLOOM; });
 
     // 2. ranting di sudut kartu (bergantian sisi), tumbuh saat kartu muncul lalu bergoyang
     $$('.ayat-card, .event, .place, .gift-card, .moment, #rsvpForm, #wishForm').forEach(function (card, n) {

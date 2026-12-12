@@ -1,5 +1,5 @@
 @php $wishes = $order->exists ? $order->wishes()->limit(50)->get() : collect(); @endphp
-<section class="sec sec-ucapan {{ $alt ? 'alt' : '' }}" id="ucapan">
+<section class="sec sec-ucapan {{ $alt ? 'alt' : '' }}{{ !empty($band) ? ' band' : '' }}" id="ucapan">
     <div class="wrap narrow">
         @include('invite.sections._head', ['eyebrow' => 'Doa restu', 'title' => 'Ucapan & Doa'])
         @unless($mode === 'print')

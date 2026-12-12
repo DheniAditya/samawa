@@ -65,6 +65,24 @@
         <p class="small muted" style="margin:0">Nama font mengikuti Google Fonts. Font yang tidak ada di Google Fonts ganti dengan yang mirip.</p>
     </div>
 
+    @php $sx = $t->sec(); $SO = \App\Models\Template::SEC_OPTIONS; $secLabels = ['ayat' => 'Ayat', 'mempelai' => 'Mempelai', 'acara' => 'Acara', 'lokasi' => 'Lokasi', 'story' => 'Kisah', 'galeri' => 'Galeri', 'gift' => 'Gift', 'ucapan' => 'Ucapan', 'rsvp' => 'RSVP', 'terimakasih' => 'Terima kasih']; @endphp
+    <div class="card form-grid">
+        <h3 style="margin:0">Gaya isi section</h3>
+        <p class="small muted" style="margin:0">Supaya isi undangan senada dengan cover: section pilihan memakai artwork/pola cover, sisanya memakai latar, tepi, judul, dan motif pembatas di bawah.</p>
+        <div class="form-grid two">
+            <div class="field"><label>Latar section pilihan</label><select class="input" name="theme[sec][band]">@foreach($SO['band'] as $k => $l)@if($k !== 'pattern' || !empty($th['sec']['img']))<option value="{{ $k }}" @selected($sx['band'] === $k)>{{ $l }}</option>@endif @endforeach</select></div>
+            <div class="field"><label>Latar section lain</label><select class="input" name="theme[sec][bg]">@foreach($SO['bg'] as $k => $l)<option value="{{ $k }}" @selected($sx['bg'] === $k)>{{ $l }}</option>@endforeach</select></div>
+            <div class="field"><label>Gaya judul</label><select class="input" name="theme[sec][head]">@foreach($SO['head'] as $k => $l)<option value="{{ $k }}" @selected($sx['head'] === $k)>{{ $l }}</option>@endforeach</select></div>
+            <div class="field"><label>Motif pembatas</label><select class="input" name="theme[sec][divider]">@foreach($SO['divider'] as $k => $l)<option value="{{ $k }}" @selected($sx['divider'] === $k)>{{ $l }}</option>@endforeach</select></div>
+            <div class="field"><label>Tepi atas section</label><select class="input" name="theme[sec][edge]">@foreach($SO['edge'] as $k => $l)<option value="{{ $k }}" @selected($sx['edge'] === $k)>{{ $l }}</option>@endforeach</select></div>
+            <div class="field"><label>Warna aksen di section gelap</label><input class="input" type="color" name="theme[sec][accent_dark]" value="{{ $th['sec']['accent_dark'] ?? ($th['colors']['on_primary'] ?? '#FFFFFF') }}"></div>
+        </div>
+        <div class="field"><label>Section yang memakai artwork/pola cover</label>
+            <div style="display:flex;flex-wrap:wrap;gap:6px 16px">@foreach($secLabels as $k => $l)<label class="check"><input type="checkbox" name="theme[sec][bands][]" value="{{ $k }}" @checked(in_array($k, $sx['bands'], true))> {{ $l }}</label>@endforeach</div>
+        </div>
+        <label class="check"><input type="checkbox" name="theme[sec][alt_dark]" value="1" @checked($sx['alt_dark'])> Section selang-seling berwarna gelap (warna utama)</label>
+    </div>
+
     <div class="card form-grid">
         <h3 style="margin:0">Cover</h3>
         <div class="tcard-img" style="aspect-ratio:16/9"><img src="{{ asset($t->cover_path) }}" alt="" style="object-position:{{ $th['cover']['focus_x'] ?? 50 }}% center"></div>

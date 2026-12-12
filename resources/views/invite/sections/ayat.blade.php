@@ -1,4 +1,4 @@
-<section class="sec sec-ayat {{ $alt ? 'alt' : '' }}" id="ayat">
+<section class="sec sec-ayat {{ $alt ? 'alt' : '' }}{{ !empty($band) ? ' band' : '' }}" id="ayat">
     <div class="wrap narrow">
         <div class="card ayat-card reveal">
             @if($order->d('ayat.arab'))<p class="arab" dir="rtl" lang="ar">{{ $order->d('ayat.arab') }}</p>@endif

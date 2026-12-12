@@ -1,5 +1,5 @@
 @use('App\Support\Fmt')
-<section class="sec sec-terimakasih {{ $alt ? 'alt' : '' }}" id="terimakasih">
+<section class="sec sec-terimakasih {{ $alt ? 'alt' : '' }}{{ !empty($band) ? ' band' : '' }}" id="terimakasih">
     <div class="wrap narrow">
         <div class="thanks reveal">
             <h2 class="sec-title">Terima Kasih</h2>

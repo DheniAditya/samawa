@@ -1,5 +1,5 @@
 @use('App\Support\Fmt')
-<section class="sec sec-galeri {{ $alt ? 'alt' : '' }}" id="galeri">
+<section class="sec sec-galeri {{ $alt ? 'alt' : '' }}{{ !empty($band) ? ' band' : '' }}" id="galeri">
     <div class="wrap">
         @include('invite.sections._head', ['eyebrow' => 'Galeri', 'title' => 'Momen Bahagia'])
         <div class="gallery">
