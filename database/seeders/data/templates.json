@@ -4611,5 +4611,1895 @@
    "center_color": "#F6EDDE",
    "center_color_m": "#F6EDDE"
   }
+ },
+ {
+  "slug": "navy-doodle",
+  "name": "Navy Doodle",
+  "category": "Elegan",
+  "description": "Pola garis doodle bertumpuk biru keabu di atas navy gelap, artistik dan elegan.",
+  "sort": 50,
+  "tags": [
+   "navy",
+   "biru",
+   "garis",
+   "doodle",
+   "zentangle"
+  ],
+  "cover_path": "templates/navy-doodle/cover.jpg",
+  "thumb_path": "templates/navy-doodle/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/navy-doodle/bg.jpg",
+  "orn_path": "templates/navy-doodle/orn.svg",
+  "corners": {
+   "l": "templates/navy-doodle/corner-l.svg",
+   "r": "templates/navy-doodle/corner-r.svg"
+  },
+  "cover_m_path": "templates/navy-doodle/cover-m.jpg",
+  "bg_m_path": "templates/navy-doodle/bg-m.jpg",
+  "orn_m_path": "templates/navy-doodle/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F4F1EA",
+    "alt": "#E6EAF2",
+    "surface": "#FFFFFF",
+    "text": "#1B2A47",
+    "muted": "#5B6A86",
+    "primary": "#24375C",
+    "on_primary": "#FFFFFF",
+    "accent": "#5D7AA8",
+    "line": "#CBD5E6"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Pinyon Script",
+    "body": "Montserrat"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#1B2A47",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "framed",
+    "divider": "flower",
+    "edge": "arch",
+    "bg": "soft",
+    "alt_dark": true,
+    "panel": "arch",
+    "panel_fill": "#f4f1ea",
+    "panel_stroke": "#5d7aa8",
+    "img": "templates/navy-doodle/pattern.jpg",
+    "img_m": "templates/navy-doodle/pattern-m.jpg",
+    "accent_dark": "#C9D6EA"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Pinyon Script",
+    "Montserrat"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#EEEBE6",
+   "center_color_m": "#EEEBE6"
+  }
+ },
+ {
+  "slug": "sekar-biru",
+  "name": "Sekar Biru",
+  "category": "Elegan",
+  "description": "Bunga batik biru muda dengan daun cokelat bertitik di atas biru tua, klasik Nusantara.",
+  "sort": 51,
+  "tags": [
+   "batik",
+   "biru",
+   "navy",
+   "cokelat",
+   "bunga"
+  ],
+  "cover_path": "templates/sekar-biru/cover.jpg",
+  "thumb_path": "templates/sekar-biru/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/sekar-biru/bg.jpg",
+  "orn_path": "templates/sekar-biru/orn.svg",
+  "corners": {
+   "l": "templates/sekar-biru/corner-l.svg",
+   "r": "templates/sekar-biru/corner-r.svg"
+  },
+  "cover_m_path": "templates/sekar-biru/cover-m.jpg",
+  "bg_m_path": "templates/sekar-biru/bg-m.jpg",
+  "orn_m_path": "templates/sekar-biru/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF4EA",
+    "alt": "#EEF2F7",
+    "surface": "#FFFFFF",
+    "text": "#1F3A5A",
+    "muted": "#5D6F86",
+    "primary": "#1F3A5A",
+    "on_primary": "#FFFFFF",
+    "accent": "#B5672F",
+    "line": "#E3CDB1"
+   },
+   "fonts": {
+    "heading": "Marcellus",
+    "script": "Great Vibes",
+    "body": "Lato"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "square",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#1F3A5A",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "framed",
+    "divider": "flower",
+    "edge": "scallop",
+    "bg": "soft",
+    "alt_dark": true,
+    "panel": "rect",
+    "panel_fill": "#fbf4ea",
+    "panel_stroke": "#c7843f",
+    "img": "templates/sekar-biru/pattern.jpg",
+    "img_m": "templates/sekar-biru/pattern-m.jpg",
+    "accent_dark": "#E9B98A"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Marcellus",
+    "Great Vibes",
+    "Lato"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#F7F0E8",
+   "center_color_m": "#F7F0E8"
+  }
+ },
+ {
+  "slug": "navy-gold-line",
+  "name": "Navy Gold Line",
+  "category": "Elegan",
+  "description": "Bunga, mawar, dan mimosa bergaris emas di atas biru tua bertekstur, mewah dan anggun.",
+  "sort": 52,
+  "tags": [
+   "navy",
+   "emas",
+   "garis",
+   "mewah",
+   "bunga"
+  ],
+  "cover_path": "templates/navy-gold-line/cover.jpg",
+  "thumb_path": "templates/navy-gold-line/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/navy-gold-line/bg.jpg",
+  "orn_path": "templates/navy-gold-line/orn.svg",
+  "corners": {
+   "l": "templates/navy-gold-line/corner-l.svg",
+   "r": "templates/navy-gold-line/corner-r.svg"
+  },
+  "cover_m_path": "templates/navy-gold-line/cover-m.jpg",
+  "bg_m_path": "templates/navy-gold-line/bg-m.jpg",
+  "orn_m_path": "templates/navy-gold-line/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF7EC",
+    "alt": "#E9EDF6",
+    "surface": "#FFFFFF",
+    "text": "#132A5E",
+    "muted": "#56658A",
+    "primary": "#132A5E",
+    "on_primary": "#FFFFFF",
+    "accent": "#C49A3C",
+    "line": "#E6D3A3"
+   },
+   "fonts": {
+    "heading": "Cinzel",
+    "script": "Alex Brush",
+    "body": "Cormorant Garamond"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#132A5E",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "script",
+    "divider": "star",
+    "edge": "arch",
+    "bg": "soft",
+    "alt_dark": true,
+    "panel": "oval",
+    "panel_fill": "#fbf7ec",
+    "panel_stroke": "#d9b35b",
+    "img": "templates/navy-gold-line/pattern.jpg",
+    "img_m": "templates/navy-gold-line/pattern-m.jpg",
+    "accent_dark": "#D9B35B"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cinzel",
+    "Alex Brush",
+    "Cormorant Garamond"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#F5F1E8",
+   "center_color_m": "#F5F1E8"
+  }
+ },
+ {
+  "slug": "royal-lilac",
+  "name": "Royal Lilac",
+  "category": "Floral",
+  "description": "Bunga cat air lilac bergaris emas dan titik koral di atas biru royal, segar dan berkelas.",
+  "sort": 53,
+  "tags": [
+   "biru",
+   "royal",
+   "lilac",
+   "emas",
+   "cat air"
+  ],
+  "cover_path": "templates/royal-lilac/cover.jpg",
+  "thumb_path": "templates/royal-lilac/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/royal-lilac/bg.jpg",
+  "orn_path": "templates/royal-lilac/orn.svg",
+  "corners": {
+   "l": "templates/royal-lilac/corner-l.svg",
+   "r": "templates/royal-lilac/corner-r.svg"
+  },
+  "cover_m_path": "templates/royal-lilac/cover-m.jpg",
+  "bg_m_path": "templates/royal-lilac/bg-m.jpg",
+  "orn_m_path": "templates/royal-lilac/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFFFFF",
+    "alt": "#EEF2FB",
+    "surface": "#FFFFFF",
+    "text": "#16357A",
+    "muted": "#5A6A92",
+    "primary": "#1747A6",
+    "on_primary": "#FFFFFF",
+    "accent": "#C9A24A",
+    "line": "#D6DDF0"
+   },
+   "fonts": {
+    "heading": "Playfair Display",
+    "script": "Parisienne",
+    "body": "Jost"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#16357A",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "script",
+    "divider": "flower",
+    "edge": "wave",
+    "bg": "soft",
+    "alt_dark": true,
+    "panel": "arch",
+    "panel_fill": "#ffffff",
+    "panel_stroke": "#d4af37",
+    "img": "templates/royal-lilac/pattern.jpg",
+    "img_m": "templates/royal-lilac/pattern-m.jpg",
+    "accent_dark": "#F2DC9A"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Playfair Display",
+    "Parisienne",
+    "Jost"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#F9FAFC",
+   "center_color_m": "#F9FAFC"
+  }
+ },
+ {
+  "slug": "cosmos-senja",
+  "name": "Cosmos Senja",
+  "category": "Floral",
+  "description": "Rangkaian bunga kosmos oranye dan daun koral di atas biru denim bergaris, hangat seperti senja.",
+  "sort": 54,
+  "tags": [
+   "oranye",
+   "kosmos",
+   "denim",
+   "biru",
+   "hangat"
+  ],
+  "cover_path": "templates/cosmos-senja/cover.jpg",
+  "thumb_path": "templates/cosmos-senja/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/cosmos-senja/bg.jpg",
+  "orn_path": "templates/cosmos-senja/orn.svg",
+  "corners": {
+   "l": "templates/cosmos-senja/corner-l.svg",
+   "r": "templates/cosmos-senja/corner-r.svg"
+  },
+  "cover_m_path": "templates/cosmos-senja/cover-m.jpg",
+  "bg_m_path": "templates/cosmos-senja/bg-m.jpg",
+  "orn_m_path": "templates/cosmos-senja/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFF8EF",
+    "alt": "#EBF0F7",
+    "surface": "#FFFFFF",
+    "text": "#2A4470",
+    "muted": "#617391",
+    "primary": "#2F4B78",
+    "on_primary": "#FFFFFF",
+    "accent": "#E9773F",
+    "line": "#F2D2B8"
+   },
+   "fonts": {
+    "heading": "DM Serif Display",
+    "script": "Sacramento",
+    "body": "Poppins"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#2A4470",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "badge",
+    "divider": "sun",
+    "edge": "wave",
+    "bg": "soft",
+    "alt_dark": true,
+    "panel": "rect",
+    "panel_fill": "#fff8ef",
+    "panel_stroke": "#f0705a",
+    "img": "templates/cosmos-senja/pattern.jpg",
+    "img_m": "templates/cosmos-senja/pattern-m.jpg",
+    "accent_dark": "#FBD59C"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "DM Serif Display",
+    "Sacramento",
+    "Poppins"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#FBF3EB",
+   "center_color_m": "#FBF3EB"
+  }
+ },
+ {
+  "slug": "forget-me-not",
+  "name": "Forget Me Not",
+  "category": "Floral",
+  "description": "Gugusan bunga forget-me-not biru dan daun hijau segar di atas abu lembut.",
+  "sort": 55,
+  "tags": [
+   "biru",
+   "hijau",
+   "abu",
+   "bunga kecil",
+   "segar"
+  ],
+  "cover_path": "templates/forget-me-not/cover.jpg",
+  "thumb_path": "templates/forget-me-not/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/forget-me-not/bg.jpg",
+  "orn_path": "templates/forget-me-not/orn.svg",
+  "corners": {
+   "l": "templates/forget-me-not/corner-l.svg",
+   "r": "templates/forget-me-not/corner-r.svg"
+  },
+  "cover_m_path": "templates/forget-me-not/cover-m.jpg",
+  "bg_m_path": "templates/forget-me-not/bg-m.jpg",
+  "orn_m_path": "templates/forget-me-not/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F7F8F9",
+    "alt": "#EAF3FA",
+    "surface": "#FFFFFF",
+    "text": "#1C4A7A",
+    "muted": "#5E7690",
+    "primary": "#2A78C2",
+    "on_primary": "#FFFFFF",
+    "accent": "#2E9E48",
+    "line": "#CFE2F1"
+   },
+   "fonts": {
+    "heading": "Lora",
+    "script": "Dancing Script",
+    "body": "Nunito"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#1C4A7A",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "flower",
+    "edge": "scallop",
+    "bg": "soft",
+    "alt_dark": false,
+    "panel": "arch",
+    "panel_fill": "#ffffff",
+    "panel_stroke": "#2a78c2",
+    "img": "templates/forget-me-not/pattern.jpg",
+    "img_m": "templates/forget-me-not/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Lora",
+    "Dancing Script",
+    "Nunito"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#FCFDFE",
+   "center_color_m": "#FCFDFE"
+  }
+ },
+ {
+  "slug": "kupu-biru",
+  "name": "Kupu Biru",
+  "category": "Elegan",
+  "description": "Kupu-kupu dan bunga batik merah-kuning di atas pola meander biru tua, anggun dan khas.",
+  "sort": 56,
+  "tags": [
+   "batik",
+   "kupu-kupu",
+   "biru",
+   "meander",
+   "merah"
+  ],
+  "cover_path": "templates/kupu-biru/cover.jpg",
+  "thumb_path": "templates/kupu-biru/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/kupu-biru/bg.jpg",
+  "orn_path": "templates/kupu-biru/orn.svg",
+  "corners": {
+   "l": "templates/kupu-biru/corner-l.svg",
+   "r": "templates/kupu-biru/corner-r.svg"
+  },
+  "cover_m_path": "templates/kupu-biru/cover-m.jpg",
+  "bg_m_path": "templates/kupu-biru/bg-m.jpg",
+  "orn_m_path": "templates/kupu-biru/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF3E4",
+    "alt": "#EAEEF8",
+    "surface": "#FFFFFF",
+    "text": "#1D3570",
+    "muted": "#5A6890",
+    "primary": "#203A7A",
+    "on_primary": "#FFFFFF",
+    "accent": "#D8433C",
+    "line": "#E8D3A8"
+   },
+   "fonts": {
+    "heading": "Cinzel Decorative",
+    "script": "Pinyon Script",
+    "body": "Cormorant Garamond"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "square",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#1D3570",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "framed",
+    "divider": "star",
+    "edge": "zigzag",
+    "bg": "soft",
+    "alt_dark": true,
+    "panel": "rect",
+    "panel_fill": "#fbf3e4",
+    "panel_stroke": "#d9a43a",
+    "img": "templates/kupu-biru/pattern.jpg",
+    "img_m": "templates/kupu-biru/pattern-m.jpg",
+    "accent_dark": "#E8C66A"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cinzel Decorative",
+    "Pinyon Script",
+    "Cormorant Garamond"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#F4EEE2",
+   "center_color_m": "#F4EEE2"
+  }
+ },
+ {
+  "slug": "night-garden",
+  "name": "Night Garden",
+  "category": "Ceria",
+  "description": "Taman malam penuh bunga hijau mint, pakis, dan ngengat kuning di atas hijau gelap.",
+  "sort": 57,
+  "tags": [
+   "hijau",
+   "gelap",
+   "ngengat",
+   "taman",
+   "folk"
+  ],
+  "cover_path": "templates/night-garden/cover.jpg",
+  "thumb_path": "templates/night-garden/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/night-garden/bg.jpg",
+  "orn_path": "templates/night-garden/orn.svg",
+  "corners": {
+   "l": "templates/night-garden/corner-l.svg",
+   "r": "templates/night-garden/corner-r.svg"
+  },
+  "cover_m_path": "templates/night-garden/cover-m.jpg",
+  "bg_m_path": "templates/night-garden/bg-m.jpg",
+  "orn_m_path": "templates/night-garden/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F4F7EA",
+    "alt": "#E3EFE2",
+    "surface": "#FFFFFF",
+    "text": "#173D2C",
+    "muted": "#56715F",
+    "primary": "#1F5C42",
+    "on_primary": "#FFFFFF",
+    "accent": "#8DB43A",
+    "line": "#CFE1C7"
+   },
+   "fonts": {
+    "heading": "Fraunces",
+    "script": "Sacramento",
+    "body": "DM Sans"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#173D2C",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "script",
+    "divider": "leaf",
+    "edge": "hill",
+    "bg": "soft",
+    "alt_dark": true,
+    "panel": "arch",
+    "panel_fill": "#f4f7ea",
+    "panel_stroke": "#3ea67a",
+    "img": "templates/night-garden/pattern.jpg",
+    "img_m": "templates/night-garden/pattern-m.jpg",
+    "accent_dark": "#C9D94A"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Fraunces",
+    "Sacramento",
+    "DM Sans"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#EEF2E4",
+   "center_color_m": "#EEF2E4"
+  }
+ },
+ {
+  "slug": "emerald-bloom",
+  "name": "Emerald Bloom",
+  "category": "Elegan",
+  "description": "Bunga putih mint dan daun hijau pucat di atas hijau zamrud, tenang dan elegan.",
+  "sort": 58,
+  "tags": [
+   "hijau",
+   "zamrud",
+   "putih",
+   "bunga",
+   "mint"
+  ],
+  "cover_path": "templates/emerald-bloom/cover.jpg",
+  "thumb_path": "templates/emerald-bloom/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/emerald-bloom/bg.jpg",
+  "orn_path": "templates/emerald-bloom/orn.svg",
+  "corners": {
+   "l": "templates/emerald-bloom/corner-l.svg",
+   "r": "templates/emerald-bloom/corner-r.svg"
+  },
+  "cover_m_path": "templates/emerald-bloom/cover-m.jpg",
+  "bg_m_path": "templates/emerald-bloom/bg-m.jpg",
+  "orn_m_path": "templates/emerald-bloom/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F6FBF5",
+    "alt": "#E4F1E6",
+    "surface": "#FFFFFF",
+    "text": "#14513A",
+    "muted": "#567565",
+    "primary": "#14583F",
+    "on_primary": "#FFFFFF",
+    "accent": "#C9A33A",
+    "line": "#CBE2D0"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Great Vibes",
+    "body": "Jost"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#14513A",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "script",
+    "divider": "flower",
+    "edge": "arch",
+    "bg": "soft",
+    "alt_dark": true,
+    "panel": "oval",
+    "panel_fill": "#f6fbf5",
+    "panel_stroke": "#7fb38a",
+    "img": "templates/emerald-bloom/pattern.jpg",
+    "img_m": "templates/emerald-bloom/pattern-m.jpg",
+    "accent_dark": "#E8C24A"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Great Vibes",
+    "Jost"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#F2F8F1",
+   "center_color_m": "#F2F8F1"
+  }
+ },
+ {
+  "slug": "biru-lukis",
+  "name": "Biru Lukis",
+  "category": "Floral",
+  "description": "Bunga dan daun bergaris lukis biru di atas putih bersih bertitik, segar dan anggun.",
+  "sort": 59,
+  "tags": [
+   "biru",
+   "putih",
+   "lukis",
+   "bunga",
+   "bersih"
+  ],
+  "cover_path": "templates/biru-lukis/cover.jpg",
+  "thumb_path": "templates/biru-lukis/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/biru-lukis/bg.jpg",
+  "orn_path": "templates/biru-lukis/orn.svg",
+  "corners": {
+   "l": "templates/biru-lukis/corner-l.svg",
+   "r": "templates/biru-lukis/corner-r.svg"
+  },
+  "cover_m_path": "templates/biru-lukis/cover-m.jpg",
+  "bg_m_path": "templates/biru-lukis/bg-m.jpg",
+  "orn_m_path": "templates/biru-lukis/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFFFFF",
+    "alt": "#EEF4FC",
+    "surface": "#FFFFFF",
+    "text": "#173F80",
+    "muted": "#5A7096",
+    "primary": "#1F4E9A",
+    "on_primary": "#FFFFFF",
+    "accent": "#5B8FD6",
+    "line": "#CCDCF1"
+   },
+   "fonts": {
+    "heading": "Libre Baskerville",
+    "script": "Allura",
+    "body": "Montserrat"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "outline",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#173F80",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "flower",
+    "edge": "scallop",
+    "bg": "soft",
+    "alt_dark": false,
+    "panel": "rect",
+    "panel_fill": "#ffffff",
+    "panel_stroke": "#1f4e9a",
+    "img": "templates/biru-lukis/pattern.jpg",
+    "img_m": "templates/biru-lukis/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Libre Baskerville",
+    "Allura",
+    "Montserrat"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#FFFFFF",
+   "center_color_m": "#FFFFFF"
+  }
+ },
+ {
+  "slug": "sage-leaf-line",
+  "name": "Sage Leaf Line",
+  "category": "Minimalis",
+  "description": "Daun bergaris hijau dan putih bertumpuk di atas sage lembut, natural dan menenangkan.",
+  "sort": 60,
+  "tags": [
+   "hijau",
+   "sage",
+   "daun",
+   "garis",
+   "alam"
+  ],
+  "cover_path": "templates/sage-leaf-line/cover.jpg",
+  "thumb_path": "templates/sage-leaf-line/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/sage-leaf-line/bg.jpg",
+  "orn_path": "templates/sage-leaf-line/orn.svg",
+  "corners": {
+   "l": "templates/sage-leaf-line/corner-l.svg",
+   "r": "templates/sage-leaf-line/corner-r.svg"
+  },
+  "cover_m_path": "templates/sage-leaf-line/cover-m.jpg",
+  "bg_m_path": "templates/sage-leaf-line/bg-m.jpg",
+  "orn_m_path": "templates/sage-leaf-line/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBFCF7",
+    "alt": "#EEF2E4",
+    "surface": "#FFFFFF",
+    "text": "#2F5A33",
+    "muted": "#66806A",
+    "primary": "#3F7A3F",
+    "on_primary": "#FFFFFF",
+    "accent": "#8CB04A",
+    "line": "#D5E2C4"
+   },
+   "fonts": {
+    "heading": "Josefin Sans",
+    "script": "Sacramento",
+    "body": "Josefin Sans"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#2F5A33",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "stacked",
+    "divider": "leaf",
+    "edge": "hill",
+    "bg": "soft",
+    "alt_dark": false,
+    "panel": "arch",
+    "panel_fill": "#fbfcf7",
+    "panel_stroke": "#5aa05a",
+    "img": "templates/sage-leaf-line/pattern.jpg",
+    "img_m": "templates/sage-leaf-line/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Josefin Sans",
+    "Sacramento"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#F9FAF5",
+   "center_color_m": "#F9FAF5"
+  }
+ },
+ {
+  "slug": "mint-vine",
+  "name": "Mint Vine",
+  "category": "Minimalis",
+  "description": "Sulur daun hijau mint berlapis dengan pusaran halus di atas krem, lembut dan segar.",
+  "sort": 61,
+  "tags": [
+   "mint",
+   "hijau",
+   "sulur",
+   "krem",
+   "daun"
+  ],
+  "cover_path": "templates/mint-vine/cover.jpg",
+  "thumb_path": "templates/mint-vine/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/mint-vine/bg.jpg",
+  "orn_path": "templates/mint-vine/orn.svg",
+  "corners": {
+   "l": "templates/mint-vine/corner-l.svg",
+   "r": "templates/mint-vine/corner-r.svg"
+  },
+  "cover_m_path": "templates/mint-vine/cover-m.jpg",
+  "bg_m_path": "templates/mint-vine/bg-m.jpg",
+  "orn_m_path": "templates/mint-vine/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBFAF5",
+    "alt": "#EAF4EE",
+    "surface": "#FFFFFF",
+    "text": "#25594A",
+    "muted": "#5F7C72",
+    "primary": "#2F7A62",
+    "on_primary": "#FFFFFF",
+    "accent": "#5AA88A",
+    "line": "#CFE6DA"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Pinyon Script",
+    "body": "Lato"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#25594A",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "script",
+    "divider": "leaf",
+    "edge": "wave",
+    "bg": "soft",
+    "alt_dark": false,
+    "panel": "oval",
+    "panel_fill": "#ffffff",
+    "panel_stroke": "#4d9a80",
+    "img": "templates/mint-vine/pattern.jpg",
+    "img_m": "templates/mint-vine/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Pinyon Script",
+    "Lato"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#FEFEFE",
+   "center_color_m": "#FEFEFE"
+  }
+ },
+ {
+  "slug": "teal-panel",
+  "name": "Teal Panel",
+  "category": "Elegan",
+  "description": "Bunga krem bersulur di atas teal tua dengan panel sulur krem di sisi, rapi dan anggun.",
+  "sort": 62,
+  "tags": [
+   "teal",
+   "krem",
+   "bunga",
+   "sulur",
+   "panel"
+  ],
+  "cover_path": "templates/teal-panel/cover.jpg",
+  "thumb_path": "templates/teal-panel/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/teal-panel/bg.jpg",
+  "orn_path": "templates/teal-panel/orn.svg",
+  "corners": {
+   "l": "templates/teal-panel/corner-l.svg",
+   "r": "templates/teal-panel/corner-r.svg"
+  },
+  "cover_m_path": "templates/teal-panel/cover-m.jpg",
+  "bg_m_path": "templates/teal-panel/bg-m.jpg",
+  "orn_m_path": "templates/teal-panel/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F8F4E8",
+    "alt": "#E5EFEF",
+    "surface": "#FFFFFF",
+    "text": "#123F4F",
+    "muted": "#557580",
+    "primary": "#1E5E6B",
+    "on_primary": "#FFFFFF",
+    "accent": "#2F8E94",
+    "line": "#CFE0DF"
+   },
+   "fonts": {
+    "heading": "Marcellus",
+    "script": "Tangerine",
+    "body": "Montserrat"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "square",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#123F4F",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "stacked",
+    "divider": "flower",
+    "edge": "arch",
+    "bg": "soft",
+    "alt_dark": true,
+    "panel": "rect",
+    "panel_fill": "#f8f4e8",
+    "panel_stroke": "#2f8e94",
+    "img": "templates/teal-panel/pattern.jpg",
+    "img_m": "templates/teal-panel/pattern-m.jpg",
+    "accent_dark": "#F6F0DC"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Marcellus",
+    "Tangerine",
+    "Montserrat"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#F1EFE3",
+   "center_color_m": "#F1EFE3"
+  }
+ },
+ {
+  "slug": "damask-biru",
+  "name": "Damask Biru",
+  "category": "Elegan",
+  "description": "Garis damask dan sulur putih di atas biru denim bertekstur, klasik bergaya Eropa.",
+  "sort": 63,
+  "tags": [
+   "damask",
+   "biru",
+   "putih",
+   "klasik",
+   "garis"
+  ],
+  "cover_path": "templates/damask-biru/cover.jpg",
+  "thumb_path": "templates/damask-biru/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/damask-biru/bg.jpg",
+  "orn_path": "templates/damask-biru/orn.svg",
+  "corners": {
+   "l": "templates/damask-biru/corner-l.svg",
+   "r": "templates/damask-biru/corner-r.svg"
+  },
+  "cover_m_path": "templates/damask-biru/cover-m.jpg",
+  "bg_m_path": "templates/damask-biru/bg-m.jpg",
+  "orn_m_path": "templates/damask-biru/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F7F9FC",
+    "alt": "#E8EEF7",
+    "surface": "#FFFFFF",
+    "text": "#1F3F78",
+    "muted": "#5B6E92",
+    "primary": "#28508F",
+    "on_primary": "#FFFFFF",
+    "accent": "#7F9CC8",
+    "line": "#CED9EA"
+   },
+   "fonts": {
+    "heading": "Cinzel",
+    "script": "Italianno",
+    "body": "Cormorant Garamond"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "square",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#1F3F78",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "framed",
+    "divider": "diamond",
+    "edge": "scallop",
+    "bg": "soft",
+    "alt_dark": true,
+    "panel": "arch",
+    "panel_fill": "#f7f9fc",
+    "panel_stroke": "#28508f",
+    "img": "templates/damask-biru/pattern.jpg",
+    "img_m": "templates/damask-biru/pattern-m.jpg",
+    "accent_dark": "#E8EDF5"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cinzel",
+    "Italianno",
+    "Cormorant Garamond"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#F1F4F9",
+   "center_color_m": "#F1F4F9"
+  }
+ },
+ {
+  "slug": "sky-blossom",
+  "name": "Sky Blossom",
+  "category": "Floral",
+  "description": "Bunga putih berputik kuning dan daun biru di atas biru langit, cerah dan lembut.",
+  "sort": 64,
+  "tags": [
+   "biru langit",
+   "putih",
+   "bunga",
+   "segar",
+   "lembut"
+  ],
+  "cover_path": "templates/sky-blossom/cover.jpg",
+  "thumb_path": "templates/sky-blossom/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/sky-blossom/bg.jpg",
+  "orn_path": "templates/sky-blossom/orn.svg",
+  "corners": {
+   "l": "templates/sky-blossom/corner-l.svg",
+   "r": "templates/sky-blossom/corner-r.svg"
+  },
+  "cover_m_path": "templates/sky-blossom/cover-m.jpg",
+  "bg_m_path": "templates/sky-blossom/bg-m.jpg",
+  "orn_m_path": "templates/sky-blossom/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F5F9FE",
+    "alt": "#E3EEFA",
+    "surface": "#FFFFFF",
+    "text": "#1E4F9A",
+    "muted": "#5D79A0",
+    "primary": "#2563C8",
+    "on_primary": "#FFFFFF",
+    "accent": "#D9B13A",
+    "line": "#CBDDF3"
+   },
+   "fonts": {
+    "heading": "Playfair Display",
+    "script": "Dancing Script",
+    "body": "Nunito"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#1E4F9A",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "badge",
+    "divider": "sun",
+    "edge": "cloud",
+    "bg": "soft",
+    "alt_dark": false,
+    "panel": "arch",
+    "panel_fill": "#ffffff",
+    "panel_stroke": "#2563c8",
+    "img": "templates/sky-blossom/pattern.jpg",
+    "img_m": "templates/sky-blossom/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Playfair Display",
+    "Dancing Script",
+    "Nunito"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#FCFDFF",
+   "center_color_m": "#FCFDFF"
+  }
+ },
+ {
+  "slug": "autumn-branch",
+  "name": "Autumn Branch",
+  "category": "Minimalis",
+  "description": "Ranting daun merah anggur, cokelat, dan zaitun di atas putih, hangat bernuansa musim gugur.",
+  "sort": 65,
+  "tags": [
+   "daun",
+   "gugur",
+   "merah",
+   "cokelat",
+   "putih"
+  ],
+  "cover_path": "templates/autumn-branch/cover.jpg",
+  "thumb_path": "templates/autumn-branch/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/autumn-branch/bg.jpg",
+  "orn_path": "templates/autumn-branch/orn.svg",
+  "corners": {
+   "l": "templates/autumn-branch/corner-l.svg",
+   "r": "templates/autumn-branch/corner-r.svg"
+  },
+  "cover_m_path": "templates/autumn-branch/cover-m.jpg",
+  "bg_m_path": "templates/autumn-branch/bg-m.jpg",
+  "orn_m_path": "templates/autumn-branch/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FDFBF8",
+    "alt": "#F6EEE6",
+    "surface": "#FFFFFF",
+    "text": "#5A2632",
+    "muted": "#86656B",
+    "primary": "#9B2F4A",
+    "on_primary": "#FFFFFF",
+    "accent": "#B8862F",
+    "line": "#EBD9CC"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Great Vibes",
+    "body": "Lato"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#5A2632",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "script",
+    "divider": "leaf",
+    "edge": "torn",
+    "bg": "soft",
+    "alt_dark": false,
+    "panel": "rect",
+    "panel_fill": "#ffffff",
+    "panel_stroke": "#9b2f4a",
+    "img": "templates/autumn-branch/pattern.jpg",
+    "img_m": "templates/autumn-branch/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Great Vibes",
+    "Lato"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#FDFDFC",
+   "center_color_m": "#FDFDFC"
+  }
+ },
+ {
+  "slug": "teal-cream",
+  "name": "Teal Cream",
+  "category": "Elegan",
+  "description": "Bunga krem bermahkota mint di atas teal gelap, vintage dan menawan.",
+  "sort": 66,
+  "tags": [
+   "teal",
+   "krem",
+   "bunga",
+   "vintage",
+   "gelap"
+  ],
+  "cover_path": "templates/teal-cream/cover.jpg",
+  "thumb_path": "templates/teal-cream/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/teal-cream/bg.jpg",
+  "orn_path": "templates/teal-cream/orn.svg",
+  "corners": {
+   "l": "templates/teal-cream/corner-l.svg",
+   "r": "templates/teal-cream/corner-r.svg"
+  },
+  "cover_m_path": "templates/teal-cream/cover-m.jpg",
+  "bg_m_path": "templates/teal-cream/bg-m.jpg",
+  "orn_m_path": "templates/teal-cream/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF6E6",
+    "alt": "#E6F0EC",
+    "surface": "#FFFFFF",
+    "text": "#103D3D",
+    "muted": "#557571",
+    "primary": "#155252",
+    "on_primary": "#FFFFFF",
+    "accent": "#3E9A80",
+    "line": "#D7E5DD"
+   },
+   "fonts": {
+    "heading": "DM Serif Display",
+    "script": "Alex Brush",
+    "body": "Jost"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#103D3D",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "script",
+    "divider": "flower",
+    "edge": "arch",
+    "bg": "soft",
+    "alt_dark": true,
+    "panel": "arch",
+    "panel_fill": "#fbf6e6",
+    "panel_stroke": "#5fae96",
+    "img": "templates/teal-cream/pattern.jpg",
+    "img_m": "templates/teal-cream/pattern-m.jpg",
+    "accent_dark": "#F7ECC8"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "DM Serif Display",
+    "Alex Brush",
+    "Jost"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#F4F1E2",
+   "center_color_m": "#F4F1E2"
+  }
+ },
+ {
+  "slug": "leaf-mosaic",
+  "name": "Leaf Mosaic",
+  "category": "Minimalis",
+  "description": "Daun teal tua, abu kehijauan, dan taupe dengan jaring urat putih di atas beige, modern dan kalem.",
+  "sort": 67,
+  "tags": [
+   "daun",
+   "beige",
+   "teal",
+   "abu",
+   "modern"
+  ],
+  "cover_path": "templates/leaf-mosaic/cover.jpg",
+  "thumb_path": "templates/leaf-mosaic/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/leaf-mosaic/bg.jpg",
+  "orn_path": "templates/leaf-mosaic/orn.svg",
+  "corners": {
+   "l": "templates/leaf-mosaic/corner-l.svg",
+   "r": "templates/leaf-mosaic/corner-r.svg"
+  },
+  "cover_m_path": "templates/leaf-mosaic/cover-m.jpg",
+  "bg_m_path": "templates/leaf-mosaic/bg-m.jpg",
+  "orn_m_path": "templates/leaf-mosaic/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FAF6EF",
+    "alt": "#EFE8DD",
+    "surface": "#FFFFFF",
+    "text": "#173C3C",
+    "muted": "#5F706D",
+    "primary": "#173C3C",
+    "on_primary": "#FFFFFF",
+    "accent": "#7D9893",
+    "line": "#DED3C3"
+   },
+   "fonts": {
+    "heading": "Lora",
+    "script": "Allura",
+    "body": "Jost"
+   },
+   "title": "head",
+   "title_italic": false,
+   "card": "square",
+   "photo": "square",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#173C3C",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "stacked",
+    "divider": "leaf",
+    "edge": "none",
+    "bg": "soft",
+    "alt_dark": false,
+    "panel": "rect",
+    "panel_fill": "#faf6ef",
+    "panel_stroke": "#173c3c",
+    "img": "templates/leaf-mosaic/pattern.jpg",
+    "img_m": "templates/leaf-mosaic/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Lora",
+    "Allura",
+    "Jost"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#F8F4ED",
+   "center_color_m": "#F8F4ED"
+  }
+ },
+ {
+  "slug": "mint-wildflower",
+  "name": "Mint Wildflower",
+  "category": "Ceria",
+  "description": "Daisy putih liar, bunga tosca, dan daun gelap di atas aqua bercat air, segar dan modern.",
+  "sort": 68,
+  "tags": [
+   "mint",
+   "aqua",
+   "daisy",
+   "bunga liar",
+   "modern"
+  ],
+  "cover_path": "templates/mint-wildflower/cover.jpg",
+  "thumb_path": "templates/mint-wildflower/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/mint-wildflower/bg.jpg",
+  "orn_path": "templates/mint-wildflower/orn.svg",
+  "corners": {
+   "l": "templates/mint-wildflower/corner-l.svg",
+   "r": "templates/mint-wildflower/corner-r.svg"
+  },
+  "cover_m_path": "templates/mint-wildflower/cover-m.jpg",
+  "bg_m_path": "templates/mint-wildflower/bg-m.jpg",
+  "orn_m_path": "templates/mint-wildflower/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F4FBF9",
+    "alt": "#E2F3EF",
+    "surface": "#FFFFFF",
+    "text": "#1D3A38",
+    "muted": "#5C7774",
+    "primary": "#1F6B5C",
+    "on_primary": "#FFFFFF",
+    "accent": "#2E9E85",
+    "line": "#C8E6E0"
+   },
+   "fonts": {
+    "heading": "Fraunces",
+    "script": "Caveat",
+    "body": "DM Sans"
+   },
+   "title": "head",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#1D3A38",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "badge",
+    "divider": "sun",
+    "edge": "wave",
+    "bg": "soft",
+    "alt_dark": false,
+    "panel": "oval",
+    "panel_fill": "#ffffff",
+    "panel_stroke": "#2d2f36",
+    "img": "templates/mint-wildflower/pattern.jpg",
+    "img_m": "templates/mint-wildflower/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Fraunces",
+    "Caveat",
+    "DM Sans"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#FCFDFC",
+   "center_color_m": "#FCFDFC"
+  }
+ },
+ {
+  "slug": "pink-meadow",
+  "name": "Pink Meadow",
+  "category": "Ceria",
+  "description": "Bunga ungu besar, kuning, dan merah muda dengan daun teal di atas krem, riang dan penuh warna.",
+  "sort": 69,
+  "tags": [
+   "ungu",
+   "pink",
+   "kuning",
+   "teal",
+   "ceria"
+  ],
+  "cover_path": "templates/pink-meadow/cover.jpg",
+  "thumb_path": "templates/pink-meadow/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/pink-meadow/bg.jpg",
+  "orn_path": "templates/pink-meadow/orn.svg",
+  "corners": {
+   "l": "templates/pink-meadow/corner-l.svg",
+   "r": "templates/pink-meadow/corner-r.svg"
+  },
+  "cover_m_path": "templates/pink-meadow/cover-m.jpg",
+  "bg_m_path": "templates/pink-meadow/bg-m.jpg",
+  "orn_m_path": "templates/pink-meadow/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFF9F5",
+    "alt": "#F9ECF3",
+    "surface": "#FFFFFF",
+    "text": "#5B2466",
+    "muted": "#86658C",
+    "primary": "#8E3F9C",
+    "on_primary": "#FFFFFF",
+    "accent": "#2A8A82",
+    "line": "#EED3E3"
+   },
+   "fonts": {
+    "heading": "DM Serif Display",
+    "script": "Sacramento",
+    "body": "Poppins"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#5B2466",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 52,
+    "m_pos": "center",
+    "thumb_text_y": 52,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "badge",
+    "divider": "flower",
+    "edge": "scallop",
+    "bg": "soft",
+    "alt_dark": false,
+    "panel": "arch",
+    "panel_fill": "#ffffff",
+    "panel_stroke": "#8e3f9c",
+    "img": "templates/pink-meadow/pattern.jpg",
+    "img_m": "templates/pink-meadow/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "DM Serif Display",
+    "Sacramento",
+    "Poppins"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 7,
+   "center_color": "#FDFCFC",
+   "center_color_m": "#FDFCFC"
+  }
  }
 ]
