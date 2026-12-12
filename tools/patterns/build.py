@@ -58,9 +58,9 @@ def build(spec):
         open(f'{OUT}/{slug}/cover{sfx}.svg', 'w').write(hdr + base + ''.join(stat) + '</svg>')
         if mobile:
             c = spec.get('corner') or orns[0][0]
-            cs = spec.get('corner_s', .55)
-            open(f'{OUT}/{slug}/corner-l.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="190" height="380" viewBox="0 0 190 380" overflow="visible">{g(c, 40, 120, 20, cs)}</svg>')
-            open(f'{OUT}/{slug}/corner-r.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="190" height="380" viewBox="0 0 190 380" overflow="visible"><g transform="translate(190 0) scale(-1 1)">{g(c, 40, 120, 20, cs)}</g></svg>')
+            cs = spec.get('corner_s', .55) * 1.7
+            open(f'{OUT}/{slug}/corner-l.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="190" height="380" viewBox="0 0 190 380" overflow="visible">{g(c, 70, 230, 20, cs)}</svg>')
+            open(f'{OUT}/{slug}/corner-r.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="190" height="380" viewBox="0 0 190 380" overflow="visible"><g transform="translate(190 0) scale(-1 1)">{g(c, 70, 230, 20, cs)}</g></svg>')
 
 # posisi orn standar
 def pbox(W, H, mobile):
@@ -135,7 +135,7 @@ add(slug='merak-biru', name='Merak Biru', category='Elegan', tags=['biru', 'mera
     orn=lambda rnd, W, H, m: [(peacock(1, J), 'sway-l', W * (.16 if m else .2), H * (.66 if m else .5), 0, .55 if m else .95),
                               (g(leaf(110, 34, J, '#ffffff'), 0, 0, -30) + jacob(), 'swing', W * (.86 if m else .82), H * .08, 0, .9 if m else 1.4),
                               (flower(22, 5, 'heart', J, '#ffffff', 1.2, '#ffffff', 4), 'float', W * .8, H * .9, 0, 1.2 if m else 1.8)],
-    corner=jacob(),
+    corner=jacob(), corner_s=1.1,
     colors=dict(bg='#FBFBFD', alt='#EEF0F8', surface='#FFFFFF', text='#222A5C', muted='#5B6185', primary='#2A3474', on_primary='#FFFFFF', accent='#2A3474', line='#C9CDE6'),
     fonts=dict(heading='Cormorant Garamond', script='Alex Brush', body='Jost'), title='script', tc='#222A5C', card='rounded', photo='arch')
 

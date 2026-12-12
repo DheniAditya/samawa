@@ -69,6 +69,44 @@
     $$('.reveal').forEach(function (el) { io.observe(el); });
   } else { $$('.reveal').forEach(function (el) { el.classList.add('in'); }); }
 
+  /* ---------- Ornamen hidup di section ---------- */
+  if (C.anim) {
+    var secs = $$('.sec:not(.sec-cover)');
+    if ('IntersectionObserver' in window) {
+      var so = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('sec-in'); so.unobserve(e.target); } });
+      }, { threshold: 0.12 });
+      secs.forEach(function (s) { so.observe(s); });
+    } else { secs.forEach(function (s) { s.classList.add('sec-in'); }); }
+    // muncul bergantian
+    secs.forEach(function (sec) {
+      var k = 0;
+      $$('.reveal', sec).forEach(function (el) { if (!el.classList.contains('sec-head')) el.style.transitionDelay = Math.min(k++ * 0.12, 0.72) + 's'; });
+    });
+    // kilau kecil
+    secs.forEach(function (sec) {
+      for (var j = 0; j < 4; j++) {
+        var sp = document.createElement('i');
+        sp.className = 'spark'; sp.setAttribute('aria-hidden', 'true');
+        sp.style.left = (6 + Math.random() * 88) + '%'; sp.style.top = (6 + Math.random() * 88) + '%';
+        sp.style.animationDelay = (Math.random() * 5).toFixed(2) + 's';
+        sp.style.setProperty('--s', (0.6 + Math.random() * 0.9).toFixed(2));
+        sec.appendChild(sp);
+      }
+    });
+    // parallax hiasan sudut
+    var corners = $$('.corner'), rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches, busy = false;
+    var par = function () {
+      busy = false; var vh = window.innerHeight;
+      corners.forEach(function (c) {
+        var r = c.parentNode.getBoundingClientRect();
+        if (r.bottom < -200 || r.top > vh + 200) return;
+        c.style.setProperty('--py', (((r.top + r.height / 2) - vh / 2) / vh * -30).toFixed(1) + 'px');
+      });
+    };
+    if (corners.length && !rm) { window.addEventListener('scroll', function () { if (!busy) { busy = true; requestAnimationFrame(par); } }, { passive: true }); par(); }
+  }
+
   /* ---------- Hitung mundur ---------- */
   var cd = $('#countdown');
   if (cd && C.eventAt) {
@@ -76,7 +114,10 @@
     var tick = function () {
       var d = Math.max(0, target - Date.now()), s = Math.floor(d / 1000);
       var v = { d: Math.floor(s / 86400), h: Math.floor(s % 86400 / 3600), m: Math.floor(s % 3600 / 60), s: s % 60 };
-      Object.keys(v).forEach(function (k) { var el = $('[data-cd="' + k + '"]', cd); if (el) el.textContent = v[k]; });
+      Object.keys(v).forEach(function (k) {
+        var el = $('[data-cd="' + k + '"]', cd);
+        if (el && el.textContent != v[k]) { el.textContent = v[k]; el.classList.remove('tick'); void el.offsetWidth; el.classList.add('tick'); }
+      });
     };
     tick(); setInterval(tick, 1000);
   }

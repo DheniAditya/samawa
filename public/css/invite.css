@@ -227,6 +227,45 @@ h1,h2,h3{margin:0;font-weight:500}
 @keyframes breathe{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 25%,transparent)}}
 @keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
 #petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+
+/* ---------- Ornamen hidup di section (paket dengan animasi) ---------- */
+/* sudut: tumbuh saat section terlihat, lalu bergoyang pelan + parallax saat digulir */
+.is-anim .corner{opacity:0;transform:scale(.55);translate:0 var(--py,0);transition:opacity 1s ease,transform 1.3s cubic-bezier(.2,.7,.2,1)}
+.is-anim .sec-in .corner{opacity:.92;transform:none;animation:c-sway 7s ease-in-out 1.3s infinite alternate}
+.is-anim .sec-in .corner-r{animation-name:c-sway-r;animation-delay:1.7s}
+.is-anim .sec:nth-of-type(4n+1) .corner-l{transform-origin:0 100%}
+.is-anim .sec:nth-of-type(4n+3) .corner-r{transform-origin:100% 0}
+@keyframes c-sway{from{transform:rotate(0)}to{transform:rotate(4deg)}}
+@keyframes c-sway-r{from{transform:rotate(0)}to{transform:rotate(-4deg)}}
+@media (max-width:759px){.is-anim .corner{max-width:90px;max-height:170px}.is-anim .sec-in .corner{opacity:.85}}
+/* judul section: huruf merapat & menajam, garis pembatas tergambar */
+.is-anim .sec-head .sec-title{opacity:0;letter-spacing:.14em;filter:blur(5px);transition:opacity 1s ease .1s,letter-spacing 1.4s cubic-bezier(.2,.7,.2,1) .1s,filter 1s ease .1s}
+.is-anim .sec-head.in .sec-title{opacity:1;letter-spacing:normal;filter:none}
+.is-anim .divider::before,.is-anim .divider::after{transform:scaleX(0);transition:transform 1.1s cubic-bezier(.2,.7,.2,1) .45s}
+.is-anim .divider::before{transform-origin:100% 50%}
+.is-anim .divider::after{transform-origin:0 50%}
+.is-anim .sec-head.in .divider::before,.is-anim .sec-head.in .divider::after{transform:scaleX(1)}
+/* foto mempelai & galeri */
+.is-anim .person.in .photo{animation:photo-in 1.2s cubic-bezier(.2,.7,.2,1) both,breathe 6s ease-in-out 1.2s infinite}
+@keyframes photo-in{from{transform:scale(.82) rotate(-4deg);opacity:0}to{transform:none;opacity:1}}
+.is-anim .g-item img{transform:scale(1.18)}
+.is-anim .g-item.in img{transform:scale(1);transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
+.is-anim .g-item.in:hover img{transform:scale(1.05);transition-duration:.5s}
+/* kisah, ayat, hitung mundur, tombol */
+.is-anim .moment.in .moment-when{animation:pop .9s cubic-bezier(.2,.7,.2,1) .2s both}
+@keyframes pop{from{transform:scale(.6);opacity:0}60%{transform:scale(1.08);opacity:1}to{transform:none}}
+.is-anim .ayat-card.in{animation:glow 5s ease-in-out 1s infinite}
+@keyframes glow{50%{box-shadow:0 0 0 1px var(--line),0 0 28px -6px color-mix(in srgb,var(--accent) 55%,transparent)}}
+.is-anim .countdown b.tick{animation:tick .55s ease}
+@keyframes tick{40%{transform:scale(1.2);color:var(--accent)}}
+.is-anim .btn{position:relative;overflow:hidden}
+.is-anim .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);transform:translateX(-130%);animation:shine 5s ease-in-out 2s infinite;pointer-events:none}
+@keyframes shine{0%,70%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+.is-anim .couple-amp.in{animation:float 4s ease-in-out infinite,amp-in 1s ease both}
+@keyframes amp-in{from{transform:scale(.4) rotate(-20deg);opacity:0}}
+/* kilau kecil yang berkelip di tiap section */
+.spark{position:absolute;z-index:0;width:10px;height:10px;pointer-events:none;color:var(--accent);background:currentColor;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);opacity:0;animation:spark 5.5s ease-in-out infinite}
+@keyframes spark{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:.85;transform:scale(var(--s,1)) rotate(45deg) translateY(-6px)}}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.is-anim *{animation:none!important}#petals{display:none}.scroll-hint span{animation:none}}
 
 /* ---------- Layar lebar ---------- */
@@ -256,7 +295,7 @@ h1,h2,h3{margin:0;font-weight:500}
   body.inv{font-size:12pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .sec{page-break-inside:avoid;break-inside:avoid;padding:36px 28px}
   .sec-cover{min-height:100vh;page-break-after:always}
-  .inv-ribbon,.music-btn,.toast,#petals,.btn,.scroll-hint,.corner{display:none!important}
+  .inv-ribbon,.music-btn,.toast,#petals,.btn,.scroll-hint,.corner,.spark{display:none!important}
   .gallery{grid-template-columns:repeat(3,1fr)}
   .card{box-shadow:none!important}
 }
