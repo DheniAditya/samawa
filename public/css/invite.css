@@ -404,7 +404,7 @@ h1,h2,h3{margin:0;font-weight:500}
 /* foto cover: foto diberi kabut, isi di panel kaca */
 .band-photo .sec.band{padding:96px 18px;background-image:linear-gradient(color-mix(in srgb,var(--bg) 22%,transparent),color-mix(in srgb,var(--bg) 22%,transparent)),var(--band-img-m)}
 @media (min-width:760px){.band-photo .sec.band{background-image:linear-gradient(color-mix(in srgb,var(--bg) 22%,transparent),color-mix(in srgb,var(--bg) 22%,transparent)),var(--band-img)}}
-.band-photo .band > .wrap{background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid color-mix(in srgb,var(--line) 70%,transparent);border-radius:26px;padding:46px 22px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5);max-width:620px}
+.band-photo .band > .wrap{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid color-mix(in srgb,var(--line) 70%,transparent);border-radius:26px;padding:46px 22px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5);max-width:620px}
 .card-square .band-photo .band > .wrap,.band-photo.card-square .band > .wrap,.band-photo.card-double .band > .wrap{border-radius:0;outline:1px solid var(--line);outline-offset:-9px}
 .band-photo.card-arch .band > .wrap{border-radius:999px 999px 26px 26px/999px 999px 26px 26px;padding-top:90px}
 /* pola cover: isi di panel berbingkai ganda, persis panel di cover */
@@ -479,3 +479,19 @@ h1,h2,h3{margin:0;font-weight:500}
 .divider i.motif{transition:transform 1.1s cubic-bezier(.3,1.5,.5,1) .35s}.is-anim .divider i.motif{transform:scale(0)}.is-anim .sec-head.in .divider i.motif,.is-anim .thanks.in .divider i.motif{transform:none;animation:motif 5s ease-in-out 1.6s infinite}
 @keyframes motif{50%{transform:scale(1.14)}}
 @media (min-width:760px){.band-pattern .band .event + .event,.band-photo .band .event + .event{border-top:0;margin-top:0;padding-top:6px;border-left:1px dashed var(--panel-stroke)}}
+
+/* ---- Desain berfoto asli: foto cover diam di belakang, semua section berupa panel kaca ---- */
+.photo-all::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(color-mix(in srgb,var(--bg) 8%,transparent),color-mix(in srgb,var(--bg) 8%,transparent)),var(--photo-img-m,var(--band-img-m)) center/cover no-repeat}
+@media (min-width:760px){.photo-all::before{background-image:linear-gradient(color-mix(in srgb,var(--bg) 8%,transparent),color-mix(in srgb,var(--bg) 8%,transparent)),var(--photo-img,var(--band-img));background-position:center}}
+.photo-all .sec:not(.sec-cover),.photo-all.band-photo .sec.band{background:transparent!important;padding:44px 14px}
+.photo-all .sec-ayat{padding-top:72px!important}
+.photo-all .sec:last-child{padding-bottom:84px!important}
+.photo-all .band > .wrap{max-width:1000px}
+.photo-all .band > .wrap.narrow{max-width:640px}
+.photo-all .band .card{background:color-mix(in srgb,var(--surface) 62%,transparent);box-shadow:none}
+.photo-all .band .ayat-card{background:transparent}
+.photo-all .band .countdown div{background:color-mix(in srgb,var(--surface) 70%,transparent)}
+@media (min-width:760px){.photo-all .sec:not(.sec-cover){padding:64px 32px}}
+@media print{.photo-all::before{display:none}}
+.photo-all.card-arch .band > .wrap{border-radius:220px 220px 26px 26px;padding-top:84px}
+@media (min-width:760px){.photo-all.card-arch .band > .wrap{border-radius:260px 260px 30px 30px/200px 200px 30px 30px}}

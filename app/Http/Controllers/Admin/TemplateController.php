@@ -197,6 +197,7 @@ class TemplateController extends Controller
         $sec = array_merge($template->theme['sec'] ?? [], array_filter($v['theme']['sec'] ?? [], fn ($x) => $x !== null));
         $sec['bands'] = array_values($v['theme']['sec']['bands'] ?? []);
         $sec['alt_dark'] = $request->boolean('theme.sec.alt_dark');
+        $sec['photo_all'] = $request->boolean('theme.sec.photo_all');
         if (! empty($sec['accent_dark'])) {
             $sec['accent_dark'] = strtoupper($sec['accent_dark']);
         }

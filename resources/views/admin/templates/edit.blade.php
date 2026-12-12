@@ -81,6 +81,7 @@
             <div style="display:flex;flex-wrap:wrap;gap:6px 16px">@foreach($secLabels as $k => $l)<label class="check"><input type="checkbox" name="theme[sec][bands][]" value="{{ $k }}" @checked(in_array($k, $sx['bands'], true))> {{ $l }}</label>@endforeach</div>
         </div>
         <label class="check"><input type="checkbox" name="theme[sec][alt_dark]" value="1" @checked($sx['alt_dark'])> Section selang-seling berwarna gelap (warna utama)</label>
+        <label class="check"><input type="checkbox" name="theme[sec][photo_all]" value="1" @checked($sx['photo_all'])> Foto cover jadi latar semua section (untuk desain berfoto asli; latar section pilihan harus "Foto cover + panel kaca")</label>
     </div>
 
     <div class="card form-grid">

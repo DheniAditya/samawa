@@ -333,7 +333,10 @@
     "divider": "leaf",
     "edge": "arch",
     "bg": "paper",
-    "alt_dark": false
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/garden-cream/photo.jpg",
+    "photo_m": "templates/garden-cream/photo-m.jpg"
    }
   },
   "detected": {
@@ -708,7 +711,10 @@
     "divider": "leaf",
     "edge": "arch",
     "bg": "wash",
-    "alt_dark": false
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/blue-purple-garden/photo.jpg",
+    "photo_m": "templates/blue-purple-garden/photo-m.jpg"
    }
   },
   "detected": {
@@ -812,7 +818,10 @@
     "divider": "flower",
     "edge": "arch",
     "bg": "wash",
-    "alt_dark": false
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/garden-lilac/photo.jpg",
+    "photo_m": "templates/garden-lilac/photo-m.jpg"
    }
   },
   "detected": {
@@ -906,7 +915,10 @@
     "divider": "diamond",
     "edge": "none",
     "bg": "plain",
-    "alt_dark": false
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/white-full-of-flowers/photo.jpg",
+    "photo_m": "templates/white-full-of-flowers/photo-m.jpg"
    }
   },
   "detected": {
@@ -1219,7 +1231,10 @@
     "divider": "wave",
     "edge": "wave",
     "bg": "wash",
-    "alt_dark": false
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/beach-sunset/photo.jpg",
+    "photo_m": "templates/beach-sunset/photo-m.jpg"
    }
   },
   "detected": {
@@ -1826,7 +1841,10 @@
     "divider": "diamond",
     "edge": "none",
     "bg": "plain",
-    "alt_dark": false
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/velvet-rose/photo.jpg",
+    "photo_m": "templates/velvet-rose/photo-m.jpg"
    }
   },
   "detected": {
@@ -1925,7 +1943,10 @@
     "divider": "leaf",
     "edge": "none",
     "bg": "paper",
-    "alt_dark": false
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/ivory-panel/photo.jpg",
+    "photo_m": "templates/ivory-panel/photo-m.jpg"
    }
   },
   "detected": {
@@ -2265,7 +2286,10 @@
     "edge": "none",
     "bg": "paper",
     "alt_dark": true,
-    "accent_dark": "#FFFFFF"
+    "accent_dark": "#FFFFFF",
+    "photo_all": true,
+    "photo": "templates/terracotta/photo.jpg",
+    "photo_m": "templates/terracotta/photo-m.jpg"
    }
   },
   "detected": {
@@ -2345,7 +2369,10 @@
     "divider": "leaf",
     "edge": "arch",
     "bg": "wash",
-    "alt_dark": false
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/white-peony/photo.jpg",
+    "photo_m": "templates/white-peony/photo-m.jpg"
    }
   },
   "detected": {
@@ -2509,7 +2536,10 @@
     "divider": "heart",
     "edge": "wave",
     "bg": "wash",
-    "alt_dark": false
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/blue-ribbon/photo.jpg",
+    "photo_m": "templates/blue-ribbon/photo-m.jpg"
    }
   },
   "detected": {

@@ -76,6 +76,11 @@ class Template extends Model
         } else {
             $s['img_m'] = $s['img_m'] ?? $s['img'];
         }
+        // desain berfoto asli: foto cover menjadi latar semua section
+        $s['photo_all'] = ! empty($s['photo_all']) && $s['band'] === 'photo';
+        if ($s['photo_all']) {
+            $s['bands'] = array_values(array_diff(array_keys(config('samawa.sections')), ['cover']));
+        }
         if ($s['band'] === 'none' || ! $s['img']) {
             $s['band'] = 'none';
             $s['bands'] = [];

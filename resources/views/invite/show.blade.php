@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{{ $t->googleFontsUrl() }}">
-<link rel="stylesheet" href="{{ asset('css/invite.css') }}?v=5">
+<link rel="stylesheet" href="{{ asset('css/invite.css') }}?v=6">
 <style>
 :root{
   --bg:{{ $c['bg'] ?? '#fff' }}; --alt:{{ $c['alt'] ?? '#f7f7f7' }}; --surface:{{ $c['surface'] ?? '#fff' }};
@@ -55,11 +55,12 @@
   --text0:var(--text); --muted0:var(--muted); --accent0:var(--accent); --line0:var(--line);
   --accent-d:{{ $sec['accent_dark'] ?? ($c['on_primary'] ?? '#fff') }};
   --panel-fill:{{ $sec['panel_fill'] ?? ($c['surface'] ?? '#fff') }}; --panel-stroke:{{ $sec['panel_stroke'] ?? ($c['accent'] ?? '#999') }};
+  @if(!empty($sec['photo'])) --photo-img:url('{{ asset($sec['photo']) }}'); --photo-img-m:url('{{ asset($sec['photo_m'] ?? $sec['photo']) }}'); @endif
   @if($sec['img']) --band-img:url('{{ asset($sec['img']) }}'); --band-img-m:url('{{ asset($sec['img_m']) }}'); @endif
 }
 </style>
 </head>
-<body class="inv card-{{ $t->theme['card'] ?? 'rounded' }} photo-{{ $t->theme['photo'] ?? 'circle' }} {{ ($t->theme['dark'] ?? false) ? 'is-dark' : '' }} {{ $anim ? 'is-anim' : '' }} {{ ($anim && $t->orn_path) ? 'has-orn' : '' }} {{ $print ? 'is-print' : 'is-locked' }} tile-{{ $t->tile_path ? ($tileOn ?? 'none') : 'none' }} cover-{{ $cover['layout'] ?? 'center' }} {{ $t->cover_m_path ? 'has-mcover' : '' }} overlay-{{ $cover['overlay'] ?? 'none' }} {{ ($cover['shade'] ?? true) === false ? 'noshade' : '' }} band-{{ $sec['band'] }} panel-{{ $sec['panel'] }} sx-head-{{ $sec['head'] }} sx-div-{{ $sec['divider'] }} sx-edge-{{ $sec['edge'] }} sx-bg-{{ $sec['bg'] }} {{ $sec['alt_dark'] ? 'sx-altdark' : '' }}" data-div="{{ $sec['divider'] }}">
+<body class="inv card-{{ $t->theme['card'] ?? 'rounded' }} photo-{{ $t->theme['photo'] ?? 'circle' }} {{ ($t->theme['dark'] ?? false) ? 'is-dark' : '' }} {{ $anim ? 'is-anim' : '' }} {{ ($anim && $t->orn_path) ? 'has-orn' : '' }} {{ $print ? 'is-print' : 'is-locked' }} tile-{{ $t->tile_path ? ($tileOn ?? 'none') : 'none' }} cover-{{ $cover['layout'] ?? 'center' }} {{ $t->cover_m_path ? 'has-mcover' : '' }} overlay-{{ $cover['overlay'] ?? 'none' }} {{ ($cover['shade'] ?? true) === false ? 'noshade' : '' }} band-{{ $sec['band'] }} panel-{{ $sec['panel'] }} sx-head-{{ $sec['head'] }} sx-div-{{ $sec['divider'] }} sx-edge-{{ $sec['edge'] }} sx-bg-{{ $sec['bg'] }} {{ $sec['alt_dark'] ? 'sx-altdark' : '' }} {{ ($sec['photo_all'] && ! $print) ? 'photo-all' : '' }}" data-div="{{ $sec['divider'] }}">
 
 @if(in_array($mode, ['preview', 'demo'], true))
     <div class="inv-ribbon">{{ $mode === 'demo' ? 'Contoh desain '.$t->name.' · paket '.$order->package?->name : 'Preview · belum tayang' }}</div>
