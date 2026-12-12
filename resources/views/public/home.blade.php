@@ -198,7 +198,7 @@
 <div class="modal" id="preview" hidden role="dialog" aria-modal="true" aria-labelledby="pvName" data-wa="{{ Fmt::waLink(config('samawa.admin_wa')) }}">
     <div class="modal-box">
         <button class="modal-close" type="button" aria-label="Tutup" data-close>&times;</button>
-        <div class="modal-phone"><div class="frame"><div class="screen"><iframe id="pvFrame" title="Pratinjau desain" loading="lazy"></iframe></div></div></div>
+        <div class="modal-phone"><div class="frame"><div class="screen"><iframe id="pvFrame" title="Pratinjau desain" loading="lazy" allow="autoplay; encrypted-media"></iframe></div></div></div>
         <div class="modal-info">
             <span class="tag" id="pvCat"></span>
             <h2 id="pvName" style="margin:10px 0 6px;font-size:26px"></h2>

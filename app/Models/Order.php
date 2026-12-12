@@ -266,7 +266,7 @@ class Order extends Model
             'gift' => ['pengantar' => $d['gift']['pengantar'], 'rekening' => [], 'alamat_kado' => ''],
             'rsvp' => ['batas' => '', 'wa' => ''],
             'terimakasih' => $d['terimakasih'],
-            'musik' => ['youtube' => ''],
+            'musik' => ['youtube' => config('samawa.default_music')],
         ];
     }
 
@@ -309,7 +309,7 @@ class Order extends Model
                 'pesan' => 'Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.',
                 'penutup' => 'Kami yang berbahagia',
             ],
-            'musik' => ['youtube' => ''],
+            'musik' => ['youtube' => config('samawa.default_music')],
         ];
     }
 }
