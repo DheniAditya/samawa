@@ -25,3 +25,4 @@ Thumbs.db
 
 /public/uploads
 /public/templates/*/source.*
+__pycache__/
