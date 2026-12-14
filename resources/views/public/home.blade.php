@@ -90,6 +90,9 @@
                 </button>
             @endforeach
         </div>
+        <div class="catalog-more" id="catMoreWrap" hidden>
+            <button type="button" class="btn btn-secondary" id="catMore">Lihat selengkapnya</button>
+        </div>
         <div class="empty-search card" id="emptySearch" hidden>
             <h3 style="margin:0 0 6px">Desain yang kamu cari belum ada</h3>
             <p class="muted" style="margin:0 0 14px">Tidak masalah. Ceritakan desain impianmu dan kami buatkan khusus lewat Full Custom.</p>
@@ -228,22 +231,36 @@
 (function () {
   var cards = [].slice.call(document.querySelectorAll('#catalog .tcard')), chips = document.querySelectorAll('.chip');
   var q = document.getElementById('q'), cat = 'all', empty = document.getElementById('emptySearch');
+  var grid = document.getElementById('catalog'), moreWrap = document.getElementById('catMoreWrap'), moreBtn = document.getElementById('catMore'), expanded = false;
+  // Katalog awal hanya 2 baris; tombol "Lihat selengkapnya" membuka semua desain.
+  function cols() { return getComputedStyle(grid).gridTemplateColumns.split(' ').filter(Boolean).length || 2; }
   function apply() {
-    var terms = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean), shown = 0;
+    var terms = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean), shown = 0, list = [];
     cards.forEach(function (k) {
       var isCustom = k.dataset.cat === '*';
       var okCat = cat === 'all' || k.dataset.cat === cat || isCustom;
       var okQ = terms.every(function (t) { return k.dataset.search.indexOf(t.replace(/^#/, '')) !== -1; });
       var vis = isCustom ? (cat === 'all' && !terms.length) || (terms.length && okQ) : okCat && okQ;
-      k.style.display = vis ? '' : 'none'; if (vis && !isCustom) shown++;
+      if (vis) list.push(k); else k.style.display = 'none';
+      if (vis && !isCustom) shown++;
     });
+    var limit = cols() * 2, hidden = expanded ? 0 : Math.max(0, list.length - limit);
+    list.forEach(function (k, i) { k.style.display = (expanded || i < limit) ? '' : 'none'; });
+    moreWrap.hidden = list.length <= limit;
+    moreBtn.textContent = expanded ? 'Tampilkan lebih sedikit' : 'Lihat selengkapnya (' + hidden + ' desain lagi)';
     empty.hidden = shown > 0;
   }
+  moreBtn.addEventListener('click', function () {
+    expanded = !expanded; apply();
+    if (!expanded) document.getElementById('katalog').scrollIntoView({ behavior: 'smooth' });
+  });
+  var rz; window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(apply, 150); });
   chips.forEach(function (c) { c.addEventListener('click', function () {
     chips.forEach(function (x) { x.classList.toggle('active', x === c); }); cat = c.dataset.filter; apply();
   }); });
   q.addEventListener('input', apply);
   document.querySelectorAll('.hashtag').forEach(function (h) { h.addEventListener('click', function () { q.value = '#' + h.dataset.tag; apply(); q.focus(); }); });
+  apply();
 
   var m = document.getElementById('preview'), frame = document.getElementById('pvFrame'), form = document.getElementById('pvForm'), current = null;
   var waBase = m.dataset.wa;

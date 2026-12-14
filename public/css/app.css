@@ -284,6 +284,7 @@ table.table{width:100%;border-collapse:collapse;font-size:14px}
 .nav a.nav-hl{color:#fff}
 
 /* Pencarian katalog */
+.catalog-more{display:flex;justify-content:center;margin-top:22px}
 .catalog-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:12px}
 .search{flex:1;min-width:240px;max-width:460px;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--border);border-radius:12px;padding:0 14px;color:var(--muted)}
 .search:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px rgba(11,107,211,.15)}

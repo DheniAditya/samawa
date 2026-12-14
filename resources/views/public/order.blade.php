@@ -60,13 +60,9 @@
                         <dt>DP minimal {{ config('samawa.dp_percent') }}%</dt><dd id="sumDp">-</dd>
                     </dl>
                 </div>
-<<<<<<< HEAD
                 <label class="check" style="margin:14px 0;border:0;padding:0;background:none;align-items:flex-start">
                     <input type="checkbox" required style="margin-top:4px"> <span class="small">Saya telah membaca dan memahami rincian paket undangan digital yang saya pilih</span>
                 </label>
-=======
-                <p class="small muted" style="margin:14px 0">Revisi desain mengikuti kuota paket yang dipilih.</p>
->>>>>>> 8cb7006b4dd39b9212816f1b1b0d1fb6aed6e6da
                 <button class="btn btn-primary btn-block" type="submit">Buat Pesanan</button>
                 <p class="small muted" style="margin:10px 0 0">Setelah pesanan dibuat, kamu mendapat tautan pribadi untuk tahap selanjutnya.</p>
             </div>
