@@ -91,7 +91,7 @@ def k_corner(rnd):
         stem_to(8, 0, 4, -50, '#1f4fa8', 1) + g(bud(5, K['bud'], K['bud_hi']), 4, -50)
 
 
-add(slug='langit-kamomil', name='Langit Kamomil', category='Floral', tags=['biru', 'kobalt', 'kamomil', 'daisy', 'padang bunga', 'kuning'],
+add(slug='langit-kamomil', name='Chamomile Sky', category='Floral', tags=['biru', 'kobalt', 'kamomil', 'daisy', 'padang bunga', 'kuning'],
     desc='Padang kamomil putih berkuncup kuning tumbuh di bawah langit kobalt; sejuk, segar, dan riang.',
     colors=dict(bg='#EEF3FB', alt='#E3EBF8', surface='#FFFFFF', text='#14275A', muted='#55658E', primary='#1F4FA8', on_primary='#FFFFFF', accent='#D9970E', line='#D3DDF0'),
     fonts=dict(heading='Cormorant Garamond', script='Pinyon Script', body='Jost'), title='script', card='rounded', photo='arch',
@@ -205,7 +205,7 @@ def d_corner(rnd):
         g(blossom5(14, D3['pink'], D3['red'], '#fff4ef'), 66, -22) + g(berry_sprig(40, D3['red'], '#a33a3a'), 8, 0, -15)
 
 
-add(slug='delima-bloom', name='Delima Bloom', category='Floral', tags=['merah', 'merah muda', 'bunga', 'daun teal', 'putih', 'manis'],
+add(slug='delima-bloom', name='Pomegranate Bloom', category='Floral', tags=['merah', 'merah muda', 'bunga', 'daun teal', 'putih', 'manis'],
     desc='Bunga lima kelopak merah delima dan merah muda bertabur daun teal, ranting kelabu, dan buah beri di atas putih hangat.',
     colors=dict(bg='#FFFFFF', alt='#FBF0EE', surface='#FFFFFF', text='#3A2328', muted='#7A5F63', primary='#C8202B', on_primary='#FFFFFF', accent='#2F4A4A', line='#F0D4D0'),
     fonts=dict(heading='DM Serif Display', script='Allura', body='Lato'), title='script', card='square', photo='rounded',

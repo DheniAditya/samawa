@@ -79,7 +79,7 @@ def c1(rnd):
     return g(hydrangea(26, P1['hyd'], rnd), 28, -26) + g(paper_flower(22, '#a9c5e6', rnd=rnd, center='#e48aa0'), 70, -64) + g(spike(60, '#f2a6b4', 10, '#6f8f62', rnd), 60, -10, 25)
 
 
-add('biru-kertas', 'Biru Kertas', 'Floral', ['biru muda', 'bunga kertas', 'tirai', 'hydrangea', 'pastel'],
+add('biru-kertas', 'Blue Paper', 'Floral', ['biru muda', 'bunga kertas', 'tirai', 'hydrangea', 'pastel'],
     'Bunga kertas raksasa biru muda di depan tirai berlipit, dengan gundukan hydrangea dan sentuhan merah muda.',
     dict(bg='#F4F8FC', alt='#E6EEF7', surface='#FFFFFF', text='#22416A', muted='#5D7699', primary='#4F7FB8', on_primary='#FFFFFF', accent='#D9748D', line='#D3E0EE'),
     ('Cormorant Garamond', 'Great Vibes', 'Montserrat'), 'arch', 'arch', ('arch', '#f7fbff', '#6f97c6'), s1, o1, c1,
@@ -195,7 +195,7 @@ def box4(W, H, m):
     return W / 2 - w / 2, H * .53 - h / 2, w, h
 
 
-add('cermin-mawar', 'Cermin Mawar', 'Elegan', ['marun', 'peach', 'cermin', 'emas', 'mawar'],
+add('cermin-mawar', 'Rose Mirror', 'Elegan', ['marun', 'peach', 'cermin', 'emas', 'mawar'],
     'Cermin lengkung berbingkai emas sebagai panel sambutan, diapit mawar marun dan peach, bunga jingga, dan pakis.',
     dict(bg='#FBF8F4', alt='#F3ECE5', surface='#FFFFFF', text='#4A1D22', muted='#7D5A5C', primary='#8E1D2C', on_primary='#FFFFFF', accent='#B8873A', line='#EAD9D2'),
     ('Cinzel', 'Pinyon Script', 'Lato'), 'square', 'arch', ('arch', '#f2f5f7', '#c99b45', .96), s4, o4, c4,
@@ -231,7 +231,7 @@ def c5(rnd):
     return g(janur_fan(34), 40, -44) + g(rose(12, '#c4142a'), 40, -44) + g(leaf(40, '#3f5a33'), 72, -8, 50)
 
 
-add('janur-mawar', 'Janur Mawar', 'Tradisional', ['janur', 'merah', 'gading', 'mawar', 'adat'],
+add('janur-mawar', 'Palm Leaf Roses', 'Tradisional', ['janur', 'merah', 'gading', 'mawar', 'adat'],
     'Hiasan janur gading berbentuk kipas dan kerucut anyaman, berhias mawar merah di antara rimbun bunga putih dan merah.',
     dict(bg='#FBF7EF', alt='#F2EBDD', surface='#FFFFFF', text='#3B2A1E', muted='#76624E', primary='#A10F22', on_primary='#FFFFFF', accent='#B8964E', line='#E8DCC4'),
     ('Marcellus', 'Alex Brush', 'Nunito Sans'), 'arch', 'arch', ('arch', '#fbf7ef', '#b8964e', .97), s5, o5, c5,
@@ -267,7 +267,7 @@ def c6(rnd):
     return g(strand(70, '#f6d24a', 4), 20, -96) + g(strand(50, '#ffffff', 3.4), 34, -96) + g(bloom_cluster(rnd, 26, ['#fbe9a0', '#ffffff', '#f6d24a'], 'rose'), 50, -70)
 
 
-add('untai-kuning', 'Untai Kuning', 'Garden', ['kuning', 'putih', 'taman', 'untaian', 'outdoor'],
+add('untai-kuning', 'Yellow Strands', 'Garden', ['kuning', 'putih', 'taman', 'untaian', 'outdoor'],
     'Kain putih menjuntai di antara pepohonan, rangkaian bunga kuning-putih, dan untaian bola kuning serta mutiara yang berayun.',
     dict(bg='#FFFDF6', alt='#FBF4DC', surface='#FFFFFF', text='#3E4A2C', muted='#6F7A5C', primary='#C79A12', on_primary='#FFFFFF', accent='#7F9A5A', line='#EFE6C4'),
     ('Libre Baskerville', 'Sacramento', 'Work Sans'), 'rounded', 'circle', ('oval', '#fffdf6', '#c79a12'), s6, o6, c6,
@@ -346,7 +346,7 @@ def c8(rnd):
     return g(rose(14, '#f7c21f'), 30, -24) + g(rose(11, '#f29b1f'), 56, -16) + g(hydrangea(20, P8['hyd'], rnd), 50, -54) + g(leaf(36, '#5f8a3e'), 16, -4, -40)
 
 
-add('bukit-kuning', 'Bukit Kuning', 'Garden', ['kuning', 'putih', 'pegunungan', 'taman', 'outdoor'],
+add('bukit-kuning', 'Yellow Hills', 'Garden', ['kuning', 'putih', 'pegunungan', 'taman', 'outdoor'],
     'Lorong taman berumput dengan gundukan bunga kuning dan putih, kursi kayu, dan pegunungan berkabut di kejauhan.',
     dict(bg='#FFFDF5', alt='#F4F6EC', surface='#FFFFFF', text='#33452A', muted='#66755C', primary='#5F8A3E', on_primary='#FFFFFF', accent='#E0A91A', line='#E6E8D4'),
     ('Cormorant', 'Allura', 'Josefin Sans'), 'rounded', 'arch', ('arch', '#fffdf5', '#5f8a3e'), s8, o8, c8,
@@ -452,7 +452,7 @@ def c11(rnd):
     return g(balloon(16, '#7b3f8a'), 30, -64) + g(balloon(11, '#5a2468'), 58, -80) + g(rose(12, '#f3b8a0'), 40, -24) + g(leaf(36, '#5f7a54'), 66, -6, 50)
 
 
-add('balon-plum', 'Balon Plum', 'Ceria', ['ungu', 'balon', 'peach', 'lentera', 'ceria'],
+add('balon-plum', 'Plum Balloons', 'Ceria', ['ungu', 'balon', 'peach', 'lentera', 'ceria'],
     'Balon ungu mengkilap di antara peony ungu dan mawar peach, sapuan cat air lavender, dan lentera tembaga.',
     dict(bg='#FBF7FA', alt='#F2E8F1', surface='#FFFFFF', text='#4A2160', muted='#7C6488', primary='#6B2F7A', on_primary='#FFFFFF', accent='#D98D6E', line='#E8DAE8'),
     ('Fraunces', 'Dancing Script', 'Nunito'), 'rounded', 'circle', ('circle', '#fffafd', '#6b2f7a'), s11, o11, c11,
@@ -554,7 +554,7 @@ def c14(rnd):
     return g(banana_leaf(70, '#4f8a45'), 26, 0, 25) + g(rose(11, '#f2c4d4'), 58, -26) + g(babys_breath(rnd, 30), 70, -44)
 
 
-add('tropis-putih', 'Tropis Putih', 'Garden', ['putih', 'tropis', 'daun pisang', 'pastel', 'outdoor'],
+add('tropis-putih', 'White Tropics', 'Garden', ['putih', 'tropis', 'daun pisang', 'pastel', 'outdoor'],
     'Panel putih bergaris dan lengkung, daun pisang hijau segar, serta gundukan bunga pastel putih, merah muda, dan biru.',
     dict(bg='#FAFBFA', alt='#EEF3EF', surface='#FFFFFF', text='#2F4A32', muted='#62786A', primary='#3F6E3A', on_primary='#FFFFFF', accent='#D98FA8', line='#DFE7E1'),
     ('DM Serif Display', 'Sacramento', 'Poppins'), 'rounded', 'rounded', ('rect', '#ffffff', '#3f6e3a'), s14, o14, c14,
@@ -626,7 +626,7 @@ def c16(rnd):
     return g(palm_frond(70, '#3f6b3a'), 20, 0, 30) + g(rose(13, '#e2672e'), 52, -34) + g(anthurium(14, '#f08a5b'), 70, -60, 20)
 
 
-add('anthurium-jingga', 'Anthurium Jingga', 'Tropis', ['jingga', 'oranye', 'anthurium', 'palem', 'emas'],
+add('anthurium-jingga', 'Orange Anthurium', 'Tropis', ['jingga', 'oranye', 'anthurium', 'palem', 'emas'],
     'Rangkaian mawar jingga, anthurium, dan bunga krem bertangkai emas, dengan daun palem dan latar tirai peach hangat.',
     dict(bg='#FFFAF5', alt='#FBEDE1', surface='#FFFFFF', text='#5A2C18', muted='#87644F', primary='#D2602A', on_primary='#FFFFFF', accent='#3F6B3A', line='#F1DDCB'),
     ('Libre Caslon Display', 'Allura', 'Raleway'), 'square', 'arch', ('rect', '#fffaf5', '#d2602a'), s16, o16, c16,
@@ -664,7 +664,7 @@ def c17(rnd):
     return g(rose(14, '#e2672e'), 28, -26) + g(lily(18, '#f6b07a'), 60, -44) + g(leaf(32, '#4f6b3a'), 70, -6, 50)
 
 
-add('gapura-oranye', 'Gapura Oranye', 'Garden', ['oranye', 'jingga', 'gapura bunga', 'lili', 'taman'],
+add('gapura-oranye', 'Orange Gateway', 'Garden', ['oranye', 'jingga', 'gapura bunga', 'lili', 'taman'],
     'Gapura lengkung penuh mawar dan lili jingga di tengah taman yang teduh, hangat dan meriah.',
     dict(bg='#FFF9F3', alt='#FBEDE0', surface='#FFFFFF', text='#4F2A16', muted='#83624E', primary='#D2502A', on_primary='#FFFFFF', accent='#5F7D3E', line='#F1DCCB'),
     ('Lora', 'Parisienne', 'Work Sans'), 'arch', 'arch', ('arch', '#fff9f3', '#d2502a'), s17, o17, c17,
@@ -704,7 +704,7 @@ def c18(rnd):
     return g(pampas(80), 22, 0, 25) + g(pampas(70), 34, 0, 50) + g(rose(13, '#b8562a'), 40, -18) + g(rose(10, '#f3e7d6'), 62, -12)
 
 
-add('pampas-senja', 'Pampas Senja', 'Boho', ['terakota', 'karat', 'pampas', 'boho', 'senja'],
+add('pampas-senja', 'Sunset Pampas', 'Boho', ['terakota', 'karat', 'pampas', 'boho', 'senja'],
     'Gapura kayu berkain karat dan krem, pampas, serta mawar terakota dan dahlia, bermandikan cahaya senja.',
     dict(bg='#FDF8F2', alt='#F6EADD', surface='#FFFFFF', text='#4F2A18', muted='#84624E', primary='#A8522A', on_primary='#FFFFFF', accent='#C9A36E', line='#EEDCCB'),
     ('Marcellus', 'Italianno', 'Karla'), 'outline', 'arch', ('arch', '#fdf8f2', '#a8522a'), s18, o18, c18,
@@ -779,7 +779,7 @@ def c20(rnd):
     return g(rose(13, '#ffffff'), 30, -28) + g(rose(10, '#f4f1e6'), 54, -16) + g(leaf(38, '#4f6140'), 14, -4, -40) + g(leaf(34, '#6c7f55'), 70, -6, 50)
 
 
-add('zaitun-velvet', 'Zaitun Velvet', 'Elegan', ['zaitun', 'olive', 'velvet', 'putih', 'lilin'],
+add('zaitun-velvet', 'Olive Velvet', 'Elegan', ['zaitun', 'olive', 'velvet', 'putih', 'lilin'],
     'Tirai velvet hijau zaitun, gapura bundar dari bunga putih dan dedaunan, serta tempat lilin di kedua sisi.',
     dict(bg='#F8F8F4', alt='#ECEEE6', surface='#FFFFFF', text='#33402A', muted='#66705C', primary='#4F6140', on_primary='#FFFFFF', accent='#B59A5A', line='#DEE2D6'),
     ('Cinzel', 'Monsieur La Doulaise', 'Lato'), 'outline', 'circle', ('oval', '#fbfbf8', '#4f6140'), s20, o20, c20,

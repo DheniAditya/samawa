@@ -49,7 +49,7 @@ def t2():
     dc = lambda q: dot_cluster(9, '#8aa3bd', 7, 2.2)
     base = '<rect width="380" height="380" fill="#1f3a5a"/>'
     return tile(r, 380, [fl, sm, lf, dc, dc, dc], 25, base=base), 380
-add(slug='sekar-biru', name='Sekar Biru', category='Elegan', tags=['batik', 'biru', 'navy', 'cokelat', 'bunga'],
+add(slug='sekar-biru', name='Blue Blossom', category='Elegan', tags=['batik', 'biru', 'navy', 'cokelat', 'bunga'],
     desc='Bunga batik biru muda dengan daun cokelat bertitik di atas biru tua, klasik Nusantara.',
     bg='#1f3a5a', tile=t2(), panel=('rect', '#fbf4ea', '#c7843f'),
     hero=mk_hero(lambda q: flower(70, 6, 'heart', '#a9c1dc', '#e9b98a', 2.4, '#c7843f', 13, vein='#1f3a5a', dots='#e9b98a'), lambda q: leaf(110, 32, '#9a4d22', '#e9b98a', 1.8)),
@@ -107,7 +107,7 @@ def t5():
              lambda q: bud(12), lambda q: dot_cluster(12, '#f29a3d', 9, 2.4)]
     base = f'<rect width="420" height="420" fill="#2f4b78"/>{lines}'
     return tile(r, 420, items, 16, base=base), 420
-add(slug='cosmos-senja', name='Cosmos Senja', category='Floral', tags=['oranye', 'kosmos', 'denim', 'biru', 'hangat'],
+add(slug='cosmos-senja', name='Twilight Cosmos', category='Floral', tags=['oranye', 'kosmos', 'denim', 'biru', 'hangat'],
     desc='Rangkaian bunga kosmos oranye dan daun koral di atas biru denim bergaris, hangat seperti senja.',
     bg='#2f4b78', tile=t5(), panel=('rect', '#fff8ef', '#f0705a'),
     hero=mk_hero(lambda q: cosmos(64), lambda q: sprig(120, '#f0705a', 7), small=lambda q: bud(14)),
@@ -158,7 +158,7 @@ def kupu_border(P, W, H):
         o += g(sprig(rnd.uniform(90, 160), rnd.choice(['#e8c66a', '#9cc06a', '#d9b45a']), 7), x, H + 10, rnd.uniform(-25, 25), .9 if m else 1.3)
         o += g(star_flower(rnd.uniform(22, 34), rnd.choice(['#d8433c', '#e86a4f']), '#fff3dc', '#7a1d1a', 12), x + rnd.uniform(-30, 30), y, 0, 1 if m else 1.4)
     return o
-add(slug='kupu-biru', name='Kupu Biru', category='Elegan', tags=['batik', 'kupu-kupu', 'biru', 'meander', 'merah'],
+add(slug='kupu-biru', name='Blue Butterfly', category='Elegan', tags=['batik', 'kupu-kupu', 'biru', 'meander', 'merah'],
     desc='Kupu-kupu dan bunga batik merah-kuning di atas pola meander biru tua, anggun dan khas.',
     bg='#203a7a', tile=t7(), panel=('rect', '#fbf3e4', '#d9a43a'), cover_extra=kupu_border,
     hero=lambda q: butterfly(70, '#e9b23a', '#d4563f', '#3a2a20', '#fff3dc', '#3a5a9c'),
@@ -220,7 +220,7 @@ def t10():
              lambda q: fern(80, '#1f4e9a', 8), lambda q: flower(18, 8, 'round', '#9cc0ea', '#1f4e9a', 1, '#1f4e9a', 4)]
     base = '<rect width="420" height="420" fill="#ffffff"/>' + dots(r, 420, 60, ['#1f4e9a', '#7aa6e0'], (1.6, 3.6))
     return tile(r, 420, items, 20, base=base), 420
-add(slug='biru-lukis', name='Biru Lukis', category='Floral', tags=['biru', 'putih', 'lukis', 'bunga', 'bersih'],
+add(slug='biru-lukis', name='Painted Blue', category='Floral', tags=['biru', 'putih', 'lukis', 'bunga', 'bersih'],
     desc='Bunga dan daun bergaris lukis biru di atas putih bersih bertitik, segar dan anggun.',
     bg='#ffffff', tile=t10(), panel=('rect', '#ffffff', '#1f4e9a'),
     hero=mk_hero(lambda q: bl_flower(70), lambda q: line_leaf(110, 32, '#1f4e9a', 1.8, 10, fill='#dbe8f7'), small=lambda q: flower(18, 8, 'round', '#9cc0ea', '#1f4e9a', 1, '#1f4e9a', 4)),
@@ -302,7 +302,7 @@ def t14():
     o += g(damask(26, '#eef2f8'), 182, 60) + g(damask(26, '#eef2f8'), 182, 180)
     o += path(f'M18 0V{T}M42 0V{T}', 'none', '#e8edf5', 1.2) + g(scroll_border(T, '#e8edf5'), 30, 0)
     return o, T
-add(slug='damask-biru', name='Damask Biru', category='Elegan', tags=['damask', 'biru', 'putih', 'klasik', 'garis'],
+add(slug='damask-biru', name='Blue Damask', category='Elegan', tags=['damask', 'biru', 'putih', 'klasik', 'garis'],
     desc='Garis damask dan sulur putih di atas biru denim bertekstur, klasik bergaya Eropa.',
     bg='#28508f', tile=t14(), panel=('arch', '#f7f9fc', '#28508f'),
     hero=lambda q: damask(80, '#9db4dc') + g(damask(40, '#d6e1f2'), 0, 0, 90),

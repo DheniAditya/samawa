@@ -157,7 +157,7 @@ def sg_corner(rnd):
     return g(sprig(110, SG['br'], '#2a1c12', SG['dot'], 3, fcol='#f3e7d3'), 20, 0, 20) + g(sekar(12, 5, '#f3e7d3', SG['br'], SG['br2']), 70, -30)
 
 
-add(slug='sekar-sogan', name='Sekar Sogan', category='Tradisional', tags=['batik', 'sogan', 'cokelat', 'hitam', 'kawung', 'jawa', 'klasik'],
+add(slug='sekar-sogan', name='Sogan Blossom', category='Tradisional', tags=['batik', 'sogan', 'cokelat', 'hitam', 'kawung', 'jawa', 'klasik'],
     desc='Batik sogan berlatar hitam: hamparan daun berisen cecek, melati, dan kawung tumbuh dari bawah dan menggantung dari atas. Klasik dan khidmat.',
     colors=dict(bg='#FBF6EE', alt='#F2E8DA', surface='#FFFFFF', text='#2A1A10', muted='#6E5643', primary='#7A4320', on_primary='#FFFFFF', accent='#A8642F', line='#E6D6C1'),
     fonts=dict(heading='Cormorant Garamond', script='Pinyon Script', body='Lato'), title='script', card='square', photo='arch',
@@ -265,7 +265,7 @@ def mp_corner(rnd):
     return g(mega(110, MP['teal'], MP['teal2']), 0, -10, -55) + g(lotus(20, MP['org'], MP['yel'], MP['cr'], MP['plum']), 44, -44)
 
 
-add(slug='mega-pesisir', name='Mega Pesisir', category='Tradisional', tags=['batik', 'pesisir', 'marun', 'teal', 'jingga', 'mega mendung', 'parang', 'berwarna'],
+add(slug='mega-pesisir', name='Coastal Clouds', category='Tradisional', tags=['batik', 'pesisir', 'marun', 'teal', 'jingga', 'mega mendung', 'parang', 'berwarna'],
     desc='Batik pesisiran yang ceria: hamparan teratai jingga, pita mega teal, daun, dan kawung ungu di atas kelabu krem berisen ukel.',
     colors=dict(bg='#FBF8F5', alt='#F1ECE8', surface='#FFFFFF', text='#3A1424', muted='#6F5560', primary='#7A1F3D', on_primary='#FFFFFF', accent='#178A7C', line='#E8D9DE'),
     fonts=dict(heading='Playfair Display', script='Great Vibes', body='Lato'), title='head', italic=True, card='rounded', photo='rounded',
@@ -345,7 +345,7 @@ def bk_corner(rnd):
         g(paisley(16, BK['teal'], BK['peach'], BK['coral'], '#ffffff', BK['navy']), 70, -10, 40)
 
 
-add(slug='buketan-koral', name='Buketan Koral', category='Ceria', tags=['batik', 'buketan', 'paisley', 'navy', 'teal', 'peach', 'koral', 'putih'],
+add(slug='buketan-koral', name='Coral Bouquet', category='Ceria', tags=['batik', 'buketan', 'paisley', 'navy', 'teal', 'peach', 'koral', 'putih'],
     desc='Batik buketan modern: hamparan paisley, bunga mandala, ulir, dan daun bergaris navy-teal-peach membingkai cover putih yang lapang.',
     colors=dict(bg='#FFFFFF', alt='#EFF7F7', surface='#FFFFFF', text='#173A52', muted='#557386', primary='#1F4E6B', on_primary='#FFFFFF', accent='#D95F47', line='#D5E7EA'),
     fonts=dict(heading='DM Serif Display', script='Allura', body='Nunito'), title='script', card='arch', photo='arch',
@@ -444,7 +444,7 @@ def ne_corner(rnd):
     return g(ne_branch(80, NE['gold']), 30, 0, 20) + g(ne_flower(18, NE['navy'], NE['navy'], NE['gold']), 30, -40) + g(feather_leaf(50, NE['navy'], NE['navy'], '#ffffff'), 64, -6, 60)
 
 
-add(slug='sulur-nila-emas', name='Sulur Nila Emas', category='Elegan', tags=['batik', 'nila', 'navy', 'emas', 'bunga', 'sulur', 'putih', 'elegan'],
+add(slug='sulur-nila-emas', name='Indigo Gold Vines', category='Elegan', tags=['batik', 'nila', 'navy', 'emas', 'bunga', 'sulur', 'putih', 'elegan'],
     desc='Hamparan bunga nila dan emas berpadu sulur, daun bergaris, dan buah beri, tumbuh dari bawah dan menggantung dari atas cover putih.',
     colors=dict(bg='#FFFFFF', alt='#F4F1EA', surface='#FFFFFF', text='#1B2A55', muted='#55618A', primary='#1B2A55', on_primary='#FFFFFF', accent='#B9822C', line='#E2DCCD'),
     fonts=dict(heading='Cormorant Garamond', script='Great Vibes', body='Jost'), title='script', card='outline', photo='circle',
@@ -542,7 +542,7 @@ def ks_corner(rnd):
         g(ks_spray(rnd, .7), 70, -40)
 
 
-add(slug='kembang-senja', name='Kembang Senja', category='Ceria', tags=['batik', 'henna', 'koral', 'teal', 'peach', 'krem', 'hangat', 'boho'],
+add(slug='kembang-senja', name='Dusk Blossom', category='Ceria', tags=['batik', 'henna', 'koral', 'teal', 'peach', 'krem', 'hangat', 'boho'],
     desc='Hamparan bunga bergaris hitam bergaya henna, koral, teal, dan peach tumbuh dari bawah cover krem, dihiasi percikan titik.',
     colors=dict(bg='#FFF8F1', alt='#FCEDE4', surface='#FFFFFF', text='#2A2422', muted='#6E5F58', primary='#1C5C6B', on_primary='#FFFFFF', accent='#D9563C', line='#F1DCCF'),
     fonts=dict(heading='Fraunces', script='Sacramento', body='Nunito'), title='script', card='rounded', photo='arch',

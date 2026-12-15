@@ -98,7 +98,7 @@ def p1(rnd, W, H, m):
     for i in range(-3, 6):
         o += g(parang_band(2600, 56, ('#e3a83f', '#1b120d', '#c7782b'), 64), W * .5 + i * (190 if m else 300), H * .5, -38)
     return o
-add(slug='sogan-parang', name='Sogan Parang', category='Elegan', tags=['batik', 'sogan', 'parang', 'cokelat', 'emas'],
+add(slug='sogan-parang', name='Sogan Parang Batik', category='Elegan', tags=['batik', 'sogan', 'parang', 'cokelat', 'emas'],
     desc='Motif parang berpadu bunga sogan cokelat-emas, klasik dan berwibawa.', bg='#1b120d', pattern=p1,
     panel=('arch', '#f6ead2', '#c7782b'),
     orn=lambda rnd, W, H, m: corners(W, H, m, bl=gunungan(260), br=gunungan(260), floats=[(flower(34, 8, 'pointed', '#c7782b', '#e3a83f', 1.5, '#1b120d', 6, dots='#e3a83f'), .5, .1, .8)]),
@@ -129,7 +129,7 @@ def jacob(rnd=None, s=1):
 def p3(rnd, W, H, m):
     return scatter(rnd, W, H, [jacob, lambda r: leaf(70, 26, J, '#ffffff', 1.3), lambda r: sprig(70, J, 5, berry=J),
                                lambda r: flower(22, 5, 'heart', J, '#ffffff', 1.2, '#ffffff', 4)], 110, scale=(.7, 1.1))
-add(slug='merak-biru', name='Merak Biru', category='Elegan', tags=['biru', 'merak', 'putih', 'klasik', 'lukis'],
+add(slug='merak-biru', name='Blue Peacock', category='Elegan', tags=['biru', 'merak', 'putih', 'klasik', 'lukis'],
     desc='Burung merak dan bunga bergaya lukis tangan biru tua di atas putih bersih.', bg='#fbfbfd', pattern=p3,
     panel=('oval', '#ffffff', J),
     orn=lambda rnd, W, H, m: [(peacock(1, J), 'sway-l', W * (.16 if m else .2), H * (.66 if m else .5), 0, .55 if m else .95),
@@ -148,7 +148,7 @@ def p4(rnd, W, H, m):
             o += g(cloud(220, 80, ('#c9a227', '#1d2f5e', '#3e5d99', '#8ea9d1'), '#c6d5ea', '#c9a227', seed=i * 10 + j, bw=4), x, y, 0, rnd.uniform(.8, 1.05))
     o += ''.join(circle(rnd.uniform(0, W), rnd.uniform(0, H), rnd.uniform(3, 6), '#c9a227') for _ in range(60))
     return o
-add(slug='mega-mendung-biru', name='Mega Mendung Biru', category='Elegan', tags=['batik', 'mega mendung', 'biru', 'emas', 'awan'],
+add(slug='mega-mendung-biru', name='Blue Mega Mendung', category='Elegan', tags=['batik', 'mega mendung', 'biru', 'emas', 'awan'],
     desc='Awan mega mendung biru bergaris emas, khas Nusantara dengan sentuhan cat air.', bg='#f6f0e2', pattern=p4,
     panel=('rect', '#fffaf0', '#c9a227'),
     orn=lambda rnd, W, H, m: [(cloud(300, 110, ('#c9a227', '#1d2f5e', '#3e5d99', '#8ea9d1'), '#c6d5ea', '#c9a227', 3, 5), 'soft', W * .2, H * .12, 0, .9 if m else 1.3),
@@ -162,7 +162,7 @@ add(slug='mega-mendung-biru', name='Mega Mendung Biru', category='Elegan', tags=
 def p5(rnd, W, H, m):
     return scatter(rnd, W, H, [lambda r: swirl_cloud(200, 80, '#e2b76b', '#fbeed3', r.randint(1, 99)), lambda r: swirl_cloud(170, 70, '#f8ecd2', '#d79d4e', r.randint(1, 99)),
                                lambda r: swirl_cloud(150, 60, '#ecc98a', '#fff6e3', r.randint(1, 99))], 140, rot=(-15, 15))
-add(slug='awan-emas', name='Awan Emas', category='Elegan', tags=['emas', 'awan', 'krem', 'oriental', 'mewah'],
+add(slug='awan-emas', name='Golden Clouds', category='Elegan', tags=['emas', 'awan', 'krem', 'oriental', 'mewah'],
     desc='Awan bergulung emas dan krem berlapis, hangat dan mewah.', bg='#f3e4c4', pattern=p5,
     panel=('oval', '#fff8ea', '#c9893b'),
     orn=lambda rnd, W, H, m: [(swirl_cloud(260, 100, '#d9a24f', '#fff3d9', 4), 'float', W * .2, H * .1, 0, .9 if m else 1.3),
@@ -177,7 +177,7 @@ def p6(rnd, W, H, m):
     o = ''.join(circle(rnd.uniform(0, W), rnd.uniform(0, H), rnd.uniform(50, 110), '#e86178', op=.5) for _ in range(25))
     o += scatter(rnd, W, H, [lambda r: swirl_cloud(190, 80, '#f07f93', '#ffd6dd', r.randint(1, 99)), lambda r: swirl_cloud(170, 70, '#fbf3ea', '#f0a3b0', r.randint(1, 99))], 140, rot=(-12, 12))
     return o
-add(slug='awan-merah', name='Awan Merah', category='Ceria', tags=['merah', 'pink', 'awan', 'oriental', 'imlek'],
+add(slug='awan-merah', name='Red Clouds', category='Ceria', tags=['merah', 'pink', 'awan', 'oriental', 'imlek'],
     desc='Awan putih dan merah muda bergulung di atas merah cerah, meriah dan penuh suka cita.', bg='#d83a52', pattern=p6,
     panel=('rect', '#fff6f2', '#c22a44'),
     orn=lambda rnd, W, H, m: [(swirl_cloud(260, 100, '#fbf3ea', '#f0a3b0', 5), 'float', W * .22, H * .1, 0, .9 if m else 1.3),
@@ -191,7 +191,7 @@ add(slug='awan-merah', name='Awan Merah', category='Ceria', tags=['merah', 'pink
 def p7(rnd, W, H, m):
     return scatter(rnd, W, H, [lambda r: peony(48), lambda r: dahlia(40), lambda r: flower(30, 5, 'pointed', '#e3434f', '#ffffff', 1.2, '#2fb3a6', 5, dots='#f7c948'),
                                lambda r: flower(34, 8, 'round', '#f0a21a', '#ffffff', 1.2, '#c0392b', 7, inner='#ffd36b'), lambda r: leaf(60, 20, '#2e9e4f', '#ffffff', 1.2)], 92)
-add(slug='peony-ceria', name='Peony Ceria', category='Ceria', tags=['warna-warni', 'peony', 'bunga', 'ceria', 'folk'],
+add(slug='peony-ceria', name='Cheerful Peony', category='Ceria', tags=['warna-warni', 'peony', 'bunga', 'ceria', 'folk'],
     desc='Peony, dahlia, dan bunga warna-warni bergaris putih di atas krem, riang dan meriah.', bg='#efcdb8', pattern=p7,
     panel=('arch', '#fff7ef', '#d6457a'),
     orn=lambda rnd, W, H, m: corners(W, H, m, tl=peony(80) + g(leaf(110, 32, '#2e9e4f', '#ffffff'), 30, 30, 150), br=dahlia(70) + g(leaf(110, 32, '#2e9e4f', '#ffffff'), -40, 30, -150),
@@ -268,7 +268,7 @@ add(slug='blue-floral', name='Blue Floral', category='Floral', tags=['biru', 'pu
 G = ['#7cbf3f', '#a6d65a', '#3f8a4f', '#2f6b4a', '#5aa04a']
 def p12(rnd, W, H, m):
     return scatter(rnd, W, H, [lambda r: leaf(r.uniform(70, 100), r.uniform(26, 36), r.choice(G), '#173b2a', 1.4, half=r.choice(G))], 52, scale=(.85, 1.2), jitter=.4)
-add(slug='daun-hijau', name='Daun Hijau', category='Minimalis', tags=['hijau', 'daun', 'gelap', 'alam', 'segar'],
+add(slug='daun-hijau', name='Green Leaves', category='Minimalis', tags=['hijau', 'daun', 'gelap', 'alam', 'segar'],
     desc='Daun hijau berlapis di atas latar gelap, segar dan menenangkan.', bg='#102522', pattern=p12,
     panel=('rect', '#f3f7ea', '#3f8a4f'),
     orn=lambda rnd, W, H, m: corners(W, H, m, leafy=True, tl=leaf(150, 50, '#a6d65a', '#173b2a', 1.8, half='#7cbf3f'), tr=leaf(140, 46, '#5aa04a', '#173b2a', 1.8, half='#3f8a4f'),
@@ -368,7 +368,7 @@ def p18(rnd, W, H, m):
             x = col * r * 2 + (row % 2) * r; y = row * r * .55
             o += g(seigaiha(r), x, y)
     return o
-add(slug='seigaiha-biru', name='Seigaiha Biru', category='Minimalis', tags=['biru', 'ombak', 'pola', 'jepang', 'klasik'],
+add(slug='seigaiha-biru', name='Blue Seigaiha', category='Minimalis', tags=['biru', 'ombak', 'pola', 'jepang', 'klasik'],
     desc='Pola sisik ombak bertingkat biru dan gading dengan kipas perak, rapi dan klasik.', bg='#1d4f91', pattern=p18,
     panel=('circle', '#fbf6ec', '#1d4f91'),
     orn=lambda rnd, W, H, m: [(sprig(150, '#d9b766', 7), 'sway-l', W * .5 - (150 if m else 290), H * .5, -20, .9 if m else 1.3),
@@ -393,7 +393,7 @@ add(slug='navy-blossom', name='Navy Blossom', category='Elegan', tags=['navy', '
 # 20 Daisy Samudra
 def p20(rnd, W, H, m):
     return scatter(rnd, W, H, [lambda r: daisy(r.uniform(52, 66), 20, '#f6dcbc', '#2b2b2b', '#e08a2a', '#b35a12')], 128, scale=(.9, 1.1), jitter=.25)
-add(slug='daisy-samudra', name='Daisy Samudra', category='Ceria', tags=['daisy', 'biru', 'krem', 'oranye', 'retro'],
+add(slug='daisy-samudra', name='Ocean Daisy', category='Ceria', tags=['daisy', 'biru', 'krem', 'oranye', 'retro'],
     desc='Bunga daisy krem bergaris tangan di atas biru samudra, hangat dan retro.', bg='#13567a', pattern=p20,
     panel=('oval', '#fdf3e3', '#e08a2a'),
     orn=lambda rnd, W, H, m: corners(W, H, m, tl=daisy(90, 22, '#f6dcbc', '#2b2b2b', '#e08a2a', '#b35a12'), br=daisy(90, 22, '#f6dcbc', '#2b2b2b', '#e08a2a', '#b35a12'),

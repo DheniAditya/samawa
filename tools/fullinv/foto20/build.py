@@ -35,13 +35,36 @@ def b64(im, q):
 def photos(sp):
     """Foto cover & foto section (sedikit diburamkan) untuk HP dan laptop. Disimpan juga ke out/<slug>/ untuk katalog."""
     im = Image.open(f"{HERE}/photos/{sp['slug']}.jpg").convert('RGB')
+    dp = f"{HERE}/photos/{sp['slug']}-d.jpg"
+    imd = Image.open(dp).convert('RGB') if os.path.exists(dp) else im
     fd, fm = sp['focus_d'], sp['focus_m']
-    cov = {False: crop(im, 1440, 900, *fd), True: crop(im, 780, 1688, *fm)}
+    cov = {False: crop(imd, 1440, 900, *fd), True: crop(im, 780, 1688, *fm)}
     sec = {False: cov[False].filter(ImageFilter.GaussianBlur(2.5)), True: cov[True].filter(ImageFilter.GaussianBlur(2))}
     dst = f"{OUT}/{sp['slug']}"; os.makedirs(dst, exist_ok=True)
     sec[False].save(f'{dst}/photo.jpg', quality=80, optimize=True)
     sec[True].save(f'{dst}/photo-m.jpg', quality=80, optimize=True)
     return {m: (b64(cov[m], 80), b64(sec[m].resize((1200, 750) if not m else (520, 1125), Image.LANCZOS), 72)) for m in (False, True)}
+
+
+def cover_tint(sp, W, H, m):
+    """Gaya cover seperti White Full of Flowers / Velvet Rosé (veil), Beach Sunset (fade), Terracotta (low)."""
+    st = sp.get('cover_style')
+    if st == 'veil':
+        k = sp.get('veil_k', 1)
+        return (f'<linearGradient id="cvt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0b0a" stop-opacity="{.46*k:.2f}"/>'
+                f'<stop offset=".5" stop-color="#0d0b0a" stop-opacity="{.40*k:.2f}"/><stop offset="1" stop-color="#0d0b0a" stop-opacity="{.58*k:.2f}"/></linearGradient>'
+                f'<rect width="{W}" height="{H}" fill="url(#cvt)"/>')
+    if st == 'fade':
+        bg = sp['colors']['bg']
+        a, b = (.40, .62) if m else (.42, .68)
+        return (f'<linearGradient id="cvt" x1="0" y1="0" x2="0" y2="1"><stop offset="{a}" stop-color="{bg}" stop-opacity="0"/>'
+                f'<stop offset="{b}" stop-color="{bg}" stop-opacity=".96"/><stop offset="1" stop-color="{bg}" stop-opacity="1"/></linearGradient>'
+                f'<rect width="{W}" height="{H}" fill="url(#cvt)"/>')
+    if st == 'low':
+        return (f'<linearGradient id="cvt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0b0a" stop-opacity=".22"/>'
+                f'<stop offset=".38" stop-color="#0d0b0a" stop-opacity=".12"/><stop offset=".72" stop-color="#0d0b0a" stop-opacity=".62"/>'
+                f'<stop offset="1" stop-color="#0d0b0a" stop-opacity=".78"/></linearGradient><rect width="{W}" height="{H}" fill="url(#cvt)"/>')
+    return ''
 
 
 def attach(sp, ph):
@@ -55,7 +78,8 @@ def attach(sp, ph):
         return (f'<defs><image id="phsec" width="{state["iw"]}" height="{state["ih"]}" href="{sc}" preserveAspectRatio="none"/>'
                 f'<linearGradient id="phvg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/>'
                 f'<stop offset=".25" stop-color="#000" stop-opacity="0"/><stop offset=".8" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient></defs>'
-                f'<image width="{W}" height="{H}" href="{cv}" preserveAspectRatio="xMidYMid slice"/><rect width="{W}" height="{H}" fill="url(#phvg)"/>')
+                f'<image width="{W}" height="{H}" href="{cv}" preserveAspectRatio="xMidYMid slice"/><rect width="{W}" height="{H}" fill="url(#phvg)"/>'
+                + cover_tint(sp, W, H, m))
 
     def layer(W, H, alt):
         s = max(W / state['iw'], H / state['ih'])

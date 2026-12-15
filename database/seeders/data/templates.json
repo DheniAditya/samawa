@@ -289,95 +289,6 @@
   "orn_m_path": "templates/garden-white/orn-m.svg"
  },
  {
-  "slug": "garden-cream",
-  "name": "Garden Cream",
-  "category": "Floral",
-  "description": "Foto taman dengan bingkai lengkung krem dan untaian bunga putih.",
-  "sort": 4,
-  "cover_path": "templates/garden-cream/cover.jpg",
-  "thumb_path": "templates/garden-cream/thumb.jpg",
-  "tile_path": null,
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#F5F1E8",
-    "alt": "#EFE9DC",
-    "surface": "#FFFFFF",
-    "text": "#2F3A2F",
-    "muted": "#6B6B5E",
-    "primary": "#2F4A33",
-    "on_primary": "#FFFFFF",
-    "accent": "#C8A050",
-    "line": "#DCD5C4"
-   },
-   "fonts": {
-    "heading": "Gelasio",
-    "script": "Sacramento",
-    "body": "Gelasio"
-   },
-   "title": "heading",
-   "title_italic": false,
-   "card": "arch",
-   "photo": "arch",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 58,
-    "overlay": "none",
-    "text_color": "#2F4A33",
-    "backdrop": "#F3F1EC"
-   },
-   "sec": {
-    "band": "photo",
-    "head": "classic",
-    "divider": "leaf",
-    "edge": "arch",
-    "bg": "paper",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/garden-cream/photo.jpg",
-    "photo_m": "templates/garden-cream/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [
-    "#FFFFFF",
-    "#DCD5C4",
-    "#E2DCCD",
-    "#E0E3D4",
-    "#C9D4B2",
-    "#2F4A33",
-    "#668A5C",
-    "#86A577",
-    "#A7BF98",
-    "#4E7148"
-   ],
-   "fonts": [
-    "Pagella",
-    "Chorus",
-    "Palatino Linotype"
-   ],
-   "font_map": {
-    "Pagella": "Gelasio",
-    "Chorus": "Sacramento",
-    "Palatino Linotype": "Palatino Linotype"
-   },
-   "width": 1440,
-   "height": 7666,
-   "cover_height": 1110,
-   "ornaments": 0,
-   "center_color": "#F3F1EC"
-  },
-  "bg_path": "templates/garden-cream/bg.jpg",
-  "orn_path": "templates/garden-cream/orn.svg",
-  "corners": null,
-  "tags": [
-   "garden",
-   "krem",
-   "foto"
-  ]
- },
- {
   "slug": "green-army-line-art",
   "name": "Green Army Line Art",
   "category": "Elegan",
@@ -662,211 +573,6 @@
   "cover_m_path": "templates/pink-carnation/cover-m.jpg",
   "bg_m_path": "templates/pink-carnation/bg-m.jpg",
   "orn_m_path": "templates/pink-carnation/orn-m.svg"
- },
- {
-  "slug": "blue-purple-garden",
-  "name": "Blue & Purple Garden",
-  "category": "Floral",
-  "description": "Taman bunga biru-ungu berbayang lembut dengan bingkai lengkung.",
-  "sort": 8,
-  "cover_path": "templates/blue-purple-garden/cover.jpg",
-  "thumb_path": "templates/blue-purple-garden/thumb.jpg",
-  "tile_path": null,
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#FBF7F2",
-    "alt": "#F0EBE3",
-    "surface": "#FBF7F2",
-    "text": "#3B4A40",
-    "muted": "#8D8177",
-    "primary": "#4C5F4F",
-    "on_primary": "#FFFFFF",
-    "accent": "#C98A9E",
-    "line": "#DDD6C8"
-   },
-   "fonts": {
-    "heading": "Cormorant Garamond",
-    "script": "Pinyon Script",
-    "body": "Montserrat"
-   },
-   "title": "heading",
-   "title_italic": false,
-   "card": "arch",
-   "photo": "arch",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 54,
-    "overlay": "none",
-    "text_color": "#3B4A40",
-    "backdrop": "#F0EEE8",
-    "m_text_y": 59,
-    "m_pos": "top",
-    "thumb_text_y": 62,
-    "thumb_y": 35
-   },
-   "sec": {
-    "band": "photo",
-    "head": "classic",
-    "divider": "leaf",
-    "edge": "arch",
-    "bg": "wash",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/blue-purple-garden/photo.jpg",
-    "photo_m": "templates/blue-purple-garden/photo-m.jpg"
-   },
-   "photo_set": "blue"
-  },
-  "detected": {
-   "palette": [
-    "#7F9480",
-    "#4C5F4F",
-    "#E7B7C6",
-    "#3B4A40",
-    "#FBF7F2",
-    "#8D8177",
-    "#B9708F",
-    "#9AAE98",
-    "#FFFFFF",
-    "#33433A"
-   ],
-   "fonts": [
-    "Pinyon Script",
-    "Great Vibes",
-    "Montserrat",
-    "Helvetica Neue",
-    "Cormorant Garamond",
-    "Amiri",
-    "Scheherazade New",
-    "Noto Naskh Arabic"
-   ],
-   "font_map": {
-    "Pinyon Script": "Pinyon Script",
-    "Great Vibes": "Great Vibes",
-    "Montserrat": "Montserrat",
-    "Helvetica Neue": "Helvetica Neue",
-    "Cormorant Garamond": "Cormorant Garamond",
-    "Amiri": "Amiri",
-    "Scheherazade New": "Scheherazade New",
-    "Noto Naskh Arabic": "Noto Naskh Arabic"
-   },
-   "width": 1440,
-   "height": 8500,
-   "cover_height": 910,
-   "ornaments": 0,
-   "center_color": "#F0EEE8",
-   "center_color_m": "#F1EFE9"
-  },
-  "bg_path": "templates/blue-purple-garden/bg.jpg",
-  "orn_path": "templates/blue-purple-garden/orn.svg",
-  "corners": null,
-  "tags": [
-   "garden",
-   "ungu",
-   "pastel"
-  ],
-  "cover_m_path": "templates/blue-purple-garden/cover-m.jpg",
-  "bg_m_path": "templates/blue-purple-garden/bg-m.jpg",
-  "orn_m_path": "templates/blue-purple-garden/orn-m.svg"
- },
- {
-  "slug": "garden-lilac",
-  "name": "Garden Lilac",
-  "category": "Floral",
-  "description": "Lengkung krem di depan dekorasi lilac, aksen ungu dan emas.",
-  "sort": 9,
-  "cover_path": "templates/garden-lilac/cover.jpg",
-  "thumb_path": "templates/garden-lilac/thumb.jpg",
-  "tile_path": null,
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#FFFFFF",
-    "alt": "#F6F1FA",
-    "surface": "#FFFFFF",
-    "text": "#4A3B5A",
-    "muted": "#7A6E85",
-    "primary": "#8A63B8",
-    "on_primary": "#FFFFFF",
-    "accent": "#C9A24B",
-    "line": "#DDD6E8"
-   },
-   "fonts": {
-    "heading": "Cormorant Garamond",
-    "script": "Pinyon Script",
-    "body": "Montserrat"
-   },
-   "title": "heading",
-   "title_italic": false,
-   "card": "arch",
-   "photo": "arch",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 62,
-    "overlay": "none",
-    "text_color": "#8A63B8",
-    "backdrop": "#F6F4EC",
-    "m_text_y": 62,
-    "m_pos": "top",
-    "thumb_text_y": 67,
-    "thumb_y": 35
-   },
-   "sec": {
-    "band": "photo",
-    "head": "script",
-    "divider": "flower",
-    "edge": "arch",
-    "bg": "wash",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/garden-lilac/photo.jpg",
-    "photo_m": "templates/garden-lilac/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [
-    "#DDD6C8",
-    "#E0508A",
-    "#D12A4A",
-    "#5B8A45",
-    "#3D6A37",
-    "#B8195A",
-    "#FFFFFF",
-    "#E6E1D6",
-    "#F0E2A6",
-    "#8A63B3"
-   ],
-   "fonts": [
-    "Pinyon Script",
-    "Montserrat",
-    "Cormorant Garamond"
-   ],
-   "font_map": {
-    "Pinyon Script": "Pinyon Script",
-    "Montserrat": "Montserrat",
-    "Cormorant Garamond": "Cormorant Garamond"
-   },
-   "width": 1440,
-   "height": 5634,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#F6F4EC",
-   "center_color_m": "#FBF8F1"
-  },
-  "bg_path": "templates/garden-lilac/bg.jpg",
-  "orn_path": "templates/garden-lilac/orn.svg",
-  "corners": null,
-  "tags": [
-   "lilac",
-   "ungu",
-   "elegan"
-  ],
-  "cover_m_path": "templates/garden-lilac/cover-m.jpg",
-  "bg_m_path": "templates/garden-lilac/bg-m.jpg",
-  "orn_m_path": "templates/garden-lilac/orn-m.svg"
  },
  {
   "slug": "white-full-of-flowers",
@@ -1681,7 +1387,7 @@
  },
  {
   "slug": "daisy-ungu",
-  "name": "Daisy Ungu",
+  "name": "Purple Daisy",
   "category": "Ceria",
   "description": "Bunga daisy ungu-magenta yang ceria dengan tipografi italic.",
   "sort": 18,
@@ -2735,7 +2441,7 @@
  },
  {
   "slug": "sogan-parang",
-  "name": "Sogan Parang",
+  "name": "Sogan Parang Batik",
   "category": "Elegan",
   "description": "Motif parang berpadu bunga sogan cokelat-emas, klasik dan berwibawa.",
   "sort": 30,
@@ -2925,7 +2631,7 @@
  },
  {
   "slug": "merak-biru",
-  "name": "Merak Biru",
+  "name": "Blue Peacock",
   "category": "Elegan",
   "description": "Burung merak dan bunga bergaya lukis tangan biru tua di atas putih bersih.",
   "sort": 32,
@@ -3019,7 +2725,7 @@
  },
  {
   "slug": "mega-mendung-biru",
-  "name": "Mega Mendung Biru",
+  "name": "Blue Mega Mendung",
   "category": "Elegan",
   "description": "Awan mega mendung biru bergaris emas, khas Nusantara dengan sentuhan cat air.",
   "sort": 33,
@@ -3113,7 +2819,7 @@
  },
  {
   "slug": "awan-emas",
-  "name": "Awan Emas",
+  "name": "Golden Clouds",
   "category": "Elegan",
   "description": "Awan bergulung emas dan krem berlapis, hangat dan mewah.",
   "sort": 34,
@@ -3207,7 +2913,7 @@
  },
  {
   "slug": "awan-merah",
-  "name": "Awan Merah",
+  "name": "Red Clouds",
   "category": "Ceria",
   "description": "Awan putih dan merah muda bergulung di atas merah cerah, meriah dan penuh suka cita.",
   "sort": 35,
@@ -3301,7 +3007,7 @@
  },
  {
   "slug": "peony-ceria",
-  "name": "Peony Ceria",
+  "name": "Cheerful Peony",
   "category": "Ceria",
   "description": "Peony, dahlia, dan bunga warna-warni bergaris putih di atas krem, riang dan meriah.",
   "sort": 36,
@@ -3772,7 +3478,7 @@
  },
  {
   "slug": "daun-hijau",
-  "name": "Daun Hijau",
+  "name": "Green Leaves",
   "category": "Minimalis",
   "description": "Daun hijau berlapis di atas latar gelap, segar dan menenangkan.",
   "sort": 41,
@@ -4337,7 +4043,7 @@
  },
  {
   "slug": "seigaiha-biru",
-  "name": "Seigaiha Biru",
+  "name": "Blue Seigaiha",
   "category": "Minimalis",
   "description": "Pola sisik ombak bertingkat biru dan gading dengan kipas perak, rapi dan klasik.",
   "sort": 47,
@@ -4527,7 +4233,7 @@
  },
  {
   "slug": "daisy-samudra",
-  "name": "Daisy Samudra",
+  "name": "Ocean Daisy",
   "category": "Ceria",
   "description": "Bunga daisy krem bergaris tangan di atas biru samudra, hangat dan retro.",
   "sort": 49,
@@ -4717,7 +4423,7 @@
  },
  {
   "slug": "sekar-biru",
-  "name": "Sekar Biru",
+  "name": "Blue Blossom",
   "category": "Elegan",
   "description": "Bunga batik biru muda dengan daun cokelat bertitik di atas biru tua, klasik Nusantara.",
   "sort": 51,
@@ -5002,7 +4708,7 @@
  },
  {
   "slug": "cosmos-senja",
-  "name": "Cosmos Senja",
+  "name": "Twilight Cosmos",
   "category": "Floral",
   "description": "Rangkaian bunga kosmos oranye dan daun koral di atas biru denim bergaris, hangat seperti senja.",
   "sort": 54,
@@ -5191,7 +4897,7 @@
  },
  {
   "slug": "kupu-biru",
-  "name": "Kupu Biru",
+  "name": "Blue Butterfly",
   "category": "Elegan",
   "description": "Kupu-kupu dan bunga batik merah-kuning di atas pola meander biru tua, anggun dan khas.",
   "sort": 56,
@@ -5476,7 +5182,7 @@
  },
  {
   "slug": "biru-lukis",
-  "name": "Biru Lukis",
+  "name": "Painted Blue",
   "category": "Floral",
   "description": "Bunga dan daun bergaris lukis biru di atas putih bersih bertitik, segar dan anggun.",
   "sort": 59,
@@ -5852,7 +5558,7 @@
  },
  {
   "slug": "damask-biru",
-  "name": "Damask Biru",
+  "name": "Blue Damask",
   "category": "Elegan",
   "description": "Garis damask dan sulur putih di atas biru denim bertekstur, klasik bergaya Eropa.",
   "sort": 63,
@@ -6512,7 +6218,7 @@
  },
  {
   "slug": "langit-kamomil",
-  "name": "Langit Kamomil",
+  "name": "Chamomile Sky",
   "category": "Floral",
   "description": "Padang kamomil putih berkuncup kuning tumbuh di bawah langit kobalt; sejuk, segar, dan riang.",
   "sort": 70,
@@ -6694,7 +6400,7 @@
  },
  {
   "slug": "delima-bloom",
-  "name": "Delima Bloom",
+  "name": "Pomegranate Bloom",
   "category": "Floral",
   "description": "Bunga lima kelopak merah delima dan merah muda bertabur daun teal, ranting kelabu, dan buah beri di atas putih hangat.",
   "sort": 72,
@@ -6885,7 +6591,7 @@
  },
  {
   "slug": "biru-kertas",
-  "name": "Biru Kertas",
+  "name": "Blue Paper",
   "category": "Floral",
   "description": "Bunga kertas raksasa biru muda di depan tirai berlipit, dengan gundukan hydrangea dan sentuhan merah muda.",
   "sort": 74,
@@ -7150,7 +6856,7 @@
  },
  {
   "slug": "cermin-mawar",
-  "name": "Cermin Mawar",
+  "name": "Rose Mirror",
   "category": "Elegan",
   "description": "Cermin lengkung berbingkai emas sebagai panel sambutan, diapit mawar marun dan peach, bunga jingga, dan pakis.",
   "sort": 77,
@@ -7239,7 +6945,7 @@
  },
  {
   "slug": "janur-mawar",
-  "name": "Janur Mawar",
+  "name": "Palm Leaf Roses",
   "category": "Tradisional",
   "description": "Hiasan janur gading berbentuk kipas dan kerucut anyaman, berhias mawar merah di antara rimbun bunga putih dan merah.",
   "sort": 78,
@@ -7327,7 +7033,7 @@
  },
  {
   "slug": "untai-kuning",
-  "name": "Untai Kuning",
+  "name": "Yellow Strands",
   "category": "Garden",
   "description": "Kain putih menjuntai di antara pepohonan, rangkaian bunga kuning-putih, dan untaian bola kuning serta mutiara yang berayun.",
   "sort": 79,
@@ -7504,7 +7210,7 @@
  },
  {
   "slug": "bukit-kuning",
-  "name": "Bukit Kuning",
+  "name": "Yellow Hills",
   "category": "Garden",
   "description": "Lorong taman berumput dengan gundukan bunga kuning dan putih, kursi kayu, dan pegunungan berkabut di kejauhan.",
   "sort": 81,
@@ -7769,7 +7475,7 @@
  },
  {
   "slug": "balon-plum",
-  "name": "Balon Plum",
+  "name": "Plum Balloons",
   "category": "Ceria",
   "description": "Balon ungu mengkilap di antara peony ungu dan mawar peach, sapuan cat air lavender, dan lentera tembaga.",
   "sort": 84,
@@ -8033,7 +7739,7 @@
  },
  {
   "slug": "tropis-putih",
-  "name": "Tropis Putih",
+  "name": "White Tropics",
   "category": "Garden",
   "description": "Panel putih bergaris dan lengkung, daun pisang hijau segar, serta gundukan bunga pastel putih, merah muda, dan biru.",
   "sort": 87,
@@ -8210,7 +7916,7 @@
  },
  {
   "slug": "anthurium-jingga",
-  "name": "Anthurium Jingga",
+  "name": "Orange Anthurium",
   "category": "Tropis",
   "description": "Rangkaian mawar jingga, anthurium, dan bunga krem bertangkai emas, dengan daun palem dan latar tirai peach hangat.",
   "sort": 89,
@@ -8299,7 +8005,7 @@
  },
  {
   "slug": "gapura-oranye",
-  "name": "Gapura Oranye",
+  "name": "Orange Gateway",
   "category": "Garden",
   "description": "Gapura lengkung penuh mawar dan lili jingga di tengah taman yang teduh, hangat dan meriah.",
   "sort": 90,
@@ -8388,7 +8094,7 @@
  },
  {
   "slug": "pampas-senja",
-  "name": "Pampas Senja",
+  "name": "Sunset Pampas",
   "category": "Boho",
   "description": "Gapura kayu berkain karat dan krem, pampas, serta mawar terakota dan dahlia, bermandikan cahaya senja.",
   "sort": 91,
@@ -8566,7 +8272,7 @@
  },
  {
   "slug": "zaitun-velvet",
-  "name": "Zaitun Velvet",
+  "name": "Olive Velvet",
   "category": "Elegan",
   "description": "Tirai velvet hijau zaitun, gapura bundar dari bunga putih dan dedaunan, serta tempat lilin di kedua sisi.",
   "sort": 93,
@@ -8654,1761 +8360,8 @@
   }
  },
  {
-  "slug": "tirai-sage",
-  "name": "Tirai Sage",
-  "category": "Elegan",
-  "description": "Pelaminan bertirai hijau sage dengan rangkaian mawar putih dan lampu tumbler yang lembut.",
-  "sort": 94,
-  "tags": [
-   "sage",
-   "hijau",
-   "tirai",
-   "mawar putih",
-   "foto"
-  ],
-  "cover_path": "templates/tirai-sage/cover.jpg",
-  "thumb_path": "templates/tirai-sage/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/tirai-sage/bg.jpg",
-  "orn_path": "templates/tirai-sage/orn.svg",
-  "corners": {
-   "l": "templates/tirai-sage/corner-l.svg",
-   "r": "templates/tirai-sage/corner-r.svg"
-  },
-  "cover_m_path": "templates/tirai-sage/cover-m.jpg",
-  "bg_m_path": "templates/tirai-sage/bg-m.jpg",
-  "orn_m_path": "templates/tirai-sage/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#F5F6EF",
-    "alt": "#ECEEE3",
-    "surface": "#FFFFFF",
-    "text": "#3E4A33",
-    "muted": "#6E7861",
-    "primary": "#6F7F55",
-    "on_primary": "#FFFFFF",
-    "accent": "#B49A6A",
-    "line": "#DCE0D0"
-   },
-   "fonts": {
-    "heading": "Cormorant Garamond",
-    "script": "Great Vibes",
-    "body": "Montserrat"
-   },
-   "title": "script",
-   "title_italic": false,
-   "card": "arch",
-   "photo": "arch",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#3E4A33",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "script",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/tirai-sage/photo.jpg",
-    "photo_m": "templates/tirai-sage/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Cormorant Garamond",
-    "Great Vibes",
-    "Montserrat"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#F1F2EC",
-   "center_color_m": "#F1F2EC"
-  }
- },
- {
-  "slug": "dusty-blue-linen",
-  "name": "Dusty Blue Linen",
-  "category": "Minimalis",
-  "description": "Meja makan berkain kasa dusty blue, mawar putih, dan alstroemeria dalam vas kaca, tenang dan bersih.",
-  "sort": 95,
-  "tags": [
-   "dusty blue",
-   "biru",
-   "mawar putih",
-   "meja",
-   "foto"
-  ],
-  "cover_path": "templates/dusty-blue-linen/cover.jpg",
-  "thumb_path": "templates/dusty-blue-linen/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/dusty-blue-linen/bg.jpg",
-  "orn_path": "templates/dusty-blue-linen/orn.svg",
-  "corners": {
-   "l": "templates/dusty-blue-linen/corner-l.svg",
-   "r": "templates/dusty-blue-linen/corner-r.svg"
-  },
-  "cover_m_path": "templates/dusty-blue-linen/cover-m.jpg",
-  "bg_m_path": "templates/dusty-blue-linen/bg-m.jpg",
-  "orn_m_path": "templates/dusty-blue-linen/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#F3F7F9",
-    "alt": "#E5EEF2",
-    "surface": "#FFFFFF",
-    "text": "#2F4656",
-    "muted": "#6A808E",
-    "primary": "#6E93AB",
-    "on_primary": "#FFFFFF",
-    "accent": "#B8A27A",
-    "line": "#D6E2E8"
-   },
-   "fonts": {
-    "heading": "Lora",
-    "script": "Allura",
-    "body": "Nunito Sans"
-   },
-   "title": "head",
-   "title_italic": true,
-   "card": "rounded",
-   "photo": "rounded",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#2F4656",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "classic",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/dusty-blue-linen/photo.jpg",
-    "photo_m": "templates/dusty-blue-linen/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Lora",
-    "Allura",
-    "Nunito Sans"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#F5F6F7",
-   "center_color_m": "#F5F6F7"
-  }
- },
- {
-  "slug": "jingga-renda",
-  "name": "Jingga Renda",
-  "category": "Elegan",
-  "description": "Mawar jingga, anthurium merah, dan gerbera putih di atas taplak renda emas, hangat dan dramatis.",
-  "sort": 96,
-  "tags": [
-   "jingga",
-   "merah",
-   "anthurium",
-   "renda emas",
-   "foto"
-  ],
-  "cover_path": "templates/jingga-renda/cover.jpg",
-  "thumb_path": "templates/jingga-renda/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/jingga-renda/bg.jpg",
-  "orn_path": "templates/jingga-renda/orn.svg",
-  "corners": {
-   "l": "templates/jingga-renda/corner-l.svg",
-   "r": "templates/jingga-renda/corner-r.svg"
-  },
-  "cover_m_path": "templates/jingga-renda/cover-m.jpg",
-  "bg_m_path": "templates/jingga-renda/bg-m.jpg",
-  "orn_m_path": "templates/jingga-renda/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#FBF5EE",
-    "alt": "#F4E9DC",
-    "surface": "#FFFFFF",
-    "text": "#4A2418",
-    "muted": "#84604E",
-    "primary": "#B4401F",
-    "on_primary": "#FFFFFF",
-    "accent": "#9E6E1E",
-    "line": "#EAD9C5"
-   },
-   "fonts": {
-    "heading": "Playfair Display",
-    "script": "Pinyon Script",
-    "body": "Lato"
-   },
-   "title": "head",
-   "title_italic": false,
-   "card": "square",
-   "photo": "square",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#FBEFE3",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "framed",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/jingga-renda/photo.jpg",
-    "photo_m": "templates/jingga-renda/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Playfair Display",
-    "Pinyon Script",
-    "Lato"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#301C17",
-   "center_color_m": "#301C17"
-  }
- },
- {
-  "slug": "fuchsia-taman",
-  "name": "Fuchsia Taman",
-  "category": "Floral",
-  "description": "Rangkaian tinggi krisan putih dan fuchsia di taman, kursi emas berselendang lilac.",
-  "sort": 97,
-  "tags": [
-   "fuchsia",
-   "merah muda",
-   "krisan",
-   "lilac",
-   "taman",
-   "foto"
-  ],
-  "cover_path": "templates/fuchsia-taman/cover.jpg",
-  "thumb_path": "templates/fuchsia-taman/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/fuchsia-taman/bg.jpg",
-  "orn_path": "templates/fuchsia-taman/orn.svg",
-  "corners": {
-   "l": "templates/fuchsia-taman/corner-l.svg",
-   "r": "templates/fuchsia-taman/corner-r.svg"
-  },
-  "cover_m_path": "templates/fuchsia-taman/cover-m.jpg",
-  "bg_m_path": "templates/fuchsia-taman/bg-m.jpg",
-  "orn_m_path": "templates/fuchsia-taman/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#FBF5F8",
-    "alt": "#F4E7EF",
-    "surface": "#FFFFFF",
-    "text": "#5A1F45",
-    "muted": "#8C6580",
-    "primary": "#B0306F",
-    "on_primary": "#FFFFFF",
-    "accent": "#C9A24E",
-    "line": "#EBD6E2"
-   },
-   "fonts": {
-    "heading": "Cormorant",
-    "script": "Alex Brush",
-    "body": "Josefin Sans"
-   },
-   "title": "script",
-   "title_italic": false,
-   "card": "outline",
-   "photo": "circle",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#5A1F45",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "badge",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/fuchsia-taman/photo.jpg",
-    "photo_m": "templates/fuchsia-taman/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Cormorant",
-    "Alex Brush",
-    "Josefin Sans"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#EFE9EB",
-   "center_color_m": "#EFE9EB"
-  }
- },
- {
-  "slug": "wisteria-langit",
-  "name": "Wisteria Langit",
-  "category": "Floral",
-  "description": "Tirai wisteria biru-putih menggantung di bawah langit cerah, dengan buket mawar dan delphinium.",
-  "sort": 98,
-  "tags": [
-   "wisteria",
-   "biru",
-   "langit",
-   "mawar",
-   "foto"
-  ],
-  "cover_path": "templates/wisteria-langit/cover.jpg",
-  "thumb_path": "templates/wisteria-langit/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/wisteria-langit/bg.jpg",
-  "orn_path": "templates/wisteria-langit/orn.svg",
-  "corners": {
-   "l": "templates/wisteria-langit/corner-l.svg",
-   "r": "templates/wisteria-langit/corner-r.svg"
-  },
-  "cover_m_path": "templates/wisteria-langit/cover-m.jpg",
-  "bg_m_path": "templates/wisteria-langit/bg-m.jpg",
-  "orn_m_path": "templates/wisteria-langit/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#F4F7FC",
-    "alt": "#E7EEF8",
-    "surface": "#FFFFFF",
-    "text": "#2C3A63",
-    "muted": "#66739A",
-    "primary": "#5B6FB5",
-    "on_primary": "#FFFFFF",
-    "accent": "#B57B98",
-    "line": "#D7DFEF"
-   },
-   "fonts": {
-    "heading": "Marcellus",
-    "script": "Tangerine",
-    "body": "Quicksand"
-   },
-   "title": "head",
-   "title_italic": false,
-   "card": "rounded",
-   "photo": "arch",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#2C3A63",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "classic",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/wisteria-langit/photo.jpg",
-    "photo_m": "templates/wisteria-langit/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Marcellus",
-    "Tangerine",
-    "Quicksand"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#F4F5F7",
-   "center_color_m": "#F4F5F7"
-  }
- },
- {
-  "slug": "cascade-lily",
-  "name": "Cascade Lily",
-  "category": "Elegan",
-  "description": "Kue putih bertingkat dengan untaian lili merah, mawar, dan bunga putih kecil di atas meja cermin emas.",
-  "sort": 99,
-  "tags": [
-   "merah",
-   "lili",
-   "kue",
-   "putih",
-   "emas",
-   "foto"
-  ],
-  "cover_path": "templates/cascade-lily/cover.jpg",
-  "thumb_path": "templates/cascade-lily/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/cascade-lily/bg.jpg",
-  "orn_path": "templates/cascade-lily/orn.svg",
-  "corners": {
-   "l": "templates/cascade-lily/corner-l.svg",
-   "r": "templates/cascade-lily/corner-r.svg"
-  },
-  "cover_m_path": "templates/cascade-lily/cover-m.jpg",
-  "bg_m_path": "templates/cascade-lily/bg-m.jpg",
-  "orn_m_path": "templates/cascade-lily/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#FCF8F4",
-    "alt": "#F5ECE4",
-    "surface": "#FFFFFF",
-    "text": "#4B1C1F",
-    "muted": "#85615F",
-    "primary": "#A3202A",
-    "on_primary": "#FFFFFF",
-    "accent": "#B89157",
-    "line": "#EAD8CC"
-   },
-   "fonts": {
-    "heading": "Bodoni Moda",
-    "script": "Pinyon Script",
-    "body": "Montserrat"
-   },
-   "title": "head",
-   "title_italic": true,
-   "card": "outline",
-   "photo": "rounded",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#4B1C1F",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "framed",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/cascade-lily/photo.jpg",
-    "photo_m": "templates/cascade-lily/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Bodoni Moda",
-    "Pinyon Script",
-    "Montserrat"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#F5F0EA",
-   "center_color_m": "#F5F0EA"
-  }
- },
- {
-  "slug": "lorong-krisan",
-  "name": "Lorong Krisan",
-  "category": "Elegan",
-  "description": "Lorong taman berhias gundukan krisan putih, pampas, dan lampu kristal yang menggantung.",
-  "sort": 100,
-  "tags": [
-   "putih",
-   "krisan",
-   "lorong",
-   "kristal",
-   "taman",
-   "foto"
-  ],
-  "cover_path": "templates/lorong-krisan/cover.jpg",
-  "thumb_path": "templates/lorong-krisan/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/lorong-krisan/bg.jpg",
-  "orn_path": "templates/lorong-krisan/orn.svg",
-  "corners": {
-   "l": "templates/lorong-krisan/corner-l.svg",
-   "r": "templates/lorong-krisan/corner-r.svg"
-  },
-  "cover_m_path": "templates/lorong-krisan/cover-m.jpg",
-  "bg_m_path": "templates/lorong-krisan/bg-m.jpg",
-  "orn_m_path": "templates/lorong-krisan/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#F6F6F2",
-    "alt": "#ECEDE6",
-    "surface": "#FFFFFF",
-    "text": "#22281F",
-    "muted": "#666D62",
-    "primary": "#2E3A2C",
-    "on_primary": "#FFFFFF",
-    "accent": "#A99A72",
-    "line": "#DADCD2"
-   },
-   "fonts": {
-    "heading": "EB Garamond",
-    "script": "Monsieur La Doulaise",
-    "body": "Jost"
-   },
-   "title": "head",
-   "title_italic": false,
-   "card": "square",
-   "photo": "arch",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#22281F",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "stacked",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/lorong-krisan/photo.jpg",
-    "photo_m": "templates/lorong-krisan/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "EB Garamond",
-    "Monsieur La Doulaise",
-    "Jost"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#F0F1ED",
-   "center_color_m": "#F0F1ED"
-  }
- },
- {
-  "slug": "pohon-merah",
-  "name": "Pohon Merah",
-  "category": "Modern",
-  "description": "Pohon bunga merah-hijau raksasa di tengah meja bundar, gelas kristal dan serbet blush.",
-  "sort": 101,
-  "tags": [
-   "merah",
-   "hijau",
-   "pohon bunga",
-   "meja bundar",
-   "foto"
-  ],
-  "cover_path": "templates/pohon-merah/cover.jpg",
-  "thumb_path": "templates/pohon-merah/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/pohon-merah/bg.jpg",
-  "orn_path": "templates/pohon-merah/orn.svg",
-  "corners": {
-   "l": "templates/pohon-merah/corner-l.svg",
-   "r": "templates/pohon-merah/corner-r.svg"
-  },
-  "cover_m_path": "templates/pohon-merah/cover-m.jpg",
-  "bg_m_path": "templates/pohon-merah/bg-m.jpg",
-  "orn_m_path": "templates/pohon-merah/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#FAF6F2",
-    "alt": "#F1E8E0",
-    "surface": "#FFFFFF",
-    "text": "#3B1D16",
-    "muted": "#78594F",
-    "primary": "#A8261B",
-    "on_primary": "#FFFFFF",
-    "accent": "#6E8B4E",
-    "line": "#E7D8CC"
-   },
-   "fonts": {
-    "heading": "DM Serif Display",
-    "script": "Sacramento",
-    "body": "DM Sans"
-   },
-   "title": "head",
-   "title_italic": false,
-   "card": "rounded",
-   "photo": "circle",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#3B1D16",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "badge",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/pohon-merah/photo.jpg",
-    "photo_m": "templates/pohon-merah/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "DM Serif Display",
-    "Sacramento",
-    "DM Sans"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#F4EEE8",
-   "center_color_m": "#F4EEE8"
-  }
- },
- {
-  "slug": "rose-speckle",
-  "name": "Rose Speckle",
-  "category": "Floral",
-  "description": "Mawar krem berhati plum dengan percik ungu, bunga bintang biru, dan lisianthus lilac.",
-  "sort": 102,
-  "tags": [
-   "ungu",
-   "mawar",
-   "plum",
-   "biru muda",
-   "foto"
-  ],
-  "cover_path": "templates/rose-speckle/cover.jpg",
-  "thumb_path": "templates/rose-speckle/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/rose-speckle/bg.jpg",
-  "orn_path": "templates/rose-speckle/orn.svg",
-  "corners": {
-   "l": "templates/rose-speckle/corner-l.svg",
-   "r": "templates/rose-speckle/corner-r.svg"
-  },
-  "cover_m_path": "templates/rose-speckle/cover-m.jpg",
-  "bg_m_path": "templates/rose-speckle/bg-m.jpg",
-  "orn_m_path": "templates/rose-speckle/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#F8F4F6",
-    "alt": "#EEE6EC",
-    "surface": "#FFFFFF",
-    "text": "#3F2240",
-    "muted": "#7A6278",
-    "primary": "#7B3B6E",
-    "on_primary": "#FFFFFF",
-    "accent": "#7F9CC6",
-    "line": "#E2D6DF"
-   },
-   "fonts": {
-    "heading": "Italiana",
-    "script": "Parisienne",
-    "body": "Mulish"
-   },
-   "title": "script",
-   "title_italic": false,
-   "card": "arch",
-   "photo": "arch",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#3F2240",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "script",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/rose-speckle/photo.jpg",
-    "photo_m": "templates/rose-speckle/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Italiana",
-    "Parisienne",
-    "Mulish"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#EDE9EB",
-   "center_color_m": "#EDE9EB"
-  }
- },
- {
-  "slug": "pilar-hijau",
-  "name": "Pilar Hijau",
-  "category": "Floral",
-  "description": "Pilar bunga rimbun hijau-putih dengan krisan, mawar blush, dan sentuhan kuning di kebun teduh.",
-  "sort": 103,
-  "tags": [
-   "hijau",
-   "putih",
-   "kuning",
-   "pilar bunga",
-   "kebun",
-   "foto"
-  ],
-  "cover_path": "templates/pilar-hijau/cover.jpg",
-  "thumb_path": "templates/pilar-hijau/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/pilar-hijau/bg.jpg",
-  "orn_path": "templates/pilar-hijau/orn.svg",
-  "corners": {
-   "l": "templates/pilar-hijau/corner-l.svg",
-   "r": "templates/pilar-hijau/corner-r.svg"
-  },
-  "cover_m_path": "templates/pilar-hijau/cover-m.jpg",
-  "bg_m_path": "templates/pilar-hijau/bg-m.jpg",
-  "orn_m_path": "templates/pilar-hijau/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#F5F7F1",
-    "alt": "#E9EEE2",
-    "surface": "#FFFFFF",
-    "text": "#2D3B27",
-    "muted": "#66745E",
-    "primary": "#4E6B3F",
-    "on_primary": "#FFFFFF",
-    "accent": "#D2A93B",
-    "line": "#D9E0D0"
-   },
-   "fonts": {
-    "heading": "Gilda Display",
-    "script": "Allura",
-    "body": "Nunito"
-   },
-   "title": "head",
-   "title_italic": false,
-   "card": "square",
-   "photo": "square",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#2D3B27",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "classic",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/pilar-hijau/photo.jpg",
-    "photo_m": "templates/pilar-hijau/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Gilda Display",
-    "Allura",
-    "Nunito"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#EFF1EB",
-   "center_color_m": "#EFF1EB"
-  }
- },
- {
-  "slug": "calla-magenta",
-  "name": "Calla Magenta",
-  "category": "Modern",
-  "description": "Buket calla lily magenta, krisan pom, dan mawar putih di atas papan kayu abu-abu.",
-  "sort": 104,
-  "tags": [
-   "magenta",
-   "calla lily",
-   "krisan",
-   "mawar putih",
-   "buket",
-   "foto"
-  ],
-  "cover_path": "templates/calla-magenta/cover.jpg",
-  "thumb_path": "templates/calla-magenta/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/calla-magenta/bg.jpg",
-  "orn_path": "templates/calla-magenta/orn.svg",
-  "corners": {
-   "l": "templates/calla-magenta/corner-l.svg",
-   "r": "templates/calla-magenta/corner-r.svg"
-  },
-  "cover_m_path": "templates/calla-magenta/cover-m.jpg",
-  "bg_m_path": "templates/calla-magenta/bg-m.jpg",
-  "orn_m_path": "templates/calla-magenta/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#FBF5F8",
-    "alt": "#F3E5EE",
-    "surface": "#FFFFFF",
-    "text": "#4A1236",
-    "muted": "#7F5A71",
-    "primary": "#9C1E6B",
-    "on_primary": "#FFFFFF",
-    "accent": "#6C8C4E",
-    "line": "#EAD3E1"
-   },
-   "fonts": {
-    "heading": "Prata",
-    "script": "Alex Brush",
-    "body": "Raleway"
-   },
-   "title": "head",
-   "title_italic": false,
-   "card": "rounded",
-   "photo": "circle",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#4A1236",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "stacked",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/calla-magenta/photo.jpg",
-    "photo_m": "templates/calla-magenta/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Prata",
-    "Alex Brush",
-    "Raleway"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#EFE7EC",
-   "center_color_m": "#EFE7EC"
-  }
- },
- {
-  "slug": "marigold-jingga",
-  "name": "Marigold Jingga",
-  "category": "Tradisional",
-  "description": "Untaian marigold jingga dan kuning melilit tiang bambu, dengan kain kuning berkilau di belakangnya.",
-  "sort": 105,
-  "tags": [
-   "marigold",
-   "jingga",
-   "kuning",
-   "untaian",
-   "bambu",
-   "foto"
-  ],
-  "cover_path": "templates/marigold-jingga/cover.jpg",
-  "thumb_path": "templates/marigold-jingga/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/marigold-jingga/bg.jpg",
-  "orn_path": "templates/marigold-jingga/orn.svg",
-  "corners": {
-   "l": "templates/marigold-jingga/corner-l.svg",
-   "r": "templates/marigold-jingga/corner-r.svg"
-  },
-  "cover_m_path": "templates/marigold-jingga/cover-m.jpg",
-  "bg_m_path": "templates/marigold-jingga/bg-m.jpg",
-  "orn_m_path": "templates/marigold-jingga/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#FFF8EC",
-    "alt": "#FDEED3",
-    "surface": "#FFFFFF",
-    "text": "#5A2A07",
-    "muted": "#8C6440",
-    "primary": "#D9730D",
-    "on_primary": "#FFFFFF",
-    "accent": "#C9940F",
-    "line": "#F2DDBA"
-   },
-   "fonts": {
-    "heading": "Yeseva One",
-    "script": "Satisfy",
-    "body": "Poppins"
-   },
-   "title": "head",
-   "title_italic": false,
-   "card": "arch",
-   "photo": "arch",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#5A2A07",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "badge",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/marigold-jingga/photo.jpg",
-    "photo_m": "templates/marigold-jingga/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Yeseva One",
-    "Satisfy",
-    "Poppins"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#FAEEDE",
-   "center_color_m": "#FAEEDE"
-  }
- },
- {
-  "slug": "kendi-amber",
-  "name": "Kendi Amber",
-  "category": "Rustic",
-  "description": "Kendi tanah liat berisi baby's breath dan krisan lilac, gelas amber, dan pita kuning bertumbai.",
-  "sort": 106,
-  "tags": [
-   "amber",
-   "kendi",
-   "baby breath",
-   "kayu",
-   "rustic",
-   "foto"
-  ],
-  "cover_path": "templates/kendi-amber/cover.jpg",
-  "thumb_path": "templates/kendi-amber/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/kendi-amber/bg.jpg",
-  "orn_path": "templates/kendi-amber/orn.svg",
-  "corners": {
-   "l": "templates/kendi-amber/corner-l.svg",
-   "r": "templates/kendi-amber/corner-r.svg"
-  },
-  "cover_m_path": "templates/kendi-amber/cover-m.jpg",
-  "bg_m_path": "templates/kendi-amber/bg-m.jpg",
-  "orn_m_path": "templates/kendi-amber/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#FAF5EC",
-    "alt": "#F2E8D6",
-    "surface": "#FFFFFF",
-    "text": "#3F2A16",
-    "muted": "#7A6550",
-    "primary": "#A86A2C",
-    "on_primary": "#FFFFFF",
-    "accent": "#C98E1F",
-    "line": "#E7DAC3"
-   },
-   "fonts": {
-    "heading": "Libre Baskerville",
-    "script": "Dancing Script",
-    "body": "Karla"
-   },
-   "title": "script",
-   "title_italic": false,
-   "card": "outline",
-   "photo": "rounded",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#3F2A16",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "script",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/kendi-amber/photo.jpg",
-    "photo_m": "templates/kendi-amber/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Libre Baskerville",
-    "Dancing Script",
-    "Karla"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#FAF4EA",
-   "center_color_m": "#FAF4EA"
-  }
- },
- {
-  "slug": "biru-hortensia",
-  "name": "Biru Hortensia",
-  "category": "Floral",
-  "description": "Kue biru muda berdaun emas dengan buket hortensia biru-putih di taman hijau.",
-  "sort": 107,
-  "tags": [
-   "biru",
-   "hortensia",
-   "kue",
-   "daun emas",
-   "taman",
-   "foto"
-  ],
-  "cover_path": "templates/biru-hortensia/cover.jpg",
-  "thumb_path": "templates/biru-hortensia/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/biru-hortensia/bg.jpg",
-  "orn_path": "templates/biru-hortensia/orn.svg",
-  "corners": {
-   "l": "templates/biru-hortensia/corner-l.svg",
-   "r": "templates/biru-hortensia/corner-r.svg"
-  },
-  "cover_m_path": "templates/biru-hortensia/cover-m.jpg",
-  "bg_m_path": "templates/biru-hortensia/bg-m.jpg",
-  "orn_m_path": "templates/biru-hortensia/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#F3F8FA",
-    "alt": "#E3EEF3",
-    "surface": "#FFFFFF",
-    "text": "#23485A",
-    "muted": "#5E7D8B",
-    "primary": "#4E8AA6",
-    "on_primary": "#FFFFFF",
-    "accent": "#B9973F",
-    "line": "#D2E3EA"
-   },
-   "fonts": {
-    "heading": "Cormorant SC",
-    "script": "Pinyon Script",
-    "body": "Montserrat"
-   },
-   "title": "script",
-   "title_italic": false,
-   "card": "arch",
-   "photo": "circle",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#23485A",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "framed",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/biru-hortensia/photo.jpg",
-    "photo_m": "templates/biru-hortensia/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Cormorant SC",
-    "Pinyon Script",
-    "Montserrat"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#F0F4F5",
-   "center_color_m": "#F0F4F5"
-  }
- },
- {
-  "slug": "peach-renda",
-  "name": "Peach Renda",
-  "category": "Klasik",
-  "description": "Meja bertaplak renda peach, mawar koral, rak kue emas, dan kursi bersarung satin.",
-  "sort": 108,
-  "tags": [
-   "peach",
-   "renda",
-   "mawar koral",
-   "kursi bersarung",
-   "foto"
-  ],
-  "cover_path": "templates/peach-renda/cover.jpg",
-  "thumb_path": "templates/peach-renda/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/peach-renda/bg.jpg",
-  "orn_path": "templates/peach-renda/orn.svg",
-  "corners": {
-   "l": "templates/peach-renda/corner-l.svg",
-   "r": "templates/peach-renda/corner-r.svg"
-  },
-  "cover_m_path": "templates/peach-renda/cover-m.jpg",
-  "bg_m_path": "templates/peach-renda/bg-m.jpg",
-  "orn_m_path": "templates/peach-renda/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#FFF7F2",
-    "alt": "#FCEADF",
-    "surface": "#FFFFFF",
-    "text": "#5A2E1F",
-    "muted": "#8E6A5C",
-    "primary": "#D96A4E",
-    "on_primary": "#FFFFFF",
-    "accent": "#C99B4A",
-    "line": "#F2DACD"
-   },
-   "fonts": {
-    "heading": "Cormorant Infant",
-    "script": "Mrs Saint Delafield",
-    "body": "Lato"
-   },
-   "title": "head",
-   "title_italic": true,
-   "card": "rounded",
-   "photo": "rounded",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#5A2E1F",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "script",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/peach-renda/photo.jpg",
-    "photo_m": "templates/peach-renda/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Cormorant Infant",
-    "Mrs Saint Delafield",
-    "Lato"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#FBF1EA",
-   "center_color_m": "#FBF1EA"
-  }
- },
- {
-  "slug": "rotan-taman",
-  "name": "Rotan Taman",
-  "category": "Rustic",
-  "description": "Meja bundar putih di bawah tenda pergola, tatakan rotan, gelas hijau, dan untaian bohlam.",
-  "sort": 109,
-  "tags": [
-   "rotan",
-   "tenda",
-   "putih",
-   "hijau",
-   "lampu gantung",
-   "foto"
-  ],
-  "cover_path": "templates/rotan-taman/cover.jpg",
-  "thumb_path": "templates/rotan-taman/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/rotan-taman/bg.jpg",
-  "orn_path": "templates/rotan-taman/orn.svg",
-  "corners": {
-   "l": "templates/rotan-taman/corner-l.svg",
-   "r": "templates/rotan-taman/corner-r.svg"
-  },
-  "cover_m_path": "templates/rotan-taman/cover-m.jpg",
-  "bg_m_path": "templates/rotan-taman/bg-m.jpg",
-  "orn_m_path": "templates/rotan-taman/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#F8F5EE",
-    "alt": "#EFE9DC",
-    "surface": "#FFFFFF",
-    "text": "#2F3326",
-    "muted": "#6C6E5E",
-    "primary": "#6B5A3A",
-    "on_primary": "#FFFFFF",
-    "accent": "#8FA27E",
-    "line": "#DFD8C6"
-   },
-   "fonts": {
-    "heading": "Fraunces",
-    "script": "Sacramento",
-    "body": "Work Sans"
-   },
-   "title": "head",
-   "title_italic": false,
-   "card": "square",
-   "photo": "square",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#2F3326",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "stacked",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/rotan-taman/photo.jpg",
-    "photo_m": "templates/rotan-taman/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Fraunces",
-    "Sacramento",
-    "Work Sans"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#F7F4EE",
-   "center_color_m": "#F7F4EE"
-  }
- },
- {
-  "slug": "chiffon-tropis",
-  "name": "Chiffon Tropis",
-  "category": "Tropis",
-  "description": "Gazebo bambu bertirai chiffon putih di taman tropis, dengan rangkaian mawar peach dan dedaunan.",
-  "sort": 110,
-  "tags": [
-   "putih",
-   "chiffon",
-   "bambu",
-   "taman tropis",
-   "mawar peach",
-   "foto"
-  ],
-  "cover_path": "templates/chiffon-tropis/cover.jpg",
-  "thumb_path": "templates/chiffon-tropis/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/chiffon-tropis/bg.jpg",
-  "orn_path": "templates/chiffon-tropis/orn.svg",
-  "corners": {
-   "l": "templates/chiffon-tropis/corner-l.svg",
-   "r": "templates/chiffon-tropis/corner-r.svg"
-  },
-  "cover_m_path": "templates/chiffon-tropis/cover-m.jpg",
-  "bg_m_path": "templates/chiffon-tropis/bg-m.jpg",
-  "orn_m_path": "templates/chiffon-tropis/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#F7F8F2",
-    "alt": "#EDF0E4",
-    "surface": "#FFFFFF",
-    "text": "#2C3B2A",
-    "muted": "#67755F",
-    "primary": "#5E7B4C",
-    "on_primary": "#FFFFFF",
-    "accent": "#D98A6E",
-    "line": "#DCE2D1"
-   },
-   "fonts": {
-    "heading": "Lustria",
-    "script": "Allison",
-    "body": "Nunito Sans"
-   },
-   "title": "script",
-   "title_italic": false,
-   "card": "arch",
-   "photo": "arch",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#2C3B2A",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "script",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/chiffon-tropis/photo.jpg",
-    "photo_m": "templates/chiffon-tropis/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Lustria",
-    "Allison",
-    "Nunito Sans"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#F4F6F1",
-   "center_color_m": "#F4F6F1"
-  }
- },
- {
-  "slug": "lavender-candela",
-  "name": "Lavender Candela",
-  "category": "Mewah",
-  "description": "Lengkung putih dengan cascade mawar lavender, deretan lilin emas tinggi, dan kue putih bergaris emas.",
-  "sort": 111,
-  "tags": [
-   "lavender",
-   "lilac",
-   "lilin emas",
-   "lengkung",
-   "mewah",
-   "foto"
-  ],
-  "cover_path": "templates/lavender-candela/cover.jpg",
-  "thumb_path": "templates/lavender-candela/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/lavender-candela/bg.jpg",
-  "orn_path": "templates/lavender-candela/orn.svg",
-  "corners": {
-   "l": "templates/lavender-candela/corner-l.svg",
-   "r": "templates/lavender-candela/corner-r.svg"
-  },
-  "cover_m_path": "templates/lavender-candela/cover-m.jpg",
-  "bg_m_path": "templates/lavender-candela/bg-m.jpg",
-  "orn_m_path": "templates/lavender-candela/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#F8F5FB",
-    "alt": "#EEE7F5",
-    "surface": "#FFFFFF",
-    "text": "#3E2A5A",
-    "muted": "#776A8C",
-    "primary": "#7A5AA8",
-    "on_primary": "#FFFFFF",
-    "accent": "#C9A24E",
-    "line": "#E2D9EE"
-   },
-   "fonts": {
-    "heading": "Cinzel",
-    "script": "Pinyon Script",
-    "body": "Raleway"
-   },
-   "title": "head",
-   "title_italic": false,
-   "card": "outline",
-   "photo": "arch",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#3E2A5A",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "classic",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/lavender-candela/photo.jpg",
-    "photo_m": "templates/lavender-candela/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Cinzel",
-    "Pinyon Script",
-    "Raleway"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#F5F2F9",
-   "center_color_m": "#F5F2F9"
-  }
- },
- {
-  "slug": "mawar-pita",
-  "name": "Mawar Pita",
-  "category": "Minimalis",
-  "description": "Ikatan mawar putih dan pakis di ujung bangku kayu, dengan pita satin menjuntai.",
-  "sort": 112,
-  "tags": [
-   "putih",
-   "mawar",
-   "pita",
-   "hijau tua",
-   "bangku",
-   "foto"
-  ],
-  "cover_path": "templates/mawar-pita/cover.jpg",
-  "thumb_path": "templates/mawar-pita/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/mawar-pita/bg.jpg",
-  "orn_path": "templates/mawar-pita/orn.svg",
-  "corners": {
-   "l": "templates/mawar-pita/corner-l.svg",
-   "r": "templates/mawar-pita/corner-r.svg"
-  },
-  "cover_m_path": "templates/mawar-pita/cover-m.jpg",
-  "bg_m_path": "templates/mawar-pita/bg-m.jpg",
-  "orn_m_path": "templates/mawar-pita/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#F4F8F6",
-    "alt": "#E6EFEB",
-    "surface": "#FFFFFF",
-    "text": "#1E3A31",
-    "muted": "#5F776E",
-    "primary": "#2F5E4E",
-    "on_primary": "#FFFFFF",
-    "accent": "#8FAEC2",
-    "line": "#D3E2DC"
-   },
-   "fonts": {
-    "heading": "Bellefair",
-    "script": "Rouge Script",
-    "body": "Source Sans 3"
-   },
-   "title": "script",
-   "title_italic": false,
-   "card": "rounded",
-   "photo": "rounded",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#1E3A31",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "classic",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/mawar-pita/photo.jpg",
-    "photo_m": "templates/mawar-pita/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Bellefair",
-    "Rouge Script",
-    "Source Sans 3"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#EAEEEF",
-   "center_color_m": "#EAEEEF"
-  }
- },
- {
-  "slug": "cendrawasih-jingga",
-  "name": "Cendrawasih Jingga",
-  "category": "Tropis",
-  "description": "Meja panjang bertaplak peach dengan rangkaian bunga cendrawasih (bird of paradise), lili jingga, dan gerbera.",
-  "sort": 113,
-  "tags": [
-   "jingga",
-   "bird of paradise",
-   "lili",
-   "peach",
-   "tropis",
-   "foto"
-  ],
-  "cover_path": "templates/cendrawasih-jingga/cover.jpg",
-  "thumb_path": "templates/cendrawasih-jingga/thumb.jpg",
-  "tile_path": null,
-  "bg_path": "templates/cendrawasih-jingga/bg.jpg",
-  "orn_path": "templates/cendrawasih-jingga/orn.svg",
-  "corners": {
-   "l": "templates/cendrawasih-jingga/corner-l.svg",
-   "r": "templates/cendrawasih-jingga/corner-r.svg"
-  },
-  "cover_m_path": "templates/cendrawasih-jingga/cover-m.jpg",
-  "bg_m_path": "templates/cendrawasih-jingga/bg-m.jpg",
-  "orn_m_path": "templates/cendrawasih-jingga/orn-m.svg",
-  "theme": {
-   "dark": false,
-   "colors": {
-    "bg": "#FFF6F0",
-    "alt": "#FDE8DC",
-    "surface": "#FFFFFF",
-    "text": "#4E2410",
-    "muted": "#8A6450",
-    "primary": "#E0661C",
-    "on_primary": "#FFFFFF",
-    "accent": "#3C7A6A",
-    "line": "#F3D8C8"
-   },
-   "fonts": {
-    "heading": "Rozha One",
-    "script": "Parisienne",
-    "body": "Rubik"
-   },
-   "title": "head",
-   "title_italic": false,
-   "card": "arch",
-   "photo": "circle",
-   "cover": {
-    "layout": "center",
-    "focus_x": 50,
-    "text_y": 50,
-    "overlay": "none",
-    "text_color": "#4E2410",
-    "backdrop": "",
-    "shade": false,
-    "m_text_y": 51,
-    "m_pos": "center",
-    "thumb_text_y": 51,
-    "thumb_y": 50
-   },
-   "sec": {
-    "band": "photo",
-    "head": "badge",
-    "divider": "flower",
-    "edge": "none",
-    "bg": "plain",
-    "alt_dark": false,
-    "photo_all": true,
-    "photo": "templates/cendrawasih-jingga/photo.jpg",
-    "photo_m": "templates/cendrawasih-jingga/photo-m.jpg"
-   }
-  },
-  "detected": {
-   "palette": [],
-   "fonts": [
-    "Rozha One",
-    "Parisienne",
-    "Rubik"
-   ],
-   "width": 1440,
-   "height": 900,
-   "cover_height": 900,
-   "ornaments": 0,
-   "center_color": "#F7F2EC",
-   "center_color_m": "#F7F2EC"
-  }
- },
- {
   "slug": "sekar-sogan",
-  "name": "Sekar Sogan",
+  "name": "Sogan Blossom",
   "category": "Tradisional",
   "description": "Batik sogan berlatar hitam: hamparan daun berisen cecek, melati, dan kawung tumbuh dari bawah dan menggantung dari atas. Klasik dan khidmat.",
   "sort": 114,
@@ -10506,7 +8459,7 @@
  },
  {
   "slug": "mega-pesisir",
-  "name": "Mega Pesisir",
+  "name": "Coastal Clouds",
   "category": "Tradisional",
   "description": "Batik pesisiran yang ceria: hamparan teratai jingga, pita mega teal, daun, dan kawung ungu di atas kelabu krem berisen ukel.",
   "sort": 115,
@@ -10603,7 +8556,7 @@
  },
  {
   "slug": "buketan-koral",
-  "name": "Buketan Koral",
+  "name": "Coral Bouquet",
   "category": "Ceria",
   "description": "Batik buketan modern: hamparan paisley, bunga mandala, ulir, dan daun bergaris navy-teal-peach membingkai cover putih yang lapang.",
   "sort": 116,
@@ -10701,7 +8654,7 @@
  },
  {
   "slug": "sulur-nila-emas",
-  "name": "Sulur Nila Emas",
+  "name": "Indigo Gold Vines",
   "category": "Elegan",
   "description": "Hamparan bunga nila dan emas berpadu sulur, daun bergaris, dan buah beri, tumbuh dari bawah dan menggantung dari atas cover putih.",
   "sort": 117,
@@ -10799,7 +8752,7 @@
  },
  {
   "slug": "kembang-senja",
-  "name": "Kembang Senja",
+  "name": "Dusk Blossom",
   "category": "Ceria",
   "description": "Hamparan bunga bergaris hitam bergaya henna, koral, teal, dan peach tumbuh dari bawah cover krem, dihiasi percikan titik.",
   "sort": 118,
@@ -10897,7 +8850,7 @@
  },
  {
   "slug": "panggung-pastel",
-  "name": "Panggung Pastel",
+  "name": "Pastel Stage",
   "category": "Floral",
   "description": "Pelaminan taman bernuansa pastel: panel putih, lengkung emas, bunga biru-pink-peach, dan lorong putih bertabur lampu.",
   "sort": 119,
@@ -10986,7 +8939,7 @@
  },
  {
   "slug": "lengkung-malam",
-  "name": "Lengkung Malam",
+  "name": "Night Arch",
   "category": "Elegan",
   "description": "Lengkung kain putih berhias mawar putih di bawah langit malam berlampu, hangat oleh cahaya lilin.",
   "sort": 120,
@@ -11075,7 +9028,7 @@
  },
  {
   "slug": "kanopi-lampu",
-  "name": "Kanopi Lampu",
+  "name": "Light Canopy",
   "category": "Rustic",
   "description": "Makan malam di bawah kanopi daun dan lampu peri: lentera bintang, meja kayu panjang, mawar putih, dan lilin.",
   "sort": 121,
@@ -11164,7 +9117,7 @@
  },
  {
   "slug": "lentera-bintang",
-  "name": "Lentera Bintang",
+  "name": "Star Lanterns",
   "category": "Elegan",
   "description": "Taman malam penuh juntaian lampu, lentera bintang keemasan, dan pohon bercahaya di atas meja bunga.",
   "sort": 122,
@@ -11253,7 +9206,7 @@
  },
  {
   "slug": "tong-rustik",
-  "name": "Tong Rustik",
+  "name": "Rustic Barrel",
   "category": "Rustic",
   "description": "Tong kayu tua penuh hydrangea putih, mawar merah muda, dan sulur menjuntai di taman yang cerah.",
   "sort": 123,
@@ -11342,7 +9295,7 @@
  },
  {
   "slug": "gudang-kristal",
-  "name": "Gudang Kristal",
+  "name": "Crystal Barn",
   "category": "Rustic",
   "description": "Gudang berkayu dengan kain putih menjuntai, lampu kristal berbalut daun, dan meja panjang bertaplak putih.",
   "sort": 124,
@@ -11427,6 +9380,2034 @@
    "ornaments": 0,
    "center_color": "#F8F6F2",
    "center_color_m": "#F8F6F2"
+  }
+ },
+ {
+  "slug": "tirai-sage",
+  "name": "Sage Drapery",
+  "category": "Elegan",
+  "description": "Pelaminan bertirai hijau sage dengan rangkaian mawar putih dan lampu tumbler yang lembut.",
+  "sort": 94,
+  "tags": [
+   "sage",
+   "hijau",
+   "tirai",
+   "mawar putih",
+   "foto"
+  ],
+  "cover_path": "templates/tirai-sage/cover.jpg",
+  "thumb_path": "templates/tirai-sage/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/tirai-sage/bg.jpg",
+  "orn_path": "templates/tirai-sage/orn.svg",
+  "corners": {
+   "l": "templates/tirai-sage/corner-l.svg",
+   "r": "templates/tirai-sage/corner-r.svg"
+  },
+  "cover_m_path": "templates/tirai-sage/cover-m.jpg",
+  "bg_m_path": "templates/tirai-sage/bg-m.jpg",
+  "orn_m_path": "templates/tirai-sage/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F5F6EF",
+    "alt": "#ECEEE3",
+    "surface": "#FFFFFF",
+    "text": "#3E4A33",
+    "muted": "#6E7861",
+    "primary": "#6F7F55",
+    "on_primary": "#FFFFFF",
+    "accent": "#B49A6A",
+    "line": "#DCE0D0"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Great Vibes",
+    "body": "Montserrat"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 55,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 55,
+    "m_pos": "center",
+    "thumb_text_y": 55,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "framed",
+    "divider": "diamond",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/tirai-sage/photo.jpg",
+    "photo_m": "templates/tirai-sage/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Great Vibes",
+    "Montserrat"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#67635F",
+   "center_color_m": "#67635F"
+  }
+ },
+ {
+  "slug": "dusty-blue-linen",
+  "name": "Dusty Blue Linen",
+  "category": "Minimalis",
+  "description": "Meja makan berkain kasa dusty blue, mawar putih, dan alstroemeria dalam vas kaca, tenang dan bersih.",
+  "sort": 95,
+  "tags": [
+   "dusty blue",
+   "biru",
+   "mawar putih",
+   "meja",
+   "foto"
+  ],
+  "cover_path": "templates/dusty-blue-linen/cover.jpg",
+  "thumb_path": "templates/dusty-blue-linen/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/dusty-blue-linen/bg.jpg",
+  "orn_path": "templates/dusty-blue-linen/orn.svg",
+  "corners": {
+   "l": "templates/dusty-blue-linen/corner-l.svg",
+   "r": "templates/dusty-blue-linen/corner-r.svg"
+  },
+  "cover_m_path": "templates/dusty-blue-linen/cover-m.jpg",
+  "bg_m_path": "templates/dusty-blue-linen/bg-m.jpg",
+  "orn_m_path": "templates/dusty-blue-linen/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F3F7F9",
+    "alt": "#E5EEF2",
+    "surface": "#FFFFFF",
+    "text": "#2F4656",
+    "muted": "#6A808E",
+    "primary": "#6E93AB",
+    "on_primary": "#FFFFFF",
+    "accent": "#B8A27A",
+    "line": "#D6E2E8"
+   },
+   "fonts": {
+    "heading": "Lora",
+    "script": "Allura",
+    "body": "Nunito Sans"
+   },
+   "title": "head",
+   "title_italic": true,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 74,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 74,
+    "m_pos": "center",
+    "thumb_text_y": 74,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "classic",
+    "divider": "leaf",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": true,
+    "photo_all": true,
+    "photo": "templates/dusty-blue-linen/photo.jpg",
+    "photo_m": "templates/dusty-blue-linen/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Lora",
+    "Allura",
+    "Nunito Sans"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#7D7E79",
+   "center_color_m": "#7D7E79"
+  }
+ },
+ {
+  "slug": "jingga-renda",
+  "name": "Orange Lace",
+  "category": "Elegan",
+  "description": "Mawar jingga, anthurium merah, dan gerbera putih di atas taplak renda emas, hangat dan dramatis.",
+  "sort": 96,
+  "tags": [
+   "jingga",
+   "merah",
+   "anthurium",
+   "renda emas",
+   "foto"
+  ],
+  "cover_path": "templates/jingga-renda/cover.jpg",
+  "thumb_path": "templates/jingga-renda/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/jingga-renda/bg.jpg",
+  "orn_path": "templates/jingga-renda/orn.svg",
+  "corners": {
+   "l": "templates/jingga-renda/corner-l.svg",
+   "r": "templates/jingga-renda/corner-r.svg"
+  },
+  "cover_m_path": "templates/jingga-renda/cover-m.jpg",
+  "bg_m_path": "templates/jingga-renda/bg-m.jpg",
+  "orn_m_path": "templates/jingga-renda/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF5EE",
+    "alt": "#F4E9DC",
+    "surface": "#FFFFFF",
+    "text": "#4A2418",
+    "muted": "#84604E",
+    "primary": "#B4401F",
+    "on_primary": "#FFFFFF",
+    "accent": "#9E6E1E",
+    "line": "#EAD9C5"
+   },
+   "fonts": {
+    "heading": "Playfair Display",
+    "script": "Pinyon Script",
+    "body": "Lato"
+   },
+   "title": "head",
+   "title_italic": false,
+   "card": "square",
+   "photo": "square",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 55,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 55,
+    "m_pos": "center",
+    "thumb_text_y": 55,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "framed",
+    "divider": "diamond",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/jingga-renda/photo.jpg",
+    "photo_m": "templates/jingga-renda/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Playfair Display",
+    "Pinyon Script",
+    "Lato"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#3A2C28",
+   "center_color_m": "#3A2C28"
+  }
+ },
+ {
+  "slug": "fuchsia-taman",
+  "name": "Fuchsia Garden",
+  "category": "Floral",
+  "description": "Rangkaian tinggi krisan putih dan fuchsia di taman, kursi emas berselendang lilac.",
+  "sort": 97,
+  "tags": [
+   "fuchsia",
+   "merah muda",
+   "krisan",
+   "lilac",
+   "taman",
+   "foto"
+  ],
+  "cover_path": "templates/fuchsia-taman/cover.jpg",
+  "thumb_path": "templates/fuchsia-taman/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/fuchsia-taman/bg.jpg",
+  "orn_path": "templates/fuchsia-taman/orn.svg",
+  "corners": {
+   "l": "templates/fuchsia-taman/corner-l.svg",
+   "r": "templates/fuchsia-taman/corner-r.svg"
+  },
+  "cover_m_path": "templates/fuchsia-taman/cover-m.jpg",
+  "bg_m_path": "templates/fuchsia-taman/bg-m.jpg",
+  "orn_m_path": "templates/fuchsia-taman/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF5F8",
+    "alt": "#F4E7EF",
+    "surface": "#FFFFFF",
+    "text": "#5A1F45",
+    "muted": "#8C6580",
+    "primary": "#B0306F",
+    "on_primary": "#FFFFFF",
+    "accent": "#C9A24E",
+    "line": "#EBD6E2"
+   },
+   "fonts": {
+    "heading": "Cormorant",
+    "script": "Alex Brush",
+    "body": "Josefin Sans"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "outline",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 76,
+    "overlay": "none",
+    "text_color": "#5A1F45",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 76,
+    "m_pos": "center",
+    "thumb_text_y": 76,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "photo",
+    "head": "script",
+    "divider": "wave",
+    "edge": "wave",
+    "bg": "wash",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/fuchsia-taman/photo.jpg",
+    "photo_m": "templates/fuchsia-taman/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant",
+    "Alex Brush",
+    "Josefin Sans"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#8C8182",
+   "center_color_m": "#8C8182"
+  }
+ },
+ {
+  "slug": "wisteria-langit",
+  "name": "Wisteria Sky",
+  "category": "Floral",
+  "description": "Tirai wisteria biru-putih menggantung di bawah langit cerah, dengan buket mawar dan delphinium.",
+  "sort": 98,
+  "tags": [
+   "wisteria",
+   "biru",
+   "langit",
+   "mawar",
+   "foto"
+  ],
+  "cover_path": "templates/wisteria-langit/cover.jpg",
+  "thumb_path": "templates/wisteria-langit/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/wisteria-langit/bg.jpg",
+  "orn_path": "templates/wisteria-langit/orn.svg",
+  "corners": {
+   "l": "templates/wisteria-langit/corner-l.svg",
+   "r": "templates/wisteria-langit/corner-r.svg"
+  },
+  "cover_m_path": "templates/wisteria-langit/cover-m.jpg",
+  "bg_m_path": "templates/wisteria-langit/bg-m.jpg",
+  "orn_m_path": "templates/wisteria-langit/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F4F7FC",
+    "alt": "#E7EEF8",
+    "surface": "#FFFFFF",
+    "text": "#2C3A63",
+    "muted": "#66739A",
+    "primary": "#5B6FB5",
+    "on_primary": "#FFFFFF",
+    "accent": "#B57B98",
+    "line": "#D7DFEF"
+   },
+   "fonts": {
+    "heading": "Marcellus",
+    "script": "Tangerine",
+    "body": "Quicksand"
+   },
+   "title": "head",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 76,
+    "overlay": "none",
+    "text_color": "#2C3A63",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 76,
+    "m_pos": "center",
+    "thumb_text_y": 76,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "photo",
+    "head": "script",
+    "divider": "wave",
+    "edge": "wave",
+    "bg": "wash",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/wisteria-langit/photo.jpg",
+    "photo_m": "templates/wisteria-langit/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Marcellus",
+    "Tangerine",
+    "Quicksand"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#CACDCE",
+   "center_color_m": "#CACDCE"
+  }
+ },
+ {
+  "slug": "cascade-lily",
+  "name": "Cascade Lily",
+  "category": "Elegan",
+  "description": "Kue putih bertingkat dengan untaian lili merah, mawar, dan bunga putih kecil di atas meja cermin emas.",
+  "sort": 99,
+  "tags": [
+   "merah",
+   "lili",
+   "kue",
+   "putih",
+   "emas",
+   "foto"
+  ],
+  "cover_path": "templates/cascade-lily/cover.jpg",
+  "thumb_path": "templates/cascade-lily/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/cascade-lily/bg.jpg",
+  "orn_path": "templates/cascade-lily/orn.svg",
+  "corners": {
+   "l": "templates/cascade-lily/corner-l.svg",
+   "r": "templates/cascade-lily/corner-r.svg"
+  },
+  "cover_m_path": "templates/cascade-lily/cover-m.jpg",
+  "bg_m_path": "templates/cascade-lily/bg-m.jpg",
+  "orn_m_path": "templates/cascade-lily/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FCF8F4",
+    "alt": "#F5ECE4",
+    "surface": "#FFFFFF",
+    "text": "#4B1C1F",
+    "muted": "#85615F",
+    "primary": "#A3202A",
+    "on_primary": "#FFFFFF",
+    "accent": "#B89157",
+    "line": "#EAD8CC"
+   },
+   "fonts": {
+    "heading": "Bodoni Moda",
+    "script": "Pinyon Script",
+    "body": "Montserrat"
+   },
+   "title": "head",
+   "title_italic": true,
+   "card": "outline",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 55,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 55,
+    "m_pos": "center",
+    "thumb_text_y": 55,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "framed",
+    "divider": "diamond",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/cascade-lily/photo.jpg",
+    "photo_m": "templates/cascade-lily/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Bodoni Moda",
+    "Pinyon Script",
+    "Montserrat"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#564F46",
+   "center_color_m": "#564F46"
+  }
+ },
+ {
+  "slug": "lorong-krisan",
+  "name": "Chrysanthemum Aisle",
+  "category": "Elegan",
+  "description": "Lorong taman berhias gundukan krisan putih, pampas, dan lampu kristal yang menggantung.",
+  "sort": 100,
+  "tags": [
+   "putih",
+   "krisan",
+   "lorong",
+   "kristal",
+   "taman",
+   "foto"
+  ],
+  "cover_path": "templates/lorong-krisan/cover.jpg",
+  "thumb_path": "templates/lorong-krisan/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/lorong-krisan/bg.jpg",
+  "orn_path": "templates/lorong-krisan/orn.svg",
+  "corners": {
+   "l": "templates/lorong-krisan/corner-l.svg",
+   "r": "templates/lorong-krisan/corner-r.svg"
+  },
+  "cover_m_path": "templates/lorong-krisan/cover-m.jpg",
+  "bg_m_path": "templates/lorong-krisan/bg-m.jpg",
+  "orn_m_path": "templates/lorong-krisan/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F6F6F2",
+    "alt": "#ECEDE6",
+    "surface": "#FFFFFF",
+    "text": "#22281F",
+    "muted": "#666D62",
+    "primary": "#2E3A2C",
+    "on_primary": "#FFFFFF",
+    "accent": "#A99A72",
+    "line": "#DADCD2"
+   },
+   "fonts": {
+    "heading": "EB Garamond",
+    "script": "Monsieur La Doulaise",
+    "body": "Jost"
+   },
+   "title": "head",
+   "title_italic": false,
+   "card": "square",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 76,
+    "overlay": "none",
+    "text_color": "#22281F",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 76,
+    "m_pos": "center",
+    "thumb_text_y": 76,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "photo",
+    "head": "script",
+    "divider": "wave",
+    "edge": "wave",
+    "bg": "wash",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/lorong-krisan/photo.jpg",
+    "photo_m": "templates/lorong-krisan/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "EB Garamond",
+    "Monsieur La Doulaise",
+    "Jost"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#B7BBB4",
+   "center_color_m": "#B7BBB4"
+  }
+ },
+ {
+  "slug": "pohon-merah",
+  "name": "Red Blossom Tree",
+  "category": "Modern",
+  "description": "Pohon bunga merah-hijau raksasa di tengah meja bundar, gelas kristal dan serbet blush.",
+  "sort": 101,
+  "tags": [
+   "merah",
+   "hijau",
+   "pohon bunga",
+   "meja bundar",
+   "foto"
+  ],
+  "cover_path": "templates/pohon-merah/cover.jpg",
+  "thumb_path": "templates/pohon-merah/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/pohon-merah/bg.jpg",
+  "orn_path": "templates/pohon-merah/orn.svg",
+  "corners": {
+   "l": "templates/pohon-merah/corner-l.svg",
+   "r": "templates/pohon-merah/corner-r.svg"
+  },
+  "cover_m_path": "templates/pohon-merah/cover-m.jpg",
+  "bg_m_path": "templates/pohon-merah/bg-m.jpg",
+  "orn_m_path": "templates/pohon-merah/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FAF6F2",
+    "alt": "#F1E8E0",
+    "surface": "#FFFFFF",
+    "text": "#3B1D16",
+    "muted": "#78594F",
+    "primary": "#A8261B",
+    "on_primary": "#FFFFFF",
+    "accent": "#6E8B4E",
+    "line": "#E7D8CC"
+   },
+   "fonts": {
+    "heading": "DM Serif Display",
+    "script": "Sacramento",
+    "body": "DM Sans"
+   },
+   "title": "head",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 55,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 55,
+    "m_pos": "center",
+    "thumb_text_y": 55,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "framed",
+    "divider": "diamond",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/pohon-merah/photo.jpg",
+    "photo_m": "templates/pohon-merah/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "DM Serif Display",
+    "Sacramento",
+    "DM Sans"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#4B422F",
+   "center_color_m": "#4B422F"
+  }
+ },
+ {
+  "slug": "rose-speckle",
+  "name": "Rose Speckle",
+  "category": "Floral",
+  "description": "Mawar krem berhati plum dengan percik ungu, bunga bintang biru, dan lisianthus lilac.",
+  "sort": 102,
+  "tags": [
+   "ungu",
+   "mawar",
+   "plum",
+   "biru muda",
+   "foto"
+  ],
+  "cover_path": "templates/rose-speckle/cover.jpg",
+  "thumb_path": "templates/rose-speckle/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/rose-speckle/bg.jpg",
+  "orn_path": "templates/rose-speckle/orn.svg",
+  "corners": {
+   "l": "templates/rose-speckle/corner-l.svg",
+   "r": "templates/rose-speckle/corner-r.svg"
+  },
+  "cover_m_path": "templates/rose-speckle/cover-m.jpg",
+  "bg_m_path": "templates/rose-speckle/bg-m.jpg",
+  "orn_m_path": "templates/rose-speckle/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F8F4F6",
+    "alt": "#EEE6EC",
+    "surface": "#FFFFFF",
+    "text": "#3F2240",
+    "muted": "#7A6278",
+    "primary": "#7B3B6E",
+    "on_primary": "#FFFFFF",
+    "accent": "#7F9CC6",
+    "line": "#E2D6DF"
+   },
+   "fonts": {
+    "heading": "Italiana",
+    "script": "Parisienne",
+    "body": "Mulish"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 55,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 55,
+    "m_pos": "center",
+    "thumb_text_y": 55,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "framed",
+    "divider": "diamond",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/rose-speckle/photo.jpg",
+    "photo_m": "templates/rose-speckle/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Italiana",
+    "Parisienne",
+    "Mulish"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#27151D",
+   "center_color_m": "#27151D"
+  }
+ },
+ {
+  "slug": "pilar-hijau",
+  "name": "Green Pillars",
+  "category": "Floral",
+  "description": "Pilar bunga rimbun hijau-putih dengan krisan, mawar blush, dan sentuhan kuning di kebun teduh.",
+  "sort": 103,
+  "tags": [
+   "hijau",
+   "putih",
+   "kuning",
+   "pilar bunga",
+   "kebun",
+   "foto"
+  ],
+  "cover_path": "templates/pilar-hijau/cover.jpg",
+  "thumb_path": "templates/pilar-hijau/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/pilar-hijau/bg.jpg",
+  "orn_path": "templates/pilar-hijau/orn.svg",
+  "corners": {
+   "l": "templates/pilar-hijau/corner-l.svg",
+   "r": "templates/pilar-hijau/corner-r.svg"
+  },
+  "cover_m_path": "templates/pilar-hijau/cover-m.jpg",
+  "bg_m_path": "templates/pilar-hijau/bg-m.jpg",
+  "orn_m_path": "templates/pilar-hijau/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F5F7F1",
+    "alt": "#E9EEE2",
+    "surface": "#FFFFFF",
+    "text": "#2D3B27",
+    "muted": "#66745E",
+    "primary": "#4E6B3F",
+    "on_primary": "#FFFFFF",
+    "accent": "#D2A93B",
+    "line": "#D9E0D0"
+   },
+   "fonts": {
+    "heading": "Gilda Display",
+    "script": "Allura",
+    "body": "Nunito"
+   },
+   "title": "head",
+   "title_italic": false,
+   "card": "square",
+   "photo": "square",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 74,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 74,
+    "m_pos": "center",
+    "thumb_text_y": 74,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "classic",
+    "divider": "leaf",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": true,
+    "photo_all": true,
+    "photo": "templates/pilar-hijau/photo.jpg",
+    "photo_m": "templates/pilar-hijau/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Gilda Display",
+    "Allura",
+    "Nunito"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#48513C",
+   "center_color_m": "#48513C"
+  }
+ },
+ {
+  "slug": "calla-magenta",
+  "name": "Calla Magenta",
+  "category": "Modern",
+  "description": "Buket calla lily magenta, krisan pom, dan mawar putih di atas papan kayu abu-abu.",
+  "sort": 104,
+  "tags": [
+   "magenta",
+   "calla lily",
+   "krisan",
+   "mawar putih",
+   "buket",
+   "foto"
+  ],
+  "cover_path": "templates/calla-magenta/cover.jpg",
+  "thumb_path": "templates/calla-magenta/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/calla-magenta/bg.jpg",
+  "orn_path": "templates/calla-magenta/orn.svg",
+  "corners": {
+   "l": "templates/calla-magenta/corner-l.svg",
+   "r": "templates/calla-magenta/corner-r.svg"
+  },
+  "cover_m_path": "templates/calla-magenta/cover-m.jpg",
+  "bg_m_path": "templates/calla-magenta/bg-m.jpg",
+  "orn_m_path": "templates/calla-magenta/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF5F8",
+    "alt": "#F3E5EE",
+    "surface": "#FFFFFF",
+    "text": "#4A1236",
+    "muted": "#7F5A71",
+    "primary": "#9C1E6B",
+    "on_primary": "#FFFFFF",
+    "accent": "#6C8C4E",
+    "line": "#EAD3E1"
+   },
+   "fonts": {
+    "heading": "Prata",
+    "script": "Alex Brush",
+    "body": "Raleway"
+   },
+   "title": "head",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 55,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 55,
+    "m_pos": "center",
+    "thumb_text_y": 55,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "framed",
+    "divider": "diamond",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/calla-magenta/photo.jpg",
+    "photo_m": "templates/calla-magenta/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Prata",
+    "Alex Brush",
+    "Raleway"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#240E16",
+   "center_color_m": "#240E16"
+  }
+ },
+ {
+  "slug": "marigold-jingga",
+  "name": "Orange Marigold",
+  "category": "Tradisional",
+  "description": "Untaian marigold jingga dan kuning melilit tiang bambu, dengan kain kuning berkilau di belakangnya.",
+  "sort": 105,
+  "tags": [
+   "marigold",
+   "jingga",
+   "kuning",
+   "untaian",
+   "bambu",
+   "foto"
+  ],
+  "cover_path": "templates/marigold-jingga/cover.jpg",
+  "thumb_path": "templates/marigold-jingga/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/marigold-jingga/bg.jpg",
+  "orn_path": "templates/marigold-jingga/orn.svg",
+  "corners": {
+   "l": "templates/marigold-jingga/corner-l.svg",
+   "r": "templates/marigold-jingga/corner-r.svg"
+  },
+  "cover_m_path": "templates/marigold-jingga/cover-m.jpg",
+  "bg_m_path": "templates/marigold-jingga/bg-m.jpg",
+  "orn_m_path": "templates/marigold-jingga/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFF8EC",
+    "alt": "#FDEED3",
+    "surface": "#FFFFFF",
+    "text": "#5A2A07",
+    "muted": "#8C6440",
+    "primary": "#D9730D",
+    "on_primary": "#FFFFFF",
+    "accent": "#C9940F",
+    "line": "#F2DDBA"
+   },
+   "fonts": {
+    "heading": "Yeseva One",
+    "script": "Satisfy",
+    "body": "Poppins"
+   },
+   "title": "head",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 55,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 55,
+    "m_pos": "center",
+    "thumb_text_y": 55,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "framed",
+    "divider": "diamond",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/marigold-jingga/photo.jpg",
+    "photo_m": "templates/marigold-jingga/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Yeseva One",
+    "Satisfy",
+    "Poppins"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#7D3F0D",
+   "center_color_m": "#7D3F0D"
+  }
+ },
+ {
+  "slug": "kendi-amber",
+  "name": "Amber Jug",
+  "category": "Rustic",
+  "description": "Kendi tanah liat berisi baby's breath dan krisan lilac, gelas amber, dan pita kuning bertumbai.",
+  "sort": 106,
+  "tags": [
+   "amber",
+   "kendi",
+   "baby breath",
+   "kayu",
+   "rustic",
+   "foto"
+  ],
+  "cover_path": "templates/kendi-amber/cover.jpg",
+  "thumb_path": "templates/kendi-amber/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/kendi-amber/bg.jpg",
+  "orn_path": "templates/kendi-amber/orn.svg",
+  "corners": {
+   "l": "templates/kendi-amber/corner-l.svg",
+   "r": "templates/kendi-amber/corner-r.svg"
+  },
+  "cover_m_path": "templates/kendi-amber/cover-m.jpg",
+  "bg_m_path": "templates/kendi-amber/bg-m.jpg",
+  "orn_m_path": "templates/kendi-amber/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FAF5EC",
+    "alt": "#F2E8D6",
+    "surface": "#FFFFFF",
+    "text": "#3F2A16",
+    "muted": "#7A6550",
+    "primary": "#A86A2C",
+    "on_primary": "#FFFFFF",
+    "accent": "#C98E1F",
+    "line": "#E7DAC3"
+   },
+   "fonts": {
+    "heading": "Libre Baskerville",
+    "script": "Dancing Script",
+    "body": "Karla"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "outline",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 55,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 55,
+    "m_pos": "center",
+    "thumb_text_y": 55,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "framed",
+    "divider": "diamond",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/kendi-amber/photo.jpg",
+    "photo_m": "templates/kendi-amber/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Libre Baskerville",
+    "Dancing Script",
+    "Karla"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#7E6A56",
+   "center_color_m": "#7E6A56"
+  }
+ },
+ {
+  "slug": "biru-hortensia",
+  "name": "Blue Hortensia",
+  "category": "Floral",
+  "description": "Kue biru muda berdaun emas dengan buket hortensia biru-putih di taman hijau.",
+  "sort": 107,
+  "tags": [
+   "biru",
+   "hortensia",
+   "kue",
+   "daun emas",
+   "taman",
+   "foto"
+  ],
+  "cover_path": "templates/biru-hortensia/cover.jpg",
+  "thumb_path": "templates/biru-hortensia/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/biru-hortensia/bg.jpg",
+  "orn_path": "templates/biru-hortensia/orn.svg",
+  "corners": {
+   "l": "templates/biru-hortensia/corner-l.svg",
+   "r": "templates/biru-hortensia/corner-r.svg"
+  },
+  "cover_m_path": "templates/biru-hortensia/cover-m.jpg",
+  "bg_m_path": "templates/biru-hortensia/bg-m.jpg",
+  "orn_m_path": "templates/biru-hortensia/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F3F8FA",
+    "alt": "#E3EEF3",
+    "surface": "#FFFFFF",
+    "text": "#23485A",
+    "muted": "#5E7D8B",
+    "primary": "#4E8AA6",
+    "on_primary": "#FFFFFF",
+    "accent": "#B9973F",
+    "line": "#D2E3EA"
+   },
+   "fonts": {
+    "heading": "Cormorant SC",
+    "script": "Pinyon Script",
+    "body": "Montserrat"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 76,
+    "overlay": "none",
+    "text_color": "#23485A",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 76,
+    "m_pos": "center",
+    "thumb_text_y": 76,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "photo",
+    "head": "script",
+    "divider": "wave",
+    "edge": "wave",
+    "bg": "wash",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/biru-hortensia/photo.jpg",
+    "photo_m": "templates/biru-hortensia/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant SC",
+    "Pinyon Script",
+    "Montserrat"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#ACBAB9",
+   "center_color_m": "#ACBAB9"
+  }
+ },
+ {
+  "slug": "peach-renda",
+  "name": "Peach Lace",
+  "category": "Klasik",
+  "description": "Meja bertaplak renda peach, mawar koral, rak kue emas, dan kursi bersarung satin.",
+  "sort": 108,
+  "tags": [
+   "peach",
+   "renda",
+   "mawar koral",
+   "kursi bersarung",
+   "foto"
+  ],
+  "cover_path": "templates/peach-renda/cover.jpg",
+  "thumb_path": "templates/peach-renda/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/peach-renda/bg.jpg",
+  "orn_path": "templates/peach-renda/orn.svg",
+  "corners": {
+   "l": "templates/peach-renda/corner-l.svg",
+   "r": "templates/peach-renda/corner-r.svg"
+  },
+  "cover_m_path": "templates/peach-renda/cover-m.jpg",
+  "bg_m_path": "templates/peach-renda/bg-m.jpg",
+  "orn_m_path": "templates/peach-renda/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFF7F2",
+    "alt": "#FCEADF",
+    "surface": "#FFFFFF",
+    "text": "#5A2E1F",
+    "muted": "#8E6A5C",
+    "primary": "#D96A4E",
+    "on_primary": "#FFFFFF",
+    "accent": "#C99B4A",
+    "line": "#F2DACD"
+   },
+   "fonts": {
+    "heading": "Cormorant Infant",
+    "script": "Mrs Saint Delafield",
+    "body": "Lato"
+   },
+   "title": "head",
+   "title_italic": true,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 76,
+    "overlay": "none",
+    "text_color": "#5A2E1F",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 76,
+    "m_pos": "center",
+    "thumb_text_y": 76,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "photo",
+    "head": "script",
+    "divider": "wave",
+    "edge": "wave",
+    "bg": "wash",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/peach-renda/photo.jpg",
+    "photo_m": "templates/peach-renda/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Infant",
+    "Mrs Saint Delafield",
+    "Lato"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#E8BBA6",
+   "center_color_m": "#E8BBA6"
+  }
+ },
+ {
+  "slug": "rotan-taman",
+  "name": "Rattan Garden",
+  "category": "Rustic",
+  "description": "Meja bundar putih di bawah tenda pergola, tatakan rotan, gelas hijau, dan untaian bohlam.",
+  "sort": 109,
+  "tags": [
+   "rotan",
+   "tenda",
+   "putih",
+   "hijau",
+   "lampu gantung",
+   "foto"
+  ],
+  "cover_path": "templates/rotan-taman/cover.jpg",
+  "thumb_path": "templates/rotan-taman/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/rotan-taman/bg.jpg",
+  "orn_path": "templates/rotan-taman/orn.svg",
+  "corners": {
+   "l": "templates/rotan-taman/corner-l.svg",
+   "r": "templates/rotan-taman/corner-r.svg"
+  },
+  "cover_m_path": "templates/rotan-taman/cover-m.jpg",
+  "bg_m_path": "templates/rotan-taman/bg-m.jpg",
+  "orn_m_path": "templates/rotan-taman/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F8F5EE",
+    "alt": "#EFE9DC",
+    "surface": "#FFFFFF",
+    "text": "#2F3326",
+    "muted": "#6C6E5E",
+    "primary": "#6B5A3A",
+    "on_primary": "#FFFFFF",
+    "accent": "#8FA27E",
+    "line": "#DFD8C6"
+   },
+   "fonts": {
+    "heading": "Fraunces",
+    "script": "Sacramento",
+    "body": "Work Sans"
+   },
+   "title": "head",
+   "title_italic": false,
+   "card": "square",
+   "photo": "square",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 76,
+    "overlay": "none",
+    "text_color": "#2F3326",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 76,
+    "m_pos": "center",
+    "thumb_text_y": 76,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "photo",
+    "head": "script",
+    "divider": "wave",
+    "edge": "wave",
+    "bg": "wash",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/rotan-taman/photo.jpg",
+    "photo_m": "templates/rotan-taman/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Fraunces",
+    "Sacramento",
+    "Work Sans"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#D6CFC1",
+   "center_color_m": "#D6CFC1"
+  }
+ },
+ {
+  "slug": "chiffon-tropis",
+  "name": "Tropical Chiffon",
+  "category": "Tropis",
+  "description": "Gazebo bambu bertirai chiffon putih di taman tropis, dengan rangkaian mawar peach dan dedaunan.",
+  "sort": 110,
+  "tags": [
+   "putih",
+   "chiffon",
+   "bambu",
+   "taman tropis",
+   "mawar peach",
+   "foto"
+  ],
+  "cover_path": "templates/chiffon-tropis/cover.jpg",
+  "thumb_path": "templates/chiffon-tropis/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/chiffon-tropis/bg.jpg",
+  "orn_path": "templates/chiffon-tropis/orn.svg",
+  "corners": {
+   "l": "templates/chiffon-tropis/corner-l.svg",
+   "r": "templates/chiffon-tropis/corner-r.svg"
+  },
+  "cover_m_path": "templates/chiffon-tropis/cover-m.jpg",
+  "bg_m_path": "templates/chiffon-tropis/bg-m.jpg",
+  "orn_m_path": "templates/chiffon-tropis/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F7F8F2",
+    "alt": "#EDF0E4",
+    "surface": "#FFFFFF",
+    "text": "#2C3B2A",
+    "muted": "#67755F",
+    "primary": "#5E7B4C",
+    "on_primary": "#FFFFFF",
+    "accent": "#D98A6E",
+    "line": "#DCE2D1"
+   },
+   "fonts": {
+    "heading": "Lustria",
+    "script": "Allison",
+    "body": "Nunito Sans"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 76,
+    "overlay": "none",
+    "text_color": "#2C3B2A",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 76,
+    "m_pos": "center",
+    "thumb_text_y": 76,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "photo",
+    "head": "script",
+    "divider": "wave",
+    "edge": "wave",
+    "bg": "wash",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/chiffon-tropis/photo.jpg",
+    "photo_m": "templates/chiffon-tropis/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Lustria",
+    "Allison",
+    "Nunito Sans"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#D1D7CC",
+   "center_color_m": "#D1D7CC"
+  }
+ },
+ {
+  "slug": "lavender-candela",
+  "name": "Lavender Candlelight",
+  "category": "Mewah",
+  "description": "Lengkung putih dengan cascade mawar lavender, deretan lilin emas tinggi, dan kue putih bergaris emas.",
+  "sort": 111,
+  "tags": [
+   "lavender",
+   "lilac",
+   "lilin emas",
+   "lengkung",
+   "mewah",
+   "foto"
+  ],
+  "cover_path": "templates/lavender-candela/cover.jpg",
+  "thumb_path": "templates/lavender-candela/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/lavender-candela/bg.jpg",
+  "orn_path": "templates/lavender-candela/orn.svg",
+  "corners": {
+   "l": "templates/lavender-candela/corner-l.svg",
+   "r": "templates/lavender-candela/corner-r.svg"
+  },
+  "cover_m_path": "templates/lavender-candela/cover-m.jpg",
+  "bg_m_path": "templates/lavender-candela/bg-m.jpg",
+  "orn_m_path": "templates/lavender-candela/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F8F5FB",
+    "alt": "#EEE7F5",
+    "surface": "#FFFFFF",
+    "text": "#3E2A5A",
+    "muted": "#776A8C",
+    "primary": "#7A5AA8",
+    "on_primary": "#FFFFFF",
+    "accent": "#C9A24E",
+    "line": "#E2D9EE"
+   },
+   "fonts": {
+    "heading": "Cinzel",
+    "script": "Pinyon Script",
+    "body": "Raleway"
+   },
+   "title": "head",
+   "title_italic": false,
+   "card": "outline",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 55,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 55,
+    "m_pos": "center",
+    "thumb_text_y": 55,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "framed",
+    "divider": "diamond",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/lavender-candela/photo.jpg",
+    "photo_m": "templates/lavender-candela/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cinzel",
+    "Pinyon Script",
+    "Raleway"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#655A70",
+   "center_color_m": "#655A70"
+  }
+ },
+ {
+  "slug": "mawar-pita",
+  "name": "Ribbon Roses",
+  "category": "Minimalis",
+  "description": "Ikatan mawar putih dan pakis di ujung bangku kayu, dengan pita satin menjuntai.",
+  "sort": 112,
+  "tags": [
+   "putih",
+   "mawar",
+   "pita",
+   "hijau tua",
+   "bangku",
+   "foto"
+  ],
+  "cover_path": "templates/mawar-pita/cover.jpg",
+  "thumb_path": "templates/mawar-pita/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/mawar-pita/bg.jpg",
+  "orn_path": "templates/mawar-pita/orn.svg",
+  "corners": {
+   "l": "templates/mawar-pita/corner-l.svg",
+   "r": "templates/mawar-pita/corner-r.svg"
+  },
+  "cover_m_path": "templates/mawar-pita/cover-m.jpg",
+  "bg_m_path": "templates/mawar-pita/bg-m.jpg",
+  "orn_m_path": "templates/mawar-pita/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F4F8F6",
+    "alt": "#E6EFEB",
+    "surface": "#FFFFFF",
+    "text": "#1E3A31",
+    "muted": "#5F776E",
+    "primary": "#2F5E4E",
+    "on_primary": "#FFFFFF",
+    "accent": "#8FAEC2",
+    "line": "#D3E2DC"
+   },
+   "fonts": {
+    "heading": "Bellefair",
+    "script": "Rouge Script",
+    "body": "Source Sans 3"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 55,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 55,
+    "m_pos": "center",
+    "thumb_text_y": 55,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "framed",
+    "divider": "diamond",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/mawar-pita/photo.jpg",
+    "photo_m": "templates/mawar-pita/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Bellefair",
+    "Rouge Script",
+    "Source Sans 3"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#202F39",
+   "center_color_m": "#202F39"
+  }
+ },
+ {
+  "slug": "cendrawasih-jingga",
+  "name": "Orange Bird of Paradise",
+  "category": "Tropis",
+  "description": "Meja panjang bertaplak peach dengan rangkaian bunga cendrawasih (bird of paradise), lili jingga, dan gerbera.",
+  "sort": 113,
+  "tags": [
+   "jingga",
+   "bird of paradise",
+   "lili",
+   "peach",
+   "tropis",
+   "foto"
+  ],
+  "cover_path": "templates/cendrawasih-jingga/cover.jpg",
+  "thumb_path": "templates/cendrawasih-jingga/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/cendrawasih-jingga/bg.jpg",
+  "orn_path": "templates/cendrawasih-jingga/orn.svg",
+  "corners": {
+   "l": "templates/cendrawasih-jingga/corner-l.svg",
+   "r": "templates/cendrawasih-jingga/corner-r.svg"
+  },
+  "cover_m_path": "templates/cendrawasih-jingga/cover-m.jpg",
+  "bg_m_path": "templates/cendrawasih-jingga/bg-m.jpg",
+  "orn_m_path": "templates/cendrawasih-jingga/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFF6F0",
+    "alt": "#FDE8DC",
+    "surface": "#FFFFFF",
+    "text": "#4E2410",
+    "muted": "#8A6450",
+    "primary": "#E0661C",
+    "on_primary": "#FFFFFF",
+    "accent": "#3C7A6A",
+    "line": "#F3D8C8"
+   },
+   "fonts": {
+    "heading": "Rozha One",
+    "script": "Parisienne",
+    "body": "Rubik"
+   },
+   "title": "head",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 76,
+    "overlay": "none",
+    "text_color": "#4E2410",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 76,
+    "m_pos": "center",
+    "thumb_text_y": 76,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "photo",
+    "head": "script",
+    "divider": "wave",
+    "edge": "wave",
+    "bg": "wash",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/cendrawasih-jingga/photo.jpg",
+    "photo_m": "templates/cendrawasih-jingga/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Rozha One",
+    "Parisienne",
+    "Rubik"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#CCC3B3",
+   "center_color_m": "#CCC3B3"
+  }
+ },
+ {
+  "slug": "garden-cream",
+  "name": "Garden Cream",
+  "category": "Floral",
+  "description": "Tenda taman putih dengan pilar bunga putih dan meja-meja berlinen krem, kini tampil penuh tanpa panel.",
+  "sort": 4,
+  "tags": [
+   "garden",
+   "krem",
+   "foto",
+   "tenda",
+   "bunga putih"
+  ],
+  "cover_path": "templates/garden-cream/cover.jpg",
+  "thumb_path": "templates/garden-cream/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/garden-cream/bg.jpg",
+  "orn_path": "templates/garden-cream/orn.svg",
+  "corners": {
+   "l": "templates/garden-cream/corner-l.svg",
+   "r": "templates/garden-cream/corner-r.svg"
+  },
+  "cover_m_path": "templates/garden-cream/cover-m.jpg",
+  "bg_m_path": "templates/garden-cream/bg-m.jpg",
+  "orn_m_path": "templates/garden-cream/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F5F1E8",
+    "alt": "#EFE9DC",
+    "surface": "#FFFFFF",
+    "text": "#2F3A2F",
+    "muted": "#6B6B5E",
+    "primary": "#2F4A33",
+    "on_primary": "#FFFFFF",
+    "accent": "#C8A050",
+    "line": "#DCD5C4"
+   },
+   "fonts": {
+    "heading": "Gelasio",
+    "script": "Sacramento",
+    "body": "Gelasio"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 55,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 55,
+    "m_pos": "center",
+    "thumb_text_y": 55,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "framed",
+    "divider": "diamond",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/garden-cream/photo.jpg",
+    "photo_m": "templates/garden-cream/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Gelasio",
+    "Sacramento"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#67675B",
+   "center_color_m": "#67675B"
+  }
+ },
+ {
+  "slug": "blue-purple-garden",
+  "name": "Blue & Purple Garden",
+  "category": "Floral",
+  "description": "Tenda taman berbingkai lengkung hijau pucat dengan rangkaian bunga merah muda, ungu, dan putih di setiap meja.",
+  "sort": 8,
+  "tags": [
+   "garden",
+   "ungu",
+   "pastel",
+   "tenda",
+   "foto"
+  ],
+  "cover_path": "templates/blue-purple-garden/cover.jpg",
+  "thumb_path": "templates/blue-purple-garden/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/blue-purple-garden/bg.jpg",
+  "orn_path": "templates/blue-purple-garden/orn.svg",
+  "corners": {
+   "l": "templates/blue-purple-garden/corner-l.svg",
+   "r": "templates/blue-purple-garden/corner-r.svg"
+  },
+  "cover_m_path": "templates/blue-purple-garden/cover-m.jpg",
+  "bg_m_path": "templates/blue-purple-garden/bg-m.jpg",
+  "orn_m_path": "templates/blue-purple-garden/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF7F2",
+    "alt": "#F0EBE3",
+    "surface": "#FBF7F2",
+    "text": "#3B4A40",
+    "muted": "#8D8177",
+    "primary": "#4C5F4F",
+    "on_primary": "#FFFFFF",
+    "accent": "#C98A9E",
+    "line": "#DDD6C8"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Pinyon Script",
+    "body": "Montserrat"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 55,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 55,
+    "m_pos": "center",
+    "thumb_text_y": 55,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "framed",
+    "divider": "diamond",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/blue-purple-garden/photo.jpg",
+    "photo_m": "templates/blue-purple-garden/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Pinyon Script",
+    "Montserrat"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#595753",
+   "center_color_m": "#595753"
+  }
+ },
+ {
+  "slug": "garden-lilac",
+  "name": "Garden Lilac",
+  "category": "Floral",
+  "description": "Taman resepsi di depan gedung klasik dengan kursi berpita lilac dan rangkaian bunga merah muda.",
+  "sort": 9,
+  "tags": [
+   "lilac",
+   "ungu",
+   "elegan",
+   "taman",
+   "foto"
+  ],
+  "cover_path": "templates/garden-lilac/cover.jpg",
+  "thumb_path": "templates/garden-lilac/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/garden-lilac/bg.jpg",
+  "orn_path": "templates/garden-lilac/orn.svg",
+  "corners": {
+   "l": "templates/garden-lilac/corner-l.svg",
+   "r": "templates/garden-lilac/corner-r.svg"
+  },
+  "cover_m_path": "templates/garden-lilac/cover-m.jpg",
+  "bg_m_path": "templates/garden-lilac/bg-m.jpg",
+  "orn_m_path": "templates/garden-lilac/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFFFFF",
+    "alt": "#F6F1FA",
+    "surface": "#FFFFFF",
+    "text": "#4A3B5A",
+    "muted": "#7A6E85",
+    "primary": "#8A63B8",
+    "on_primary": "#FFFFFF",
+    "accent": "#C9A24B",
+    "line": "#DDD6E8"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Pinyon Script",
+    "body": "Montserrat"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 74,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 74,
+    "m_pos": "center",
+    "thumb_text_y": 74,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "photo",
+    "head": "classic",
+    "divider": "leaf",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": true,
+    "photo_all": true,
+    "photo": "templates/garden-lilac/photo.jpg",
+    "photo_m": "templates/garden-lilac/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Pinyon Script",
+    "Montserrat"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#716D65",
+   "center_color_m": "#716D65"
   }
  }
 ]

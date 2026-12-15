@@ -259,3 +259,92 @@ add('cendrawasih-jingga', 'Cendrawasih Jingga', 'Tropis', ['jingga', 'bird of pa
 
 def chrandel(r, k):
     return chandelier(34 * k, 40 * k, '#ffffff', '#c9b48e', r)
+
+
+# =====================================================================
+# Revisi 15 Des 2026 (permintaan Deni): cover meniru desain favoritnya —
+#   veil = White Full of Flowers / Velvet Rosé: foto penuh digelapkan, bingkai garis ganda tipis, teks terang;
+#   fade = Beach Sunset: foto di atas memudar ke warna latar, teks gelap di bawah tanpa panel;
+#   low  = Terracotta: foto digelapkan ke bawah, teks terang di sepertiga bawah tanpa panel.
+# Nama desain juga diganti ke bahasa Inggris (slug tetap).
+# =====================================================================
+def box_veil(W, H, m):
+    if m: return 26, H * .075, W - 52, H * .85
+    return W / 2 - 290, H * .06, 580, H * .88
+
+
+def box_low(cy):
+    def fn(W, H, m):
+        w, h = (300, 360) if m else (620, 380)
+        c = H * cy
+        return W / 2 - w / 2, c - h / 2, w, h
+    return fn
+
+
+# blue-purple-garden (desain lama dari file Deni): dibangun ulang di generator ini dari bg-m.jpg (HP) & bg.jpg (laptop)
+add('garden-cream', 'Garden Cream', 'Floral', ['garden', 'krem', 'foto', 'tenda', 'bunga putih'],
+    'Tenda taman putih dengan pilar bunga putih dan meja-meja berlinen krem, kini tampil penuh tanpa panel.', 0,
+    dict(bg='#F5F1E8', alt='#EFE9DC', surface='#FFFFFF', text='#2F3A2F', muted='#6B6B5E', primary='#2F4A33', on_primary='#FFFFFF', accent='#C8A050', line='#DCD5C4'),
+    ('Gelasio', 'Sacramento', 'Gelasio'), 'arch', 'arch', ('arch', '#ffffff', '#ffffff'),
+    (lambda r, k: g(rose(18 * k, '#fbfaf5'), 0, 0) + g(babys_breath(r, 30 * k), -14 * k, 8 * k) + g(leaf(30 * k, '#6d7e5e'), 26 * k, -4 * k, 60),
+     lambda r, k: g(fern(90 * k, '#5d6e4e'), 0, 0, -6) + g(rose(12 * k, '#ffffff'), 4 * k, -70 * k),
+     lambda r, k: babys_breath(r, 28 * k)),
+    lambda: rose(8, '#ffffff', '#7d8c62'), focus_d=(.5, .5), focus_m=(.5, .5), head='framed', title='heading')
+
+add('blue-purple-garden', 'Blue & Purple Garden', 'Floral', ['garden', 'ungu', 'pastel', 'tenda', 'foto'],
+    'Tenda taman berbingkai lengkung hijau pucat dengan rangkaian bunga merah muda, ungu, dan putih di setiap meja.', 0,
+    dict(bg='#FBF7F2', alt='#F0EBE3', surface='#FBF7F2', text='#3B4A40', muted='#8D8177', primary='#4C5F4F', on_primary='#FFFFFF', accent='#C98A9E', line='#DDD6C8'),
+    ('Cormorant Garamond', 'Pinyon Script', 'Montserrat'), 'arch', 'arch', ('arch', '#ffffff', '#ffffff'),
+    (lambda r, k: g(hydrangea(18 * k, ['#9fb3dc', '#b8c6e6', '#7f97cc'], r), 0, 0) + g(rose(12 * k, '#f3c9d9'), 22 * k, 10 * k) + g(hydrangea(12 * k, ['#c5a8d9', '#d9c4e8'], r), -16 * k, 12 * k),
+     lambda r, k: g(spike(90 * k, '#b49ad6', 12, '#8fa088', r), 0, 0, -4) + g(leaf(36 * k, '#8fa585'), 10 * k, -20 * k, 30),
+     lambda r, k: rose(10 * k, '#f3c9d9')),
+    lambda: hydrangea(8, ['#9fb3dc', '#c5a8d9'], R), focus_d=(.5, .5), focus_m=(.5, .55), head='framed', title='heading')
+
+add('garden-lilac', 'Garden Lilac', 'Floral', ['lilac', 'ungu', 'elegan', 'taman', 'foto'],
+    'Taman resepsi di depan gedung klasik dengan kursi berpita lilac dan rangkaian bunga merah muda.', 0,
+    dict(bg='#FFFFFF', alt='#F6F1FA', surface='#FFFFFF', text='#4A3B5A', muted='#7A6E85', primary='#8A63B8', on_primary='#FFFFFF', accent='#C9A24B', line='#DDD6E8'),
+    ('Cormorant Garamond', 'Pinyon Script', 'Montserrat'), 'arch', 'arch', ('arch', '#ffffff', '#ffffff'),
+    (lambda r, k: g(hydrangea(16 * k, ['#c5a8d9', '#d9c4e8', '#a985c8'], r), 0, 0) + g(rose(12 * k, '#f3c9d9'), 20 * k, 10 * k) + g(leaf(30 * k, '#8fa585'), -24 * k, -6 * k, -40),
+     lambda r, k: g(spike(90 * k, '#b49ad6', 12, '#8fa088', r), 0, 0, -4),
+     lambda r, k: rose(10 * k, '#e9d5ef')),
+    lambda: hydrangea(8, ['#c5a8d9', '#d9c4e8'], R), focus_d=(.5, .5), focus_m=(.5, .5), head='script', title='heading')
+
+STYLE = {
+    'veil': ['tirai-sage', 'jingga-renda', 'cascade-lily', 'pohon-merah', 'rose-speckle', 'calla-magenta', 'marigold-jingga',
+             'kendi-amber', 'lavender-candela', 'mawar-pita', 'blue-purple-garden', 'garden-cream'],
+    'fade': ['fuchsia-taman', 'wisteria-langit', 'lorong-krisan', 'biru-hortensia', 'peach-renda', 'rotan-taman', 'chiffon-tropis', 'cendrawasih-jingga'],
+    'low': ['dusty-blue-linen', 'pilar-hijau', 'garden-lilac'],
+}
+EN = {'tirai-sage': 'Sage Drapery', 'jingga-renda': 'Orange Lace', 'fuchsia-taman': 'Fuchsia Garden', 'wisteria-langit': 'Wisteria Sky',
+      'lorong-krisan': 'Chrysanthemum Aisle', 'pohon-merah': 'Red Blossom Tree', 'pilar-hijau': 'Green Pillars', 'marigold-jingga': 'Orange Marigold',
+      'kendi-amber': 'Amber Jug', 'biru-hortensia': 'Blue Hortensia', 'peach-renda': 'Peach Lace', 'rotan-taman': 'Rattan Garden',
+      'chiffon-tropis': 'Tropical Chiffon', 'lavender-candela': 'Lavender Candlelight', 'mawar-pita': 'Ribbon Roses', 'cendrawasih-jingga': 'Orange Bird of Paradise'}
+
+for sp in SPECS:
+    st = next(k for k, v in STYLE.items() if sp['slug'] in v)
+    sp['cover_style'] = st
+    sp['name'] = EN.get(sp['slug'], sp['name'])
+    kind = sp['panel'][0]
+    if st == 'veil':
+        sp['panel'] = ('arch' if kind in ('arch', 'oval', 'circle') else 'rect', 'none', '#F4EEE4', 1)
+        sp['panel_m'] = None
+        sp['panel_box'] = box_veil
+        sp['tc'], sp['tc_accent'], sp['cover_light'] = '#FFFFFF', '#EBD9B4', True
+    else:
+        sp['panel'] = ('none', 'none', 'none', 0)
+        sp['panel_m'] = None
+        sp['panel_box'] = box_low(.76 if st == 'fade' else .74)
+        if st == 'low':
+            sp['tc'], sp['tc_accent'], sp['cover_light'] = '#FFFFFF', '#EBD9B4', True
+
+# Bagian isi undangan mengikuti desain favorit: veil -> seperti White Full of Flowers, fade -> Beach Sunset, low -> Terracotta
+SEC = {'veil': dict(head='framed', divider='diamond'),
+       'fade': dict(head='script', divider='wave', edge='wave', bg='wash'),
+       'low': dict(head='classic', divider='leaf', alt_dark=True)}
+for sp in SPECS:
+    sp['sec'] = dict(sp['sec'], **SEC[sp['cover_style']])
+    sp['cover_orn'] = lambda rnd, W, H, m, box: []   # tanpa ornamen tempel: foto yang jadi hiasannya
+    if sp['cover_style'] == 'veil':
+        sp['text_y'] = .56
+    if sp['slug'] == 'garden-cream':
+        sp['veil_k'] = .78
