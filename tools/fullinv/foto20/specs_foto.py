@@ -269,8 +269,8 @@ def chrandel(r, k):
 # Nama desain juga diganti ke bahasa Inggris (slug tetap).
 # =====================================================================
 def box_veil(W, H, m):
-    if m: return 26, H * .075, W - 52, H * .85
-    return W / 2 - 290, H * .06, 580, H * .88
+    if m: return 30, H * .06, W - 60, H * .88
+    return W / 2 - 280, H * .05, 560, H * .90
 
 
 def box_low(cy):
@@ -326,7 +326,7 @@ for sp in SPECS:
     sp['name'] = EN.get(sp['slug'], sp['name'])
     kind = sp['panel'][0]
     if st == 'veil':
-        sp['panel'] = ('arch' if kind in ('arch', 'oval', 'circle') else 'rect', 'none', '#F4EEE4', 1)
+        sp['panel'] = ('pill', 'none', '#F4EEE4', 1)   # lengkung atas-bawah (permintaan Deni 15 Des malam)
         sp['panel_m'] = None
         sp['panel_box'] = box_veil
         sp['tc'], sp['tc_accent'], sp['cover_light'] = '#FFFFFF', '#EBD9B4', True
