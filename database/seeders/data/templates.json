@@ -10405,5 +10405,494 @@
    "center_color": "#F7F2EC",
    "center_color_m": "#F7F2EC"
   }
+ },
+ {
+  "slug": "sekar-sogan",
+  "name": "Sekar Sogan",
+  "category": "Tradisional",
+  "description": "Batik sogan berlatar hitam: hamparan daun berisen cecek, melati, dan kawung tumbuh dari bawah dan menggantung dari atas. Klasik dan khidmat.",
+  "sort": 114,
+  "tags": [
+   "batik",
+   "sogan",
+   "cokelat",
+   "hitam",
+   "kawung",
+   "jawa",
+   "klasik"
+  ],
+  "cover_path": "templates/sekar-sogan/cover.jpg",
+  "thumb_path": "templates/sekar-sogan/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/sekar-sogan/bg.jpg",
+  "orn_path": "templates/sekar-sogan/orn.svg",
+  "corners": {
+   "l": "templates/sekar-sogan/corner-l.svg",
+   "r": "templates/sekar-sogan/corner-r.svg"
+  },
+  "cover_m_path": "templates/sekar-sogan/cover-m.jpg",
+  "bg_m_path": "templates/sekar-sogan/bg-m.jpg",
+  "orn_m_path": "templates/sekar-sogan/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF6EE",
+    "alt": "#F2E8DA",
+    "surface": "#FFFFFF",
+    "text": "#2A1A10",
+    "muted": "#6E5643",
+    "primary": "#7A4320",
+    "on_primary": "#FFFFFF",
+    "accent": "#A8642F",
+    "line": "#E6D6C1"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Pinyon Script",
+    "body": "Lato"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "square",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 46,
+    "overlay": "none",
+    "text_color": "#F3E7D3",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 46,
+    "m_pos": "center",
+    "thumb_text_y": 46,
+    "thumb_y": 50,
+    "light": true
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "framed",
+    "divider": "flower",
+    "edge": "arch",
+    "bg": "soft",
+    "alt_dark": true,
+    "accent_dark": "#E3B27A",
+    "panel": "arch",
+    "panel_fill": "#17110D",
+    "panel_stroke": "#B5713A",
+    "img": "templates/sekar-sogan/pattern.jpg",
+    "img_m": "templates/sekar-sogan/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Pinyon Script",
+    "Lato"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#16110D",
+   "center_color_m": "#16110D"
+  }
+ },
+ {
+  "slug": "mega-pesisir",
+  "name": "Mega Pesisir",
+  "category": "Tradisional",
+  "description": "Batik pesisiran yang ceria: hamparan teratai jingga, pita mega teal, daun, dan kawung ungu di atas kelabu krem berisen ukel.",
+  "sort": 115,
+  "tags": [
+   "batik",
+   "pesisir",
+   "marun",
+   "teal",
+   "jingga",
+   "mega mendung",
+   "parang",
+   "berwarna"
+  ],
+  "cover_path": "templates/mega-pesisir/cover.jpg",
+  "thumb_path": "templates/mega-pesisir/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/mega-pesisir/bg.jpg",
+  "orn_path": "templates/mega-pesisir/orn.svg",
+  "corners": {
+   "l": "templates/mega-pesisir/corner-l.svg",
+   "r": "templates/mega-pesisir/corner-r.svg"
+  },
+  "cover_m_path": "templates/mega-pesisir/cover-m.jpg",
+  "bg_m_path": "templates/mega-pesisir/bg-m.jpg",
+  "orn_m_path": "templates/mega-pesisir/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF8F5",
+    "alt": "#F1ECE8",
+    "surface": "#FFFFFF",
+    "text": "#3A1424",
+    "muted": "#6F5560",
+    "primary": "#7A1F3D",
+    "on_primary": "#FFFFFF",
+    "accent": "#178A7C",
+    "line": "#E8D9DE"
+   },
+   "fonts": {
+    "heading": "Playfair Display",
+    "script": "Great Vibes",
+    "body": "Lato"
+   },
+   "title": "head",
+   "title_italic": true,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 46,
+    "overlay": "none",
+    "text_color": "#3A1424",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 46,
+    "m_pos": "center",
+    "thumb_text_y": 46,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "badge",
+    "divider": "flower",
+    "edge": "wave",
+    "bg": "soft",
+    "alt_dark": false,
+    "panel": "oval",
+    "panel_fill": "#ffffff",
+    "panel_stroke": "#7A1F3D",
+    "img": "templates/mega-pesisir/pattern.jpg",
+    "img_m": "templates/mega-pesisir/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Playfair Display",
+    "Great Vibes",
+    "Lato"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#EBE6E0",
+   "center_color_m": "#EBE6E0"
+  }
+ },
+ {
+  "slug": "buketan-koral",
+  "name": "Buketan Koral",
+  "category": "Ceria",
+  "description": "Batik buketan modern: hamparan paisley, bunga mandala, ulir, dan daun bergaris navy-teal-peach membingkai cover putih yang lapang.",
+  "sort": 116,
+  "tags": [
+   "batik",
+   "buketan",
+   "paisley",
+   "navy",
+   "teal",
+   "peach",
+   "koral",
+   "putih"
+  ],
+  "cover_path": "templates/buketan-koral/cover.jpg",
+  "thumb_path": "templates/buketan-koral/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/buketan-koral/bg.jpg",
+  "orn_path": "templates/buketan-koral/orn.svg",
+  "corners": {
+   "l": "templates/buketan-koral/corner-l.svg",
+   "r": "templates/buketan-koral/corner-r.svg"
+  },
+  "cover_m_path": "templates/buketan-koral/cover-m.jpg",
+  "bg_m_path": "templates/buketan-koral/bg-m.jpg",
+  "orn_m_path": "templates/buketan-koral/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFFFFF",
+    "alt": "#EFF7F7",
+    "surface": "#FFFFFF",
+    "text": "#173A52",
+    "muted": "#557386",
+    "primary": "#1F4E6B",
+    "on_primary": "#FFFFFF",
+    "accent": "#D95F47",
+    "line": "#D5E7EA"
+   },
+   "fonts": {
+    "heading": "DM Serif Display",
+    "script": "Allura",
+    "body": "Nunito"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 44,
+    "overlay": "none",
+    "text_color": "#173A52",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 46,
+    "m_pos": "center",
+    "thumb_text_y": 46,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "flower",
+    "edge": "scallop",
+    "bg": "soft",
+    "alt_dark": true,
+    "accent_dark": "#F4BCA6",
+    "panel": "arch",
+    "panel_fill": "#ffffff",
+    "panel_stroke": "#1F4E6B",
+    "img": "templates/buketan-koral/pattern.jpg",
+    "img_m": "templates/buketan-koral/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "DM Serif Display",
+    "Allura",
+    "Nunito"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#FFFFFF",
+   "center_color_m": "#FFFFFF"
+  }
+ },
+ {
+  "slug": "sulur-nila-emas",
+  "name": "Sulur Nila Emas",
+  "category": "Elegan",
+  "description": "Hamparan bunga nila dan emas berpadu sulur, daun bergaris, dan buah beri, tumbuh dari bawah dan menggantung dari atas cover putih.",
+  "sort": 117,
+  "tags": [
+   "batik",
+   "nila",
+   "navy",
+   "emas",
+   "bunga",
+   "sulur",
+   "putih",
+   "elegan"
+  ],
+  "cover_path": "templates/sulur-nila-emas/cover.jpg",
+  "thumb_path": "templates/sulur-nila-emas/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/sulur-nila-emas/bg.jpg",
+  "orn_path": "templates/sulur-nila-emas/orn.svg",
+  "corners": {
+   "l": "templates/sulur-nila-emas/corner-l.svg",
+   "r": "templates/sulur-nila-emas/corner-r.svg"
+  },
+  "cover_m_path": "templates/sulur-nila-emas/cover-m.jpg",
+  "bg_m_path": "templates/sulur-nila-emas/bg-m.jpg",
+  "orn_m_path": "templates/sulur-nila-emas/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFFFFF",
+    "alt": "#F4F1EA",
+    "surface": "#FFFFFF",
+    "text": "#1B2A55",
+    "muted": "#55618A",
+    "primary": "#1B2A55",
+    "on_primary": "#FFFFFF",
+    "accent": "#B9822C",
+    "line": "#E2DCCD"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Great Vibes",
+    "body": "Jost"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "outline",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 46,
+    "overlay": "none",
+    "text_color": "#1B2A55",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 46,
+    "m_pos": "center",
+    "thumb_text_y": 46,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "flower",
+    "edge": "arch",
+    "bg": "soft",
+    "alt_dark": true,
+    "accent_dark": "#F0CF92",
+    "panel": "circle",
+    "panel_fill": "#ffffff",
+    "panel_stroke": "#1B2A55",
+    "img": "templates/sulur-nila-emas/pattern.jpg",
+    "img_m": "templates/sulur-nila-emas/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Great Vibes",
+    "Jost"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#FFFFFF",
+   "center_color_m": "#FFFFFF"
+  }
+ },
+ {
+  "slug": "kembang-senja",
+  "name": "Kembang Senja",
+  "category": "Ceria",
+  "description": "Hamparan bunga bergaris hitam bergaya henna, koral, teal, dan peach tumbuh dari bawah cover krem, dihiasi percikan titik.",
+  "sort": 118,
+  "tags": [
+   "batik",
+   "henna",
+   "koral",
+   "teal",
+   "peach",
+   "krem",
+   "hangat",
+   "boho"
+  ],
+  "cover_path": "templates/kembang-senja/cover.jpg",
+  "thumb_path": "templates/kembang-senja/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/kembang-senja/bg.jpg",
+  "orn_path": "templates/kembang-senja/orn.svg",
+  "corners": {
+   "l": "templates/kembang-senja/corner-l.svg",
+   "r": "templates/kembang-senja/corner-r.svg"
+  },
+  "cover_m_path": "templates/kembang-senja/cover-m.jpg",
+  "bg_m_path": "templates/kembang-senja/bg-m.jpg",
+  "orn_m_path": "templates/kembang-senja/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFF8F1",
+    "alt": "#FCEDE4",
+    "surface": "#FFFFFF",
+    "text": "#2A2422",
+    "muted": "#6E5F58",
+    "primary": "#1C5C6B",
+    "on_primary": "#FFFFFF",
+    "accent": "#D9563C",
+    "line": "#F1DCCF"
+   },
+   "fonts": {
+    "heading": "Fraunces",
+    "script": "Sacramento",
+    "body": "Nunito"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 31,
+    "overlay": "none",
+    "text_color": "#2A2422",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 34,
+    "m_pos": "center",
+    "thumb_text_y": 34,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "pattern",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "stacked",
+    "divider": "flower",
+    "edge": "wave",
+    "bg": "soft",
+    "alt_dark": true,
+    "accent_dark": "#F3C3A4",
+    "panel": "arch",
+    "panel_fill": "#FFF8F1",
+    "panel_stroke": "#2A2422",
+    "img": "templates/kembang-senja/pattern.jpg",
+    "img_m": "templates/kembang-senja/pattern-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Fraunces",
+    "Sacramento",
+    "Nunito"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#FFF8F0",
+   "center_color_m": "#FFF8F0"
+  }
  }
 ]
