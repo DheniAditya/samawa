@@ -17,8 +17,12 @@
             @php [$n1, $n2] = array_pad(explode(' & ', $order->coupleTitle(), 2), 2, ''); @endphp
             <span>{{ $n1 }}</span><span class="amp">&amp;</span><span>{{ $n2 }}</span>
         </h1>
-        @if($first)
-            <p class="cover-date">{{ Fmt::date($first['tanggal'] ?? null) }}</p>
+        @php $akad = $order->akadEvent(); @endphp
+        @if($akad && ! empty($akad['tanggal']))
+            <p class="cover-date">
+                <span class="cover-date-label">{{ str_contains(mb_strtolower($akad['nama'] ?? ''), 'akad') ? $akad['nama'] : 'Akad Nikah' }}</span>
+                <span class="cover-date-val">{{ Fmt::date($akad['tanggal'], 'd m Y') }}</span>
+            </p>
         @endif
         @unless($mode === 'print')
             <div class="cover-guest">

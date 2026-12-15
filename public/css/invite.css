@@ -62,6 +62,8 @@ h1,h2,h3{margin:0;font-weight:500}
 .cover-names .amp{font-family:var(--f-script);font-size:.55em;color:var(--accent);margin:2px 0;font-style:normal}
 .is-dark .cover-names .amp,.overlay-dark .cover-names .amp{color:var(--primary)}
 .cover-date{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;margin-bottom:18px}
+.cover-date-label{display:block;font-size:10px;letter-spacing:.28em;font-weight:500;opacity:.85;margin-bottom:4px}
+.cover-date-val{display:block;font-size:14px;letter-spacing:.3em;font-variant-numeric:tabular-nums}
 .cover-guest{margin:0 0 16px}
 .cover-guest .muted-sm{color:var(--cover-text);opacity:.8;margin:0}
 .guest-name{font-family:var(--f-head);font-size:20px;font-weight:600;margin:2px 0 0}

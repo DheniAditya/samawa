@@ -164,6 +164,14 @@ class Order extends Model
         return Arr::first($this->d('acara', []));
     }
 
+    /** Acara akad: acara yang namanya memuat "akad"; bila tidak ada, acara pertama. */
+    public function akadEvent(): ?array
+    {
+        $acara = $this->d('acara', []);
+
+        return Arr::first($acara, fn ($ev) => str_contains(mb_strtolower($ev['nama'] ?? ''), 'akad')) ?? Arr::first($acara);
+    }
+
     // Status ---------------------------------------------------------------
 
     public function statusLabel(): string
