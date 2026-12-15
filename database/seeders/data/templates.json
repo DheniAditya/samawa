@@ -10894,5 +10894,539 @@
    "center_color": "#FFF8F0",
    "center_color_m": "#FFF8F0"
   }
+ },
+ {
+  "slug": "panggung-pastel",
+  "name": "Panggung Pastel",
+  "category": "Floral",
+  "description": "Pelaminan taman bernuansa pastel: panel putih, lengkung emas, bunga biru-pink-peach, dan lorong putih bertabur lampu.",
+  "sort": 119,
+  "tags": [
+   "pastel",
+   "biru muda",
+   "pink",
+   "taman",
+   "lampu bohlam",
+   "lorong",
+   "foto"
+  ],
+  "cover_path": "templates/panggung-pastel/cover.jpg",
+  "thumb_path": "templates/panggung-pastel/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/panggung-pastel/bg.jpg",
+  "orn_path": "templates/panggung-pastel/orn.svg",
+  "corners": {
+   "l": "templates/panggung-pastel/corner-l.svg",
+   "r": "templates/panggung-pastel/corner-r.svg"
+  },
+  "cover_m_path": "templates/panggung-pastel/cover-m.jpg",
+  "bg_m_path": "templates/panggung-pastel/bg-m.jpg",
+  "orn_m_path": "templates/panggung-pastel/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F7F7F6",
+    "alt": "#EEF1F6",
+    "surface": "#FFFFFF",
+    "text": "#34405A",
+    "muted": "#6B7690",
+    "primary": "#7E98BF",
+    "on_primary": "#FFFFFF",
+    "accent": "#C98A9C",
+    "line": "#DCE3EE"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Great Vibes",
+    "body": "Montserrat"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "arch",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#34405A",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 51,
+    "m_pos": "center",
+    "thumb_text_y": 51,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "photo",
+    "head": "script",
+    "divider": "flower",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/panggung-pastel/photo.jpg",
+    "photo_m": "templates/panggung-pastel/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Great Vibes",
+    "Montserrat"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#F7F7F5",
+   "center_color_m": "#F7F7F5"
+  }
+ },
+ {
+  "slug": "lengkung-malam",
+  "name": "Lengkung Malam",
+  "category": "Elegan",
+  "description": "Lengkung kain putih berhias mawar putih di bawah langit malam berlampu, hangat oleh cahaya lilin.",
+  "sort": 120,
+  "tags": [
+   "malam",
+   "putih",
+   "lengkung",
+   "lilin",
+   "mawar putih",
+   "lampu",
+   "foto"
+  ],
+  "cover_path": "templates/lengkung-malam/cover.jpg",
+  "thumb_path": "templates/lengkung-malam/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/lengkung-malam/bg.jpg",
+  "orn_path": "templates/lengkung-malam/orn.svg",
+  "corners": {
+   "l": "templates/lengkung-malam/corner-l.svg",
+   "r": "templates/lengkung-malam/corner-r.svg"
+  },
+  "cover_m_path": "templates/lengkung-malam/cover-m.jpg",
+  "bg_m_path": "templates/lengkung-malam/bg-m.jpg",
+  "orn_m_path": "templates/lengkung-malam/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F7F5F0",
+    "alt": "#ECEAE4",
+    "surface": "#FFFFFF",
+    "text": "#272B3A",
+    "muted": "#626779",
+    "primary": "#2F3A57",
+    "on_primary": "#FFFFFF",
+    "accent": "#B9965A",
+    "line": "#DEDBD2"
+   },
+   "fonts": {
+    "heading": "Playfair Display",
+    "script": "Pinyon Script",
+    "body": "Lato"
+   },
+   "title": "head",
+   "title_italic": true,
+   "card": "square",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#272B3A",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 51,
+    "m_pos": "center",
+    "thumb_text_y": 51,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "photo",
+    "head": "framed",
+    "divider": "flower",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/lengkung-malam/photo.jpg",
+    "photo_m": "templates/lengkung-malam/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Playfair Display",
+    "Pinyon Script",
+    "Lato"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#F3F0EA",
+   "center_color_m": "#F3F0EA"
+  }
+ },
+ {
+  "slug": "kanopi-lampu",
+  "name": "Kanopi Lampu",
+  "category": "Rustic",
+  "description": "Makan malam di bawah kanopi daun dan lampu peri: lentera bintang, meja kayu panjang, mawar putih, dan lilin.",
+  "sort": 121,
+  "tags": [
+   "taman",
+   "lampu peri",
+   "kanopi",
+   "meja panjang",
+   "putih",
+   "hijau",
+   "foto"
+  ],
+  "cover_path": "templates/kanopi-lampu/cover.jpg",
+  "thumb_path": "templates/kanopi-lampu/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/kanopi-lampu/bg.jpg",
+  "orn_path": "templates/kanopi-lampu/orn.svg",
+  "corners": {
+   "l": "templates/kanopi-lampu/corner-l.svg",
+   "r": "templates/kanopi-lampu/corner-r.svg"
+  },
+  "cover_m_path": "templates/kanopi-lampu/cover-m.jpg",
+  "bg_m_path": "templates/kanopi-lampu/bg-m.jpg",
+  "orn_m_path": "templates/kanopi-lampu/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F6F5EE",
+    "alt": "#ECEEE2",
+    "surface": "#FFFFFF",
+    "text": "#2E3A2B",
+    "muted": "#667260",
+    "primary": "#4E6B45",
+    "on_primary": "#FFFFFF",
+    "accent": "#BE974F",
+    "line": "#DCDFCF"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Great Vibes",
+    "body": "Jost"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#2E3A2B",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 51,
+    "m_pos": "center",
+    "thumb_text_y": 51,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "photo",
+    "head": "script",
+    "divider": "flower",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/kanopi-lampu/photo.jpg",
+    "photo_m": "templates/kanopi-lampu/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Great Vibes",
+    "Jost"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#EBEAE4",
+   "center_color_m": "#EBEAE4"
+  }
+ },
+ {
+  "slug": "lentera-bintang",
+  "name": "Lentera Bintang",
+  "category": "Elegan",
+  "description": "Taman malam penuh juntaian lampu, lentera bintang keemasan, dan pohon bercahaya di atas meja bunga.",
+  "sort": 122,
+  "tags": [
+   "taman",
+   "lampu",
+   "lentera",
+   "pohon",
+   "malam",
+   "emas",
+   "foto"
+  ],
+  "cover_path": "templates/lentera-bintang/cover.jpg",
+  "thumb_path": "templates/lentera-bintang/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/lentera-bintang/bg.jpg",
+  "orn_path": "templates/lentera-bintang/orn.svg",
+  "corners": {
+   "l": "templates/lentera-bintang/corner-l.svg",
+   "r": "templates/lentera-bintang/corner-r.svg"
+  },
+  "cover_m_path": "templates/lentera-bintang/cover-m.jpg",
+  "bg_m_path": "templates/lentera-bintang/bg-m.jpg",
+  "orn_m_path": "templates/lentera-bintang/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F6F4EC",
+    "alt": "#ECEBE0",
+    "surface": "#FFFFFF",
+    "text": "#25332A",
+    "muted": "#5F6E63",
+    "primary": "#2F4A3A",
+    "on_primary": "#FFFFFF",
+    "accent": "#BF9445",
+    "line": "#DCDACB"
+   },
+   "fonts": {
+    "heading": "Cinzel",
+    "script": "Great Vibes",
+    "body": "Montserrat"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "outline",
+   "photo": "circle",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#25332A",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 51,
+    "m_pos": "center",
+    "thumb_text_y": 51,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "photo",
+    "head": "classic",
+    "divider": "flower",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/lentera-bintang/photo.jpg",
+    "photo_m": "templates/lentera-bintang/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cinzel",
+    "Great Vibes",
+    "Montserrat"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#ECEAE5",
+   "center_color_m": "#ECEAE5"
+  }
+ },
+ {
+  "slug": "tong-rustik",
+  "name": "Tong Rustik",
+  "category": "Rustic",
+  "description": "Tong kayu tua penuh hydrangea putih, mawar merah muda, dan sulur menjuntai di taman yang cerah.",
+  "sort": 123,
+  "tags": [
+   "tong kayu",
+   "hydrangea",
+   "mawar pink",
+   "taman",
+   "siang",
+   "rustic",
+   "foto"
+  ],
+  "cover_path": "templates/tong-rustik/cover.jpg",
+  "thumb_path": "templates/tong-rustik/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/tong-rustik/bg.jpg",
+  "orn_path": "templates/tong-rustik/orn.svg",
+  "corners": {
+   "l": "templates/tong-rustik/corner-l.svg",
+   "r": "templates/tong-rustik/corner-r.svg"
+  },
+  "cover_m_path": "templates/tong-rustik/cover-m.jpg",
+  "bg_m_path": "templates/tong-rustik/bg-m.jpg",
+  "orn_m_path": "templates/tong-rustik/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FAF8F4",
+    "alt": "#F1EEE6",
+    "surface": "#FFFFFF",
+    "text": "#43362B",
+    "muted": "#7A6B5E",
+    "primary": "#7C5B42",
+    "on_primary": "#FFFFFF",
+    "accent": "#C0808E",
+    "line": "#E6DED2"
+   },
+   "fonts": {
+    "heading": "Lora",
+    "script": "Allura",
+    "body": "Nunito Sans"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "arch",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#43362B",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 51,
+    "m_pos": "center",
+    "thumb_text_y": 51,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "photo",
+    "head": "script",
+    "divider": "flower",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/tong-rustik/photo.jpg",
+    "photo_m": "templates/tong-rustik/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Lora",
+    "Allura",
+    "Nunito Sans"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#F5F1EC",
+   "center_color_m": "#F5F1EC"
+  }
+ },
+ {
+  "slug": "gudang-kristal",
+  "name": "Gudang Kristal",
+  "category": "Rustic",
+  "description": "Gudang berkayu dengan kain putih menjuntai, lampu kristal berbalut daun, dan meja panjang bertaplak putih.",
+  "sort": 124,
+  "tags": [
+   "gudang",
+   "lampu kristal",
+   "kain putih",
+   "meja panjang",
+   "hijau",
+   "putih",
+   "foto"
+  ],
+  "cover_path": "templates/gudang-kristal/cover.jpg",
+  "thumb_path": "templates/gudang-kristal/thumb.jpg",
+  "tile_path": null,
+  "bg_path": "templates/gudang-kristal/bg.jpg",
+  "orn_path": "templates/gudang-kristal/orn.svg",
+  "corners": {
+   "l": "templates/gudang-kristal/corner-l.svg",
+   "r": "templates/gudang-kristal/corner-r.svg"
+  },
+  "cover_m_path": "templates/gudang-kristal/cover-m.jpg",
+  "bg_m_path": "templates/gudang-kristal/bg-m.jpg",
+  "orn_m_path": "templates/gudang-kristal/orn-m.svg",
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FAF8F3",
+    "alt": "#F0EEE6",
+    "surface": "#FFFFFF",
+    "text": "#34352A",
+    "muted": "#6E6F60",
+    "primary": "#5F7050",
+    "on_primary": "#FFFFFF",
+    "accent": "#A8824F",
+    "line": "#E2DED2"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Pinyon Script",
+    "body": "Lato"
+   },
+   "title": "script",
+   "title_italic": false,
+   "card": "square",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#34352A",
+    "backdrop": "",
+    "shade": false,
+    "m_text_y": 51,
+    "m_pos": "center",
+    "thumb_text_y": 51,
+    "thumb_y": 50
+   },
+   "sec": {
+    "band": "photo",
+    "head": "classic",
+    "divider": "flower",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false,
+    "photo_all": true,
+    "photo": "templates/gudang-kristal/photo.jpg",
+    "photo_m": "templates/gudang-kristal/photo-m.jpg"
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Pinyon Script",
+    "Lato"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#F8F6F2",
+   "center_color_m": "#F8F6F2"
+  }
  }
 ]
