@@ -64,6 +64,10 @@ class Page:
         kind = kind or self.S['card']
         fill = fill or self.C['surface']; stroke = stroke or self.C['line']
         sh = ' filter="url(#cardsh)"' if shadow else ''
+        if kind == 'pill':
+            rx, ry = w / 2, min(160, h * .3)
+            d = f'M{f(x)} {f(y+ry)}A{f(rx)} {f(ry)} 0 0 1 {f(x+w)} {f(y+ry)}V{f(y+h-ry)}A{f(rx)} {f(ry)} 0 0 1 {f(x)} {f(y+h-ry)}Z'
+            return f'<path d="{d}" fill="{fill}" stroke="{stroke}" stroke-width="1.2"{sh}/>'
         if kind == 'arch':
             r = min(w / 2, 160)
             d = f'M{f(x)} {f(y+h-16)}V{f(y+r)}A{f(r)} {f(r)} 0 0 1 {f(x+r)} {f(y)}H{f(x+w-r)}A{f(r)} {f(r)} 0 0 1 {f(x+w)} {f(y+r)}V{f(y+h-16)}Q{f(x+w)} {f(y+h)} {f(x+w-16)} {f(y+h)}H{f(x+16)}Q{f(x)} {f(y+h)} {f(x)} {f(y+h-16)}Z'
@@ -92,6 +96,9 @@ class Page:
         if shape == 'circle':
             r = min(w, h) / 2
             sh = f'<circle cx="{f(cx)}" cy="{f(y+r)}" r="{f(r)}"/>'; h = 2 * r
+        elif shape == 'pill':
+            x0 = cx - w / 2; r = w / 2
+            sh = f'<path d="M{f(x0)} {f(y+r)}A{f(r)} {f(r)} 0 0 1 {f(x0+w)} {f(y+r)}V{f(y+h-r)}A{f(r)} {f(r)} 0 0 1 {f(x0)} {f(y+h-r)}Z"/>'
         elif shape == 'arch':
             x0 = cx - w / 2
             sh = f'<path d="M{f(x0)} {f(y+h)}V{f(y+w/2)}A{f(w/2)} {f(w/2)} 0 0 1 {f(x0+w)} {f(y+w/2)}V{f(y+h)}Z"/>'
@@ -204,6 +211,9 @@ def sec_cover(P):
 def panel_shape(shape, x0, y0, w, h, fill, stroke, m):
     def sh(d):
         a, b, ww, hh = x0 + d, y0 + d, w - 2 * d, h - 2 * d
+        if shape == 'pill':
+            r = ww / 2
+            return f'<path d="M{f(a)} {f(b+r)}A{f(r)} {f(r)} 0 0 1 {f(a+ww)} {f(b+r)}V{f(b+hh-r)}A{f(r)} {f(r)} 0 0 1 {f(a)} {f(b+hh-r)}Z"'
         if shape == 'arch':
             r = ww / 2
             return f'<path d="M{f(a)} {f(b+hh)}V{f(b+r)}A{f(r)} {f(r)} 0 0 1 {f(a+ww)} {f(b+r)}V{f(b+hh)}Z"'
@@ -227,7 +237,7 @@ def sec_ayat(P, idx):
     ch = (50 if m else 70) + ar[1] + 14 + th + 50
     h = ch + (150 if m else 220)
     y = P.y; cy0 = y + (h - ch) / 2
-    body = P.card(x0, cy0, cw, ch, {'outline': 'outline', 'arch': 'rounded'}.get(P.S['card']))
+    body = P.card(x0, cy0, cw, ch, {'outline': 'outline', 'arch': 'rounded', 'pill': 'rounded'}.get(P.S['card']))
     yy = cy0 + (56 if m else 82)
     t = g(ar[0], 0, yy) ; yy += ar[1] + 10
     t += g(txt, 0, yy); yy += th + 10
@@ -289,7 +299,7 @@ def sec_acara(P, idx, color):
     pos = [(W / 2, cy), (W / 2, cy + chh + 24)] if m else [(W / 2 - 230, cy), (W / 2 + 230, cy)]
     for (cx, py), (nm, tm, pl, ad) in zip(pos, evs):
         body += P.card(cx - cw / 2, py, cw, chh)
-        yy = py + (70 if P.S['card'] == 'arch' else 56)
+        yy = py + (70 if P.S['card'] in ('arch', 'pill') else 56)
         tf = 'script' if P.S.get('title') == 'script' else 'head'
         t += P.text(cx, yy, nm, 32 if m else 38, C['text'], fam=tf)
         t += P.text(cx, yy + 34, 'SABTU', 12, C['muted'], ls=3)
@@ -312,7 +322,7 @@ def sec_lokasi(P, idx, color):
     chh = 440 if m else 500
     cy = y + top + hh + 6
     x0 = W / 2 - cw / 2
-    body += P.card(x0, cy, cw, chh, 'rounded' if P.S['card'] == 'arch' else None)
+    body += P.card(x0, cy, cw, chh, 'rounded' if P.S['card'] in ('arch', 'pill') else None)
     mx, my, mw, mh = x0 + 18, cy + 18, cw - 36, (200 if m else 250)
     cid = P.uid('map')
     P.defs.append(f'<clipPath id="{cid}"><rect x="{f(mx)}" y="{f(my)}" width="{f(mw)}" height="{mh}" rx="{0 if P.S["card"] == "square" else 12}"/></clipPath>')
@@ -433,7 +443,7 @@ def sec_ucapan(P, idx, color):
     b1, t1, h1 = field(P, x0 + pad, yy, fw, 'Nama', placeholder='Nama Anda'); yy += h1
     b2, t2, h2 = field(P, x0 + pad, yy, fw, 'Ucapan & doa', 90, 'Tulis ucapan dan doa...'); yy += h2
     bb, bt, bh = P.button(W / 2, yy, 'Kirim Ucapan', w=fw); yy += bh + pad
-    body += P.card(x0, cy, cw, yy - cy, 'rounded' if P.S['card'] == 'arch' else None) + b1 + b2 + bb
+    body += P.card(x0, cy, cw, yy - cy, 'rounded' if P.S['card'] in ('arch', 'pill') else None) + b1 + b2 + bb
     t += t1 + t2 + bt
     yy += 30
     t += P.text(W / 2, yy, '128 ucapan', 13, C['muted']); yy += 22
@@ -471,7 +481,7 @@ def sec_rsvp(P, idx, color):
     b2, t2, h2 = field(P, x0 + pad, yy, fw, 'Jumlah tamu', placeholder='1 orang'); yy += h2
     b2 += path(f'M{f(x0+pad+fw-26)} {f(yy-h2+28)}l6 6l6 -6', 'none', C['muted'], 1.6)
     bb, bt, bh = P.button(W / 2, yy, 'Konfirmasi via WhatsApp', w=fw); yy += bh + pad
-    body = dv + P.card(x0, cy, cw, yy - cy, 'rounded' if P.S['card'] == 'arch' else None) + body[len(dv):] + b1 + b2 + bb
+    body = dv + P.card(x0, cy, cw, yy - cy, 'rounded' if P.S['card'] in ('arch', 'pill') else None) + body[len(dv):] + b1 + b2 + bb
     t += t1 + t2 + bt
     P.section('rsvp', yy - y + (80 if m else 110), 'faint', color, body, t, idx)
 

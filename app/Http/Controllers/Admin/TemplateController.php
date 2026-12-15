@@ -13,8 +13,8 @@ use Illuminate\Support\Str;
 
 class TemplateController extends Controller
 {
-    public const CARDS = ['rounded' => 'Membulat', 'arch' => 'Lengkung (arch)', 'square' => 'Kotak', 'double' => 'Bingkai ganda', 'outline' => 'Garis tepi', 'cloud' => 'Awan / tangan'];
-    public const PHOTOS = ['circle' => 'Lingkaran', 'arch' => 'Lengkung', 'rounded' => 'Membulat', 'square' => 'Kotak'];
+    public const CARDS = ['rounded' => 'Membulat', 'pill' => 'Lengkung atas-bawah (pill)', 'square' => 'Kotak', 'double' => 'Bingkai ganda', 'outline' => 'Garis tepi', 'cloud' => 'Awan / tangan'];
+    public const PHOTOS = ['circle' => 'Lingkaran', 'pill' => 'Lengkung atas-bawah (pill)', 'rounded' => 'Membulat', 'square' => 'Kotak'];
     public const FONTS = ['Cormorant Garamond', 'Playfair Display', 'Gelasio', 'EB Garamond', 'IM Fell English', 'Lora', 'Quicksand', 'Montserrat', 'Poppins', 'Jost', 'Great Vibes', 'Pinyon Script', 'Allura', 'Sacramento', 'Parisienne', 'Caveat', 'Dancing Script'];
 
     public function index()

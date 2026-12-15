@@ -95,10 +95,14 @@ class Doc:
 
     def card(self, x, y, w, h, kind=None, plain=False):
         c = self.sp['colors']; kind = kind or self.sp['card']
-        if plain and kind == 'arch': kind = 'rounded'
+        if plain and kind in ('arch', 'pill'): kind = 'rounded'
         sh = f' filter="url(#shadow)"'
         if kind == 'rounded':
             return f'<path d="{self.shape_d("rect", x, y, w, h, 18)}" fill="{c["surface"]}" stroke="{c["line"]}" stroke-width="1"{sh}/>'
+        if kind == 'pill':
+            rx, ry = w / 2, min(150, h * .3)
+            d = f'M{f(x)} {f(y+ry)}A{f(rx)} {f(ry)} 0 0 1 {f(x+w)} {f(y+ry)}V{f(y+h-ry)}A{f(rx)} {f(ry)} 0 0 1 {f(x)} {f(y+h-ry)}Z'
+            return f'<path d="{d}" fill="{c["surface"]}" stroke="{c["line"]}" stroke-width="1"{sh}/>'
         if kind == 'arch':
             r = min(w / 2, 150)
             d = f'M{f(x)} {f(y+h-16)}V{f(y+r)}A{f(r)} {f(r)} 0 0 1 {f(x+r)} {f(y)}H{f(x+w-r)}A{f(r)} {f(r)} 0 0 1 {f(x+w)} {f(y+r)}V{f(y+h-16)}Q{f(x+w)} {f(y+h)} {f(x+w-16)} {f(y+h)}H{f(x+16)}Q{f(x)} {f(y+h)} {f(x)} {f(y+h-16)}Z'
@@ -110,13 +114,13 @@ class Doc:
         return self.rect(x, y, w, h, 12, c['surface'], c['line'])
 
     def card_top_pad(self, plain=False):
-        return 56 if self.sp['card'] == 'arch' and not plain else 30
+        return 56 if self.sp['card'] in ('arch', 'pill') and not plain else 30
 
     def photo(self, x, y, w, h, kind=None, seed=0):
         """Tempat foto: bentuk sesuai tema, isi gradasi + ikon pemandangan."""
         c = self.sp['colors']; kind = kind or self.sp['photo']
         self.n_clip += 1; cid = f'ph{self.n_clip}'
-        d = self.shape_d({'circle': 'circle', 'arch': 'arch', 'rounded': 'rect', 'square': 'rect'}[kind], x, y, w, h, 22 if kind == 'rounded' else 0)
+        d = self.shape_d({'circle': 'circle', 'arch': 'arch', 'pill': 'pill', 'rounded': 'rect', 'square': 'rect'}[kind], x, y, w, h, 22 if kind == 'rounded' else 0)
         self.defs.append(f'<clipPath id="{cid}"><path d="{d}"/></clipPath>')
         gid = f'pg{self.n_clip}'
         self.defs.append(f'<linearGradient id="{gid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c["alt"]}"/><stop offset="1" stop-color="{c["line"]}"/></linearGradient>')
@@ -200,7 +204,7 @@ class Doc:
             kind, pf, ps = sp['band_panel']
             pw = self.cw + (0 if self.m else 0) if self.m else 980
             px, py, ph = self.cx - pw / 2, y0 + top - 34, (yy - y0) + h2 - top + 68
-            rx = {'rect': 30, 'circle': 140, 'oval': 160, 'arch': 160}.get(kind, 30)
+            rx = {'rect': 30, 'circle': 140, 'oval': 160, 'arch': 160, 'pill': 160}.get(kind, 30)
             if self.m: px, pw = 8, self.W - 16
             d1 = self.shape_d('rect', px, py, pw, ph, rx); d2 = self.shape_d('rect', px + 8, py + 8, pw - 16, ph - 16, rx - 8)
             inner = f'<path d="{d1}" fill="{pf}" stroke="{ps}" stroke-width="2" filter="url(#shadow)"/><path d="{d2}" fill="none" stroke="{ps}" stroke-width="1" opacity=".75"/>' + inner
