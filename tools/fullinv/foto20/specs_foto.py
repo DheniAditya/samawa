@@ -269,8 +269,8 @@ def chrandel(r, k):
 # Nama desain juga diganti ke bahasa Inggris (slug tetap).
 # =====================================================================
 def box_veil(W, H, m):
-    if m: return 30, H * .06, W - 60, H * .88
-    return W / 2 - 280, H * .05, 560, H * .90
+    if m: return 30, H * .17, W - 60, H * .72
+    return W / 2 - 280, H * .13, 560, H * .78
 
 
 def box_low(cy):
