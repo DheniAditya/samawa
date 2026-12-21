@@ -247,7 +247,7 @@
     var limit = cols() * 2, hidden = expanded ? 0 : Math.max(0, list.length - limit);
     list.forEach(function (k, i) { k.style.display = (expanded || i < limit) ? '' : 'none'; });
     moreWrap.hidden = list.length <= limit;
-    moreBtn.textContent = expanded ? 'Tampilkan lebih sedikit' : 'Lihat selengkapnya (' + hidden + ' desain lagi)';
+    moreBtn.textContent = expanded ? 'Tampilkan lebih sedikit' : 'Lihat selengkapnya';
     empty.hidden = shown > 0;
   }
   moreBtn.addEventListener('click', function () {
