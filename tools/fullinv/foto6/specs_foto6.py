@@ -49,12 +49,12 @@ add('kanopi-lampu', 'Light Canopy', 'Rustic', ['taman', 'lampu peri', 'kanopi', 
 add('lentera-bintang', 'Star Lanterns', 'Elegan', ['taman', 'lampu', 'lentera', 'pohon', 'malam', 'emas', 'foto'],
     'Taman malam penuh juntaian lampu, lentera bintang keemasan, dan pohon bercahaya di atas meja bunga.', 4,
     dict(bg='#F6F4EC', alt='#ECEBE0', surface='#FFFFFF', text='#25332A', muted='#5F6E63', primary='#2F4A3A', on_primary='#FFFFFF', accent='#BF9445', line='#DCDACB'),
-    ('Cinzel', 'Great Vibes', 'Montserrat'), 'outline', 'circle', ('circle', '#fbfaf4', '#bf9445'),
+    ('Cinzel', 'Great Vibes', 'Montserrat'), 'outline', 'circle', ('pill', '#fbfaf4', '#bf9445'),
     (lambda r, k: g(rose(17 * k, '#fff8ea'), 0, 0) + g(rose(12 * k, '#f3c6a8'), 20 * k, 10 * k) + g(babys_breath(r, 26 * k, '#fff6dc'), -14 * k, 10 * k),
      lambda r, k: g(wisteria(100 * k, '#fff1cf', r), 0, -100 * k) + g(wisteria(80 * k, '#f6efe0', r), 14 * k, -84 * k),
      lambda r, k: g(candle(26 * k, 7 * k), 0, 0) + g(flame(4 * k), 0, -26 * k)),
     lambda: rose(8, '#fff8ea', '#bf9445'), focus_d=(.5, .4), focus_m=(.55, .42), panel_m='pill', head='classic', title='script',
-    box=pbox(280, 470, 560, 560))
+    box=pbox(280, 470, 500, 660))
 
 # 5 ------------------------------------------------------------------
 add('tong-rustik', 'Rustic Barrel', 'Rustic', ['tong kayu', 'hydrangea', 'mawar pink', 'taman', 'siang', 'rustic', 'foto'],
@@ -70,7 +70,7 @@ add('tong-rustik', 'Rustic Barrel', 'Rustic', ['tong kayu', 'hydrangea', 'mawar 
 add('gudang-kristal', 'Crystal Barn', 'Rustic', ['gudang', 'lampu kristal', 'kain putih', 'meja panjang', 'hijau', 'putih', 'foto'],
     'Gudang berkayu dengan kain putih menjuntai, lampu kristal berbalut daun, dan meja panjang bertaplak putih.', 6,
     dict(bg='#FAF8F3', alt='#F0EEE6', surface='#FFFFFF', text='#34352A', muted='#6E6F60', primary='#5F7050', on_primary='#FFFFFF', accent='#A8824F', line='#E2DED2'),
-    ('Cormorant Garamond', 'Pinyon Script', 'Lato'), 'square', 'rounded', ('oval', '#fffefb', '#a8824f'),
+    ('Cormorant Garamond', 'Pinyon Script', 'Lato'), 'square', 'rounded', ('pill', '#fffefb', '#a8824f'),
     (lambda r, k: g(hydrangea(19 * k, ['#ffffff', '#f2f0e8', '#e6e4da'], r), 0, 0) + g(leaf(30 * k, '#6f8f58'), -22 * k, 6 * k, -60) + g(leaf(26 * k, '#97b07c'), 24 * k, -6 * k, 60) + g(babys_breath(r, 24 * k), 10 * k, 16 * k),
      lambda r, k: g(chandelier(30 * k, 44 * k, '#ffffff', '#c9ac70', r), 0, -60 * k) + g(fern(60 * k, '#6f8f58'), 10 * k, 0, 6),
      lambda r, k: babys_breath(r, 24 * k)),

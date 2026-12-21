@@ -154,7 +154,7 @@ def c3(rnd):
 add('lily-lineart', 'Lily Lineart', 'Floral', ['biru', 'line art', 'lili', 'hydrangea', 'putih'],
     'Lili dan bunga lonceng bergaya garis biru di atas latar biru kabut, berpadu hydrangea biru dan kuning lembut.',
     dict(bg='#F5F8FC', alt='#E8EFF7', surface='#FFFFFF', text='#274A78', muted='#5F7699', primary='#3F6FAE', on_primary='#FFFFFF', accent='#7FA14A', line='#D5E1EF'),
-    ('Lora', 'Dancing Script', 'Mulish'), 'outline', 'rounded', ('oval', '#ffffff', '#5f8fc6'), s3, o3, c3,
+    ('Lora', 'Dancing Script', 'Mulish'), 'outline', 'rounded', ('pill', '#ffffff', '#5f8fc6'), s3, o3, c3,
     lambda: line_lily(10, '#5f8fc6'), head='framed', edge='scallop')
 
 
@@ -270,7 +270,7 @@ def c6(rnd):
 add('untai-kuning', 'Yellow Strands', 'Garden', ['kuning', 'putih', 'taman', 'untaian', 'outdoor'],
     'Kain putih menjuntai di antara pepohonan, rangkaian bunga kuning-putih, dan untaian bola kuning serta mutiara yang berayun.',
     dict(bg='#FFFDF6', alt='#FBF4DC', surface='#FFFFFF', text='#3E4A2C', muted='#6F7A5C', primary='#C79A12', on_primary='#FFFFFF', accent='#7F9A5A', line='#EFE6C4'),
-    ('Libre Baskerville', 'Sacramento', 'Work Sans'), 'rounded', 'circle', ('oval', '#fffdf6', '#c79a12'), s6, o6, c6,
+    ('Libre Baskerville', 'Sacramento', 'Work Sans'), 'rounded', 'circle', ('pill', '#fffdf6', '#c79a12'), s6, o6, c6,
     lambda: circle(0, 0, 6, '#f6d24a') + circle(-2, -2, 2, '#ffffff'), head='script', edge='wave', sec_bg='dots')
 
 
@@ -455,7 +455,7 @@ def c11(rnd):
 add('balon-plum', 'Plum Balloons', 'Ceria', ['ungu', 'balon', 'peach', 'lentera', 'ceria'],
     'Balon ungu mengkilap di antara peony ungu dan mawar peach, sapuan cat air lavender, dan lentera tembaga.',
     dict(bg='#FBF7FA', alt='#F2E8F1', surface='#FFFFFF', text='#4A2160', muted='#7C6488', primary='#6B2F7A', on_primary='#FFFFFF', accent='#D98D6E', line='#E8DAE8'),
-    ('Fraunces', 'Dancing Script', 'Nunito'), 'rounded', 'circle', ('circle', '#fffafd', '#6b2f7a'), s11, o11, c11,
+    ('Fraunces', 'Dancing Script', 'Nunito'), 'rounded', 'circle', ('pill', '#fffafd', '#6b2f7a'), s11, o11, c11,
     lambda: balloon(6, '#7b3f8a'), head='badge', edge='scallop', sec_bg='wash', extra=dict(panel_m='pill'))
 
 
@@ -522,7 +522,7 @@ def c13(rnd):
 add('cream-grandeur', 'Cream Grandeur', 'Elegan', ['krem', 'putih', 'bunga kertas', 'kristal', 'mewah'],
     'Bunga kertas krem raksasa, lampu kristal berjuntai, lilin tinggi, dan lautan mawar kuning pucat yang megah.',
     dict(bg='#FDFBF5', alt='#F6F0E2', surface='#FFFFFF', text='#5A4A2E', muted='#8A7A5E', primary='#A88A4C', on_primary='#FFFFFF', accent='#C9B072', line='#EDE3CC'),
-    ('Playfair Display', 'Pinyon Script', 'Lato'), 'outline', 'circle', ('circle', '#fffdf7', '#c9b072'), s13, o13, c13,
+    ('Playfair Display', 'Pinyon Script', 'Lato'), 'outline', 'circle', ('pill', '#fffdf7', '#c9b072'), s13, o13, c13,
     lambda: paper_flower(10, '#f6e7a6', center='#c9b072'), head='script', edge='wave', sec_bg='paper', extra=dict(panel_m='pill'))
 
 
@@ -593,7 +593,7 @@ def c15(rnd):
 add('rose-crescent', 'Rose Crescent', 'Elegan', ['merah', 'mawar raksasa', 'putih', 'emas', 'romantis'],
     'Lengkung bulan sabit dari mawar merah raksasa di depan tirai putih berlampu, dengan untaian bunga putih menjuntai.',
     dict(bg='#FFFBF8', alt='#F8EEEA', surface='#FFFFFF', text='#4A1418', muted='#7E5A5C', primary='#B5121F', on_primary='#FFFFFF', accent='#C9A24E', line='#EFDCD8'),
-    ('Bodoni Moda', 'Great Vibes', 'Montserrat'), 'pill', 'circle', ('oval', '#fffbf8', '#c9a24e'), s15, o15, c15,
+    ('Bodoni Moda', 'Great Vibes', 'Montserrat'), 'pill', 'circle', ('pill', '#fffbf8', '#c9a24e'), s15, o15, c15,
     lambda: rose(8, '#c8202b'), head='script', edge='scallop', alt_dark=True, accent_dark='#F0CF8A')
 
 
@@ -749,6 +749,21 @@ add('sage-canopy', 'Sage Canopy', 'Garden', ['sage', 'hijau', 'putih', 'kanopi',
 P20 = dict(hyd=['#ffffff', '#f1efe4'], rose=['#ffffff', '#f4f1e6'], spike=['#ffffff'], leaf=['#4f6140', '#6c7f55'], baby='#ffffff', stem='#4f6140')
 
 
+def pill_pt(cx, cy, hw, hh, a):
+    """Titik di tepi kapsul (setengah lebar hw, setengah tinggi hh) pada arah sudut a dari pusat."""
+    r = hw; L = max(hh - r, 0)
+    def inside(x, y):
+        y = abs(y)
+        return abs(x) <= r and (y <= L or x * x + (y - L) ** 2 <= r * r)
+    dx, dy = math.cos(a), math.sin(a)
+    lo, hi = 0.0, hh + hw
+    for _ in range(30):
+        t = (lo + hi) / 2
+        if inside(dx * t, dy * t): lo = t
+        else: hi = t
+    return cx + dx * lo, cy + dy * lo
+
+
 def s20(rnd, W, H, m):
     s = wall(W, H, '#c9cec4', '#a9b1a0') + tree_canopy(rnd, W, H * .2, H * .5, '#4f6140')
     s += curtain(rnd, 0, H * .06, W, H * .74, '#55663f', 'straight', None, 1)
@@ -758,7 +773,7 @@ def s20(rnd, W, H, m):
     cx, cy, R = W / 2, py + ph / 2, max(pw, ph) / 2 + (20 if m else 40)
     for j in range(70 if m else 110):
         a = rnd.uniform(0, 2 * math.pi)
-        x, y = cx + math.cos(a) * pw / 2 * 1.12, cy + math.sin(a) * ph / 2 * 1.04
+        x, y = pill_pt(cx, cy, pw / 2 * 1.12, ph / 2 + pw / 2 * .06, a)   # gapura bunga mengikuti bentuk kapsul
         s += g(rose(rnd.uniform(8, 13) * (1 if m else 1.5), rnd.choice(P20['rose'])), x, y) if rnd.random() < .6 else g(leaf(rnd.uniform(16, 26) * (1 if m else 1.5), rnd.choice(P20['leaf'])), x, y, math.degrees(a) + 90)
     a2, b2 = sides(m, W)
     for x in (a2, b2):
@@ -782,5 +797,5 @@ def c20(rnd):
 add('zaitun-velvet', 'Olive Velvet', 'Elegan', ['zaitun', 'olive', 'velvet', 'putih', 'lilin'],
     'Tirai velvet hijau zaitun, gapura bundar dari bunga putih dan dedaunan, serta tempat lilin di kedua sisi.',
     dict(bg='#F8F8F4', alt='#ECEEE6', surface='#FFFFFF', text='#33402A', muted='#66705C', primary='#4F6140', on_primary='#FFFFFF', accent='#B59A5A', line='#DEE2D6'),
-    ('Cinzel', 'Monsieur La Doulaise', 'Lato'), 'outline', 'circle', ('oval', '#fbfbf8', '#4f6140'), s20, o20, c20,
+    ('Cinzel', 'Monsieur La Doulaise', 'Lato'), 'outline', 'circle', ('pill', '#fbfbf8', '#4f6140'), s20, o20, c20,
     lambda: leaf(12, '#4f6140'), head='framed', edge='none', alt_dark=True, accent_dark='#E2CE98', title='script')

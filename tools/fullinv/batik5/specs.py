@@ -273,9 +273,9 @@ add(slug='mega-pesisir', name='Coastal Clouds', category='Tradisional', tags=['b
     divider=lambda: lotus(10, MP['org'], MP['yel'], MP['cr'], MP['plum']),
     cover_bg=mp_open_bg, cover_orn=mp_cover_orn, panel_box=pbox_open,
     panel=('rect', '#ece6e1', '#ece6e1', .0), text_y=.5, tc='#3A1424', tc_accent='#178A7C',
-    band_bg=lambda rnd, W, H, m: mp_pattern(rnd, W, H, m), band_dark=False, band_panel=('oval', '#ffffff', '#7A1F3D'), band_acara=True, band_corners=False,
+    band_bg=lambda rnd, W, H, m: mp_pattern(rnd, W, H, m), band_dark=False, band_panel=('pill', '#ffffff', '#7A1F3D'), band_acara=True, band_corners=False,
     corner=mp_corner, corner_size=74, accent_motif=lambda rnd: lotus(12, MP['org'], MP['yel'], MP['cr'], MP['plum']),
-    sec=dict(band='pattern', bands=['ayat', 'acara', 'terimakasih'], head='badge', divider='flower', edge='wave', bg='soft', alt_dark=False, panel='oval',
+    sec=dict(band='pattern', bands=['ayat', 'acara', 'terimakasih'], head='badge', divider='flower', edge='wave', bg='soft', alt_dark=False, panel='pill',
              panel_fill='#ffffff', panel_stroke='#7A1F3D'),
     pattern=mp_pattern)
 
@@ -452,10 +452,10 @@ add(slug='sulur-nila-emas', name='Indigo Gold Vines', category='Elegan', tags=['
     divider=lambda: ne_flower(10, NE['navy'], NE['navy'], NE['gold']),
     cover_bg=ne_cover_bg, cover_orn=ne_cover_orn, panel_box=pbox_open, panel=('rect', '#ffffff', '#ffffff', .0), text_y=.5,
     tc='#1B2A55', tc_accent='#B9822C',
-    band_bg=lambda rnd, W, H, m: ne_pattern(rnd, W, H, m), band_dark=False, band_panel=('circle', '#ffffff', '#1B2A55'), band_acara=True, band_corners=False,
+    band_bg=lambda rnd, W, H, m: ne_pattern(rnd, W, H, m), band_dark=False, band_panel=('pill', '#ffffff', '#1B2A55'), band_acara=True, band_corners=False,
     corner=ne_corner, corner_size=74, accent_motif=lambda rnd: sekar(10, 5, '#ffffff', NE['navy'], NE['gold']),
     sec=dict(band='pattern', bands=['ayat', 'acara', 'terimakasih'], head='classic', divider='flower', edge='arch', bg='soft', alt_dark=True, accent_dark='#F0CF92',
-             panel='circle', panel_fill='#ffffff', panel_stroke='#1B2A55'),
+             panel='pill', panel_fill='#ffffff', panel_stroke='#1B2A55'),
     pattern=ne_pattern)
 
 

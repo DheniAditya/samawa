@@ -134,7 +134,7 @@ def p3(rnd, W, H, m):
                                lambda r: flower(22, 5, 'heart', J, '#ffffff', 1.2, '#ffffff', 4)], 110, scale=(.7, 1.1))
 add(slug='merak-biru', name='Blue Peacock', category='Elegan', tags=['biru', 'merak', 'putih', 'klasik', 'lukis'],
     desc='Burung merak dan bunga bergaya lukis tangan biru tua di atas putih bersih.', bg='#fbfbfd', pattern=p3,
-    panel=('oval', '#ffffff', J),
+    panel=('pill', '#ffffff', J),
     orn=lambda rnd, W, H, m: [(peacock(1, J), 'sway-l', W * (.16 if m else .2), H * (.66 if m else .5), 0, .55 if m else .95),
                               (g(leaf(110, 34, J, '#ffffff'), 0, 0, -30) + jacob(), 'swing', W * (.86 if m else .82), H * .08, 0, .9 if m else 1.4),
                               (flower(22, 5, 'heart', J, '#ffffff', 1.2, '#ffffff', 4), 'float', W * .8, H * .9, 0, 1.2 if m else 1.8)],
@@ -167,7 +167,7 @@ def p5(rnd, W, H, m):
                                lambda r: swirl_cloud(150, 60, '#ecc98a', '#fff6e3', r.randint(1, 99))], 140, rot=(-15, 15))
 add(slug='awan-emas', name='Golden Clouds', category='Elegan', tags=['emas', 'awan', 'krem', 'oriental', 'mewah'],
     desc='Awan bergulung emas dan krem berlapis, hangat dan mewah.', bg='#f3e4c4', pattern=p5,
-    panel=('oval', '#fff8ea', '#c9893b'),
+    panel=('pill', '#fff8ea', '#c9893b'),
     orn=lambda rnd, W, H, m: [(swirl_cloud(260, 100, '#d9a24f', '#fff3d9', 4), 'float', W * .2, H * .1, 0, .9 if m else 1.3),
                               (swirl_cloud(260, 100, '#e2b76b', '#fff3d9', 8), 'soft', W * .8, H * .92, 0, .9 if m else 1.3),
                               (swirl_cloud(180, 70, '#f8ecd2', '#d79d4e', 12), 'float', W * .82, H * .16, 0, .8 if m else 1.2)],
@@ -259,7 +259,7 @@ def p11(rnd, W, H, m):
     return o
 add(slug='blue-floral', name='Blue Floral', category='Floral', tags=['biru', 'putih', 'bunga', 'segar', 'lineart'],
     desc='Rangkaian bunga dan daun berbagai rona biru di atas putih, bersih dan segar.', bg='#ffffff', pattern=p11,
-    panel=('oval', '#ffffff', B1),
+    panel=('pill', '#ffffff', B1),
     orn=lambda rnd, W, H, m: corners(W, H, m, tl=flower(70, 12, 'round', B2, B1, 1.8, B1, 14, dots='#ffffff') + g(leaf(110, 30, B3, B1, 1.4), 40, 40, 140),
                                              br=flower(70, 8, 'pointed', B2, B1, 1.8, B1, 12, vein=B1, dots='#ffffff') + g(sprig(110, B1), -30, 30, -150),
                                              floats=[(flower(24, 12, 'round', B2, B1, 1.2, B1, 5), .84, .15, .9)]),
@@ -291,7 +291,7 @@ def p13(rnd, W, H, m):
     return o
 add(slug='retro-bloom', name='Retro Bloom', category='Ceria', tags=['retro', 'bunga', 'merah', 'kuning', 'navy'],
     desc='Bunga retro merah, kuning, dan biru tua di atas krem, hangat dan vintage.', bg='#fbf6e6', pattern=p13,
-    panel=('circle', '#fffdf5', '#c8361f'),
+    panel=('pill', '#fffdf5', '#c8361f'),
     orn=lambda rnd, W, H, m: corners(W, H, m, tl=flower(80, 8, 'round', '#f0a91f', None, 1, '#13294b', 16, vein='#f7c96b'),
                                              br=flower(80, 8, 'round', '#c8361f', None, 1, '#f2d16b', 18, inner='#e36a3a', vein='#f08a5b'),
                                              floats=[(flower(30, 8, 'round', '#13294b', None, 1, '#f2d16b', 7), .85, .14, .9), (flower(26, 6, 'round', '#3f78a8', None, 1, '#f2d16b', 6), .14, .86, .9)]),
@@ -373,7 +373,7 @@ def p18(rnd, W, H, m):
     return o
 add(slug='seigaiha-biru', name='Blue Seigaiha', category='Minimalis', tags=['biru', 'ombak', 'pola', 'jepang', 'klasik'],
     desc='Pola sisik ombak bertingkat biru dan gading dengan kipas perak, rapi dan klasik.', bg='#1d4f91', pattern=p18,
-    panel=('circle', '#fbf6ec', '#1d4f91'),
+    panel=('pill', '#fbf6ec', '#1d4f91'),
     orn=lambda rnd, W, H, m: [(sprig(150, '#d9b766', 7), 'sway-l', W * .5 - (150 if m else 290), H * .5, -20, .9 if m else 1.3),
                               (g(sprig(150, '#d9b766', 7), 0, 0, 0, (-1, 1)), 'sway-r', W * .5 + (150 if m else 290), H * .5, 20, .9 if m else 1.3)],
     corner=seigaiha(60),
@@ -398,7 +398,7 @@ def p20(rnd, W, H, m):
     return scatter(rnd, W, H, [lambda r: daisy(r.uniform(52, 66), 20, '#f6dcbc', '#2b2b2b', '#e08a2a', '#b35a12')], 128, scale=(.9, 1.1), jitter=.25)
 add(slug='daisy-samudra', name='Ocean Daisy', category='Ceria', tags=['daisy', 'biru', 'krem', 'oranye', 'retro'],
     desc='Bunga daisy krem bergaris tangan di atas biru samudra, hangat dan retro.', bg='#13567a', pattern=p20,
-    panel=('oval', '#fdf3e3', '#e08a2a'),
+    panel=('pill', '#fdf3e3', '#e08a2a'),
     orn=lambda rnd, W, H, m: corners(W, H, m, tl=daisy(90, 22, '#f6dcbc', '#2b2b2b', '#e08a2a', '#b35a12'), br=daisy(90, 22, '#f6dcbc', '#2b2b2b', '#e08a2a', '#b35a12'),
                                              floats=[(daisy(36, 18, '#f6dcbc', '#2b2b2b', '#e08a2a', '#b35a12'), .86, .14, .9)]),
     corner=daisy(70, 20, '#f6dcbc', '#2b2b2b', '#e08a2a', '#b35a12'),

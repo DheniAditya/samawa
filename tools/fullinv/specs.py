@@ -69,7 +69,7 @@ def t3():
     return tile(r, 400, items, 20, base=base), 400
 add(slug='navy-gold-line', name='Navy Gold Line', category='Elegan', tags=['navy', 'emas', 'garis', 'mewah', 'bunga'],
     desc='Bunga, mawar, dan mimosa bergaris emas di atas biru tua bertekstur, mewah dan anggun.',
-    bg='#132a5e', tile=t3(), panel=('oval', '#fbf7ec', G3),
+    bg='#132a5e', tile=t3(), panel=('pill', '#fbf7ec', G3),
     hero=mk_hero(lambda q: line_flower(66, 5, G3, 2.6), lambda q: line_leaf(110, 32, G3, 2), small=lambda q: flower(12, 5, 'round', G3, None, 1, '#b8913a', 3)),
     cluster=mk_cluster(lambda q: line_rose(50, G3, 2.4), lambda q: line_leaf(120, 34, G3, 2), lambda q: mimosa(120, G3, 18, q.randint(1, 99)), small=lambda q: flower(14, 5, 'round', G3, None, 1, '#b8913a', 3)),
     mini=lambda: line_flower(40, 5, G3, 3.4),
@@ -199,7 +199,7 @@ def t9():
     return tile(r, 420, items, 20, base=base), 420
 add(slug='emerald-bloom', name='Emerald Bloom', category='Elegan', tags=['hijau', 'zamrud', 'putih', 'bunga', 'mint'],
     desc='Bunga putih mint dan daun hijau pucat di atas hijau zamrud, tenang dan elegan.',
-    bg='#14583f', tile=t9(), panel=('oval', '#f6fbf5', '#7fb38a'),
+    bg='#14583f', tile=t9(), panel=('pill', '#f6fbf5', '#7fb38a'),
     hero=mk_hero(lambda q: em_flower(70), lambda q: leaf(110, 40, '#a8d1b0', '#7fb38a', 1.4), small=lambda q: bud(14, '#f1f8f2', '#a8d1b0')),
     cluster=mk_cluster(lambda q: em_flower(60), lambda q: leaf(130, 46, '#a8d1b0', '#7fb38a', 1.4), small=lambda q: flower(20, 6, 'pointed', '#ffffff', '#f4c7b8', 1, '#f2a48a', 3)),
     mini=lambda: em_flower(40),
@@ -257,7 +257,7 @@ def t12():
     return tile(r, 440, items, 16, base=base), 440
 add(slug='mint-vine', name='Mint Vine', category='Minimalis', tags=['mint', 'hijau', 'sulur', 'krem', 'daun'],
     desc='Sulur daun hijau mint berlapis dengan pusaran halus di atas krem, lembut dan segar.',
-    bg='#f6f4ec', tile=t12(), panel=('oval', '#ffffff', '#4d9a80'),
+    bg='#f6f4ec', tile=t12(), panel=('pill', '#ffffff', '#4d9a80'),
     hero=mk_hero(lambda q: veined_leaf(90, 44, '#2f7a62', '#d7efe4'), lambda q: vine(150, '#4d9a80', ('#7fbfa0', '#a8d5bd'), 6, 5, False)),
     cluster=mk_cluster(lambda q: veined_leaf(100, 48, '#2f7a62', '#d7efe4'), lambda q: vine(170, '#4d9a80', ('#7fbfa0', '#4d9a80', '#a8d5bd'), 7, q.randint(1, 99)), lambda q: fern(140, '#5aa88a', 11)),
     mini=lambda: g(veined_leaf(70, 34, '#4d9a80', '#ffffff'), 0, 35),
@@ -397,7 +397,7 @@ def t19():
     return tile(r, 420, items, 25, base=base), 420
 add(slug='mint-wildflower', name='Mint Wildflower', category='Ceria', tags=['mint', 'aqua', 'daisy', 'bunga liar', 'modern'],
     desc='Daisy putih liar, bunga tosca, dan daun gelap di atas aqua bercat air, segar dan modern.',
-    bg='#a9d8d0', tile=t19(), panel=('oval', '#ffffff', '#2d2f36'),
+    bg='#a9d8d0', tile=t19(), panel=('pill', '#ffffff', '#2d2f36'),
     hero=mk_hero(lambda q: wild_daisy(64), lambda q: leaf(90, 38, '#2d2f36', None), small=lambda q: flower(20, 7, 'round', '#2e9e85', '#1f6b5c', 1, '#1d2a2a', 4)),
     cluster=mk_cluster(lambda q: wild_daisy(56), lambda q: sprig(130, '#2d2f36', 7), lambda q: leaf(110, 44, '#5f6b70', None), small=lambda q: flower(22, 7, 'round', '#2e9e85', '#1f6b5c', 1, '#1d2a2a', 4)),
     mini=lambda: wild_daisy(40),

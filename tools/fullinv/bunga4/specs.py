@@ -143,7 +143,7 @@ def m_cover_orn(rnd, W, H, m, box):
 
 def m_pbox(W, H, m):
     if m: return W / 2 - 155, H * .52 - 275, 310, 550
-    return W / 2 - 330, H / 2 - 330, 660, 660
+    return W / 2 - 270, H / 2 - 340, 540, 680
 
 
 def m_corner(rnd):
@@ -157,11 +157,11 @@ add(slug='marguerite', name='Marguerite', category='Floral', tags=['biru', 'dais
     fonts=dict(heading='Playfair Display', script='Great Vibes', body='Poppins'), title='head', card='pill', photo='circle',
     head='classic', edge='scallop', alt_dark=False,
     divider=lambda: big_daisy(11, '#ffffff', '#cfe0f5', '#7fa9df', '#f0b429', '#cf8a12', 14),
-    cover_bg=m_cover_bg, cover_orn=m_cover_orn, panel_box=m_pbox, panel=('circle', '#ffffff', '#2e7bda', .97), panel_m='pill', text_y=.5,
+    cover_bg=m_cover_bg, cover_orn=m_cover_orn, panel_box=m_pbox, panel=('pill', '#ffffff', '#2e7bda', .97), panel_m='pill', text_y=.5,
     tc='#123A6B', tc_accent='#2E7BDA',
-    band_bg=lambda rnd, W, H, m: m_pattern(rnd, W, H, m), band_dark=False, band_panel=('circle', '#ffffff', '#2E7BDA'), band_acara=True, band_corners=False,
+    band_bg=lambda rnd, W, H, m: m_pattern(rnd, W, H, m), band_dark=False, band_panel=('pill', '#ffffff', '#2E7BDA'), band_acara=True, band_corners=False,
     corner=m_corner, corner_size=78, accent_motif=lambda rnd: big_daisy(16, '#ffffff', '#cfe0f5', '#9fbde6', '#f0b429', '#cf8a12'),
-    sec=dict(band='pattern', bands=['ayat', 'acara', 'terimakasih'], head='classic', divider='sun', edge='scallop', bg='soft', alt_dark=False, panel='circle',
+    sec=dict(band='pattern', bands=['ayat', 'acara', 'terimakasih'], head='classic', divider='sun', edge='scallop', bg='soft', alt_dark=False, panel='pill',
              panel_fill='#ffffff', panel_stroke='#2E7BDA'),
     pattern=m_pattern)
 
@@ -212,10 +212,10 @@ add(slug='delima-bloom', name='Pomegranate Bloom', category='Floral', tags=['mer
     head='framed', edge='wave', alt_dark=False,
     divider=lambda: blossom5(10, D3['red'], '#9c0f17', '#fff4ef'),
     cover_bg=lambda rnd, W, H, m: d_pattern(rnd, W, H, m), cover_orn=d_cover_orn, panel_box=pbox_std((300, 560), (540, 720), .5),
-    panel=('oval', '#ffffff', '#c8202b', .97), text_y=.5, tc='#3A2328', tc_accent='#C8202B',
-    band_bg=lambda rnd, W, H, m: d_pattern(rnd, W, H, m), band_dark=False, band_panel=('oval', '#ffffff', '#C8202B'), band_acara=True, band_corners=False,
+    panel=('pill', '#ffffff', '#c8202b', .97), text_y=.5, tc='#3A2328', tc_accent='#C8202B',
+    band_bg=lambda rnd, W, H, m: d_pattern(rnd, W, H, m), band_dark=False, band_panel=('pill', '#ffffff', '#C8202B'), band_acara=True, band_corners=False,
     corner=d_corner, corner_size=74, accent_motif=lambda rnd: blossom5(14, D3['pink'], D3['red'], '#fff4ef'),
-    sec=dict(band='pattern', bands=['ayat', 'acara', 'terimakasih'], head='framed', divider='flower', edge='wave', bg='soft', alt_dark=False, panel='oval',
+    sec=dict(band='pattern', bands=['ayat', 'acara', 'terimakasih'], head='framed', divider='flower', edge='wave', bg='soft', alt_dark=False, panel='pill',
              panel_fill='#ffffff', panel_stroke='#C8202B'),
     pattern=d_pattern)
 
