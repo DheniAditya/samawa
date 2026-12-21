@@ -1,7 +1,7 @@
 @extends('layouts.admin')
 @section('title', 'Add template')
 @section('content')
-<div class="main-head"><div><p class="small muted" style="margin:0"><a href="{{ route('admin.templates.index') }}">&larr; Template</a></p><h1>Add template</h1></div></div>
+<div class="main-head"><div><p class="small muted" style="margin:0"><a class="back-link" href="{{ route('admin.templates.index') }}">@include('partials.icon-back') Template</a></p><h1>Add template</h1></div></div>
 <div class="layout-2">
 <form method="post" action="{{ route('admin.templates.store') }}" enctype="multipart/form-data" class="card form-grid">
     @csrf

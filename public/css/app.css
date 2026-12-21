@@ -377,3 +377,8 @@ section[id]{scroll-margin-top:72px}
 .pv-screen{position:relative;width:100%;height:100%;overflow:hidden;border-radius:23px;background:#fff}
 .pv-device[data-mode="laptop"] .pv-screen{border-radius:6px}
 .pv-screen iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;background:#fff}
+
+/* Ikon panah (kembali / berikutnya), gaya sama dengan panah "Order sekarang" */
+.ico-arrow{display:inline-block;flex-shrink:0;vertical-align:-.2em}
+.back-link{display:inline-flex;align-items:center;gap:6px}
+.btn .ico-arrow{vertical-align:middle}

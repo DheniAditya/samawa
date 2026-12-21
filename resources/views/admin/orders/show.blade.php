@@ -11,7 +11,7 @@
 @section('content')
 <div class="main-head">
     <div>
-        <p class="muted small" style="margin:0"><a href="{{ url()->previous() }}">&larr; Kembali</a> · {{ $order->code }} · dibuat {{ $order->created_at->locale('id')->translatedFormat('j M Y H.i') }}</p>
+        <p class="muted small" style="margin:0"><a class="back-link" href="{{ url()->previous() }}">@include('partials.icon-back') Kembali</a> · {{ $order->code }} · dibuat {{ $order->created_at->locale('id')->translatedFormat('j M Y H.i') }}</p>
         <h1>{{ $order->d('mempelai.wanita.panggilan') ? $order->coupleTitle() : $order->customer_name }}</h1>
         <div class="toolbar" style="margin-top:6px">@include('admin._status')</div>
     </div>

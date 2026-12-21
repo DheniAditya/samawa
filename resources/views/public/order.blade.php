@@ -6,7 +6,7 @@
 
 @section('content')
 <div class="container page">
-    <a href="{{ url('/') }}#katalog" class="small">&larr; Kembali ke katalog</a>
+    <a href="{{ url('/') }}#katalog" class="small back-link">@include('partials.icon-back') Kembali ke katalog</a>
     <h1 class="page-title" style="margin-top:10px">Pesan desain {{ $template->name }}</h1>
     
     @include('partials.flash')

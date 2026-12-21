@@ -7,7 +7,7 @@
 @endphp
 @section('content')
 <div class="main-head">
-    <div><p class="small muted" style="margin:0"><a href="{{ route('admin.templates.index') }}">&larr; Template</a></p><h1>{{ $t->name }}</h1></div>
+    <div><p class="small muted" style="margin:0"><a class="back-link" href="{{ route('admin.templates.index') }}">@include('partials.icon-back') Template</a></p><h1>{{ $t->name }}</h1></div>
     <div class="toolbar">
         <a class="btn btn-ghost btn-sm" href="{{ route('template.demo', $t) }}?paket=bronze" target="_blank">Demo Bronze</a>
         <a class="btn btn-ghost btn-sm" href="{{ route('template.demo', $t) }}?paket=gold" target="_blank">Demo Gold (animasi)</a>
