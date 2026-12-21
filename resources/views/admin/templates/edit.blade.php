@@ -133,14 +133,38 @@
 
 <aside class="sticky">
     <div class="card" style="padding:14px">
-        <div class="toolbar" style="justify-content:space-between;margin-bottom:10px"><b class="small">Pratinjau (setelah disimpan)</b><button type="button" class="btn btn-ghost btn-sm" onclick="document.getElementById('pv').src=document.getElementById('pv').src">Muat ulang</button></div>
-        <div style="background:var(--navy);border-radius:24px;padding:8px"><iframe id="pv" src="{{ route('template.demo', $t) }}?paket=gold" style="width:100%;aspect-ratio:9/17;border:0;border-radius:18px;background:#fff" title="Pratinjau"></iframe></div>
+        <div class="toolbar" style="justify-content:space-between;margin-bottom:10px;gap:8px">
+            <b class="small">Pratinjau (setelah disimpan)</b>
+            <div class="pv-tools">
+                <div class="pv-seg" role="group" aria-label="Ukuran pratinjau"><button type="button" class="on" data-pv="hp">HP</button><button type="button" data-pv="laptop">Laptop</button></div>
+                <button type="button" class="btn btn-ghost btn-sm" id="pvReload">Muat ulang</button>
+            </div>
+        </div>
+        <div class="pv-device" id="pvDevice" data-mode="hp"><div class="pv-screen" id="pvScreen"><iframe id="pv" src="{{ route('template.demo', $t) }}?paket=gold" title="Pratinjau" allow="autoplay"></iframe></div></div>
     </div>
 </aside>
 </div>
 @endsection
 @push('scripts')
 <script>
+(function () {
+  var dev = document.getElementById('pvDevice'), scr = document.getElementById('pvScreen'), fr = document.getElementById('pv');
+  var size = { hp: [390, 844], laptop: [1440, 900] };
+  function fit() {
+    var s = size[dev.dataset.mode], k = scr.clientWidth / s[0];
+    if (!k) return;
+    fr.style.width = s[0] + 'px'; fr.style.height = (scr.clientHeight / k) + 'px';
+    fr.style.transform = 'scale(' + k + ')';
+  }
+  document.querySelectorAll('[data-pv]').forEach(function (b) { b.addEventListener('click', function () {
+    document.querySelectorAll('[data-pv]').forEach(function (x) { x.classList.toggle('on', x === b); });
+    dev.dataset.mode = b.dataset.pv; requestAnimationFrame(fit);
+  }); });
+  document.getElementById('pvReload').addEventListener('click', function () { fr.src = fr.src; });
+  window.addEventListener('resize', fit);
+  if (window.ResizeObserver) new ResizeObserver(fit).observe(scr);
+  fit();
+})();
 document.querySelectorAll('[data-sync]').forEach(function (c) {
   var t = document.getElementById(c.dataset.sync);
   c.addEventListener('input', function () { t.value = c.value.toUpperCase(); });

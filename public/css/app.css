@@ -365,3 +365,15 @@ section[id]{scroll-margin-top:72px}
 .pkg-qa p{margin:0;display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start}
 .pkg-qa-q b{font-weight:700;color:var(--ink,inherit)}
 .pkg-qa-a span:last-child{color:var(--muted);font-size:14px}
+
+/* Pratinjau di Edit template: iframe dirender seukuran perangkat asli lalu diskalakan */
+.pv-tools{display:flex;align-items:center;gap:6px}
+.pv-seg{display:inline-flex;border:1px solid var(--line,#E2E8F0);border-radius:999px;padding:2px;background:#fff}
+.pv-seg button{border:0;background:none;font:inherit;font-size:12px;font-weight:600;color:#64748B;padding:4px 10px;border-radius:999px;cursor:pointer}
+.pv-seg button.on{background:var(--navy);color:#fff}
+.pv-device{background:var(--navy);padding:8px;margin:0 auto}
+.pv-device[data-mode="hp"]{border-radius:30px;aspect-ratio:390/844;max-height:calc(100vh - 190px);max-width:100%;width:auto;height:min(660px,calc(100vh - 190px))}
+.pv-device[data-mode="laptop"]{border-radius:12px;width:100%;aspect-ratio:1440/900}
+.pv-screen{position:relative;width:100%;height:100%;overflow:hidden;border-radius:23px;background:#fff}
+.pv-device[data-mode="laptop"] .pv-screen{border-radius:6px}
+.pv-screen iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;background:#fff}
