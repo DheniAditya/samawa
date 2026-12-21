@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
-<link rel="icon" href="{{ asset('favicon.svg') }}?v=2" type="image/svg+xml"><link rel="alternate icon" href="{{ asset('favicon.ico') }}?v=2"><link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<link rel="icon" href="{{ asset('favicon.svg') }}?v=3" type="image/svg+xml"><link rel="alternate icon" href="{{ asset('favicon.ico') }}?v=3"><link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}?v=3"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>Masuk Admin · {{ config('samawa.brand') }}</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=1"></head>
+<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=2"></head>
 <body><div class="auth">
 <form method="post" action="{{ route('admin.login') }}" class="card form-grid">
     @csrf

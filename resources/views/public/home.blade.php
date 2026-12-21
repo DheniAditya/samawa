@@ -142,6 +142,10 @@
                 <a class="btn btn-light btn-block" href="#full-custom">Gratis konsultasi</a>
             </div>
         </div>
+        <div class="pkg-qa">
+            <p class="pkg-qa-q"><span aria-hidden="true">🙋‍♀️</span><b>Kak, mau paket Bronze tapi upgrade dapat video undangan, apakah bisa?</b></p>
+            <p class="pkg-qa-a"><span aria-hidden="true">👩‍💼</span><span>Boleh banget kakak. Silakan tambahkan keterangan ketika order ya.</span></p>
+        </div>
         {{-- Catatan paket (disembunyikan sementara)
         <div class="notes">
             <div class="note"><b>Ornamen hidup mulai paket Gold.</b> Bunga dan hiasan di desain bergerak lembut seperti undangan animasi.</div>

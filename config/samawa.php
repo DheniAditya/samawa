@@ -2,7 +2,7 @@
 
 return [
 
-    'brand' => env('SAMAWA_BRAND', 'samawa.com'),
+    'brand' => env('SAMAWA_BRAND', 'samawa.id'),
 
     // Nomor WhatsApp admin (format internasional tanpa +), dipakai untuk tombol konsultasi.
     'admin_wa' => env('SAMAWA_ADMIN_WA', '6285198215605'),

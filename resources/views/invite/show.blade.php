@@ -20,7 +20,7 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<link rel="icon" href="{{ asset('favicon.svg') }}?v=2" type="image/svg+xml"><link rel="alternate icon" href="{{ asset('favicon.ico') }}?v=2"><link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
+<link rel="icon" href="{{ asset('favicon.svg') }}?v=3" type="image/svg+xml"><link rel="alternate icon" href="{{ asset('favicon.ico') }}?v=3"><link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}?v=3">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>The Wedding of {{ $title }}</title>
@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{{ $t->googleFontsUrl() }}">
-<link rel="stylesheet" href="{{ asset('css/invite.css') }}?v=10">
+<link rel="stylesheet" href="{{ asset('css/invite.css') }}?v=11">
 <style>
 :root{
   --bg:{{ $c['bg'] ?? '#fff' }}; --alt:{{ $c['alt'] ?? '#f7f7f7' }}; --surface:{{ $c['surface'] ?? '#fff' }};

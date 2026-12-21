@@ -41,9 +41,10 @@ p{margin:0 0 .7em}
 /* Header publik */
 .site-head{position:sticky;top:0;z-index:30;background:rgba(11,34,70,.96);backdrop-filter:blur(8px);color:#fff}
 .site-head .container{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.01em}
-.brand-mark{width:30px;height:30px;border-radius:9px;background:var(--blue);display:grid;place-items:center}
-.brand-mark svg{width:18px;height:18px}
+.brand{display:flex;align-items:center;gap:9px;color:#fff;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;line-height:1}
+.brand-mark{width:34px;height:auto;display:block;flex:none}
+.brand-word{white-space:nowrap}
+.brand .tld{color:#C9A25B;margin-left:-.06em}
 .nav{display:flex;gap:22px}
 .nav a{position:relative;color:#CBD5E1;text-decoration:none;font-size:14px;font-weight:500;padding:6px 0}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:#fff;transform:scaleX(0);transform-origin:center;transition:transform .25s ease}
@@ -358,3 +359,9 @@ section[id]{scroll-margin-top:72px}
 .copy-row{display:flex;gap:8px}
 .copy-row .input{flex:1;min-width:0}
 .copy-row .btn{flex:none}
+
+/* Tanya-jawab singkat di bawah section Paket (gaya seperti langkah Full Custom: judul tebal + keterangan abu) */
+.pkg-qa{margin:28px auto 0;max-width:640px;display:grid;gap:4px}
+.pkg-qa p{margin:0;display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start}
+.pkg-qa-q b{font-weight:700;color:var(--ink,inherit)}
+.pkg-qa-a span:last-child{color:var(--muted);font-size:14px}

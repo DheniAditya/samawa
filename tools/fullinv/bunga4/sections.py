@@ -193,7 +193,7 @@ def kisah(doc):
 
     def moment(x, y, w, mo):
         c = doc.sp['colors']; t = ''; cx = x + w / 2
-        yy = y + (44 if doc.sp['card'] == 'arch' else 26) + 30
+        yy = y + (44 if doc.sp['card'] in ('arch', 'pill') else 26) + 30
         t += doc.T(mo[0], cx, yy, 34, 'head', c['primary'])
         yy += 30; t += doc.T(mo[1], cx, yy, 12.5, 'body', c['text'], weight=700, ls=2.6, up=True)
         p, ph = doc.para(mo[2], cx, yy + 28, w - 44, 14, fill=c['muted'])
@@ -349,7 +349,7 @@ def terimakasih(doc):
         panel = sp.get('band_panel')
         w = doc.cw if m else 640
         kind = panel[0] if panel else None
-        ext = {'arch': w / 2 - 20, 'oval': 100, 'circle': 70}.get(kind, 50) if panel else 0
+        ext = {'arch': w / 2 - 20, 'pill': w / 2 - 20, 'oval': 100, 'circle': 70}.get(kind, 50) if panel else 0
         yy = y + ext + 40
         t += doc.T('Terima Kasih', doc.cx, yy, 40 if m else 54, 'head', p['text'])
         inner2 = doc.motif_div(doc.cx, yy + 28, p['accent'])
@@ -366,12 +366,14 @@ def terimakasih(doc):
         inner2 += circle(doc.cx, yy + 14 + vh / 2, 26, '#ff0033') + path(f'M{f(doc.cx-8)} {f(yy+14+vh/2-11)}l19 11-19 11z', '#ffffff')
         yy += 14 + vh + 40
         t += doc.T('Undangan digital oleh samawa.com', doc.cx, yy, 12, 'body', p['muted'])
-        h = yy - y + ({'oval': 80, 'circle': 60}.get(kind, 34) if panel else 10)
+        h = yy - y + ({'oval': 80, 'circle': 60, 'pill': w / 2 - 20}.get(kind, 34) if panel else 10)
         if panel:
             _, fill, stroke = panel
             k2 = {'circle': 'pill'}.get(kind, kind)
             px = doc.cx - w / 2
-            if k2 == 'oval':
+            if kind == 'pill':
+                d1 = doc.shape_d('pill', px, y, w, h); d2 = doc.shape_d('pill', px + 8, y + 8, w - 16, h - 16)
+            elif k2 == 'oval':
                 d1 = doc.shape_d('rect', px, y, w, h, min(w / 2, 150)); d2 = doc.shape_d('rect', px + 8, y + 8, w - 16, h - 16, min(w / 2, 150) - 8)
             elif k2 == 'pill':
                 d1 = doc.shape_d('rect', px, y, w, h, 120); d2 = doc.shape_d('rect', px + 8, y + 8, w - 16, h - 16, 112)

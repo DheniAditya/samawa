@@ -33,12 +33,12 @@ def t1():
     return tile(r, 420, [lambda q: doodle(q, '#6f8bb8', '#2a3f66', '#121c31', q.uniform(90, 130))], 36, sc=(1, 1.35), base=base) + tile(R(11), 420, [lambda q: doodle(q, '#8fa7cc', '#33507e', '#121c31', q.uniform(50, 70))], 25, base=''), 420
 add(slug='navy-doodle', name='Navy Doodle', category='Elegan', tags=['navy', 'biru', 'garis', 'doodle', 'zentangle'],
     desc='Pola garis doodle bertumpuk biru keabu di atas navy gelap, artistik dan elegan.',
-    bg='#17243d', tile=t1(), panel=('arch', '#f4f1ea', '#5d7aa8'),
+    bg='#17243d', tile=t1(), panel=('pill', '#f4f1ea', '#5d7aa8'),
     hero=mk_hero(lambda q: line_flower(62, 6, '#c9d6ea', 2.4, 'round'), lambda q: line_leaf(110, 30, '#8fa7cc', 2)),
     cluster=mk_cluster(lambda q: line_flower(56, 6, '#c9d6ea', 2.4), lambda q: line_leaf(130, 34, '#8fa7cc', 2), small=lambda q: line_flower(20, 5, '#c9d6ea', 1.6, veins=1)),
     mini=lambda: line_flower(40, 6, '#5d7aa8', 3),
     colors=dict(bg='#F4F1EA', alt='#E6EAF2', surface='#FFFFFF', text='#1B2A47', muted='#5B6A86', primary='#24375C', on_primary='#FFFFFF', accent='#5D7AA8', line='#CBD5E6'),
-    fonts=dict(heading='Cormorant Garamond', script='Pinyon Script', body='Montserrat'), title='script', card='arch', photo='arch', tc='#1B2A47', credit='#c9d6ea')
+    fonts=dict(heading='Cormorant Garamond', script='Pinyon Script', body='Montserrat'), title='script', card='pill', photo='pill', tc='#1B2A47', credit='#c9d6ea')
 
 # 2 Sekar Biru — batik bunga biru muda & daun cokelat bertitik
 def t2():
@@ -57,7 +57,7 @@ add(slug='sekar-biru', name='Blue Blossom', category='Elegan', tags=['batik', 'b
                        small=lambda q: flower(22, 12, 'pointed', '#d5e3f1', '#8fa8c4', 1, '#c7a06a', 4)),
     mini=lambda: flower(40, 6, 'heart', '#a9c1dc', '#c7843f', 3, '#c7843f', 8),
     colors=dict(bg='#FBF4EA', alt='#EEF2F7', surface='#FFFFFF', text='#1F3A5A', muted='#5D6F86', primary='#1F3A5A', on_primary='#FFFFFF', accent='#B5672F', line='#E3CDB1'),
-    fonts=dict(heading='Marcellus', script='Great Vibes', body='Lato'), title='script', card='square', photo='arch', tc='#1F3A5A', credit='#e9b98a')
+    fonts=dict(heading='Marcellus', script='Great Vibes', body='Lato'), title='script', card='square', photo='pill', tc='#1F3A5A', credit='#e9b98a')
 
 # 3 Navy Gold Line — bunga garis emas di atas biru tua
 G3 = '#d9b35b'
@@ -91,12 +91,12 @@ def t4():
     return tile(r, 420, items, 20, base=base), 420
 add(slug='royal-lilac', name='Royal Lilac', category='Floral', tags=['biru', 'royal', 'lilac', 'emas', 'cat air'],
     desc='Bunga cat air lilac bergaris emas dan titik koral di atas biru royal, segar dan berkelas.',
-    bg='#1747a6', tile=t4(), panel=('arch', '#ffffff', '#d4af37'),
+    bg='#1747a6', tile=t4(), panel=('pill', '#ffffff', '#d4af37'),
     hero=mk_hero(lambda q: wc_flower(72), lambda q: line_leaf(110, 32, '#d4af37', 2), small=lambda q: dot_cluster(10, '#ff7a7a', 5, 2.6)),
     cluster=mk_cluster(lambda q: wc_flower(62), lambda q: line_leaf(120, 34, '#d4af37', 2), lambda q: mimosa(120, '#d4af37', 16, q.randint(1, 99)), small=lambda q: line_rose(18, '#d4af37', 1.6)),
     mini=lambda: wc_flower(42),
     colors=dict(bg='#FFFFFF', alt='#EEF2FB', surface='#FFFFFF', text='#16357A', muted='#5A6A92', primary='#1747A6', on_primary='#FFFFFF', accent='#C9A24A', line='#D6DDF0'),
-    fonts=dict(heading='Playfair Display', script='Parisienne', body='Jost'), title='script', card='arch', photo='arch', tc='#16357A', credit='#f2dc9a')
+    fonts=dict(heading='Playfair Display', script='Parisienne', body='Jost'), title='script', card='pill', photo='pill', tc='#16357A', credit='#f2dc9a')
 
 # 5 Cosmos Senja — kosmos oranye & daun koral di atas biru denim
 def t5():
@@ -133,7 +133,7 @@ def t6():
     return tile(r, 440, items, 16, base=base), 440
 add(slug='forget-me-not', name='Forget Me Not', category='Floral', tags=['biru', 'hijau', 'abu', 'bunga kecil', 'segar'],
     desc='Gugusan bunga forget-me-not biru dan daun hijau segar di atas abu lembut.',
-    bg='#e6e8ea', tile=t6(), panel=('arch', '#ffffff', '#2a78c2'),
+    bg='#e6e8ea', tile=t6(), panel=('pill', '#ffffff', '#2a78c2'),
     hero=mk_hero(lambda q: fmn_cluster(q, 9), lambda q: leaf(100, 44, '#2e9e48', '#1f7a36', 1.6, half='#3cb35a')),
     cluster=mk_cluster(lambda q: fmn_cluster(q, 8), lambda q: leaf(120, 48, '#2e9e48', '#1f7a36', 1.6, half='#3cb35a'), lambda q: sprig(120, '#b9bec4', 6), small=lambda q: fmn(18)),
     mini=lambda: fmn(40),
@@ -166,7 +166,7 @@ add(slug='kupu-biru', name='Blue Butterfly', category='Elegan', tags=['batik', '
                        small=lambda q: g(butterfly(24), 0, 0, 20)),
     mini=lambda: star_flower(40, '#d8433c', '#fff3dc', '#7a1d1a', 8),
     colors=dict(bg='#FBF3E4', alt='#EAEEF8', surface='#FFFFFF', text='#1D3570', muted='#5A6890', primary='#203A7A', on_primary='#FFFFFF', accent='#D8433C', line='#E8D3A8'),
-    fonts=dict(heading='Cinzel Decorative', script='Pinyon Script', body='Cormorant Garamond'), title='script', card='square', photo='arch', tc='#1D3570', credit='#e8c66a')
+    fonts=dict(heading='Cinzel Decorative', script='Pinyon Script', body='Cormorant Garamond'), title='script', card='square', photo='pill', tc='#1D3570', credit='#e8c66a')
 
 # 8 Night Garden — taman malam hijau, ngengat
 def t8():
@@ -178,13 +178,13 @@ def t8():
     return tile(r, 420, items, 25, base=base), 420
 add(slug='night-garden', name='Night Garden', category='Ceria', tags=['hijau', 'gelap', 'ngengat', 'taman', 'folk'],
     desc='Taman malam penuh bunga hijau mint, pakis, dan ngengat kuning di atas hijau gelap.',
-    bg='#0f2a1e', tile=t8(), panel=('arch', '#f4f7ea', '#3ea67a'),
+    bg='#0f2a1e', tile=t8(), panel=('pill', '#f4f7ea', '#3ea67a'),
     hero=mk_hero(lambda q: striped_flower(64, 6, '#9fe0c0', '#2c7a5a', '#1d4f3a'), lambda q: fern(120, '#3ea67a', 10), small=lambda q: daisy2(14, 10, '#f4ecc0', '#e2b23a')),
     cluster=mk_cluster(lambda q: striped_flower(58, 6, '#9fe0c0', '#2c7a5a', '#1d4f3a'), lambda q: fern(140, '#3ea67a', 11), lambda q: leaf(120, 36, '#2a6b4a', '#4f9a6e', 1.4, half='#245c40'),
                        small=lambda q: g(moth(22), 0, 0, 30)),
     mini=lambda: striped_flower(40, 6, '#9fe0c0', '#2c7a5a', '#1d4f3a'),
     colors=dict(bg='#F4F7EA', alt='#E3EFE2', surface='#FFFFFF', text='#173D2C', muted='#56715F', primary='#1F5C42', on_primary='#FFFFFF', accent='#8DB43A', line='#CFE1C7'),
-    fonts=dict(heading='Fraunces', script='Sacramento', body='DM Sans'), title='script', card='rounded', photo='arch', tc='#173D2C', credit='#c9d94a')
+    fonts=dict(heading='Fraunces', script='Sacramento', body='DM Sans'), title='script', card='rounded', photo='pill', tc='#173D2C', credit='#c9d94a')
 
 # 9 Emerald Bloom — bunga putih mint di atas hijau zamrud
 def em_flower(r=60):
@@ -204,7 +204,7 @@ add(slug='emerald-bloom', name='Emerald Bloom', category='Elegan', tags=['hijau'
     cluster=mk_cluster(lambda q: em_flower(60), lambda q: leaf(130, 46, '#a8d1b0', '#7fb38a', 1.4), small=lambda q: flower(20, 6, 'pointed', '#ffffff', '#f4c7b8', 1, '#f2a48a', 3)),
     mini=lambda: em_flower(40),
     colors=dict(bg='#F6FBF5', alt='#E4F1E6', surface='#FFFFFF', text='#14513A', muted='#567565', primary='#14583F', on_primary='#FFFFFF', accent='#C9A33A', line='#CBE2D0'),
-    fonts=dict(heading='Cormorant Garamond', script='Great Vibes', body='Jost'), title='script', card='rounded', photo='arch', tc='#14513A', credit='#d9eedc')
+    fonts=dict(heading='Cormorant Garamond', script='Great Vibes', body='Jost'), title='script', card='rounded', photo='pill', tc='#14513A', credit='#d9eedc')
 
 # 10 Biru Lukis — bunga garis biru di atas putih
 def bl_flower(r=55, a='#5b8fd6', b='#1f4e9a', c='#dbe8f7'):
@@ -240,12 +240,12 @@ def t11():
     return tile(r, 420, items, 25, base=base), 420
 add(slug='sage-leaf-line', name='Sage Leaf Line', category='Minimalis', tags=['hijau', 'sage', 'daun', 'garis', 'alam'],
     desc='Daun bergaris hijau dan putih bertumpuk di atas sage lembut, natural dan menenangkan.',
-    bg='#e7ebdc', tile=t11(), panel=('arch', '#fbfcf7', '#5aa05a'),
+    bg='#e7ebdc', tile=t11(), panel=('pill', '#fbfcf7', '#5aa05a'),
     hero=mk_hero(lambda q: line_leaf(120, 44, '#3f7a3f', 2, 13, fill='#d8e8c8'), lambda q: line_leaf(110, 36, '#5aa05a', 1.8, 12)),
     cluster=mk_cluster(lambda q: palm(90, '#3f7a3f', '#2a5a2a', 13, 140), lambda q: line_leaf(140, 44, '#5aa05a', 2, 13), lambda q: line_leaf(130, 40, '#8cc47a', 2, 12, fill='#ffffff')),
     mini=lambda: g(line_leaf(80, 30, '#5aa05a', 3, 8), 0, 40),
     colors=dict(bg='#FBFCF7', alt='#EEF2E4', surface='#FFFFFF', text='#2F5A33', muted='#66806A', primary='#3F7A3F', on_primary='#FFFFFF', accent='#8CB04A', line='#D5E2C4'),
-    fonts=dict(heading='Josefin Sans', script='Sacramento', body='Josefin Sans'), title='script', card='arch', photo='arch', tc='#2F5A33', credit='#3F7A3F')
+    fonts=dict(heading='Josefin Sans', script='Sacramento', body='Josefin Sans'), title='script', card='pill', photo='pill', tc='#2F5A33', credit='#3F7A3F')
 
 # 12 Mint Vine — sulur daun hijau mint di atas krem
 def t12():
@@ -262,7 +262,7 @@ add(slug='mint-vine', name='Mint Vine', category='Minimalis', tags=['mint', 'hij
     cluster=mk_cluster(lambda q: veined_leaf(100, 48, '#2f7a62', '#d7efe4'), lambda q: vine(170, '#4d9a80', ('#7fbfa0', '#4d9a80', '#a8d5bd'), 7, q.randint(1, 99)), lambda q: fern(140, '#5aa88a', 11)),
     mini=lambda: g(veined_leaf(70, 34, '#4d9a80', '#ffffff'), 0, 35),
     colors=dict(bg='#FBFAF5', alt='#EAF4EE', surface='#FFFFFF', text='#25594A', muted='#5F7C72', primary='#2F7A62', on_primary='#FFFFFF', accent='#5AA88A', line='#CFE6DA'),
-    fonts=dict(heading='Cormorant Garamond', script='Pinyon Script', body='Lato'), title='script', card='rounded', photo='arch', tc='#25594A', credit='#2F7A62')
+    fonts=dict(heading='Cormorant Garamond', script='Pinyon Script', body='Lato'), title='script', card='rounded', photo='pill', tc='#25594A', credit='#2F7A62')
 
 # 13 Teal Panel — bunga krem bersulur di atas teal, panel bergaris
 def teal_star(r=40, a='#f6f0dc', c='#2f8e94'):
@@ -290,7 +290,7 @@ add(slug='teal-panel', name='Teal Panel', category='Elegan', tags=['teal', 'krem
     cluster=mk_cluster(lambda q: teal_star(56), lambda q: leaf(120, 34, '#8fc4c4', '#5d9ea0', 1.2), lambda q: vine(160, '#5d9ea0', ('#8fc4c4', '#5d9ea0'), 6, 4, False), small=lambda q: teal_star(20)),
     mini=lambda: teal_star(42, '#2f8e94', '#123f4f'),
     colors=dict(bg='#F8F4E8', alt='#E5EFEF', surface='#FFFFFF', text='#123F4F', muted='#557580', primary='#1E5E6B', on_primary='#FFFFFF', accent='#2F8E94', line='#CFE0DF'),
-    fonts=dict(heading='Marcellus', script='Tangerine', body='Montserrat'), title='script', card='square', photo='arch', tc='#123F4F', credit='#f6f0dc')
+    fonts=dict(heading='Marcellus', script='Tangerine', body='Montserrat'), title='script', card='square', photo='pill', tc='#123F4F', credit='#f6f0dc')
 
 # 14 Damask Biru — garis damask putih di atas biru denim
 def t14():
@@ -304,12 +304,12 @@ def t14():
     return o, T
 add(slug='damask-biru', name='Blue Damask', category='Elegan', tags=['damask', 'biru', 'putih', 'klasik', 'garis'],
     desc='Garis damask dan sulur putih di atas biru denim bertekstur, klasik bergaya Eropa.',
-    bg='#28508f', tile=t14(), panel=('arch', '#f7f9fc', '#28508f'),
+    bg='#28508f', tile=t14(), panel=('pill', '#f7f9fc', '#28508f'),
     hero=lambda q: damask(80, '#9db4dc') + g(damask(40, '#d6e1f2'), 0, 0, 90),
     cluster=mk_cluster(lambda q: damask(56, '#28508f'), lambda q: line_leaf(120, 30, '#7f9cc8', 1.8, 10), small=lambda q: circle(0, 0, 5, '#7f9cc8')),
     mini=lambda: damask(44, '#28508f'),
     colors=dict(bg='#F7F9FC', alt='#E8EEF7', surface='#FFFFFF', text='#1F3F78', muted='#5B6E92', primary='#28508F', on_primary='#FFFFFF', accent='#7F9CC8', line='#CED9EA'),
-    fonts=dict(heading='Cinzel', script='Italianno', body='Cormorant Garamond'), title='script', card='square', photo='arch', tc='#1F3F78', credit='#e8edf5', ck=.9)
+    fonts=dict(heading='Cinzel', script='Italianno', body='Cormorant Garamond'), title='script', card='square', photo='pill', tc='#1F3F78', credit='#e8edf5', ck=.9)
 
 # 15 Sky Blossom — bunga putih di atas biru langit
 def t15():
@@ -320,7 +320,7 @@ def t15():
     return tile(r, 420, items, 25, base=base), 420
 add(slug='sky-blossom', name='Sky Blossom', category='Floral', tags=['biru langit', 'putih', 'bunga', 'segar', 'lembut'],
     desc='Bunga putih berputik kuning dan daun biru di atas biru langit, cerah dan lembut.',
-    bg='#a9cbee', tile=t15(), panel=('arch', '#ffffff', '#2563c8'),
+    bg='#a9cbee', tile=t15(), panel=('pill', '#ffffff', '#2563c8'),
     hero=mk_hero(lambda q: daisy2(70, 8, '#ffffff', '#d9b13a', '#d6e6f7', '#9a7a1a'), lambda q: sprig(120, '#2563c8', 6), small=lambda q: flower(22, 5, 'round', '#ffffff', '#dbe9f8', 1, '#e8c24a', 5)),
     cluster=mk_cluster(lambda q: daisy2(60, 8, '#ffffff', '#d9b13a', '#d6e6f7', '#9a7a1a'), lambda q: sprig(130, '#2563c8', 7), lambda q: sprig(120, '#8cbf6a', 6), small=lambda q: flower(22, 5, 'round', '#ffffff', '#dbe9f8', 1, '#e8c24a', 5)),
     mini=lambda: daisy2(40, 8, '#ffffff', '#d9b13a', '#9fbfe6', '#9a7a1a'),
@@ -358,12 +358,12 @@ def t17():
     return tile(r, 420, items, 20, base=base), 420
 add(slug='teal-cream', name='Teal Cream', category='Elegan', tags=['teal', 'krem', 'bunga', 'vintage', 'gelap'],
     desc='Bunga krem bermahkota mint di atas teal gelap, vintage dan menawan.',
-    bg='#103d3d', tile=t17(), panel=('arch', '#fbf6e6', '#5fae96'),
+    bg='#103d3d', tile=t17(), panel=('pill', '#fbf6e6', '#5fae96'),
     hero=mk_hero(lambda q: tc_flower(74), lambda q: leaf(100, 32, '#5fae96', '#2b6b5e', 1.2)),
     cluster=mk_cluster(lambda q: tc_flower(62), lambda q: leaf(120, 36, '#5fae96', '#2b6b5e', 1.2), small=lambda q: tc_flower(22)),
     mini=lambda: tc_flower(42),
     colors=dict(bg='#FBF6E6', alt='#E6F0EC', surface='#FFFFFF', text='#103D3D', muted='#557571', primary='#155252', on_primary='#FFFFFF', accent='#3E9A80', line='#D7E5DD'),
-    fonts=dict(heading='DM Serif Display', script='Alex Brush', body='Jost'), title='script', card='arch', photo='arch', tc='#103D3D', credit='#f7ecc8')
+    fonts=dict(heading='DM Serif Display', script='Alex Brush', body='Jost'), title='script', card='pill', photo='pill', tc='#103D3D', credit='#f7ecc8')
 
 # 18 Leaf Mosaic — daun teal-abu & taupe di atas beige dengan jaring urat putih
 def t18():
@@ -415,9 +415,9 @@ def t20():
     return tile(r, 440, items, 25, base=base), 440
 add(slug='pink-meadow', name='Pink Meadow', category='Ceria', tags=['ungu', 'pink', 'kuning', 'teal', 'ceria'],
     desc='Bunga ungu besar, kuning, dan merah muda dengan daun teal di atas krem, riang dan penuh warna.',
-    bg='#fbeee6', tile=t20(), panel=('arch', '#ffffff', '#8e3f9c'),
+    bg='#fbeee6', tile=t20(), panel=('pill', '#ffffff', '#8e3f9c'),
     hero=mk_hero(lambda q: big_purple(72), lambda q: leaf(110, 32, '#2a8a82', '#1f6b65', 1.4), small=lambda q: flower(22, 5, 'round', '#f4c430', '#e3a21a', 1, '#f08a2a', 5)),
     cluster=mk_cluster(lambda q: big_purple(60), lambda q: leaf(130, 36, '#2a8a82', '#1f6b65', 1.4), lambda q: mimosa(120, '#f4c430', 16, q.randint(1, 99)), small=lambda q: flower(24, 5, 'heart', '#f2a7c6', '#d9608f', 1, '#f4c430', 5)),
     mini=lambda: big_purple(42),
     colors=dict(bg='#FFF9F5', alt='#F9ECF3', surface='#FFFFFF', text='#5B2466', muted='#86658C', primary='#8E3F9C', on_primary='#FFFFFF', accent='#2A8A82', line='#EED3E3'),
-    fonts=dict(heading='DM Serif Display', script='Sacramento', body='Poppins'), title='script', card='arch', photo='arch', tc='#5B2466', credit='#8E3F9C')
+    fonts=dict(heading='DM Serif Display', script='Sacramento', body='Poppins'), title='script', card='pill', photo='pill', tc='#5B2466', credit='#8E3F9C')

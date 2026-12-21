@@ -22,6 +22,9 @@ def panel(W, H, mobile, shape, fill, stroke, op=.96, inset=8):
     x0, y0 = W / 2 - w / 2, cy - h / 2
     def sh(dx):
         a, b, ww, hh = x0 + dx, y0 + dx, w - 2 * dx, h - 2 * dx
+        if shape == 'pill':
+            r = ww / 2
+            return f'<path d="M{f(a)} {f(b+r)}A{f(r)} {f(r)} 0 0 1 {f(a+ww)} {f(b+r)}V{f(b+hh-r)}A{f(r)} {f(r)} 0 0 1 {f(a)} {f(b+hh-r)}Z"'
         if shape == 'arch':
             r = ww / 2
             return f'<path d="M{f(a)} {f(b+hh)}V{f(b+r)}A{f(r)} {f(r)} 0 0 1 {f(a+ww)} {f(b+r)}V{f(b+hh)}Z"'
@@ -100,11 +103,11 @@ def p1(rnd, W, H, m):
     return o
 add(slug='sogan-parang', name='Sogan Parang Batik', category='Elegan', tags=['batik', 'sogan', 'parang', 'cokelat', 'emas'],
     desc='Motif parang berpadu bunga sogan cokelat-emas, klasik dan berwibawa.', bg='#1b120d', pattern=p1,
-    panel=('arch', '#f6ead2', '#c7782b'),
+    panel=('pill', '#f6ead2', '#c7782b'),
     orn=lambda rnd, W, H, m: corners(W, H, m, bl=gunungan(260), br=gunungan(260), floats=[(flower(34, 8, 'pointed', '#c7782b', '#e3a83f', 1.5, '#1b120d', 6, dots='#e3a83f'), .5, .1, .8)]),
     corner=flower(60, 8, 'pointed', '#c7782b', '#e3a83f', 1.5, '#1b120d', 10, dots='#e3a83f'),
     colors=dict(bg='#F6EBD6', alt='#EBD9B6', surface='#FFF8EA', text='#3B2414', muted='#7A5A3E', primary='#8A4B1C', on_primary='#FFFFFF', accent='#C7782B', line='#E2C58F'),
-    fonts=dict(heading='Cinzel', script='Pinyon Script', body='Cormorant Garamond'), title='script', tc='#3B2414', card='square', photo='arch')
+    fonts=dict(heading='Cinzel', script='Pinyon Script', body='Cormorant Garamond'), title='script', tc='#3B2414', card='square', photo='pill')
 
 # 2 Indigo Bloom
 def p2(rnd, W, H, m):
@@ -137,7 +140,7 @@ add(slug='merak-biru', name='Blue Peacock', category='Elegan', tags=['biru', 'me
                               (flower(22, 5, 'heart', J, '#ffffff', 1.2, '#ffffff', 4), 'float', W * .8, H * .9, 0, 1.2 if m else 1.8)],
     corner=jacob(), corner_s=1.1,
     colors=dict(bg='#FBFBFD', alt='#EEF0F8', surface='#FFFFFF', text='#222A5C', muted='#5B6185', primary='#2A3474', on_primary='#FFFFFF', accent='#2A3474', line='#C9CDE6'),
-    fonts=dict(heading='Cormorant Garamond', script='Alex Brush', body='Jost'), title='script', tc='#222A5C', card='rounded', photo='arch')
+    fonts=dict(heading='Cormorant Garamond', script='Alex Brush', body='Jost'), title='script', tc='#222A5C', card='rounded', photo='pill')
 
 # 4 Mega Mendung Biru
 def p4(rnd, W, H, m):
@@ -156,7 +159,7 @@ add(slug='mega-mendung-biru', name='Blue Mega Mendung', category='Elegan', tags=
                               (cloud(160, 60, ('#c9a227', '#1d2f5e', '#3e5d99'), '#c6d5ea', '#c9a227', 9, 4), 'float', W * .85, H * .18, 0, .8 if m else 1.2)],
     corner=cloud(200, 80, ('#c9a227', '#1d2f5e', '#3e5d99', '#8ea9d1'), '#c6d5ea', '#c9a227', 5, 4), corner_s=.45,
     colors=dict(bg='#F6F0E2', alt='#E9EEF6', surface='#FFFAF0', text='#1D2F5E', muted='#5A6787', primary='#1D2F5E', on_primary='#FFFFFF', accent='#C9A227', line='#E2D3A2'),
-    fonts=dict(heading='Marcellus', script='Parisienne', body='Cormorant Garamond'), title='script', tc='#1D2F5E', card='rounded', photo='arch')
+    fonts=dict(heading='Marcellus', script='Parisienne', body='Cormorant Garamond'), title='script', tc='#1D2F5E', card='rounded', photo='pill')
 
 # 5 Awan Emas
 def p5(rnd, W, H, m):
@@ -193,7 +196,7 @@ def p7(rnd, W, H, m):
                                lambda r: flower(34, 8, 'round', '#f0a21a', '#ffffff', 1.2, '#c0392b', 7, inner='#ffd36b'), lambda r: leaf(60, 20, '#2e9e4f', '#ffffff', 1.2)], 92)
 add(slug='peony-ceria', name='Cheerful Peony', category='Ceria', tags=['warna-warni', 'peony', 'bunga', 'ceria', 'folk'],
     desc='Peony, dahlia, dan bunga warna-warni bergaris putih di atas krem, riang dan meriah.', bg='#efcdb8', pattern=p7,
-    panel=('arch', '#fff7ef', '#d6457a'),
+    panel=('pill', '#fff7ef', '#d6457a'),
     orn=lambda rnd, W, H, m: corners(W, H, m, tl=peony(80) + g(leaf(110, 32, '#2e9e4f', '#ffffff'), 30, 30, 150), br=dahlia(70) + g(leaf(110, 32, '#2e9e4f', '#ffffff'), -40, 30, -150),
                                              floats=[(flower(30, 5, 'pointed', '#e3434f', '#ffffff', 1.2, '#2fb3a6', 5), .86, .14, .9)]),
     corner=peony(70),
@@ -206,12 +209,12 @@ def p8(rnd, W, H, m):
                                lambda r: leaf(80, 26, '#f19a9a', '#d96c6c', 1.3), lambda r: leaf(70, 22, '#9cc98a', '#4f8c5e', 1.2, half='#7fb46f')], 105)
 add(slug='tropical-blush', name='Tropical Blush', category='Floral', tags=['tropis', 'daun', 'pink', 'hijau', 'monstera'],
     desc='Daun monstera, palem, dan daun merah muda bernuansa tropis yang segar.', bg='#fbeef0', pattern=p8,
-    panel=('arch', '#ffffff', '#3f8f6e'),
+    panel=('pill', '#ffffff', '#3f8f6e'),
     orn=lambda rnd, W, H, m: corners(W, H, m, leafy=True, tl=monstera(120, '#3f8f6e', '#2b6e52', '#fbeef0'), tr=palm(130, '#2f8c6d', '#1f6a50'),
                                              bl=leaf(150, 46, '#f19a9a', '#d96c6c', 1.5), br=monstera(120, '#3f8f6e', '#2b6e52', '#fbeef0')),
     corner=monstera(100, '#3f8f6e', '#2b6e52', '#ffffff'),
     colors=dict(bg='#FDF5F6', alt='#EDF5EF', surface='#FFFFFF', text='#2F5D4C', muted='#6A857A', primary='#3F8F6E', on_primary='#FFFFFF', accent='#E98A8A', line='#F5CFCF'),
-    fonts=dict(heading='Cormorant Garamond', script='Great Vibes', body='Jost'), title='script', tc='#2F5D4C', card='rounded', photo='arch')
+    fonts=dict(heading='Cormorant Garamond', script='Great Vibes', body='Jost'), title='script', tc='#2F5D4C', card='rounded', photo='pill')
 
 # 9 Folk Bloom
 def p9(rnd, W, H, m):
@@ -275,7 +278,7 @@ add(slug='daun-hijau', name='Green Leaves', category='Minimalis', tags=['hijau',
                                              bl=leaf(150, 50, '#7cbf3f', '#173b2a', 1.8, half='#a6d65a'), br=leaf(150, 50, '#3f8a4f', '#173b2a', 1.8, half='#5aa04a')),
     corner=leaf(150, 50, '#7cbf3f', '#173b2a', 1.8, half='#a6d65a'),
     colors=dict(bg='#F3F7EA', alt='#E2EDD6', surface='#FFFFFF', text='#1D3B2A', muted='#55705E', primary='#2F6B4A', on_primary='#FFFFFF', accent='#7CBF3F', line='#CFE0BE'),
-    fonts=dict(heading='Lora', script='Alex Brush', body='Jost'), title='script', tc='#1D3B2A', card='rounded', photo='arch')
+    fonts=dict(heading='Lora', script='Alex Brush', body='Jost'), title='script', tc='#1D3B2A', card='rounded', photo='pill')
 
 # 13 Retro Bloom
 def p13(rnd, W, H, m):
@@ -310,7 +313,7 @@ add(slug='blue-leaves', name='Blue Leaves', category='Minimalis', tags=['biru', 
                                              bl=fern(170, '#7fb3e6', 9), br=leaf(160, 54, '#1d4f91', '#cfe3f7', 1.8)),
     corner=leaf(140, 48, '#2f6db5', '#cfe3f7', 1.8),
     colors=dict(bg='#FFFFFF', alt='#EEF5FC', surface='#FFFFFF', text='#1D4F91', muted='#5B7699', primary='#1D4F91', on_primary='#FFFFFF', accent='#E8B84A', line='#CADDF2'),
-    fonts=dict(heading='Josefin Sans', script='Sacramento', body='Josefin Sans'), title='script', tc='#1D4F91', card='rounded', photo='arch')
+    fonts=dict(heading='Josefin Sans', script='Sacramento', body='Josefin Sans'), title='script', tc='#1D4F91', card='rounded', photo='pill')
 
 # 15 Autumn Pastel
 AP = ['#f26b4f', '#f7c548', '#f4a582', '#7fc8b8', '#b9d36c', '#f08e8e', '#2fae9b']
@@ -321,12 +324,12 @@ def p15(rnd, W, H, m):
     return o
 add(slug='autumn-pastel', name='Autumn Pastel', category='Ceria', tags=['daun', 'pastel', 'warna-warni', 'musim gugur', 'segar'],
     desc='Daun pastel warna-warni bergaris halus dengan buah beri kecil, lembut dan ceria.', bg='#f6f8ee', pattern=p15,
-    panel=('arch', '#fffdf6', '#f26b4f'),
+    panel=('pill', '#fffdf6', '#f26b4f'),
     orn=lambda rnd, W, H, m: corners(W, H, m, leafy=True, tl=leaf(150, 48, '#f26b4f', '#4a2a1f', 1.6), tr=leaf(130, 42, '#7fc8b8', '#4a2a1f', 1.6),
                                              bl=leaf(140, 46, '#f7c548', '#4a2a1f', 1.6), br=leaf(150, 48, '#2fae9b', '#4a2a1f', 1.6)),
     corner=leaf(140, 46, '#f26b4f', '#4a2a1f', 1.6),
     colors=dict(bg='#FBFCF5', alt='#EEF5E4', surface='#FFFFFF', text='#8A3324', muted='#8C6A5E', primary='#E25A3F', on_primary='#FFFFFF', accent='#2FAE9B', line='#F4D2C2'),
-    fonts=dict(heading='Lora', script='Dancing Script', body='Quicksand'), title='script', tc='#8A3324', card='rounded', photo='arch')
+    fonts=dict(heading='Lora', script='Dancing Script', body='Quicksand'), title='script', tc='#8A3324', card='rounded', photo='pill')
 
 # 16 Botanical Cream
 BC = ['#9ccc3d', '#3f9b5a', '#1f6f9c', '#5a5bb5', '#f2b33d', '#2fb5a0']
@@ -343,7 +346,7 @@ add(slug='botanical-cream', name='Botanical Cream', category='Floral', tags=['da
                                              floats=[(flower(22, 5, 'round', '#f28a4b', '#c4612a', 1, '#f7c948', 5), .84, .16, .9)]),
     corner=fern(160, '#3f9b5a', 10),
     colors=dict(bg='#FCF8E6', alt='#F2EED2', surface='#FFFFFF', text='#2F4A2C', muted='#677561', primary='#3F9B5A', on_primary='#FFFFFF', accent='#F28A4B', line='#E3DDB4'),
-    fonts=dict(heading='Cormorant Garamond', script='Great Vibes', body='Quicksand'), title='script', tc='#2F4A2C', card='rounded', photo='arch')
+    fonts=dict(heading='Cormorant Garamond', script='Great Vibes', body='Quicksand'), title='script', tc='#2F4A2C', card='rounded', photo='pill')
 
 # 17 Paisley Navy
 def p17(rnd, W, H, m):
@@ -353,12 +356,12 @@ def p17(rnd, W, H, m):
     return o
 add(slug='paisley-navy', name='Paisley Navy', category='Elegan', tags=['paisley', 'navy', 'tosca', 'klasik', 'mewah'],
     desc='Paisley gading dan tosca dengan sulur daun di atas biru tua, klasik dan mewah.', bg='#13265a', pattern=p17,
-    panel=('arch', '#f7f2e6', '#c39a5a'),
+    panel=('pill', '#f7f2e6', '#c39a5a'),
     orn=lambda rnd, W, H, m: corners(W, H, m, bl=paisley(170), br=g(paisley(170), 0, 0, 0, (-1, 1)), tl=fern(160, '#4cb5c9', 10),
                                              floats=[(flower(26, 6, 'round', '#4cb5c9', '#e9e3d4', 1.2, '#c39a5a', 6), .84, .14, .9)]),
     corner=paisley(150),
     colors=dict(bg='#F7F2E6', alt='#E8EEF6', surface='#FFFFFF', text='#13265A', muted='#56638A', primary='#13265A', on_primary='#FFFFFF', accent='#C39A5A', line='#DCCBA6'),
-    fonts=dict(heading='Cinzel', script='Pinyon Script', body='Cormorant Garamond'), title='script', tc='#13265A', card='square', photo='arch')
+    fonts=dict(heading='Cinzel', script='Pinyon Script', body='Cormorant Garamond'), title='script', tc='#13265A', card='square', photo='pill')
 
 # 18 Seigaiha Biru
 def p18(rnd, W, H, m):

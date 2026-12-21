@@ -1,4 +1,4 @@
-# samawa.com — Jasa Undangan Digital
+# samawa.id — Jasa Undangan Digital
 
 Website pemesanan undangan pernikahan digital, dibangun dengan Laravel 12 (PHP 8.2+). Tanpa build frontend (tanpa npm/Vite), jadi bisa dipasang di shared hosting.
 
