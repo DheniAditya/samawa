@@ -2,15 +2,21 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<link rel="icon" href="{{ asset('favicon.svg') }}?v=2" type="image/svg+xml"><link rel="alternate icon" href="{{ asset('favicon.ico') }}?v=2"><link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
+<link rel="icon" href="{{ asset('favicon.svg') }}?v=3" type="image/svg+xml"><link rel="alternate icon" href="{{ asset('favicon.ico') }}?v=3"><link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}?v=3">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>@yield('title', config('samawa.brand').' · Jasa Undangan Digital')</title>
 <meta name="description" content="@yield('description', 'Undangan pernikahan digital siap pakai mulai Rp100rb. Pilih desain, isi data, revisi gratis, langsung dibagikan.')">
 @hasSection('noindex')<meta name="robots" content="noindex, nofollow">@endif
 <meta name="theme-color" content="#0B2246">
+<link rel="manifest" href="{{ asset('site.webmanifest') }}">
+<meta property="og:site_name" content="samawa.id">
+<meta property="og:title" content="@yield('title', config('samawa.brand').' · Jasa Undangan Digital')">
+<meta property="og:description" content="@yield('description', 'Undangan pernikahan digital siap pakai mulai Rp100rb. Pilih desain, isi data, revisi gratis, langsung dibagikan.')">
+<meta property="og:image" content="{{ asset('img/brand/og-image.png') }}">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=7">
+<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=8">
 @stack('head')
 </head>
 <body>
