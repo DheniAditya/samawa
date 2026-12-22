@@ -22,3 +22,11 @@ python3 build_brand.py paths.txt <folder_font> <folder_keluaran>
 | `og-image.png` | gambar pratinjau tautan halaman situs (1200×630) |
 
 Warna: Navy Shafwah `#0B2246`, Emas Cincin `#C9A25B`, Emas Tua `#B48A3C` (".id" di latar terang), Krem `#F7F4EE`.
+
+## Paket logo (`paket/`)
+
+Paket siap pakai untuk media sosial, cetak, dan vendor. Tidak dipakai langsung oleh situs (situs memakai `public/img/brand/`).
+
+- `papan/`: papan presentasi berlabel (logo utama, latar gelap, bertumpuk, lencana bundar, satu warna, ikon aplikasi, panduan logo).
+- `png/`: PNG besar tanpa label, kebanyakan berlatar transparan, plus `foto-profil-instagram.png`.
+- `svg/`: vektor, teks sudah menjadi path.
