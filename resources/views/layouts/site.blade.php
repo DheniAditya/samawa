@@ -34,7 +34,11 @@
 @yield('content')
 <footer class="site-foot">
     <div class="container">
-        <span>© {{ date('Y') }} {{ config('samawa.brand') }} · Jasa undangan digital<br>All photos by <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a></span>
+        <span>© {{ date('Y') }} {{ config('samawa.brand') }} · Jasa undangan digital<br>All photos by <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>
+        @if(config('samawa.instagram'))
+        <br>Instagram: <a href="{{ config('samawa.instagram') }}" target="_blank" rel="noopener">&#64;{{ basename(rtrim(config('samawa.instagram'), '/')) }}</a>
+        @endif
+        </span>
     </div>
 </footer>
 @unless(View::hasSection('noindex'))

@@ -7,15 +7,19 @@ return [
     // Nomor WhatsApp admin (format internasional tanpa +), dipakai untuk tombol konsultasi.
     'admin_wa' => env('SAMAWA_ADMIN_WA', '6285198215605'),
 
+    // Akun Instagram samawa (URL lengkap), tampil di footer situs. Kosongkan di .env untuk menyembunyikan.
+    'instagram' => env('SAMAWA_INSTAGRAM', 'https://www.instagram.com/samawa_invitation/'),
+
     // Lagu contoh (YouTube) khusus demo/pratinjau katalog. Undangan klien hanya memakai lagu yang diisi klien.
     'default_music' => env('SAMAWA_DEFAULT_MUSIC', 'https://youtu.be/C_xWWQd2zbY'),
 
     // Rekening tujuan pembayaran DP & pelunasan.
     // Nilai placeholder lama di .env (0000000000 / "Nama Pemilik…") diabaikan agar rekening asli tetap tampil.
+    // Rekening lama 7254527372 juga diabaikan (diganti 22 Des 2026).
     'bank_accounts' => [
         [
             'bank' => env('SAMAWA_BANK_1') ?: 'BSI',
-            'number' => (($n = (string) env('SAMAWA_BANK_1_NO', '')) !== '' && trim($n, '0') !== '') ? $n : '7254527372',
+            'number' => (($n = (string) env('SAMAWA_BANK_1_NO', '')) !== '' && trim($n, '0') !== '' && trim($n) !== '7254527372') ? $n : '7202954884',
             'name' => (($nm = (string) env('SAMAWA_BANK_1_NAME', '')) !== '' && ! str_starts_with($nm, 'Nama Pemilik')) ? $nm : 'Deni Aditya Warman',
         ],
     ],
