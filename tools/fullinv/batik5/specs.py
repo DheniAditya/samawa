@@ -6,6 +6,16 @@ from motifs5 import (f, g, path, circle, P, bleaf, sekar, sprig, kawung_tile, ka
 
 SPECS = []
 
+# 22 Des 2026: ornamen besar jadi elemen hidup. Saat build.py mengisi LIVE = [], baris motif terdepan
+# tidak dicetak ke latar tetapi dikumpulkan di sini: (tepi, baris, x, y, svg).
+LIVE = None
+
+
+def taruh(svg, up, row, rows, x, y):
+    if LIVE is not None and row >= rows - (1 if up else 2):
+        LIVE.append(('atas' if up else 'bawah', row, x, y, svg)); return ''
+    return svg
+
 
 def add(**k):
     SPECS.append(k)
@@ -42,7 +52,7 @@ def hamparan(rnd, W, y, depth, k, items, up=False, ground=None, rows=4, step=36,
         for i in range(n):
             x = i * W / (n - 3) + rnd.uniform(-14, 14) - 30
             dy = row * depth * (.85 / rows) + rnd.uniform(0, depth * .14)
-            s += g(rnd.choice(items)(rnd), x, y + sg * dy, rnd.uniform(0, 360), rnd.uniform(1.0, 1.3) * (1 - row * .1))
+            s += taruh(g(rnd.choice(items)(rnd), x, y + sg * dy, rnd.uniform(0, 360), rnd.uniform(1.0, 1.3) * (1 - row * .1)), up, row, rows, x, y + sg * dy)
     for i in range(int(W / 34)):
         x = rnd.uniform(0, W)
         yy = y + sg * depth * rnd.uniform(.95, 1.3)
@@ -306,7 +316,7 @@ def bk_border(rnd, W, y, depth, k, up=False):
             x = i * W / (n - 3) + rnd.uniform(-14, 14) - 30
             dy = row * depth * .26 + rnd.uniform(0, depth * .16)
             yy = y - dy if not up else y + dy
-            s += g(rnd.choice(bk_items(k))(rnd), x, yy, rnd.uniform(0, 360), rnd.uniform(1.0, 1.35) * (1 - row * .12))
+            s += taruh(g(rnd.choice(bk_items(k))(rnd), x, yy, rnd.uniform(0, 360), rnd.uniform(1.0, 1.35) * (1 - row * .12)), up, row, 4, x, yy)
     # percikan titik & daisy di tepi dalam
     for i in range(int(W / 30)):
         x = rnd.uniform(0, W)
@@ -495,7 +505,7 @@ def ks_border(rnd, W, y, depth, k):
         for i in range(n):
             x = i * W / (n - 3) + rnd.uniform(-16, 16) - 30
             yy = y - row * depth * .26 - rnd.uniform(0, depth * .14)
-            s += g(rnd.choice(ks_items(k))(rnd), x, yy, rnd.uniform(0, 360), rnd.uniform(.9, 1.2) * (1 - row * .12))
+            s += taruh(g(rnd.choice(ks_items(k))(rnd), x, yy, rnd.uniform(0, 360), rnd.uniform(.9, 1.2) * (1 - row * .12)), False, row, 4, x, yy)
     for i in range(int(W / (90 * k)) + 1):
         x = i * 90 * k + rnd.uniform(0, 40)
         s += g(ks_spray(rnd, k * .9), x, y - depth * rnd.uniform(.95, 1.15), rnd.uniform(-20, 20))

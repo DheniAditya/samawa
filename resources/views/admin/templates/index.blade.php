@@ -14,7 +14,7 @@
             </div>
             <div class="tadmin-body">
                 <div class="toolbar" style="justify-content:space-between"><b>{{ $t->name }}</b><span class="tag">{{ $t->category }}</span></div>
-                <span class="small muted">{{ $t->active_count }} undangan tayang @if($t->orn_path)· <span class="tag">ornamen hidup</span>@endif</span>
+                <span class="small muted">No. {{ $t->sort }} · {{ $t->active_count }} undangan tayang @if($t->orn_path)· <span class="tag">ornamen hidup</span>@endif</span>
                 @if($t->tagList())<span class="small" style="color:var(--sec-text)">{{ collect($t->tagList())->map(fn ($x) => '#'.$x)->implode(' ') }}</span>@endif
                 <div class="tadmin-actions">
                     <a class="btn btn-ghost btn-sm" href="{{ route('template.demo', $t) }}" target="_blank">Demo</a>

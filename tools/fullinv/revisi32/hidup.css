@@ -1,0 +1,14 @@
+.orn{transform-box:view-box;animation-fill-mode:both}
+.orn-sway-l{animation:o-in 1s ease-out both,o-sl 5.5s ease-in-out infinite alternate}
+.orn-sway-r{animation:o-in 1s ease-out both,o-sr 6.2s ease-in-out infinite alternate}
+.orn-swing{animation:o-in 1s ease-out both,o-sw 5s ease-in-out infinite alternate}
+.orn-breathe{animation:o-in 1s ease-out both,o-br 5.5s ease-in-out infinite alternate}
+.orn-float{animation:o-in 1s ease-out both,o-fl 5s ease-in-out infinite alternate}
+.orn-still{animation:o-in 1s ease-out both}
+@keyframes o-in{from{opacity:0}to{opacity:1}}
+@keyframes o-sl{from{transform:rotate(-2.4deg)}to{transform:rotate(2.4deg)}}
+@keyframes o-sr{from{transform:rotate(2.4deg)}to{transform:rotate(-2.4deg)}}
+@keyframes o-sw{from{transform:rotate(-3.2deg)}to{transform:rotate(3.2deg)}}
+@keyframes o-br{from{transform:scale(1) rotate(-1.6deg)}to{transform:scale(1.05) rotate(1.6deg)}}
+@keyframes o-fl{from{transform:translate(-3px,0)}to{transform:translate(4px,-8px)}}
+@media (prefers-reduced-motion:reduce){.orn{animation:none!important}}

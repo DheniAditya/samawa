@@ -18,8 +18,14 @@ class DatabaseSeeder extends Seeder
 
         $this->call(PackageSeeder::class);
 
+        // Desain yang sudah ada mempertahankan nomor urut yang diatur di admin
+        $existing = Template::pluck('id', 'slug');
         foreach (json_decode(file_get_contents(__DIR__.'/data/templates.json'), true) as $t) {
+            if ($existing->has($t['slug'])) {
+                unset($t['sort']);
+            }
             Template::updateOrCreate(['slug' => $t['slug']], $t);
         }
+        Template::renumber();
     }
 }

@@ -17,3 +17,5 @@ Komposisi cover kelimanya sama (permintaan Deni): cover lapang tanpa panel, teks
 - `build.py`, `render.py`, `install.py` — sama dengan `../bunga4/` (layout & isi section memakai ulang `../bunga4/layout.py` dan `sections.py`).
 
 Jalankan dari folder ini: `python3 build.py` (→ `out/<Nama>-Desktop.svg`, `-Mobile.svg`, aset per slug), lalu `python3 install.py` (render aset, salin ke `public/templates/<slug>/`, tulis `templates.json`), lalu `php artisan db:seed`.
+
+**22 Des 2026:** motif besar baris terdepan (hamparan bawah & untaian atas) tidak lagi dicetak ke `bg`, tetapi jadi ornamen hidup di `orn.svg` (`specs.LIVE`, `build.py`, `hidup.css`).

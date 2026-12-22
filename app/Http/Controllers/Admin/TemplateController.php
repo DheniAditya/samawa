@@ -146,7 +146,7 @@ class TemplateController extends Controller
             'category' => 'required|string|max:40',
             'description' => 'nullable|string|max:300',
             'tags' => 'nullable|string|max:300',
-            'sort' => 'nullable|integer',
+            'sort' => 'nullable|integer|min:1',
             'theme.colors.*' => ['required', $hex],
             'theme.fonts.heading' => 'required|string|max:60',
             'theme.fonts.script' => 'required|string|max:60',
@@ -209,7 +209,7 @@ class TemplateController extends Controller
 
         $data = [
             'name' => $v['name'], 'category' => $v['category'], 'description' => $v['description'] ?? null,
-            'sort' => $v['sort'] ?? $template->sort, 'theme' => $theme, 'is_active' => $request->boolean('is_active'),
+            'theme' => $theme, 'is_active' => $request->boolean('is_active'),
             'tags' => Template::parseTags($v['tags'] ?? ''),
         ];
         if ($f = $request->file('cover_file')) {
@@ -235,6 +235,13 @@ class TemplateController extends Controller
         }
         $template->update($data);
 
+        // Nomor urut: desain yang tertimpa digeser, jadi tidak ada nomor ganda
+        if (! empty($v['sort']) && (int) $v['sort'] !== (int) $template->sort) {
+            $no = $template->moveTo((int) $v['sort']);
+
+            return back()->with('ok', "Template disimpan. Sekarang di urutan $no, desain lain otomatis bergeser.");
+        }
+
         return back()->with('ok', 'Template disimpan.');
     }
 
@@ -251,6 +258,7 @@ class TemplateController extends Controller
         }
         $name = $template->name;
         $template->delete();
+        Template::renumber();
 
         return redirect()->route('admin.templates.index')->with('ok', "Template $name dihapus.");
     }

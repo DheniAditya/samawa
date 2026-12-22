@@ -27,7 +27,7 @@
         <div class="field"><label>Deskripsi</label><textarea class="input" name="description" rows="2">{{ old('description', $t->description) }}</textarea></div>
         <div class="field"><label>Hashtag</label><input class="input" name="tags" value="{{ old('tags', collect($t->tagList())->map(fn ($x) => '#'.$x)->implode(' ')) }}" placeholder="#floral #islami #pastel"><span class="hint">Pisahkan dengan spasi. Dipakai untuk pencarian dan filter di katalog.</span></div>
         <div class="form-grid two">
-            <div class="field"><label>Urutan di katalog</label><input class="input" type="number" name="sort" value="{{ $t->sort }}"></div>
+            <div class="field"><label>Urutan di katalog</label><input class="input" type="number" min="1" name="sort" value="{{ $t->sort }}"><span class="hint">Desain yang nomornya tertimpa otomatis bergeser, jadi tidak ada nomor ganda.</span></div>
             <label class="check" style="align-self:end"><input type="checkbox" name="is_active" value="1" @checked($t->is_active)> Tampil di katalog</label>
         </div>
     </div>

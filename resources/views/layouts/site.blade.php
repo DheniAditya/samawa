@@ -34,7 +34,7 @@
 @yield('content')
 <footer class="site-foot">
     <div class="container">
-        <span>© {{ date('Y') }} {{ config('samawa.brand') }} · Jasa undangan digital</span>
+        <span>© {{ date('Y') }} {{ config('samawa.brand') }} · Jasa undangan digital<br>All photos by <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a></span>
     </div>
 </footer>
 @unless(View::hasSection('noindex'))

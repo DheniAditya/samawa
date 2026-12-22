@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Facades\DB;
 
 class Template extends Model
 {
@@ -18,6 +19,35 @@ class Template extends Model
     public function orders()
     {
         return $this->hasMany(Order::class);
+    }
+
+    /** Rapikan nomor urut katalog jadi 1, 2, 3, … tanpa ganda. Bila ada nomor kembar, yang terakhir diubah didahulukan. */
+    public static function renumber(): void
+    {
+        $rows = static::query()->orderBy('sort')->orderByDesc('updated_at')->orderBy('id')->get(['id', 'sort']);
+        foreach ($rows as $i => $t) {
+            if ((int) $t->sort !== $i + 1) {
+                static::whereKey($t->id)->toBase()->update(['sort' => $i + 1]);
+            }
+        }
+    }
+
+    /** Pindahkan desain ke nomor urut tertentu; desain yang tertimpa dan sesudahnya bergeser. Mengembalikan nomor akhirnya. */
+    public function moveTo(int $position): int
+    {
+        return DB::transaction(function () use ($position) {
+            static::renumber();
+            $ids = static::query()->whereKeyNot($this->id)->orderBy('sort')->pluck('id')->all();
+            $position = max(1, min($position, count($ids) + 1));
+            array_splice($ids, $position - 1, 0, [$this->id]);
+            foreach ($ids as $i => $id) {
+                static::whereKey($id)->where('sort', '!=', $i + 1)->toBase()->update(['sort' => $i + 1]);
+            }
+            $this->sort = $position;
+            $this->syncOriginalAttribute('sort');
+
+            return $position;
+        });
     }
 
     public function hasLiveOrnaments(): bool

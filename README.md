@@ -77,6 +77,10 @@ Aturan lain (potongan aset, daftar section, kategori) ada di `config/samawa.php`
 
 Unggahan klien disimpan di `public/uploads` (tidak perlu `storage:link`).
 
+## Nomor urut katalog
+
+Ubah di Admin → Template → Edit tema → *Urutan di katalog*. Desain yang nomornya tertimpa otomatis bergeser (`Template::moveTo()`), jadi nomor selalu 1, 2, 3, … tanpa ganda. `php artisan db:seed` tidak lagi menimpa urutan yang diatur di admin.
+
 ## Menambah desain baru
 
 Admin → Template → **Add template**. Format yang disarankan: **SVG** (lebar 1440, versi desktop cukup; tampilan HP disesuaikan otomatis).
