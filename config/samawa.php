@@ -15,11 +15,11 @@ return [
 
     // Rekening tujuan pembayaran DP & pelunasan.
     // Nilai placeholder lama di .env (0000000000 / "Nama Pemilik…") diabaikan agar rekening asli tetap tampil.
-    // Rekening lama 7254527372 juga diabaikan (diganti 22 Des 2026).
+    // Nomor 7202954884 (sempat dipakai 22 Des 2026) juga diabaikan.
     'bank_accounts' => [
         [
             'bank' => env('SAMAWA_BANK_1') ?: 'BSI',
-            'number' => (($n = (string) env('SAMAWA_BANK_1_NO', '')) !== '' && trim($n, '0') !== '' && trim($n) !== '7254527372') ? $n : '7202954884',
+            'number' => (($n = (string) env('SAMAWA_BANK_1_NO', '')) !== '' && trim($n, '0') !== '' && trim($n) !== '7202954884') ? $n : '7254527372',
             'name' => (($nm = (string) env('SAMAWA_BANK_1_NAME', '')) !== '' && ! str_starts_with($nm, 'Nama Pemilik')) ? $nm : 'Deni Aditya Warman',
         ],
     ],
