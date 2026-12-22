@@ -18,11 +18,11 @@
             <span>{{ $n1 }}</span><span class="amp">&amp;</span><span>{{ $n2 }}</span>
         </h1>
         @php $akad = $order->akadEvent(); @endphp
-        @if($akad && (! empty($akad['tanggal']) || ! empty($akad['tempat'])))
+        @if($akad && (! empty($akad['tanggal']) || ! empty($akad['kota'])))
             <p class="cover-date">
                 <span class="cover-date-label">{{ str_contains(mb_strtolower($akad['nama'] ?? ''), 'akad') ? $akad['nama'] : 'Akad Nikah' }}</span>
                 @if(! empty($akad['tanggal']))<span class="cover-date-val">{{ Fmt::date($akad['tanggal'], 'd m Y') }}</span>@endif
-                @if(! empty($akad['tempat']))<span class="cover-date-place">{{ $akad['tempat'] }}</span>@endif
+                @if(! empty($akad['kota']))<span class="cover-date-place">{{ $akad['kota'] }}</span>@endif
             </p>
         @endif
         @unless($mode === 'print')

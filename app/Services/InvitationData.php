@@ -22,6 +22,7 @@ class InvitationData
             'data.mempelai.wanita.nama' => 'nullable|string|max:120',
             'data.mempelai.pria.nama' => 'nullable|string|max:120',
             'data.acara.*.tanggal' => 'nullable|date',
+            'data.acara.*.kota' => 'nullable|string|max:60',
             'data.musik.youtube' => 'nullable|string|max:300',
             'slug' => ['nullable', 'regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/', 'max:60',
                 Rule::unique('orders', 'slug')->ignore($order->id), Rule::notIn(Order::reservedSlugs())],

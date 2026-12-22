@@ -5,7 +5,7 @@
     // $live: tampilkan latar + ornamen hidup versi HP (dipakai mockup HP di hero), posisi sama seperti undangan di HP
     $live = ($live ?? false) && $t->orn_m_path && $t->bg_m_path;
     $left = ! $hasM && ($cv['layout'] ?? 'center') === 'left';
-    $akad = \App\Models\Order::demoAkad(); // tanggal & tempat akad contoh, sama dengan demo undangan
+    $akad = \App\Models\Order::demoAkad(); // tanggal & kota akad contoh, sama dengan demo undangan
     $bd = ($cv['backdrop'] ?? '') ?: ($left ? ($th['colors']['bg'] ?? '#fff') : 'transparent');
 @endphp
 <div class="tcard-img tthumb {{ $left ? 'is-left' : '' }} {{ ($cv['overlay'] ?? '') === 'dark' ? 'is-darkov' : '' }}"
@@ -16,5 +16,5 @@
     @else
         <img src="{{ asset($t->thumb_path) }}" alt="Desain {{ $t->name }}" loading="lazy">
     @endif
-    <div class="tthumb-text" aria-hidden="true"><small>The Wedding of</small><b>Anindya</b><i>&amp;</i><b>Raka</b><span class="tthumb-akad"><em>{{ \App\Support\Fmt::date($akad['tanggal'], 'd m Y') }}</em>{{ $akad['tempat'] }}</span></div>
+    <div class="tthumb-text" aria-hidden="true"><small>The Wedding of</small><b>Anindya</b><i>&amp;</i><b>Raka</b><span class="tthumb-akad"><em>{{ \App\Support\Fmt::date($akad['tanggal'], 'd m Y') }}</em>{{ $akad['kota'] }}</span></div>
 </div>

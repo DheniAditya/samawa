@@ -256,8 +256,8 @@ class Order extends Model
                 'pria' => ['nama' => '', 'panggilan' => '', 'ayah' => '', 'ibu' => '', 'anak_ke' => '', 'instagram' => '', 'foto' => null],
             ],
             'acara' => [
-                ['nama' => 'Akad Nikah', 'tanggal' => '', 'mulai' => '', 'selesai' => '', 'tempat' => '', 'alamat' => '', 'maps' => ''],
-                ['nama' => 'Resepsi', 'tanggal' => '', 'mulai' => '', 'selesai' => '', 'tempat' => '', 'alamat' => '', 'maps' => ''],
+                ['nama' => 'Akad Nikah', 'tanggal' => '', 'mulai' => '', 'selesai' => '', 'tempat' => '', 'kota' => '', 'alamat' => '', 'maps' => ''],
+                ['nama' => 'Resepsi', 'tanggal' => '', 'mulai' => '', 'selesai' => '', 'tempat' => '', 'kota' => '', 'alamat' => '', 'maps' => ''],
             ],
             'story' => [],
             'galeri' => [],
@@ -298,8 +298,8 @@ class Order extends Model
                 'pria' => ['nama' => 'Raka Pratama Santoso', 'panggilan' => 'Raka', 'ayah' => 'Bapak Agus Santoso', 'ibu' => 'Ibu Dewi Lestari', 'anak_ke' => 'Putra kedua', 'instagram' => '', 'foto' => $ph['pria']],
             ],
             'acara' => [
-                ['nama' => 'Akad Nikah', 'tanggal' => now()->addMonths(2)->format('Y-m-d'), 'mulai' => '08:00', 'selesai' => '10:00', 'tempat' => 'Masjid Al-Hikmah', 'alamat' => 'Jl. Melati No. 12, Banjarsari, Surakarta', 'maps' => 'https://maps.google.com/?q=Surakarta'],
-                ['nama' => 'Resepsi', 'tanggal' => now()->addMonths(2)->format('Y-m-d'), 'mulai' => '11:00', 'selesai' => '14:00', 'tempat' => 'Gedung Graha Mawar', 'alamat' => 'Jl. Anggrek No. 8, Surakarta', 'maps' => 'https://maps.google.com/?q=Surakarta'],
+                ['nama' => 'Akad Nikah', 'tanggal' => now()->addMonths(2)->format('Y-m-d'), 'mulai' => '08:00', 'selesai' => '10:00', 'tempat' => 'Masjid Al-Hikmah', 'kota' => 'Surakarta', 'alamat' => 'Jl. Melati No. 12, Banjarsari, Surakarta', 'maps' => 'https://maps.google.com/?q=Surakarta'],
+                ['nama' => 'Resepsi', 'tanggal' => now()->addMonths(2)->format('Y-m-d'), 'mulai' => '11:00', 'selesai' => '14:00', 'tempat' => 'Gedung Graha Mawar', 'kota' => 'Surakarta', 'alamat' => 'Jl. Anggrek No. 8, Surakarta', 'maps' => 'https://maps.google.com/?q=Surakarta'],
             ],
             'story' => [
                 ['waktu' => '2019', 'judul' => 'Awal Bertemu', 'isi' => 'Kami pertama kali bertemu di sebuah kegiatan kampus di Surakarta.'],
