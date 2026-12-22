@@ -96,7 +96,7 @@
         <div class="empty-search card" id="emptySearch" hidden>
             <h3 style="margin:0 0 6px">Desain yang kamu cari belum ada</h3>
             <p class="muted" style="margin:0 0 14px">Tidak masalah. Ceritakan desain impianmu dan kami buatkan khusus lewat Full Custom.</p>
-            <div class="toolbar"><a class="btn btn-primary" href="#full-custom">Coba Full Custom</a><a class="btn btn-ghost" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin Sakinah Invitation, saya mencari desain undangan: ') }}">Tanya admin</a></div>
+            <div class="toolbar"><a class="btn btn-primary" href="#full-custom">Coba Full Custom</a><a class="btn btn-ghost" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin shafwah, saya mencari desain undangan: ') }}">Tanya admin</a></div>
         </div>
     </div>
 </section>
@@ -108,7 +108,7 @@
         <div class="steps steps-5">
             <div class="step"><h3>Pilih desain & paket</h3><p>Pilih desain di katalog, lalu tentukan paket dan section yang ingin ditampilkan.</p></div>
             <div class="step step-wa"><h3>Order</h3><p>Klik order via website atau lewat chat admin. Free konsultasi hingga jadi.</p>
-                <a class="btn btn-success btn-sm" style="margin-top:12px" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin Sakinah Invitation, saya ingin memesan undangan digital.') }}">Chat Admin</a></div>
+                <a class="btn btn-success btn-sm" style="margin-top:12px" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin shafwah, saya ingin memesan undangan digital.') }}">Chat Admin</a></div>
             <div class="step"><h3>Bayar DP minimal {{ config('samawa.dp_percent') }}%</h3><p>Unggah bukti pembayaran di halaman pesanan atau chat admin.</p></div>
             <div class="step"><h3>Kirim data lalu review</h3><p>Isi nama, tanggal, lokasi, foto, dan lagu. Lihat preview, revisi jika diperlukan.</p></div>
             <div class="step"><h3>Pelunasan</h3><p>Unggah bukti pelunasan di halaman pesanan atau chat admin. Link undangan siap dibagikan.</p></div>
@@ -169,7 +169,7 @@
                 </ol>
                 <div class="toolbar" style="margin-top:20px">
                     <a class="btn btn-primary" href="{{ route('custom.create') }}">Kirim referensi</a>
-                    <a class="btn btn-success" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin Sakinah Invitation, saya ingin konsultasi undangan Full Custom.') }}">Konsultasi via WhatsApp</a>
+                    <a class="btn btn-success" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin shafwah, saya ingin konsultasi undangan Full Custom.') }}">Konsultasi via WhatsApp</a>
                 </div>
             </div>
             <div>@include('public._estimator')</div>
@@ -273,7 +273,7 @@
     if (!current) return;
     var p = pkg(), url = current.dataset.demo + '?paket=' + (p ? p.value : 'gold');
     frame.src = url; document.getElementById('pvOpen').href = url;
-    var msg = 'Halo admin Sakinah Invitation, saya tertarik dengan desain ' + current.dataset.name + ' paket ' + (p ? p.dataset.name + ' (' + p.dataset.price + ')' : '') + '. Bisa dibantu prosesnya?';
+    var msg = 'Halo admin shafwah, saya tertarik dengan desain ' + current.dataset.name + ' paket ' + (p ? p.dataset.name + ' (' + p.dataset.price + ')' : '') + '. Bisa dibantu prosesnya?';
     document.getElementById('pvWa').href = waBase + '?text=' + encodeURIComponent(msg);
   }
   cards.forEach(function (k) { if (k.dataset.cat === '*') return; k.addEventListener('click', function () {

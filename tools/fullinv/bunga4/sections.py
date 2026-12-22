@@ -365,7 +365,7 @@ def terimakasih(doc):
         inner2 += doc.rect(doc.cx - vw / 2, yy + 14, vw, vh, 12, '#141414')
         inner2 += circle(doc.cx, yy + 14 + vh / 2, 26, '#ff0033') + path(f'M{f(doc.cx-8)} {f(yy+14+vh/2-11)}l19 11-19 11z', '#ffffff')
         yy += 14 + vh + 40
-        t += doc.T('Undangan digital oleh Sakinah Invitation', doc.cx, yy, 12, 'body', p['muted'])
+        t += doc.T('Undangan digital oleh shafwah.id', doc.cx, yy, 12, 'body', p['muted'])
         h = yy - y + ({'oval': 80, 'circle': 60, 'pill': w / 2 - 20}.get(kind, 34) if panel else 10)
         if panel:
             _, fill, stroke = panel

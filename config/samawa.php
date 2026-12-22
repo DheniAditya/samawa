@@ -2,8 +2,8 @@
 
 return [
 
-    // Nama merek yang tampil di situs. Nilai lama di .env (samawa.id / samawa.com) diabaikan.
-    'brand' => (($b = trim((string) env('SAMAWA_BRAND', ''))) !== '' && ! str_starts_with(strtolower($b), 'samawa')) ? $b : 'Sakinah Invitation',
+    // Nama merek yang tampil di situs. Nama lama di .env (samawa… / sakinah…) diabaikan.
+    'brand' => (($b = trim((string) env('SAMAWA_BRAND', ''))) !== '' && ! preg_match('/^(samawa|sakinah)/i', $b)) ? $b : 'shafwah.id',
 
     // Nomor WhatsApp admin (format internasional tanpa +), dipakai untuk tombol konsultasi.
     'admin_wa' => env('SAMAWA_ADMIN_WA', '6285198215605'),

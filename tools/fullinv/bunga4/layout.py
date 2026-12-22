@@ -260,5 +260,5 @@ class Doc:
                 + ''.join(self.defs))
         H = self.y
         return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.W}" height="{f(float(H))}" viewBox="0 0 {self.W} {f(float(H))}">'
-                f'<title>{esc(sp["name"])} – undangan digital Sakinah Invitation ({"HP" if self.m else "laptop"})</title>'
+                f'<title>{esc(sp["name"])} – undangan digital shafwah.id ({"HP" if self.m else "laptop"})</title>'
                 f'<style><![CDATA[{css}]]></style><defs>{defs}</defs>' + ''.join(self.out) + '</svg>')

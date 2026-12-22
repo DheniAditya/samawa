@@ -2,7 +2,7 @@
     "$schema": "https://getcomposer.org/schema.json",
     "name": "dheniaditya/samawa",
     "type": "project",
-    "description": "Jasa undangan pernikahan digital Sakinah Invitation",
+    "description": "Jasa undangan pernikahan digital shafwah.id",
     "keywords": [
         "undangan",
         "laravel"

@@ -20,7 +20,7 @@
         </div>
         <div class="est-total"><span>Estimasi</span><b id="estTotal">{{ Order::rupiah($pricing['base']) }}</b></div>
         <p class="small muted" style="margin:6px 0 14px">Harga final dikonfirmasi admin setelah melihat referensimu.</p>
-        <a class="btn btn-primary btn-block" id="estWa" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin Sakinah Invitation, saya ingin konsultasi Full Custom.') }}">Konsultasikan estimasi ini</a>
+        <a class="btn btn-primary btn-block" id="estWa" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin shafwah, saya ingin konsultasi Full Custom.') }}">Konsultasikan estimasi ini</a>
     </div>
     @push('scripts')
     <script>
@@ -34,7 +34,7 @@
         var rev = Math.max(0, (+document.getElementById('estRev').value || 0) - (+e.dataset.free));
         t += rev * (+e.dataset.rev);
         document.getElementById('estTotal').textContent = rp(t);
-        var msg = 'Halo admin Sakinah Invitation, saya ingin konsultasi Full Custom.\nFitur: ' + (picked.join(', ') || '-') + '\nPerkiraan revisi: ' + (document.getElementById('estRev').value || 0) + 'x' + '\nEstimasi: ' + rp(t);
+        var msg = 'Halo admin shafwah, saya ingin konsultasi Full Custom.\nFitur: ' + (picked.join(', ') || '-') + '\nPerkiraan revisi: ' + (document.getElementById('estRev').value || 0) + 'x' + '\nEstimasi: ' + rp(t);
         document.getElementById('estWa').href = wa + '?text=' + encodeURIComponent(msg);
       }
       e.addEventListener('input', calc); e.addEventListener('change', calc); calc();
