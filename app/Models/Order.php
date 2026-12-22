@@ -268,6 +268,14 @@ class Order extends Model
         ];
     }
 
+    /** Akad contoh untuk cover di katalog (sama dengan yang tampil di demo undangan). */
+    public static function demoAkad(): array
+    {
+        static $akad;
+
+        return $akad ??= self::demoData()['acara'][0];
+    }
+
     /** Data contoh untuk demo template. */
     public static function demoData(?Template $template = null): array
     {

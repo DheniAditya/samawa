@@ -266,6 +266,8 @@ table.table{width:100%;border-collapse:collapse;font-size:14px}
 .tthumb-text small{font:600 max(6px,3.4cqw)/1 var(--tbf),sans-serif;letter-spacing:.22em;text-transform:uppercase;opacity:.8;margin-bottom:5%}
 .tthumb-text b{font-weight:500;font-size:13cqw}
 .tthumb-text i{font-family:var(--tsf),cursive;font-style:normal;color:var(--ta);font-size:8cqw;margin:1% 0}
+.tthumb-akad{font:500 max(6px,3.7cqw)/1.35 var(--tbf),sans-serif;letter-spacing:.04em;margin-top:5%;opacity:.92}
+.tthumb-akad em{display:block;font-style:normal;font-weight:600;letter-spacing:.22em;margin-right:-.22em;font-variant-numeric:tabular-nums}
 .tthumb.is-left .tthumb-text{background:linear-gradient(180deg,transparent,var(--tbd) 30%);left:0;right:0;padding-bottom:10%}
 .tthumb.is-darkov img{filter:brightness(.62)}
 

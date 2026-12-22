@@ -58,13 +58,14 @@ h1,h2,h3{margin:0;font-weight:500}
 .cover-body{position:relative;z-index:2;text-align:center;color:var(--cover-text);padding:24px 28px;max-width:330px;transform:translateY(var(--cover-dy,0))}
 .cover-body::before{content:"";position:absolute;inset:-6% -10%;z-index:-1;background:radial-gradient(closest-side,var(--cover-backdrop) 72%,transparent);pointer-events:none}
 .cover-body .eyebrow{color:var(--cover-text);opacity:.85}
-.cover-names{font-family:var(--f-title);font-style:var(--title-style);font-size:clamp(40px,11vw,64px);line-height:1.02;display:flex;flex-direction:column;align-items:center;color:var(--cover-text);margin:6px 0 10px;word-break:break-word}
+.cover-names{font-family:var(--f-title);font-style:var(--title-style);font-size:clamp(40px,11vw,64px);line-height:1.02;display:flex;flex-direction:column;align-items:center;color:var(--cover-text);margin:4px 0 7px;word-break:break-word}
 .cover-names .amp{font-family:var(--f-script);font-size:.55em;color:var(--accent);margin:2px 0;font-style:normal}
 .is-dark .cover-names .amp,.overlay-dark .cover-names .amp{color:var(--primary)}
-.cover-date{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;margin-bottom:18px}
+.cover-date{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;margin-bottom:12px}
 .cover-date-label{display:block;font-size:10px;letter-spacing:.28em;font-weight:500;opacity:.85;margin-bottom:4px}
 .cover-date-val{display:block;font-size:14px;letter-spacing:.3em;font-variant-numeric:tabular-nums}
-.cover-guest{margin:0 0 16px}
+.cover-date-place{display:block;font-size:12px;line-height:1.4;letter-spacing:.04em;text-transform:none;font-weight:500;margin-top:2px;overflow-wrap:anywhere}
+.cover-guest{margin:0 0 12px}
 .cover-guest .muted-sm{color:var(--cover-text);opacity:.8;margin:0}
 .guest-name{font-family:var(--f-head);font-size:20px;font-weight:600;margin:2px 0 0}
 .overlay-dark .sec-cover .btn-primary{background:#fff;color:#111;border-color:#fff}
@@ -201,7 +202,7 @@ h1,h2,h3{margin:0;font-weight:500}
   .has-mcover.cover-left .sec-cover{align-items:center}
   .has-mcover.cover-left .cover-art,.has-mcover.cover-left .cover-layers{bottom:0}
   .has-mcover.cover-left .cover-shade{background:none}
-  .has-mcover .cover-body,.has-mcover.cover-left .cover-body{transform:translateY(var(--cover-dy-m,0));padding-bottom:24px}
+  .has-mcover .cover-body,.has-mcover.cover-left .cover-body{transform:translateY(min(var(--cover-dy-m,0px),calc(50vh - 50%)));transform:translateY(min(var(--cover-dy-m,0px),calc(50svh - 50%)));padding-bottom:24px} /* min(): tombol tidak pernah terpotong di HP pendek */
 }
 
 /* Desain yang sudah punya ruang teks sendiri: tanpa gradasi pemudar */
