@@ -1,4 +1,4 @@
-"""Pasang 20 desain batch biru-hijau ke katalog samawa.
+"""Pasang 20 desain batch biru-hijau ke katalog shafwah.
 python3 install.py → public/templates/<slug>/ + templates.json (theme.sec = pola + panel)."""
 import json, os, re, sys, asyncio
 from PIL import Image

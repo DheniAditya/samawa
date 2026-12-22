@@ -22,7 +22,7 @@
         <h3 style="margin:0">Informasi</h3>
         <div class="form-grid two">
             <div class="field"><label>Nama</label><input class="input" name="name" value="{{ old('name', $t->name) }}" required></div>
-            <div class="field"><label>Kategori</label><select class="input" name="category">@foreach(config('samawa.categories') as $c)<option @selected($t->category === $c)>{{ $c }}</option>@endforeach</select></div>
+            <div class="field"><label>Kategori</label><select class="input" name="category">@foreach(config('shafwah.categories') as $c)<option @selected($t->category === $c)>{{ $c }}</option>@endforeach</select></div>
         </div>
         <div class="field"><label>Deskripsi</label><textarea class="input" name="description" rows="2">{{ old('description', $t->description) }}</textarea></div>
         <div class="field"><label>Hashtag</label><input class="input" name="tags" value="{{ old('tags', collect($t->tagList())->map(fn ($x) => '#'.$x)->implode(' ')) }}" placeholder="#floral #islami #pastel"><span class="hint">Pisahkan dengan spasi. Dipakai untuk pencarian dan filter di katalog.</span></div>

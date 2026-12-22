@@ -169,7 +169,7 @@ class TemplateController extends Controller
             'theme.sec.edge' => 'nullable|in:'.implode(',', array_keys(Template::SEC_OPTIONS['edge'])),
             'theme.sec.accent_dark' => ['nullable', $hex],
             'theme.sec.bands' => 'nullable|array',
-            'theme.sec.bands.*' => 'in:'.implode(',', array_keys(config('samawa.sections'))),
+            'theme.sec.bands.*' => 'in:'.implode(',', array_keys(config('shafwah.sections'))),
             'cover_file' => 'nullable|file|max:20480|mimes:svg,jpg,jpeg,png,webp',
             'cover_height' => 'nullable|integer|min:300|max:3000',
             'cover_file_m' => 'nullable|file|max:20480|mimes:svg,jpg,jpeg,png,webp',

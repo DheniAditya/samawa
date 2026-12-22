@@ -22,7 +22,7 @@ class SiteController extends Controller
             'popularTags' => $templates->flatMap(fn ($t) => $t->tagList())->countBy()->sortDesc()->keys()->take(10)->all(),
             'pricing' => \App\Models\Setting::customPricing(),
             'packages' => Package::where('is_active', true)->orderBy('sort')->get(),
-            'categories' => config('samawa.categories'),
+            'categories' => config('shafwah.categories'),
             'reviews' => Review::where('is_published', true)->latest()->limit(6)->get(),
         ]);
     }
@@ -44,7 +44,7 @@ class SiteController extends Controller
         $v = $request->validate([
             'package' => 'required|exists:packages,code',
             'sections' => 'array',
-            'sections.*' => 'in:'.implode(',', array_keys(config('samawa.sections'))),
+            'sections.*' => 'in:'.implode(',', array_keys(config('shafwah.sections'))),
             'customer_name' => 'required|string|max:80',
             'customer_wa' => ['required', 'string', 'max:20', 'regex:/^[0-9+\s-]{8,20}$/'],
             'customer_email' => 'nullable|email|max:120',

@@ -52,19 +52,19 @@ php artisan migrate --seed
 php artisan serve
 ```
 
-Buka http://localhost:8000. Admin ada di http://localhost:8000/admin dengan login dari `ADMIN_EMAIL` / `ADMIN_PASSWORD` di `.env` (bawaan `admin@samawa.com` / `samawa123`). **Ganti sebelum online.**
+Buka http://localhost:8000. Admin ada di http://localhost:8000/admin dengan login dari `ADMIN_EMAIL` / `ADMIN_PASSWORD` di `.env` (bawaan `admin@shafwah.id` / `shafwah123`). **Ganti sebelum online.**
 
 ## Pengaturan (`.env`)
 
 | Kunci | Isi |
 |---|---|
-| `SAMAWA_ADMIN_WA` | Nomor WA admin, format `62…` (bawaan 6285198215605) |
-| `SAMAWA_INSTAGRAM` | Tautan Instagram di footer situs (bawaan https://www.instagram.com/samawa_invitation/) |
-| `SAMAWA_BANK_1`, `_NO`, `_NAME` | Rekening tujuan DP & pelunasan |
-| `SAMAWA_DP_PERCENT` | Persen DP minimal (bawaan 25). Bila `.env` lama masih berisi `50`, ganti ke `25` lalu `php artisan config:clear` |
-| `APP_URL` | Domain, misalnya `https://domainkamu.id` |
+| `SHAFWAH_ADMIN_WA` | Nomor WA admin, format `62…` (bawaan 6285198215605) |
+| `SHAFWAH_INSTAGRAM` | Tautan Instagram di footer situs (bawaan https://www.instagram.com/samawa_invitation/) |
+| `SHAFWAH_BANK_1`, `_NO`, `_NAME` | Rekening tujuan DP & pelunasan |
+| `SHAFWAH_DP_PERCENT` | Persen DP minimal (bawaan 25). Bila `.env` lama masih berisi `50`, ganti ke `25` lalu `php artisan config:clear` |
+| `APP_URL` | Domain, misalnya `https://shafwah.id` |
 
-Aturan lain (potongan aset, daftar section, kategori) ada di `config/samawa.php`.
+Aturan lain (potongan aset, daftar section, kategori) ada di `config/shafwah.php`.
 
 ## Deploy ke shared hosting (cPanel)
 

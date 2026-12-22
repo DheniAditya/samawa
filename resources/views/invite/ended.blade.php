@@ -8,5 +8,5 @@
 <body><div class="box">
 <h1>{{ $ended ? 'Undangan telah berakhir' : 'Undangan belum tersedia' }}</h1>
 <p>Terima kasih atas doa dan perhatian Anda untuk {{ $order->coupleTitle() }}.</p>
-<p><a href="{{ url('/') }}">{{ config('samawa.brand') }}</a></p>
+<p><a href="{{ url('/') }}">{{ config('shafwah.brand') }}</a></p>
 </div></body></html>

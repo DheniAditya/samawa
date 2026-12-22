@@ -14,6 +14,6 @@
                 <div class="yt-frame"><div id="ytPlayer"></div></div>
             </div>
         @endif
-        <p class="credit">Undangan digital oleh <a href="{{ url('/') }}">{{ config('samawa.brand') }}</a></p>
+        <p class="credit">Undangan digital oleh <a href="{{ url('/') }}">{{ config('shafwah.brand') }}</a></p>
     </div>
 </section>

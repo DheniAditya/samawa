@@ -8,7 +8,7 @@
     $steps = ['Pesanan', 'DP', 'Isi data', 'Dikerjakan', 'Preview & revisi', 'Pelunasan', 'Tayang'];
     $pos = ['konsultasi' => 0, 'menunggu_dp' => 1, 'pengisian_data' => 2, 'pengerjaan' => 3, 'preview' => 4, 'revisi' => 4, 'menunggu_pelunasan' => 5, 'aktif' => 6, 'selesai' => 7, 'batal' => -1][$order->status] ?? 0;
     $badge = ['aktif' => 'green', 'batal' => 'red', 'selesai' => 'grey', 'menunggu_dp' => 'amber', 'menunggu_pelunasan' => 'amber'][$order->status] ?? '';
-    $banks = config('samawa.bank_accounts');
+    $banks = config('shafwah.bank_accounts');
 @endphp
 
 @section('content')
@@ -94,8 +94,8 @@
                     </div>
                     @if($order->type === 'custom')
                         <div class="card offer-asset">
-                            <h3>Penawaran: potongan {{ config('samawa.discount_asset') }}%</h3>
-                            <p><b>Boleh dijadikan aset katalog</b> — dapat potongan {{ config('samawa.discount_asset') }}% di akhir. Data pribadi dan foto kalian tidak ikut dipakai.</p>
+                            <h3>Penawaran: potongan {{ config('shafwah.discount_asset') }}%</h3>
+                            <p><b>Boleh dijadikan aset katalog</b> — dapat potongan {{ config('shafwah.discount_asset') }}% di akhir. Data pribadi dan foto kalian tidak ikut dipakai.</p>
                             <form method="post" action="{{ route('client.asset', $order->token) }}" class="inline-form">
                                 @csrf
                                 @if($order->discount_asset)
@@ -142,7 +142,7 @@
                     @break
 
                 @case('selesai')
-                    <div class="card"><h3>Masa tayang sudah berakhir</h3><p>Ingin memperpanjang? Hubungi kami via WhatsApp.</p><a class="btn btn-primary" href="{{ \App\Support\Fmt::waLink(config('samawa.admin_wa'), 'Halo, saya ingin memperpanjang undangan '.$order->code) }}" target="_blank">Hubungi Admin</a></div>
+                    <div class="card"><h3>Masa tayang sudah berakhir</h3><p>Ingin memperpanjang? Hubungi kami via WhatsApp.</p><a class="btn btn-primary" href="{{ \App\Support\Fmt::waLink(config('shafwah.admin_wa'), 'Halo, saya ingin memperpanjang undangan '.$order->code) }}" target="_blank">Hubungi Admin</a></div>
                     @break
 
                 @default
@@ -209,7 +209,7 @@
                 @if($order->package)
                     <p class="small" style="margin:14px 0 0"><b>Revisi:</b> sisa {{ $order->revisionsLeft() }} dari {{ $order->revisionQuota() }}</p>
                 @endif
-                <a class="btn btn-ghost btn-block" style="margin-top:16px" href="{{ \App\Support\Fmt::waLink(config('samawa.admin_wa'), 'Halo admin, saya ingin bertanya tentang pesanan '.$order->code) }}" target="_blank" rel="noopener">Tanya Admin via WhatsApp</a>
+                <a class="btn btn-ghost btn-block" style="margin-top:16px" href="{{ \App\Support\Fmt::waLink(config('shafwah.admin_wa'), 'Halo admin, saya ingin bertanya tentang pesanan '.$order->code) }}" target="_blank" rel="noopener">Tanya Admin via WhatsApp</a>
             </div>
         </aside>
     </div>

@@ -7,7 +7,7 @@
         @if(count($statuses) > 1)
             <select class="input" name="status" style="width:auto" onchange="this.form.submit()">
                 <option value="">Semua status</option>
-                @foreach($statuses as $s)<option value="{{ $s }}" @selected(request('status') === $s)>{{ config('samawa.statuses.'.$s) }}</option>@endforeach
+                @foreach($statuses as $s)<option value="{{ $s }}" @selected(request('status') === $s)>{{ config('shafwah.statuses.'.$s) }}</option>@endforeach
             </select>
         @endif
         <input class="input" name="q" value="{{ request('q') }}" placeholder="Cari kode, nama, link, WA" style="width:240px">

@@ -15,7 +15,7 @@ class Setting extends Model
 
     public static function get(string $key, $default = null)
     {
-        $all = Cache::rememberForever('samawa.settings', fn () => static::all()->pluck('value', 'key')->all());
+        $all = Cache::rememberForever('shafwah.settings', fn () => static::all()->pluck('value', 'key')->all());
 
         return $all[$key] ?? $default;
     }
@@ -23,7 +23,7 @@ class Setting extends Model
     public static function put(string $key, $value): void
     {
         static::updateOrCreate(['key' => $key], ['value' => $value]);
-        Cache::forget('samawa.settings');
+        Cache::forget('shafwah.settings');
     }
 
     /** Harga kalkulator Full Custom. base = 0 berarti kalkulator disembunyikan. */

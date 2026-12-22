@@ -202,7 +202,7 @@ class OrderController extends Controller
 
         return view('admin.orders.index', [
             'orders' => $q->orderByRaw("CASE WHEN status = 'konsultasi' THEN 0 ELSE 1 END")->latest('updated_at')->paginate(25)->withQueryString(),
-            'statuses' => array_keys(config('samawa.statuses')),
+            'statuses' => array_keys(config('shafwah.statuses')),
             'title' => 'Full Custom',
             'view' => 'custom',
         ]);

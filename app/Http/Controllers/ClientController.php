@@ -112,7 +112,7 @@ class ClientController extends Controller
         $order->update(['discount_asset' => $request->boolean('agree')]);
 
         return back()->with('ok', $order->discount_asset
-            ? 'Terima kasih! Potongan '.config('samawa.discount_asset').'% sudah dihitung di pelunasan.'
+            ? 'Terima kasih! Potongan '.config('shafwah.discount_asset').'% sudah dihitung di pelunasan.'
             : 'Penawaran aset dibatalkan. Pelunasan kembali ke harga semula.');
     }
 

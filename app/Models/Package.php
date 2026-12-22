@@ -18,7 +18,7 @@ class Package extends Model
     /** Section yang boleh dipilih di paket ini (sesuai fitur). */
     public function availableSections(): array
     {
-        return collect(config('samawa.sections'))
+        return collect(config('shafwah.sections'))
             ->filter(fn ($s) => empty($s['feature']) || $this->has($s['feature']))
             ->all();
     }
@@ -39,7 +39,7 @@ class Package extends Model
     public function featureList(): array
     {
         $f = [];
-        $f[] = $this->section_quota && $this->section_quota < count(config('samawa.sections'))
+        $f[] = $this->section_quota && $this->section_quota < count(config('shafwah.sections'))
             ? $this->section_quota.' section pilihan' : 'Semua section';
         if ($this->has('backsong')) $f[] = 'Backsong + tombol play';
         if ($this->has('pdf')) $f[] = 'Versi PDF/JPG/PNG untuk keperluan cetak';

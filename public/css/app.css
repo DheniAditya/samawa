@@ -1,4 +1,8 @@
+<<<<<<< Updated upstream
 /* shafwah.id – situs publik, halaman klien & admin */
+=======
+/* Shafwah – situs publik, halaman klien & admin */
+>>>>>>> Stashed changes
 :root{
   --blue:#0B6BD3; --blue-dark:#0950A0; --navy:#0B2246; --navy-2:#0F2A4A;
   --sec-text:#1D4ED8; --sky:#BFDBFE; --sky-2:#DBEAFE; --sky-3:#EFF6FF;
@@ -44,7 +48,11 @@ p{margin:0 0 .7em}
 .brand{display:flex;align-items:center;gap:9px;color:#fff;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;line-height:1}
 .brand-mark{width:34px;height:auto;display:block;flex:none}
 .brand-word{white-space:nowrap}
+<<<<<<< Updated upstream
 .brand .tld{color:#C9A25B;margin-left:-.03em}
+=======
+.brand .tld{color:#C9A25B;margin-left:-.06em}
+>>>>>>> Stashed changes
 .nav{display:flex;gap:22px}
 .nav a{position:relative;color:#CBD5E1;text-decoration:none;font-size:14px;font-weight:500;padding:6px 0}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:#fff;transform:scaleX(0);transform-origin:center;transition:transform .25s ease}

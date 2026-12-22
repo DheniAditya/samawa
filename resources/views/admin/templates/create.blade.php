@@ -6,7 +6,7 @@
 <form method="post" action="{{ route('admin.templates.store') }}" enctype="multipart/form-data" class="card form-grid">
     @csrf
     <div class="field"><label>Nama desain</label><input class="input" name="name" value="{{ old('name') }}" required maxlength="80"></div>
-    <div class="field"><label>Kategori</label><select class="input" name="category">@foreach(config('samawa.categories') as $c)<option @selected(old('category') === $c)>{{ $c }}</option>@endforeach</select></div>
+    <div class="field"><label>Kategori</label><select class="input" name="category">@foreach(config('shafwah.categories') as $c)<option @selected(old('category') === $c)>{{ $c }}</option>@endforeach</select></div>
     <div class="field"><label>Hashtag</label><input class="input" name="tags" value="{{ old('tags') }}" placeholder="#floral #islami #pastel"><span class="hint">Dipakai untuk pencarian dan filter di katalog.</span></div>
     <div class="field"><label>Deskripsi singkat</label><textarea class="input" name="description" rows="2" maxlength="300">{{ old('description') }}</textarea></div>
     <div class="field">

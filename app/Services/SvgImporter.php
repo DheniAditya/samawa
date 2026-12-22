@@ -296,7 +296,7 @@ CSS;
                 }
             }
         }
-        $subs = config('samawa.font_substitutes', []);
+        $subs = config('shafwah.font_substitutes', []);
 
         return [
             'palette' => array_slice(array_keys($counts), 0, 10),

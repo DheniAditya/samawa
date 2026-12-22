@@ -1,6 +1,6 @@
 """Tata letak undangan lengkap (11 section) sebagai satu file SVG panjang.
 
-Konvensi impor samawa: teks contoh di grup id="txt_*", ornamen hidup id="orn_<gerak>_*",
+Konvensi impor shafwah: teks contoh di grup id="txt_*", ornamen hidup id="orn_<gerak>_*",
 batas cover id="sec_cover". Laptop lebar 1440, HP lebar 390.
 """
 import math, random, sys, os
@@ -513,7 +513,11 @@ def sec_terimakasih(P, idx):
     body += g(path('M-8 -10L12 0L-8 10Z', '#fff'), W / 2, vy + vh / 2)
     P.section('terimakasih', H, 'pattern', S['bg'], body, t, idx, corners=False)
     # kredit kecil di bawah
+<<<<<<< Updated upstream
     P.parts.append(f'<g id="txt_credit">{P.text(W/2, y + H - 18, "Undangan digital oleh shafwah.id", 11, S.get("credit", "#ffffff"), op=.7)}</g>')
+=======
+    P.parts.append(f'<g id="txt_credit">{P.text(W/2, y + H - 18, "Undangan digital oleh shafwah", 11, S.get("credit", "#ffffff"), op=.7)}</g>')
+>>>>>>> Stashed changes
 
 
 STYLE = '''<style>
@@ -556,7 +560,7 @@ def build_page(S, mobile):
     return head + defs + ''.join(P.parts) + '</svg>'
 
 
-# ---------- aset cover untuk katalog samawa ----------
+# ---------- aset cover untuk katalog shafwah ----------
 def cover_layers(S, mobile, style):
     """→ dict svg: bg (pola+panel, tanpa teks/ornamen), orn (ornamen hidup saja), cover (statis), pattern (pola saja)."""
     P = Page(S, mobile)

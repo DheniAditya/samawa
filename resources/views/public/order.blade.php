@@ -1,5 +1,5 @@
 @extends('layouts.site')
-@section('title', 'Pesan '.$template->name.' · '.config('samawa.brand'))
+@section('title', 'Pesan '.$template->name.' · '.config('shafwah.brand'))
 @section('noindex', '1')
 
 @push('head')<link rel="stylesheet" href="{{ $template->googleFontsUrl() }}">@endpush
@@ -11,7 +11,7 @@
     
     @include('partials.flash')
 
-    <form method="post" action="{{ route('order.store', $template) }}" class="layout-2" id="orderForm" data-dp="{{ config('samawa.dp_percent') }}">
+    <form method="post" action="{{ route('order.store', $template) }}" class="layout-2" id="orderForm" data-dp="{{ config('shafwah.dp_percent') }}">
         @csrf
         <div>
             <div class="card">
@@ -30,7 +30,7 @@
                 <h3>2. Section undangan</h3>
                 <p class="muted small" id="quotaText"></p>
                 <div class="checks" id="sectionChecks">
-                    @foreach(config('samawa.sections') as $key => $s)
+                    @foreach(config('shafwah.sections') as $key => $s)
                         <label class="check {{ $s['required'] ? 'locked' : '' }}" data-key="{{ $key }}" data-feature="{{ $s['feature'] ?? '' }}">
                             <input type="checkbox" name="sections[]" value="{{ $key }}" {{ $s['required'] ? 'checked disabled' : '' }} {{ in_array($key, old('sections', []), true) ? 'checked' : '' }}>
                             {{ $s['label'] }} @if($s['required'])<span class="tag" style="margin-left:auto">wajib</span>@endif
@@ -57,7 +57,7 @@
                         <dt>Desain</dt><dd>{{ $template->name }}</dd>
                         <dt>Paket</dt><dd id="sumPkg">-</dd>
                         <dt>Harga</dt><dd id="sumPrice">-</dd>
-                        <dt>DP minimal {{ config('samawa.dp_percent') }}%</dt><dd id="sumDp">-</dd>
+                        <dt>DP minimal {{ config('shafwah.dp_percent') }}%</dt><dd id="sumDp">-</dd>
                     </dl>
                 </div>
                 <label class="check" style="margin:14px 0;border:0;padding:0;background:none;align-items:flex-start">

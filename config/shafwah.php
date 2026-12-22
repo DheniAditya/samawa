@@ -1,32 +1,40 @@
 <?php
 
+// Nama merek berganti: samawa.id -> shafwah.id (22 Des 2026). Variabel lama SAMAWA_* di .env tetap dibaca.
+$env = fn (string $key, $default = null) => env('SHAFWAH_'.$key, env('SAMAWA_'.$key, $default));
+
 return [
 
+<<<<<<< Updated upstream:config/samawa.php
     // Nama merek yang tampil di situs. Nama lama di .env (samawa… / sakinah…) diabaikan.
     'brand' => (($b = trim((string) env('SAMAWA_BRAND', ''))) !== '' && ! preg_match('/^(samawa|sakinah)/i', $b)) ? $b : 'shafwah.id',
+=======
+    // Nama merek yang tampil di situs. Nama lama di .env (samawa…, sakinah…) diabaikan.
+    'brand' => (($b = trim((string) $env('BRAND', ''))) !== '' && ! preg_match('/^(samawa|sakinah)/i', $b)) ? $b : 'shafwah.id',
+>>>>>>> Stashed changes:config/shafwah.php
 
     // Nomor WhatsApp admin (format internasional tanpa +), dipakai untuk tombol konsultasi.
-    'admin_wa' => env('SAMAWA_ADMIN_WA', '6285198215605'),
+    'admin_wa' => $env('ADMIN_WA', '6285198215605'),
 
-    // Akun Instagram (URL lengkap), tampil di footer situs. Kosongkan di .env untuk menyembunyikan.
-    'instagram' => env('SAMAWA_INSTAGRAM', 'https://www.instagram.com/samawa_invitation/'),
+    // Akun Instagram shafwah (URL lengkap), tampil di footer situs. Kosongkan di .env untuk menyembunyikan.
+    'instagram' => $env('INSTAGRAM', 'https://www.instagram.com/samawa_invitation/'),
 
     // Lagu contoh (YouTube) khusus demo/pratinjau katalog. Undangan klien hanya memakai lagu yang diisi klien.
-    'default_music' => env('SAMAWA_DEFAULT_MUSIC', 'https://youtu.be/C_xWWQd2zbY'),
+    'default_music' => $env('DEFAULT_MUSIC', 'https://youtu.be/C_xWWQd2zbY'),
 
     // Rekening tujuan pembayaran DP & pelunasan.
     // Nilai placeholder lama di .env (0000000000 / "Nama Pemilik…") diabaikan agar rekening asli tetap tampil.
     // Nomor 7202954884 (sempat dipakai 22 Des 2026) juga diabaikan.
     'bank_accounts' => [
         [
-            'bank' => env('SAMAWA_BANK_1') ?: 'BSI',
-            'number' => (($n = (string) env('SAMAWA_BANK_1_NO', '')) !== '' && trim($n, '0') !== '' && trim($n) !== '7202954884') ? $n : '7254527372',
-            'name' => (($nm = (string) env('SAMAWA_BANK_1_NAME', '')) !== '' && ! str_starts_with($nm, 'Nama Pemilik')) ? $nm : 'Deni Aditya Warman',
+            'bank' => $env('BANK_1') ?: 'BSI',
+            'number' => (($n = (string) $env('BANK_1_NO', '')) !== '' && trim($n, '0') !== '' && trim($n) !== '7202954884') ? $n : '7254527372',
+            'name' => (($nm = (string) $env('BANK_1_NAME', '')) !== '' && ! str_starts_with($nm, 'Nama Pemilik')) ? $nm : 'Deni Aditya Warman',
         ],
     ],
 
     // DP minimal dalam persen dari harga (klien boleh membayar lebih; admin mencatat nominal yang diterima saat verifikasi).
-    'dp_percent' => (int) env('SAMAWA_DP_PERCENT', 25),
+    'dp_percent' => (int) $env('DP_PERCENT', 25),
 
     // Potongan (persen) bila desain Full Custom boleh dijadikan aset katalog (ditawarkan saat pelunasan).
     'discount_asset' => 25,

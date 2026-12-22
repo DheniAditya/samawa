@@ -83,7 +83,7 @@ class Order extends Model
 
     public function discountAssetAmount(): int
     {
-        return $this->discount_asset ? (int) round($this->subtotal() * config('samawa.discount_asset') / 100) : 0;
+        return $this->discount_asset ? (int) round($this->subtotal() * config('shafwah.discount_asset') / 100) : 0;
     }
 
     public function total(): int
@@ -103,7 +103,7 @@ class Order extends Model
     public static function computeDp(int $amount): int
     {
         // dibulatkan ke ribuan terdekat
-        return (int) (round($amount * config('samawa.dp_percent') / 100 / 1000) * 1000);
+        return (int) (round($amount * config('shafwah.dp_percent') / 100 / 1000) * 1000);
     }
 
     public static function rupiah(int $n): string
@@ -133,7 +133,7 @@ class Order extends Model
     /** Daftar key section yang tampil, urut sesuai config. */
     public function sectionKeys(): array
     {
-        $all = config('samawa.sections');
+        $all = config('shafwah.sections');
         $chosen = $this->sections ?: array_keys($this->package?->availableSections() ?? $all);
 
         return collect($all)
@@ -176,7 +176,7 @@ class Order extends Model
 
     public function statusLabel(): string
     {
-        return config('samawa.statuses.'.$this->status, $this->status);
+        return config('shafwah.statuses.'.$this->status, $this->status);
     }
 
     public function isLive(): bool
@@ -314,7 +314,7 @@ class Order extends Model
                 'pesan' => 'Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.',
                 'penutup' => 'Kami yang berbahagia',
             ],
-            'musik' => ['youtube' => config('samawa.default_music')],
+            'musik' => ['youtube' => config('shafwah.default_music')],
         ];
     }
 }

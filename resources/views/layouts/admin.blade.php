@@ -16,11 +16,15 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<link rel="icon" href="{{ asset('favicon.svg') }}?v=3" type="image/svg+xml"><link rel="alternate icon" href="{{ asset('favicon.ico') }}?v=3"><link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}?v=3"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>@yield('title', 'Admin') · {{ config('samawa.brand') }}</title>
+<link rel="icon" href="{{ asset('favicon.svg') }}?v=5" type="image/svg+xml"><link rel="alternate icon" href="{{ asset('favicon.ico') }}?v=3"><link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}?v=3"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>@yield('title', 'Admin') · {{ config('shafwah.brand') }}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<<<<<<< Updated upstream
 <link rel="stylesheet" href="{{ asset('css/app.css') }}?v=7">
+=======
+<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=11">
+>>>>>>> Stashed changes
 </head>
 <body>
 <div class="admin">

@@ -119,7 +119,7 @@
         <div class="card">
             <h3>Brief full custom</h3>
             <p style="white-space:pre-line">{{ $order->custom_brief }}</p>
-            <p class="small">Boleh jadi aset: <b>{{ $order->discount_asset ? 'Ya (diskon '.config('samawa.discount_asset').'%)' : 'Tidak' }}</b></p>
+            <p class="small">Boleh jadi aset: <b>{{ $order->discount_asset ? 'Ya (diskon '.config('shafwah.discount_asset').'%)' : 'Tidak' }}</b></p>
             @if($order->custom_refs)<div class="thumbs">@foreach($order->custom_refs as $r)<a class="thumb" href="{{ asset($r) }}" target="_blank"><img src="{{ asset($r) }}" alt=""></a>@endforeach</div>@endif
         </div>
     @endif
@@ -179,10 +179,10 @@
             <div class="field"><label>Biaya tambahan</label><input class="input" type="number" name="extra_fee" value="{{ $order->extra_fee }}" min="0" step="1000"></div>
         </div>
         <div class="field"><label>Nominal DP</label><input class="input" type="number" name="dp_amount" value="{{ $order->dp_amount }}" min="0" step="1000"></div>
-        <label class="check"><input type="checkbox" name="discount_asset" value="1" @checked($order->discount_asset)> Diskon aset {{ config('samawa.discount_asset') }}%</label>
+        <label class="check"><input type="checkbox" name="discount_asset" value="1" @checked($order->discount_asset)> Diskon aset {{ config('shafwah.discount_asset') }}%</label>
         <div class="field"><label>Section ({{ $order->package?->effectiveQuota() }} kuota)</label>
             <div class="checks" style="grid-template-columns:1fr">
-                @foreach(config('samawa.sections') as $k => $s)
+                @foreach(config('shafwah.sections') as $k => $s)
                     <label class="check {{ $s['required'] ? 'locked' : '' }}" style="padding:7px 10px"><input type="checkbox" name="sections[]" value="{{ $k }}" @checked(in_array($k, $order->sectionKeys(), true)) {{ $s['required'] ? 'disabled' : '' }}> {{ $s['label'] }}</label>
                 @endforeach
             </div>

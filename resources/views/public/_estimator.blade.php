@@ -2,7 +2,7 @@
 @use('App\Support\Fmt')
 @php $pricing = $pricing ?? \App\Models\Setting::customPricing(); @endphp
 @if($pricing['base'] > 0)
-    <div class="card estimator" id="estimator" data-base="{{ $pricing['base'] }}" data-rev="{{ $pricing['per_revision'] }}" data-free="{{ $pricing['free_revisions'] }}" data-wa="{{ Fmt::waLink(config('samawa.admin_wa')) }}" data-asset="{{ config('samawa.discount_asset') }}">
+    <div class="card estimator" id="estimator" data-base="{{ $pricing['base'] }}" data-rev="{{ $pricing['per_revision'] }}" data-free="{{ $pricing['free_revisions'] }}" data-wa="{{ Fmt::waLink(config('shafwah.admin_wa')) }}" data-asset="{{ config('shafwah.discount_asset') }}">
         <p class="kicker" style="margin:0 0 4px">Kalkulator estimasi</p>
         <h3 style="margin:0 0 14px">Perkiraan biaya Full Custom</h3>
         <div class="summary" style="margin-bottom:12px"><dl><dt>Desain custom (semua section)</dt><dd>{{ Order::rupiah($pricing['base']) }}</dd></dl></div>
@@ -20,7 +20,11 @@
         </div>
         <div class="est-total"><span>Estimasi</span><b id="estTotal">{{ Order::rupiah($pricing['base']) }}</b></div>
         <p class="small muted" style="margin:6px 0 14px">Harga final dikonfirmasi admin setelah melihat referensimu.</p>
+<<<<<<< Updated upstream
         <a class="btn btn-primary btn-block" id="estWa" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin shafwah, saya ingin konsultasi Full Custom.') }}">Konsultasikan estimasi ini</a>
+=======
+        <a class="btn btn-primary btn-block" id="estWa" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('shafwah.admin_wa'), 'Halo admin shafwah, saya ingin konsultasi Full Custom.') }}">Konsultasikan estimasi ini</a>
+>>>>>>> Stashed changes
     </div>
     @push('scripts')
     <script>
