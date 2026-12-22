@@ -21,8 +21,4 @@ python3 build_brand.py paths.txt <folder_font> <folder_keluaran>
 | `icon-square.svg`, `icon-192.png`, `icon-512.png` | ikon PWA / apple-touch-icon |
 | `og-image.png` | gambar pratinjau tautan halaman situs (1200×630) |
 
-<<<<<<< Updated upstream
-Warna: Navy `#0B2246`, Emas Cincin `#C9A25B`, Emas Tua `#B48A3C` (".id" di latar terang), Krem `#F7F4EE`.
-=======
 Warna: Navy Shafwah `#0B2246`, Emas Cincin `#C9A25B`, Emas Tua `#B48A3C` (".id" di latar terang), Krem `#F7F4EE`.
->>>>>>> Stashed changes

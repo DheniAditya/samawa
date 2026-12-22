@@ -17,13 +17,8 @@ class DatabaseSeeder extends Seeder
             User::where('email', 'admin@samawa.com')->update(['email' => $email]);
         }
         User::updateOrCreate(
-<<<<<<< Updated upstream
-            ['email' => env('ADMIN_EMAIL', 'admin@samawa.com')],
-            ['name' => 'Admin shafwah.id', 'password' => env('ADMIN_PASSWORD', 'samawa123'), 'is_admin' => true],
-=======
             ['email' => $email],
             ['name' => 'Admin Shafwah', 'password' => env('ADMIN_PASSWORD', 'shafwah123'), 'is_admin' => true],
->>>>>>> Stashed changes
         );
 
         $this->call(PackageSeeder::class);

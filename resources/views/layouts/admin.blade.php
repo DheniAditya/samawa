@@ -20,11 +20,7 @@
 <title>@yield('title', 'Admin') · {{ config('shafwah.brand') }}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<<<<<<< Updated upstream
-<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=7">
-=======
-<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=11">
->>>>>>> Stashed changes
+<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=12">
 </head>
 <body>
 <div class="admin">

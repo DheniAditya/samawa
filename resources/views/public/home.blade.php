@@ -96,11 +96,7 @@
         <div class="empty-search card" id="emptySearch" hidden>
             <h3 style="margin:0 0 6px">Desain yang kamu cari belum ada</h3>
             <p class="muted" style="margin:0 0 14px">Tidak masalah. Ceritakan desain impianmu dan kami buatkan khusus lewat Full Custom.</p>
-<<<<<<< Updated upstream
-            <div class="toolbar"><a class="btn btn-primary" href="#full-custom">Coba Full Custom</a><a class="btn btn-ghost" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin shafwah, saya mencari desain undangan: ') }}">Tanya admin</a></div>
-=======
             <div class="toolbar"><a class="btn btn-primary" href="#full-custom">Coba Full Custom</a><a class="btn btn-ghost" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('shafwah.admin_wa'), 'Halo admin shafwah, saya mencari desain undangan: ') }}">Tanya admin</a></div>
->>>>>>> Stashed changes
         </div>
     </div>
 </section>
@@ -112,13 +108,8 @@
         <div class="steps steps-5">
             <div class="step"><h3>Pilih desain & paket</h3><p>Pilih desain di katalog, lalu tentukan paket dan section yang ingin ditampilkan.</p></div>
             <div class="step step-wa"><h3>Order</h3><p>Klik order via website atau lewat chat admin. Free konsultasi hingga jadi.</p>
-<<<<<<< Updated upstream
-                <a class="btn btn-success btn-sm" style="margin-top:12px" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin shafwah, saya ingin memesan undangan digital.') }}">Chat Admin</a></div>
-            <div class="step"><h3>Bayar DP minimal {{ config('samawa.dp_percent') }}%</h3><p>Unggah bukti pembayaran di halaman pesanan atau chat admin.</p></div>
-=======
                 <a class="btn btn-success btn-sm" style="margin-top:12px" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('shafwah.admin_wa'), 'Halo admin shafwah, saya ingin memesan undangan digital.') }}">Chat Admin</a></div>
             <div class="step"><h3>Bayar DP minimal {{ config('shafwah.dp_percent') }}%</h3><p>Unggah bukti pembayaran di halaman pesanan atau chat admin.</p></div>
->>>>>>> Stashed changes
             <div class="step"><h3>Kirim data lalu review</h3><p>Isi nama, tanggal, lokasi, foto, dan lagu. Lihat preview, revisi jika diperlukan.</p></div>
             <div class="step"><h3>Pelunasan</h3><p>Unggah bukti pelunasan di halaman pesanan atau chat admin. Link undangan siap dibagikan.</p></div>
         </div>
@@ -178,11 +169,7 @@
                 </ol>
                 <div class="toolbar" style="margin-top:20px">
                     <a class="btn btn-primary" href="{{ route('custom.create') }}">Kirim referensi</a>
-<<<<<<< Updated upstream
-                    <a class="btn btn-success" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('samawa.admin_wa'), 'Halo admin shafwah, saya ingin konsultasi undangan Full Custom.') }}">Konsultasi via WhatsApp</a>
-=======
                     <a class="btn btn-success" target="_blank" rel="noopener" href="{{ Fmt::waLink(config('shafwah.admin_wa'), 'Halo admin shafwah, saya ingin konsultasi undangan Full Custom.') }}">Konsultasi via WhatsApp</a>
->>>>>>> Stashed changes
                 </div>
             </div>
             <div>@include('public._estimator')</div>

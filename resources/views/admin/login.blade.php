@@ -3,11 +3,7 @@
 <link rel="icon" href="{{ asset('favicon.svg') }}?v=5" type="image/svg+xml"><link rel="alternate icon" href="{{ asset('favicon.ico') }}?v=3"><link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}?v=3"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>Masuk Admin · {{ config('shafwah.brand') }}</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
-<<<<<<< Updated upstream
-<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=4"></head>
-=======
-<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=11"></head>
->>>>>>> Stashed changes
+<link rel="stylesheet" href="{{ asset('css/app.css') }}?v=12"></head>
 <body><div class="auth">
 <form method="post" action="{{ route('admin.login') }}" class="card form-grid">
     @csrf

@@ -5,13 +5,8 @@ $env = fn (string $key, $default = null) => env('SHAFWAH_'.$key, env('SAMAWA_'.$
 
 return [
 
-<<<<<<< Updated upstream:config/samawa.php
-    // Nama merek yang tampil di situs. Nama lama di .env (samawa… / sakinah…) diabaikan.
-    'brand' => (($b = trim((string) env('SAMAWA_BRAND', ''))) !== '' && ! preg_match('/^(samawa|sakinah)/i', $b)) ? $b : 'shafwah.id',
-=======
     // Nama merek yang tampil di situs. Nama lama di .env (samawa…, sakinah…) diabaikan.
     'brand' => (($b = trim((string) $env('BRAND', ''))) !== '' && ! preg_match('/^(samawa|sakinah)/i', $b)) ? $b : 'shafwah.id',
->>>>>>> Stashed changes:config/shafwah.php
 
     // Nomor WhatsApp admin (format internasional tanpa +), dipakai untuk tombol konsultasi.
     'admin_wa' => $env('ADMIN_WA', '6285198215605'),
