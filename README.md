@@ -1,4 +1,4 @@
-# samawa.id — Jasa Undangan Digital
+# Sakinah Invitation — Jasa Undangan Digital
 
 Website pemesanan undangan pernikahan digital, dibangun dengan Laravel 12 (PHP 8.2+). Tanpa build frontend (tanpa npm/Vite), jadi bisa dipasang di shared hosting.
 
@@ -62,7 +62,7 @@ Buka http://localhost:8000. Admin ada di http://localhost:8000/admin dengan logi
 | `SAMAWA_INSTAGRAM` | Tautan Instagram di footer situs (bawaan https://www.instagram.com/samawa_invitation/) |
 | `SAMAWA_BANK_1`, `_NO`, `_NAME` | Rekening tujuan DP & pelunasan |
 | `SAMAWA_DP_PERCENT` | Persen DP minimal (bawaan 25). Bila `.env` lama masih berisi `50`, ganti ke `25` lalu `php artisan config:clear` |
-| `APP_URL` | Domain, misalnya `https://samawa.com` |
+| `APP_URL` | Domain, misalnya `https://domainkamu.id` |
 
 Aturan lain (potongan aset, daftar section, kategori) ada di `config/samawa.php`.
 

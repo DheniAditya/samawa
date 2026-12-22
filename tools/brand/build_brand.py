@@ -1,4 +1,4 @@
-"""Bangun aset logo samawa.id (SVG + PNG) dari jejak vektor tanda S dan font Plus Jakarta Sans.
+"""Bangun aset logo Sakinah Invitation (SVG + PNG) dari jejak vektor tanda S dan font Plus Jakarta Sans.
 
 Pakai: python3 build_brand.py <paths.txt> <font_dir> <out_dir>
 """
@@ -12,6 +12,7 @@ os.makedirs(out, exist_ok=True)
 NAVY_D, GOLD_D = open(paths_txt).read().strip().split("\n")
 
 NAVY, GOLD, GOLD_DARK, CREAM = "#0B2246", "#C9A25B", "#B48A3C", "#F7F4EE"
+GAP = 0.24  # jarak antar kata, dalam em
 GREY, GREY_LIGHT, INK = "#5B6478", "#C8D0E0", "#111111"
 
 # Kotak tanda S dalam koordinat jejak (sudah termasuk berlian & kilau)
@@ -46,7 +47,7 @@ def mark_group(x, y, h, body, ring):
             f'<path fill="{ring}" d="{GOLD_D}"/></g>')
 
 
-def svg(w, h, inner, bg=None, title="samawa.id"):
+def svg(w, h, inner, bg=None, title="Sakinah Invitation"):
     b = f'<rect width="{w}" height="{h}" fill="{bg}"/>' if bg else ""
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w:.0f} {h:.0f}" '
             f'width="{w:.0f}" height="{h:.0f}" role="img" aria-label="{title}">'
@@ -66,7 +67,7 @@ def png(name, width, src=None):
 # ---------- Tanda S saja ----------
 pad = 10
 def mark_only(body, ring):
-    return svg(MW + 2 * pad, MH + 2 * pad, mark_group(pad, pad, MH, body, ring), title="samawa.id")
+    return svg(MW + 2 * pad, MH + 2 * pad, mark_group(pad, pad, MH, body, ring), title="Sakinah Invitation")
 
 save("mark.svg", mark_only(NAVY, GOLD))            # latar terang
 save("mark-white.svg", mark_only("#FFFFFF", GOLD))  # latar gelap
@@ -83,11 +84,11 @@ def horizontal(word, tld, tag_col, mono=None, tagline=True, bg=None, mark_cols=(
     mx, my = pad_x, pad_y
     tx = mx + 300.0 + 100.0
     base = my + 230.0                      # baseline wordmark (setara 723-493)
-    d1, w1 = text_path("samawa", "800", k, tx, base, -0.01)
-    d2, w2 = text_path(".id", "800", k, tx + w1 - 0.07 * k, base, -0.01)
+    d1, w1 = text_path("sakinah", "800", k, tx, base, -0.01)
+    d2, w2 = text_path("invitation", "800", k, tx + w1 + GAP * k, base, -0.01)
     parts = [mark_group(mx, my, H, *(mark_cols if not mono else (mono, mono)))]
     parts.append(f'<path fill="{mono or word}" d="{d1}"/><path fill="{mono or tld}" d="{d2}"/>')
-    right = tx + w1 + w2 - 0.06 * k
+    right = tx + w1 + w2 + GAP * k
     if tagline:
         ts = 30.0 / 0.745
         d3, w3 = text_path("UNDANGAN PERNIKAHAN DIGITAL", "600", ts, tx + 4, my + 322.0, 0.32)
@@ -106,19 +107,18 @@ save("logo-white.svg", horizontal(None, None, None, mono="#FFFFFF", tagline=Fals
 # ---------- Logo bertumpuk ----------
 def stacked(bg=None):
     k = 100.0 / 0.546
-    d1, w1 = text_path("samawa", "800", k, 0, 0, -0.01)
-    d2, w2 = text_path(".id", "800", k, 0, 0, -0.01)
+    _, w1 = text_path("sakinah", "800", k, 0, 0, -0.01)
+    _, w2 = text_path("invitation", "800", k, 0, 0, -0.01)
     ts = 24.0 / 0.745
-    d3, w3 = text_path("UNDANGAN PERNIKAHAN DIGITAL", "600", ts, 0, 0, 0.32)
-    W = max(w1 + w2, w3) + 120
+    _, w3 = text_path("UNDANGAN PERNIKAHAN DIGITAL", "600", ts, 0, 0, 0.32)
+    W = max(w1, w2, w3) + 120
     MHs = 340.0
-    mx = (W - MW * MHs / MH) / 2
-    parts = [mark_group(mx, 60, MHs, NAVY, GOLD)]
-    base = 60 + MHs + 70 + 100 / 0.546 * 0.745 * 0.75
-    x0 = (W - (w1 + w2 - 0.01 * k)) / 2
-    d1, _ = text_path("samawa", "800", k, x0, base, -0.01)
-    d2, _ = text_path(".id", "800", k, x0 + w1 - 0.07 * k, base, -0.01)
-    tb = base + 70
+    parts = [mark_group((W - MW * MHs / MH) / 2, 60, MHs, NAVY, GOLD)]
+    b1 = 60 + MHs + 70 + 0.75 * 0.745 * k
+    b2 = b1 + 0.98 * k
+    tb = b2 + 76
+    d1, _ = text_path("sakinah", "800", k, (W - w1) / 2, b1, -0.01)
+    d2, _ = text_path("invitation", "800", k, (W - w2) / 2, b2, -0.01)
     d3, _ = text_path("UNDANGAN PERNIKAHAN DIGITAL", "600", ts, (W - w3) / 2, tb, 0.32)
     parts.append(f'<path fill="{NAVY}" d="{d1}"/><path fill="{GOLD_DARK}" d="{d2}"/><path fill="{GREY}" d="{d3}"/>')
     return svg(W, tb + 60, "".join(parts), bg=bg)
@@ -132,22 +132,20 @@ def badge():
     c = S / 2
     parts = [f'<circle cx="{c}" cy="{c}" r="{c - 8}" fill="#FFFFFF" stroke="{NAVY}" stroke-width="14"/>',
              f'<circle cx="{c}" cy="{c}" r="{c - 42}" fill="none" stroke="{GOLD}" stroke-width="3"/>']
-    MHs = 300.0
-    parts.append(mark_group(c - MW * MHs / MH / 2, 190, MHs, NAVY, GOLD))
-    k = 92.0 / 0.546 * 0.74
-    _, w1 = text_path("samawa", "800", k, 0, 0, -0.01)
-    _, w2 = text_path(".id", "800", k, 0, 0, -0.01)
-    x0 = c - (w1 + w2 - 0.01 * k) / 2
-    base = 640
-    d1, _ = text_path("samawa", "800", k, x0, base, -0.01)
-    d2, _ = text_path(".id", "800", k, x0 + w1 - 0.07 * k, base, -0.01)
+    MHs = 270.0
+    parts.append(mark_group(c - MW * MHs / MH / 2, 150, MHs, NAVY, GOLD))
+    k = 122.0
+    _, w1 = text_path("sakinah", "800", k, 0, 0, -0.01)
+    _, w2 = text_path("invitation", "800", k, 0, 0, -0.01)
+    d1, _ = text_path("sakinah", "800", k, c - w1 / 2, 560, -0.01)
+    d2, _ = text_path("invitation", "800", k, c - w2 / 2, 678, -0.01)
     ts = 19.0 / 0.745
     _, w3 = text_path("UNDANGAN PERNIKAHAN DIGITAL", "600", ts, 0, 0, 0.28)
     tx = c - w3 / 2
-    d3, _ = text_path("UNDANGAN PERNIKAHAN DIGITAL", "600", ts, tx, 712, 0.28)
+    d3, _ = text_path("UNDANGAN PERNIKAHAN DIGITAL", "600", ts, tx, 756, 0.28)
     parts.append(f'<path fill="{NAVY}" d="{d1}"/><path fill="{GOLD_DARK}" d="{d2}"/><path fill="{GREY}" d="{d3}"/>')
-    parts.append(f'<rect x="{tx - 70}" y="704" width="46" height="3" fill="{GOLD}"/>'
-                 f'<rect x="{tx + w3 + 24}" y="704" width="46" height="3" fill="{GOLD}"/>')
+    parts.append(f'<rect x="{tx - 70}" y="748" width="46" height="3" fill="{GOLD}"/>'
+                 f'<rect x="{tx + w3 + 24}" y="748" width="46" height="3" fill="{GOLD}"/>')
     return svg(S, S, "".join(parts))
 
 save("logo-badge.svg", badge())

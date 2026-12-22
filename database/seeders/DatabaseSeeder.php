@@ -13,7 +13,7 @@ class DatabaseSeeder extends Seeder
     {
         User::updateOrCreate(
             ['email' => env('ADMIN_EMAIL', 'admin@samawa.com')],
-            ['name' => 'Admin Samawa', 'password' => env('ADMIN_PASSWORD', 'samawa123'), 'is_admin' => true],
+            ['name' => 'Admin Sakinah Invitation', 'password' => env('ADMIN_PASSWORD', 'samawa123'), 'is_admin' => true],
         );
 
         $this->call(PackageSeeder::class);

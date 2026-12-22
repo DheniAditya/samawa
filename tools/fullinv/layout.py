@@ -513,7 +513,7 @@ def sec_terimakasih(P, idx):
     body += g(path('M-8 -10L12 0L-8 10Z', '#fff'), W / 2, vy + vh / 2)
     P.section('terimakasih', H, 'pattern', S['bg'], body, t, idx, corners=False)
     # kredit kecil di bawah
-    P.parts.append(f'<g id="txt_credit">{P.text(W/2, y + H - 18, "Undangan digital oleh samawa", 11, S.get("credit", "#ffffff"), op=.7)}</g>')
+    P.parts.append(f'<g id="txt_credit">{P.text(W/2, y + H - 18, "Undangan digital oleh Sakinah Invitation", 11, S.get("credit", "#ffffff"), op=.7)}</g>')
 
 
 STYLE = '''<style>

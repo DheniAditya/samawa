@@ -2,12 +2,13 @@
 
 return [
 
-    'brand' => env('SAMAWA_BRAND', 'samawa.id'),
+    // Nama merek yang tampil di situs. Nilai lama di .env (samawa.id / samawa.com) diabaikan.
+    'brand' => (($b = trim((string) env('SAMAWA_BRAND', ''))) !== '' && ! str_starts_with(strtolower($b), 'samawa')) ? $b : 'Sakinah Invitation',
 
     // Nomor WhatsApp admin (format internasional tanpa +), dipakai untuk tombol konsultasi.
     'admin_wa' => env('SAMAWA_ADMIN_WA', '6285198215605'),
 
-    // Akun Instagram samawa (URL lengkap), tampil di footer situs. Kosongkan di .env untuk menyembunyikan.
+    // Akun Instagram (URL lengkap), tampil di footer situs. Kosongkan di .env untuk menyembunyikan.
     'instagram' => env('SAMAWA_INSTAGRAM', 'https://www.instagram.com/samawa_invitation/'),
 
     // Lagu contoh (YouTube) khusus demo/pratinjau katalog. Undangan klien hanya memakai lagu yang diisi klien.

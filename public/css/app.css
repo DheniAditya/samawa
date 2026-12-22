@@ -1,4 +1,4 @@
-/* Samawa – situs publik, halaman klien & admin */
+/* Sakinah Invitation – situs publik, halaman klien & admin */
 :root{
   --blue:#0B6BD3; --blue-dark:#0950A0; --navy:#0B2246; --navy-2:#0F2A4A;
   --sec-text:#1D4ED8; --sky:#BFDBFE; --sky-2:#DBEAFE; --sky-3:#EFF6FF;
@@ -44,7 +44,7 @@ p{margin:0 0 .7em}
 .brand{display:flex;align-items:center;gap:9px;color:#fff;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.01em;line-height:1}
 .brand-mark{width:34px;height:auto;display:block;flex:none}
 .brand-word{white-space:nowrap}
-.brand .tld{color:#C9A25B;margin-left:-.06em}
+.brand .tld{color:#C9A25B}
 .nav{display:flex;gap:22px}
 .nav a{position:relative;color:#CBD5E1;text-decoration:none;font-size:14px;font-weight:500;padding:6px 0}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:#fff;transform:scaleX(0);transform-origin:center;transition:transform .25s ease}
@@ -227,7 +227,7 @@ table.table{width:100%;border-collapse:collapse;font-size:14px}
 @media(min-width:900px){.admin{grid-template-columns:240px 1fr}}
 .side{background:var(--navy);color:#CBD5E1;padding:18px 14px;display:flex;flex-direction:column;gap:4px}
 @media(max-width:899px){.side{flex-direction:row;overflow-x:auto;align-items:center;padding:10px}.side .brand{margin-right:10px}.side .side-foot{display:none}}
-.side .brand{padding:6px 8px 18px}
+.side .brand{padding:6px 8px 18px;font-size:18px;gap:8px}
 .side a.nav-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:10px;color:#CBD5E1;text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap}
 .side a.nav-item:hover{background:rgba(255,255,255,.06);color:#fff}
 .side a.nav-item.active{background:var(--blue);color:#fff}
