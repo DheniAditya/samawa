@@ -7,6 +7,7 @@
     $story = old('data.story', $order->d('story', []));
     $rek = old('data.gift.rekening', $order->d('gift.rekening', []));
     $isAdmin = $isAdmin ?? false;
+    $couple = $order->template?->couple(); // desain berlatar foto mempelai
 @endphp
 
 <form method="post" action="{{ $action }}" enctype="multipart/form-data" id="dataForm">
@@ -24,6 +25,19 @@
         <div class="sec-block">
             <h3>Cover</h3>
             <div class="field"><label>Judul kecil di cover</label><input class="input" name="data[cover][judul]" value="{{ $d('cover.judul', 'The Wedding of') }}" maxlength="60"></div>
+            @if($couple && $couple['kind'] === 'joint')
+                <div class="field" style="margin-top:14px">
+                    <label>Foto berdua untuk cover</label>
+                    @if($foto = $order->d('cover.foto'))
+                        <div class="thumbs"><div class="thumb"><img src="{{ Fmt::img($foto) }}" alt=""><label><input type="checkbox" name="remove_photo_cover" value="1"> hapus</label></div></div>
+                    @endif
+                    <input type="file" name="photo_cover" accept="image/*">
+                    <span class="hint">Foto tegak (potret) paling pas. Foto ini memenuhi layar cover dan menjadi latar beberapa bagian undangan.</span>
+                    @include('partials.data-fokus', ['who' => 'bersama'])
+                </div>
+            @elseif($couple)
+                <p class="hint" style="margin:10px 0 0">Cover desain ini memakai foto mempelai wanita dan pria di bawah. Foto tegak (potret) dengan ruang di atas kepala paling pas.</p>
+            @endif
         </div>
 
         <div class="sec-block">
@@ -50,12 +64,17 @@
                                 <div class="field"><label>Nama ayah</label><input class="input" name="data[mempelai][{{ $who }}][ayah]" value="{{ $d("mempelai.$who.ayah") }}" maxlength="120" placeholder="Bapak ..."></div>
                                 <div class="field"><label>Nama ibu</label><input class="input" name="data[mempelai][{{ $who }}][ibu]" value="{{ $d("mempelai.$who.ibu") }}" maxlength="120" placeholder="Ibu ..."></div>
                                 <div class="field"><label>Instagram (opsional)</label><input class="input" name="data[mempelai][{{ $who }}][instagram]" value="{{ $d("mempelai.$who.instagram") }}" maxlength="60" placeholder="@username"></div>
+                            @endif
+                            @if($has('mempelai') || ($couple && $couple['kind'] !== 'joint'))
                                 <div class="field">
                                     <label>Foto</label>
                                     @if($foto = $order->d("mempelai.$who.foto"))
                                         <div class="thumbs"><div class="thumb"><img src="{{ Fmt::img($foto) }}" alt=""><label><input type="checkbox" name="remove_photo_{{ $who }}" value="1"> hapus</label></div></div>
                                     @endif
                                     <input type="file" name="photo_{{ $who }}" accept="image/*">
+                                    @if($couple && $couple['kind'] !== 'joint')
+                                        @include('partials.data-fokus', ['who' => $who])
+                                    @endif
                                 </div>
                             @endif
                         </div>

@@ -14,6 +14,8 @@
     $sec = $t->sec();
     $bands = $print ? [] : $sec['bands'];
     $title = $order->coupleTitle();
+    $cc = \App\Support\CoupleCover::make($t, $order, $mode === 'demo');
+    $people = $cc ? ($t->theme['people'] ?? []) : [];
     $first = $order->firstEvent();
 @endphp
 <!DOCTYPE html>
@@ -33,6 +35,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{{ $t->googleFontsUrl() }}">
 <link rel="stylesheet" href="{{ asset('css/invite.css') }}?v=12">
+@if($cc)<link rel="stylesheet" href="{{ asset('css/couple.css') }}?v=1">@endif
 <style>
 :root{
   --bg:{{ $c['bg'] ?? '#fff' }}; --alt:{{ $c['alt'] ?? '#f7f7f7' }}; --surface:{{ $c['surface'] ?? '#fff' }};
@@ -56,11 +59,18 @@
   --accent-d:{{ $sec['accent_dark'] ?? ($c['on_primary'] ?? '#fff') }};
   --panel-fill:{{ $sec['panel_fill'] ?? ($c['surface'] ?? '#fff') }}; --panel-stroke:{{ $sec['panel_stroke'] ?? ($c['accent'] ?? '#999') }};
   @if(!empty($sec['photo'])) --photo-img:url('{{ asset($sec['photo']) }}'); --photo-img-m:url('{{ asset($sec['photo_m'] ?? $sec['photo']) }}'); @endif
+  @if($cc)
+  @php $one = $cc['kind'] === 'joint'; $pa = $cc['photos'][$one ? 'j' : ($people['bg'][0] ?? 'w')]; $pb = $cc['photos'][$one ? 'j' : ($people['bg'][1] ?? 'm')]; @endphp
+  --cc-bg:{{ $cc['cfg']['bg'] }}; --cc-r:{{ $cc['cfg']['radius'] ?? 999 }}px; --hs:{{ $people['hs'] ?? 44 }}px;
+  --ph-a:{!! $pa['src'] ? "url('".e($pa['src'])."')" : 'none' !!}; --ph-b:{!! $pb['src'] ? "url('".e($pb['src'])."')" : 'none' !!};
+  --ph-a-pos:{{ $mode === 'demo' ? ($people['bg_pos'][0] ?? $pa['pos']) : $pa['pos'] }}; --ph-b-pos:{{ $mode === 'demo' ? ($people['bg_pos'][1] ?? $pb['pos']) : $pb['pos'] }};
+  --pw:{{ $mode === 'demo' ? ($people['pos'][0] ?? '50% 20%') : $cc['photos']['w']['pos'] }}; --pm:{{ $mode === 'demo' ? ($people['pos'][1] ?? '50% 20%') : $cc['photos']['m']['pos'] }};
+  @endif
   @if($sec['img']) --band-img:url('{{ asset($sec['img']) }}'); --band-img-m:url('{{ asset($sec['img_m']) }}'); @endif
 }
 </style>
 </head>
-<body class="inv card-{{ $t->theme['card'] ?? 'rounded' }} photo-{{ $t->theme['photo'] ?? 'circle' }} {{ ($t->theme['dark'] ?? false) ? 'is-dark' : '' }} {{ $anim ? 'is-anim' : '' }} {{ ($anim && $t->orn_path) ? 'has-orn' : '' }} {{ $print ? 'is-print' : 'is-locked' }} tile-{{ $t->tile_path ? ($tileOn ?? 'none') : 'none' }} cover-{{ $cover['layout'] ?? 'center' }} {{ $t->cover_m_path ? 'has-mcover' : '' }} overlay-{{ $cover['overlay'] ?? 'none' }} {{ ($cover['shade'] ?? true) === false ? 'noshade' : '' }} band-{{ $sec['band'] }} panel-{{ $sec['panel'] }} sx-head-{{ $sec['head'] }} sx-div-{{ $sec['divider'] }} sx-edge-{{ $sec['edge'] }} sx-bg-{{ $sec['bg'] }} {{ $sec['alt_dark'] ? 'sx-altdark' : '' }} {{ ($sec['photo_all'] && ! $print) ? 'photo-all' : '' }} {{ ($cover['light'] ?? false) ? 'cover-light' : '' }}" data-div="{{ $sec['divider'] }}">
+<body class="inv card-{{ $t->theme['card'] ?? 'rounded' }} photo-{{ $t->theme['photo'] ?? 'circle' }} {{ ($t->theme['dark'] ?? false) ? 'is-dark' : '' }} {{ $anim ? 'is-anim' : '' }} {{ ($anim && $t->orn_path) ? 'has-orn' : '' }} {{ $print ? 'is-print' : 'is-locked' }} tile-{{ $t->tile_path ? ($tileOn ?? 'none') : 'none' }} cover-{{ $cover['layout'] ?? 'center' }} {{ $t->cover_m_path ? 'has-mcover' : '' }} overlay-{{ $cover['overlay'] ?? 'none' }} {{ ($cover['shade'] ?? true) === false ? 'noshade' : '' }} band-{{ $sec['band'] }} panel-{{ $sec['panel'] }} sx-head-{{ $sec['head'] }} sx-div-{{ $sec['divider'] }} sx-edge-{{ $sec['edge'] }} sx-bg-{{ $sec['bg'] }} {{ $sec['alt_dark'] ? 'sx-altdark' : '' }} {{ ($sec['photo_all'] && ! $print) ? 'photo-all' : '' }} {{ ($cover['light'] ?? false) ? 'cover-light' : '' }}{{ $cc ? ' couple-inv cv-'.($people['layout'] ?? 'side').' cs-'.($people['shape'] ?? 'rect') : '' }}" data-div="{{ $sec['divider'] }}">
 
 @if(in_array($mode, ['preview', 'demo'], true))
     <div class="inv-ribbon">{{ $mode === 'demo' ? 'Contoh desain '.$t->name.' · paket '.$order->package?->name : 'Preview · belum tayang' }}</div>

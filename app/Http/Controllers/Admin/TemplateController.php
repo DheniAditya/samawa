@@ -161,6 +161,9 @@ class TemplateController extends Controller
             'theme.cover.overlay' => 'required|in:none,light,dark',
             'theme.cover.text_color' => ['required', $hex],
             'theme.cover.backdrop' => ['nullable', $hex],
+            'theme.cover.couple.bg' => ['nullable', $hex],
+            'theme.cover.couple.btn' => ['nullable', $hex],
+            'theme.cover.couple.btn_fg' => ['nullable', $hex],
             'theme.tile_on' => 'nullable|in:none,alt,all',
             'theme.sec.band' => 'nullable|in:'.implode(',', array_keys(Template::SEC_OPTIONS['band'])),
             'theme.sec.bg' => 'nullable|in:'.implode(',', array_keys(Template::SEC_OPTIONS['bg'])),
@@ -189,6 +192,17 @@ class TemplateController extends Controller
         foreach (['thumb_text_y', 'm_pos', 'light'] as $keep) {
             if (isset($template->theme['cover'][$keep])) {
                 $theme['cover'][$keep] = $template->theme['cover'][$keep];
+            }
+        }
+        // desain berlatar foto mempelai: hanya warnanya yang bisa diubah dari form, tata letaknya dipertahankan
+        $couple = array_filter($theme['cover']['couple'] ?? []);
+        unset($theme['cover']['couple']);
+        if ($old = $template->couple()) {
+            $theme['cover']['couple'] = array_merge($old, array_map('strtoupper', $couple));
+            foreach (['demo', 'people'] as $keep) {
+                if ($template->t($keep)) {
+                    $theme[$keep] = $template->t($keep);
+                }
             }
         }
         $theme['cover']['backdrop'] = $request->boolean('use_backdrop') ? strtoupper((string) ($theme['cover']['backdrop'] ?? '')) : '';

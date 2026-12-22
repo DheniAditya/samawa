@@ -78,9 +78,17 @@ class Template extends Model
         return data_get($this->theme, $key, $default);
     }
 
+    /** Pengaturan cover berlatar foto mempelai (lihat App\Support\CoupleCover), null untuk desain biasa. */
+    public function couple(): ?array
+    {
+        $c = $this->t('cover.couple');
+
+        return is_array($c) && ! empty($c['kind']) ? $c : null;
+    }
+
     /** Pilihan gaya isi section (Admin → Edit tema). */
     public const SEC_OPTIONS = [
-        'band' => ['art' => 'Artwork cover', 'photo' => 'Foto cover + panel kaca', 'pattern' => 'Pola + panel', 'none' => 'Tanpa'],
+        'band' => ['art' => 'Artwork cover', 'photo' => 'Foto cover + panel kaca', 'pattern' => 'Pola + panel', 'duo' => 'Foto mempelai', 'none' => 'Tanpa'],
         'head' => ['classic' => 'Klasik', 'script' => 'Tulisan tangan', 'framed' => 'Berbingkai garis', 'stacked' => 'Garis kiri-kanan', 'badge' => 'Label pil'],
         'divider' => ['diamond' => 'Belah ketupat', 'leaf' => 'Daun', 'flower' => 'Bunga', 'rings' => 'Cincin', 'heart' => 'Hati', 'star' => 'Bintang', 'sun' => 'Matahari/daisy', 'wave' => 'Ombak', 'cloud' => 'Awan', 'parang' => 'Parang', 'line' => 'Garis saja'],
         'edge' => ['none' => 'Lurus', 'wave' => 'Gelombang', 'scallop' => 'Kerang', 'arch' => 'Lengkung', 'cloud' => 'Awan', 'zigzag' => 'Zigzag', 'torn' => 'Kertas sobek', 'hill' => 'Bukit'],
@@ -95,6 +103,9 @@ class Template extends Model
             'edge' => 'none', 'bg' => 'plain', 'alt_dark' => false, 'panel' => 'rect',
         ], $this->theme['sec'] ?? []);
         if ($s['band'] === 'pattern' && empty($s['img'])) {
+            $s['band'] = 'art';
+        }
+        if ($s['band'] === 'duo' && ! $this->couple()) {
             $s['band'] = 'art';
         }
         if ($s['band'] !== 'pattern') {
@@ -185,6 +196,9 @@ class Template extends Model
     /** ['wanita' => path, 'pria' => path, 'galeri' => [6 path]] */
     public function demoPhotos(): array
     {
+        if ($d = $this->t('demo')) {
+            return ['wanita' => $d['wanita'], 'pria' => $d['pria'], 'galeri' => $d['galeri']];
+        }
         [$w, $m, $w2, $m2] = self::PHOTO_SETS[$this->photoSet()];
         $p = fn ($n) => "img/demo/{$n}.jpg";
 

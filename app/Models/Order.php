@@ -284,6 +284,8 @@ class Order extends Model
             'galeri' => ['img/demo/w-daisy-warm.jpg', 'img/demo/m-tux-garden.jpg', 'img/demo/g1.jpg', 'img/demo/w-daisy-sun.jpg', 'img/demo/g6.jpg', 'img/demo/m-grey-garden.jpg'],
         ];
 
+        $bride = $template?->t('demo.nama', 'Anindya') ?? 'Anindya';
+
         return [
             'cover' => ['judul' => 'The Wedding of'],
             'ayat' => [
@@ -294,7 +296,7 @@ class Order extends Model
             'mempelai' => [
                 'urutan' => 'wanita',
                 'pembuka' => 'Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami:',
-                'wanita' => ['nama' => 'Anindya Putri Wijaya', 'panggilan' => 'Anindya', 'ayah' => 'Bapak Hendra Wijaya', 'ibu' => 'Ibu Sari Wulandari', 'anak_ke' => 'Putri pertama', 'instagram' => '', 'foto' => $ph['wanita']],
+                'wanita' => ['nama' => $bride.' Putri Wijaya', 'panggilan' => $bride, 'ayah' => 'Bapak Hendra Wijaya', 'ibu' => 'Ibu Sari Wulandari', 'anak_ke' => 'Putri pertama', 'instagram' => '', 'foto' => $ph['wanita']],
                 'pria' => ['nama' => 'Raka Pratama Santoso', 'panggilan' => 'Raka', 'ayah' => 'Bapak Agus Santoso', 'ibu' => 'Ibu Dewi Lestari', 'anak_ke' => 'Putra kedua', 'instagram' => '', 'foto' => $ph['pria']],
             ],
             'acara' => [
@@ -310,10 +312,10 @@ class Order extends Model
             'gift' => [
                 'pengantar' => 'Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Jika ingin memberikan tanda kasih, dapat melalui:',
                 'rekening' => [
-                    ['bank' => 'BSI', 'nomor' => '7123456789', 'nama' => 'Anindya Putri Wijaya'],
+                    ['bank' => 'BSI', 'nomor' => '7123456789', 'nama' => $bride.' Putri Wijaya'],
                     ['bank' => 'BCA', 'nomor' => '8012345678', 'nama' => 'Raka Pratama Santoso'],
                 ],
-                'kado_nama' => 'Anindya Putri Wijaya',
+                'kado_nama' => $bride.' Putri Wijaya',
                 'kado_hp' => '62123456789',
                 'alamat_kado' => 'Jl. Melati No. 12, Banjarsari, Surakarta',
             ],

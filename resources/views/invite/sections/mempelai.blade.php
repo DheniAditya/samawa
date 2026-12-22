@@ -10,7 +10,7 @@
             @foreach($people as $idx => $who)
                 @php $p = $order->d('mempelai.'.$who, []); @endphp
                 @if($idx === 1)<div class="couple-amp reveal" aria-hidden="true">&amp;</div>@endif
-                <article class="card person reveal">
+                <article class="card person person-{{ $who }} reveal">
                     <div class="photo">
                         @if(!empty($p['foto']))
                             <img src="{{ Fmt::img($p['foto']) }}" alt="{{ $p['nama'] ?? '' }}" >

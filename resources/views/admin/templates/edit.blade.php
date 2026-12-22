@@ -71,7 +71,7 @@
         <h3 style="margin:0">Gaya isi section</h3>
         <p class="small muted" style="margin:0">Supaya isi undangan senada dengan cover: section pilihan memakai artwork/pola cover, sisanya memakai latar, tepi, judul, dan motif pembatas di bawah.</p>
         <div class="form-grid two">
-            <div class="field"><label>Latar section pilihan</label><select class="input" name="theme[sec][band]">@foreach($SO['band'] as $k => $l)@if($k !== 'pattern' || !empty($th['sec']['img']))<option value="{{ $k }}" @selected($sx['band'] === $k)>{{ $l }}</option>@endif @endforeach</select></div>
+            <div class="field"><label>Latar section pilihan</label><select class="input" name="theme[sec][band]">@foreach($SO['band'] as $k => $l)@if(($k !== 'pattern' || !empty($th['sec']['img'])) && ($k !== 'duo' || $t->couple()))<option value="{{ $k }}" @selected($sx['band'] === $k)>{{ $l }}</option>@endif @endforeach</select></div>
             <div class="field"><label>Latar section lain</label><select class="input" name="theme[sec][bg]">@foreach($SO['bg'] as $k => $l)<option value="{{ $k }}" @selected($sx['bg'] === $k)>{{ $l }}</option>@endforeach</select></div>
             <div class="field"><label>Gaya judul</label><select class="input" name="theme[sec][head]">@foreach($SO['head'] as $k => $l)<option value="{{ $k }}" @selected($sx['head'] === $k)>{{ $l }}</option>@endforeach</select></div>
             <div class="field"><label>Motif pembatas</label><select class="input" name="theme[sec][divider]">@foreach($SO['divider'] as $k => $l)<option value="{{ $k }}" @selected($sx['divider'] === $k)>{{ $l }}</option>@endforeach</select></div>
@@ -87,6 +87,14 @@
 
     <div class="card form-grid">
         <h3 style="margin:0">Cover</h3>
+        @if($cp = $t->couple())
+            <p class="small muted" style="margin:0">Cover desain ini memakai foto mempelai yang diunggah klien ({{ \App\Support\CoupleCover::KINDS[$cp['kind']] ?? $cp['kind'] }}). Yang berlaku di bawah: warna teks cover dan tiga warna ini. Gambar di bawah hanya contoh.</p>
+            <div class="form-grid two">
+                @foreach(['bg' => 'Warna gelap cover', 'btn' => 'Tombol cover', 'btn_fg' => 'Teks tombol cover'] as $k => $l)
+                    <div class="field"><label>{{ $l }}</label><div class="color-field"><input type="color" value="{{ $cp[$k] }}" data-sync="c-cc-{{ $k }}"><input class="input" id="c-cc-{{ $k }}" name="theme[cover][couple][{{ $k }}]" value="{{ $cp[$k] }}" pattern="#[0-9A-Fa-f]{6}" maxlength="7"></div></div>
+                @endforeach
+            </div>
+        @endif
         <div class="tcard-img" style="aspect-ratio:16/9"><img src="{{ asset($t->cover_path) }}" alt="" style="object-position:{{ $th['cover']['focus_x'] ?? 50 }}% center"></div>
         <div class="form-grid two">
             <div class="field"><label>Tata letak</label><select class="input" name="theme[cover][layout]"><option value="center" @selected(($th['cover']['layout'] ?? '') === 'center')>Teks di tengah</option><option value="left" @selected(($th['cover']['layout'] ?? '') === 'left')>Teks kiri, art kanan</option></select></div>

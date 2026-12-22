@@ -102,6 +102,15 @@ Desain awal (49 desain; 47 di antaranya punya artwork versi HP, semua kecuali Ga
 
 Sembilan desain (Pink Lily, Ivory Hibiscus, Pink One Line, Terracotta, White Peony, Scribble Rose, Blue Ribbon, Yellow Riso Flower, Yellow & Red Crayon) baru punya file HP. Tampilan laptopnya sementara memakai artwork HP di tengah dengan latar blur; ganti lewat Admin → Template → Edit bila file desktop sudah ada.
 
+### Desain berlatar foto mempelai
+
+Sepuluh desain (Endless Road, Pine Promise, Daisy Crown, Golden Hour, Lilac Duet, Azure Vow, Marigold Story, Garden Vow, Blossom Letter, Lily Letter) memakai **foto klien sendiri** di cover dan di latar Ayat, Acara, dan Terima Kasih. Foto di katalog dan demo hanya contoh.
+
+- Endless Road dan Pine Promise memakai satu foto berdua (kolom *Foto berdua untuk cover* di form data; bila kosong, foto galeri pertama). Desain lain memakai foto mempelai wanita dan pria.
+- Klien/admin bisa menggeser dan memperbesar foto lewat *Atur posisi foto di cover*.
+- Tata letak ada di `theme.cover.couple` (`kind`: `joint`, `pill`, `split`, `slant`, `stamp`) dan `theme.people`; kodenya `app/Support/CoupleCover.php`, `resources/views/invite/_couple.blade.php`, dan `public/css/couple.css`. Thumbnail katalog memakai kode yang sama.
+- Di `templates.json`, `replaces` membuat desain baru menempati nomor desain lama (keduanya bertukar) dan `position` memastikan nomor tertentu. Keduanya hanya berlaku saat desain pertama kali masuk database.
+
 ### Gaya isi section (senada dengan cover)
 
 Setiap desain punya `theme.sec` (Admin → Template → Edit → **Gaya isi section**), jadi isi undangan tidak lagi seragam:

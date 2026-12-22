@@ -11555,5 +11555,1295 @@
    "center_color": "#FFF8F0",
    "center_color_m": "#FFF8F0"
   }
+ },
+ {
+  "slug": "endless-road",
+  "name": "Endless Road",
+  "category": "Elegan",
+  "description": "Satu foto berdua memenuhi layar, nama tipis elegan di atas dan bayangan abu lembut di bawah.",
+  "sort": 125,
+  "tags": [
+   "foto",
+   "foto-mempelai",
+   "abu",
+   "jalan",
+   "hutan",
+   "modern"
+  ],
+  "cover_path": "templates/endless-road/cover.jpg",
+  "thumb_path": "templates/endless-road/thumb.jpg",
+  "tile_path": null,
+  "bg_path": null,
+  "orn_path": null,
+  "corners": null,
+  "cover_m_path": "templates/endless-road/cover-m.jpg",
+  "bg_m_path": null,
+  "orn_m_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#ECEAE5",
+    "alt": "#E1DDD7",
+    "surface": "#FAFAF8",
+    "text": "#2B2D30",
+    "muted": "#4E4F51",
+    "primary": "#6D5A44",
+    "on_primary": "#FFFFFF",
+    "accent": "#6D5A44",
+    "line": "#C3BCB1"
+   },
+   "fonts": {
+    "heading": "Italiana",
+    "script": "Italiana",
+    "body": "Mulish"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "couple": {
+     "kind": "joint",
+     "bg": "#2B2D30",
+     "btn": "#FFFFFF",
+     "btn_fg": "#2B2D30",
+     "fs": 46,
+     "fs_l": 98,
+     "radius": 999,
+     "pos": {
+      "j": {
+       "p": "50% 0",
+       "l": "50% 12%"
+      }
+     },
+     "class": "cc-soft"
+    }
+   },
+   "sec": {
+    "band": "duo",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "line",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false
+   },
+   "people": {
+    "hs": 42,
+    "layout": "stack",
+    "shape": "rect",
+    "pos": [
+     "50% 20%",
+     "35% 20%"
+    ],
+    "bg_pos": [
+     "80% 60%",
+     "10% 60%"
+    ]
+   },
+   "demo": {
+    "nama": "Anindiya",
+    "wanita": "img/demo/w-daisy-sun.jpg",
+    "pria": "img/demo/m-blazer-city.jpg",
+    "cover_bersama": "img/demo/c-jalan-hutan.jpg",
+    "galeri": [
+     "img/demo/g1.jpg",
+     "img/demo/m-blazer-city.jpg",
+     "img/demo/w-daisy-sun.jpg",
+     "img/demo/c-hutan-pinus.jpg",
+     "img/demo/m-tux-garden.jpg",
+     "img/demo/w-mum-mint.jpg"
+    ]
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Italiana",
+    "Mulish"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#2B2D30"
+  }
+ },
+ {
+  "slug": "pine-promise",
+  "name": "Pine Promise",
+  "category": "Elegan",
+  "description": "Satu foto berdua di hutan pinus dengan kabut terang di atas, nama hijau tua bergaya klasik miring.",
+  "sort": 126,
+  "tags": [
+   "foto",
+   "foto-mempelai",
+   "hijau",
+   "hutan",
+   "pinus",
+   "klasik"
+  ],
+  "cover_path": "templates/pine-promise/cover.jpg",
+  "thumb_path": "templates/pine-promise/thumb.jpg",
+  "tile_path": null,
+  "bg_path": null,
+  "orn_path": null,
+  "corners": null,
+  "cover_m_path": "templates/pine-promise/cover-m.jpg",
+  "bg_m_path": null,
+  "orn_m_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#EEF0E8",
+    "alt": "#DFE4D9",
+    "surface": "#FBFBF9",
+    "text": "#1F2F22",
+    "muted": "#445246",
+    "primary": "#48683F",
+    "on_primary": "#FFFFFF",
+    "accent": "#48683F",
+    "line": "#B9C4B2"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Cormorant Garamond",
+    "body": "Jost"
+   },
+   "title": "heading",
+   "title_italic": true,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#F3F6EC",
+    "backdrop": "",
+    "shade": false,
+    "couple": {
+     "kind": "joint",
+     "bg": "#182418",
+     "btn": "#ECEFE6",
+     "btn_fg": "#1F2F22",
+     "fs": 52,
+     "fs_l": 140,
+     "radius": 999,
+     "pos": {
+      "j": {
+       "p": "56% 50%",
+       "l": "56% 78%"
+      }
+     },
+     "class": "cc-light",
+     "strip": "#E8EBE2"
+    }
+   },
+   "sec": {
+    "band": "duo",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "line",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false
+   },
+   "people": {
+    "hs": 46,
+    "layout": "side",
+    "shape": "pill",
+    "pos": [
+     "50% 6%",
+     "70% 6%"
+    ],
+    "bg_pos": [
+     "56% 80%",
+     "20% 20%"
+    ]
+   },
+   "demo": {
+    "nama": "Anindiya",
+    "wanita": "img/demo/w-aodai-green.jpg",
+    "pria": "img/demo/m-grey-garden.jpg",
+    "cover_bersama": "img/demo/c-hutan-pinus.jpg",
+    "galeri": [
+     "img/demo/c-hutan-pinus.jpg",
+     "img/demo/m-grey-garden.jpg",
+     "img/demo/w-aodai-green.jpg",
+     "img/demo/g1.jpg",
+     "img/demo/m-tux-garden.jpg",
+     "img/demo/w-crown-sage.jpg"
+    ]
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Jost"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#182418"
+  },
+  "replaces": "cascade-lily",
+  "position": 2
+ },
+ {
+  "slug": "daisy-crown",
+  "name": "Daisy Crown",
+  "category": "Floral",
+  "description": "Foto mempelai wanita memenuhi layar, foto mempelai pria di dalam kapsul bergaris tipis.",
+  "sort": 127,
+  "tags": [
+   "foto",
+   "foto-mempelai",
+   "hijau",
+   "daisy",
+   "kuning",
+   "kapsul"
+  ],
+  "cover_path": "templates/daisy-crown/cover.jpg",
+  "thumb_path": "templates/daisy-crown/thumb.jpg",
+  "tile_path": null,
+  "bg_path": null,
+  "orn_path": null,
+  "corners": null,
+  "cover_m_path": "templates/daisy-crown/cover-m.jpg",
+  "bg_m_path": null,
+  "orn_m_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF9EA",
+    "alt": "#EDEBD7",
+    "surface": "#FEFEFA",
+    "text": "#24332C",
+    "muted": "#4B574E",
+    "primary": "#5F5E18",
+    "on_primary": "#FFFFFF",
+    "accent": "#5F5E18",
+    "line": "#C9C7A7"
+   },
+   "fonts": {
+    "heading": "Great Vibes",
+    "script": "Great Vibes",
+    "body": "Marcellus"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#FFFDF2",
+    "backdrop": "",
+    "shade": false,
+    "couple": {
+     "kind": "pill",
+     "bg": "#24332C",
+     "btn": "#F5E58D",
+     "btn_fg": "#24332C",
+     "fs": 52,
+     "fs_l": 96,
+     "radius": 999,
+     "pos": {
+      "w": {
+       "p": "50% 50%",
+       "l": "50% 45%"
+      },
+      "m": {
+       "p": "34% 0"
+      }
+     }
+    }
+   },
+   "sec": {
+    "band": "duo",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "line",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false
+   },
+   "people": {
+    "hs": 46,
+    "layout": "side",
+    "shape": "pill",
+    "pos": [
+     "50% 40%",
+     "34% 10%"
+    ],
+    "bg_pos": [
+     "50% 100%",
+     "50% 30%"
+    ],
+    "bg": [
+     "w",
+     "w"
+    ]
+   },
+   "demo": {
+    "nama": "Anindiya",
+    "wanita": "img/demo/w-crown-sage.jpg",
+    "pria": "img/demo/m-blazer-city.jpg",
+    "galeri": [
+     "img/demo/w-crown-sage.jpg",
+     "img/demo/m-blazer-city.jpg",
+     "img/demo/w-mum-mint.jpg",
+     "img/demo/g1.jpg",
+     "img/demo/c-hutan-pinus.jpg",
+     "img/demo/m-tux-garden.jpg"
+    ]
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Great Vibes",
+    "Marcellus"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#24332C"
+  },
+  "replaces": "damask-biru"
+ },
+ {
+  "slug": "golden-hour",
+  "name": "Golden Hour",
+  "category": "Elegan",
+  "description": "Dua foto bertemu di tengah layar dan nama tepat di sambungannya, bernuansa cokelat keemasan.",
+  "sort": 128,
+  "tags": [
+   "foto",
+   "foto-mempelai",
+   "cokelat",
+   "emas",
+   "hangat",
+   "senja"
+  ],
+  "cover_path": "templates/golden-hour/cover.jpg",
+  "thumb_path": "templates/golden-hour/thumb.jpg",
+  "tile_path": null,
+  "bg_path": null,
+  "orn_path": null,
+  "corners": null,
+  "cover_m_path": "templates/golden-hour/cover-m.jpg",
+  "bg_m_path": null,
+  "orn_m_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FFF6DD",
+    "alt": "#F4E7C9",
+    "surface": "#FFFDF6",
+    "text": "#3B2208",
+    "muted": "#5E482E",
+    "primary": "#8A5200",
+    "on_primary": "#FFFFFF",
+    "accent": "#8A5200",
+    "line": "#DAC296"
+   },
+   "fonts": {
+    "heading": "Pinyon Script",
+    "script": "Pinyon Script",
+    "body": "Gilda Display"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#FFF4D8",
+    "backdrop": "",
+    "shade": false,
+    "couple": {
+     "kind": "split",
+     "bg": "#3B2208",
+     "btn": "#FFD76B",
+     "btn_fg": "#3B2208",
+     "fs": 47,
+     "fs_l": 122,
+     "radius": 999,
+     "pos": {
+      "w": {
+       "p": "50% 34%",
+       "l": "50% 45%"
+      },
+      "m": {
+       "p": "50% 0"
+      }
+     },
+     "class": "cc-gold"
+    }
+   },
+   "sec": {
+    "band": "duo",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "line",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false
+   },
+   "people": {
+    "hs": 44,
+    "layout": "stack",
+    "shape": "soft",
+    "pos": [
+     "50% 18%",
+     "70% 6%"
+    ],
+    "bg_pos": [
+     "50% 0",
+     "60% 0"
+    ]
+   },
+   "demo": {
+    "nama": "Anindiya",
+    "wanita": "img/demo/w-daisy-sun.jpg",
+    "pria": "img/demo/m-grey-garden.jpg",
+    "cover_wanita": "img/demo/w-daisy-warm.jpg",
+    "galeri": [
+     "img/demo/w-daisy-sun.jpg",
+     "img/demo/m-grey-garden.jpg",
+     "img/demo/w-mum-mint.jpg",
+     "img/demo/g1.jpg",
+     "img/demo/c-hutan-pinus.jpg",
+     "img/demo/m-tux-garden.jpg"
+    ]
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Pinyon Script",
+    "Gilda Display"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#3B2208"
+  }
+ },
+ {
+  "slug": "lilac-duet",
+  "name": "Lilac Duet",
+  "category": "Elegan",
+  "description": "Foto mempelai wanita bernuansa lila dengan foto mempelai pria dalam kapsul, saling berhadapan.",
+  "sort": 129,
+  "tags": [
+   "foto",
+   "foto-mempelai",
+   "ungu",
+   "lilac",
+   "kapsul",
+   "romantis"
+  ],
+  "cover_path": "templates/lilac-duet/cover.jpg",
+  "thumb_path": "templates/lilac-duet/thumb.jpg",
+  "tile_path": null,
+  "bg_path": null,
+  "orn_path": null,
+  "corners": null,
+  "cover_m_path": "templates/lilac-duet/cover-m.jpg",
+  "bg_m_path": null,
+  "orn_m_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F3ECFB",
+    "alt": "#E7DDF4",
+    "surface": "#FCFAFE",
+    "text": "#33254A",
+    "muted": "#56496A",
+    "primary": "#6F4AA8",
+    "on_primary": "#FFFFFF",
+    "accent": "#6F4AA8",
+    "line": "#C9B8E0"
+   },
+   "fonts": {
+    "heading": "Cormorant Garamond",
+    "script": "Cormorant Garamond",
+    "body": "Karla"
+   },
+   "title": "heading",
+   "title_italic": true,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#F8F3FF",
+    "backdrop": "",
+    "shade": false,
+    "couple": {
+     "kind": "pill",
+     "bg": "#33254A",
+     "btn": "#E2CFFC",
+     "btn_fg": "#33254A",
+     "fs": 52,
+     "fs_l": 84,
+     "radius": 999,
+     "pos": {
+      "w": {
+       "p": "100% 50%",
+       "l": "50% 0"
+      },
+      "m": {
+       "p": "50% 50%",
+       "l": "50% 50%",
+       "z": 2.04,
+       "o": "50% 22%"
+      }
+     },
+     "class": "cc-melt",
+     "top": 126,
+     "strip": "#A49BC4"
+    }
+   },
+   "sec": {
+    "band": "duo",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "line",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false
+   },
+   "people": {
+    "hs": 46,
+    "layout": "duo",
+    "shape": "rect",
+    "pos": [
+     "70% 12%",
+     "50% 14%"
+    ],
+    "bg_pos": [
+     "60% 50%",
+     "50% 50%"
+    ]
+   },
+   "demo": {
+    "nama": "Anindiya",
+    "wanita": "img/demo/w-daisy-lilac.jpg",
+    "pria": "img/demo/m-tux-garden.jpg",
+    "cover_pria": "img/demo/m-tux-cermin.jpg",
+    "galeri": [
+     "img/demo/w-daisy-lilac.jpg",
+     "img/demo/m-tux-garden.jpg",
+     "img/demo/w-mum-mint.jpg",
+     "img/demo/g1.jpg",
+     "img/demo/c-hutan-pinus.jpg",
+     "img/demo/m-blazer-city.jpg"
+    ]
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Cormorant Garamond",
+    "Karla"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#33254A"
+  }
+ },
+ {
+  "slug": "azure-vow",
+  "name": "Azure Vow",
+  "category": "Minimalis",
+  "description": "Dua foto dipisah garis miring tipis dengan nuansa biru laut dan huruf modern.",
+  "sort": 130,
+  "tags": [
+   "foto",
+   "foto-mempelai",
+   "biru",
+   "laut",
+   "modern",
+   "miring"
+  ],
+  "cover_path": "templates/azure-vow/cover.jpg",
+  "thumb_path": "templates/azure-vow/thumb.jpg",
+  "tile_path": null,
+  "bg_path": null,
+  "orn_path": null,
+  "corners": null,
+  "cover_m_path": "templates/azure-vow/cover-m.jpg",
+  "bg_m_path": null,
+  "orn_m_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#EEF8FA",
+    "alt": "#DAECF0",
+    "surface": "#FBFDFE",
+    "text": "#0C3544",
+    "muted": "#355865",
+    "primary": "#14708A",
+    "on_primary": "#FFFFFF",
+    "accent": "#14708A",
+    "line": "#A8CCD6"
+   },
+   "fonts": {
+    "heading": "Tenor Sans",
+    "script": "Alex Brush",
+    "body": "Tenor Sans"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#F4FCFD",
+    "backdrop": "",
+    "shade": false,
+    "couple": {
+     "kind": "slant",
+     "bg": "#0C4456",
+     "btn": "#F4FCFD",
+     "btn_fg": "#0C4456",
+     "fs": 41,
+     "fs_l": 86,
+     "radius": 999,
+     "pos": {
+      "m": {
+       "p": "50% 0",
+       "l": "50% 24%",
+       "z": 1.28,
+       "o": "47% 0"
+      },
+      "w": {
+       "p": "50% 0",
+       "l": "50% 8%"
+      }
+     },
+     "class": "cc-ampsc",
+     "first": "m",
+     "top": 46,
+     "strip": "#256A83"
+    }
+   },
+   "sec": {
+    "band": "duo",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "line",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false
+   },
+   "people": {
+    "hs": 32,
+    "layout": "side",
+    "shape": "slant",
+    "pos": [
+     "50% 6%",
+     "42% 24%"
+    ],
+    "bg": [
+     "m",
+     "w"
+    ],
+    "bg_pos": [
+     "30% 0",
+     "50% 100%"
+    ]
+   },
+   "demo": {
+    "nama": "Anindiya",
+    "wanita": "img/demo/w-aodai-green.jpg",
+    "pria": "img/demo/m-sea-glasses.jpg",
+    "galeri": [
+     "img/demo/w-aodai-green.jpg",
+     "img/demo/m-sea-glasses.jpg",
+     "img/demo/w-mum-mint.jpg",
+     "img/demo/g1.jpg",
+     "img/demo/c-hutan-pinus.jpg",
+     "img/demo/m-tux-garden.jpg"
+    ]
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Tenor Sans",
+    "Tenor Sans"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#0C4456"
+  }
+ },
+ {
+  "slug": "marigold-story",
+  "name": "Marigold Story",
+  "category": "Floral",
+  "description": "Dua foto bertemu di tengah layar dengan nama di sambungannya, hijau tua dan kuning marigold.",
+  "sort": 131,
+  "tags": [
+   "foto",
+   "foto-mempelai",
+   "hijau",
+   "kuning",
+   "taman",
+   "bunga"
+  ],
+  "cover_path": "templates/marigold-story/cover.jpg",
+  "thumb_path": "templates/marigold-story/thumb.jpg",
+  "tile_path": null,
+  "bg_path": null,
+  "orn_path": null,
+  "corners": null,
+  "cover_m_path": "templates/marigold-story/cover-m.jpg",
+  "bg_m_path": null,
+  "orn_m_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F3F4E6",
+    "alt": "#E0E6D6",
+    "surface": "#FCFCF9",
+    "text": "#16341F",
+    "muted": "#3E5743",
+    "primary": "#1F5A33",
+    "on_primary": "#FFFFFF",
+    "accent": "#1F5A33",
+    "line": "#AFC3AD"
+   },
+   "fonts": {
+    "heading": "Bodoni Moda",
+    "script": "Bodoni Moda",
+    "body": "DM Sans"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#FFFFFF",
+    "backdrop": "",
+    "shade": false,
+    "couple": {
+     "kind": "split",
+     "bg": "#16341F",
+     "btn": "#FFC83A",
+     "btn_fg": "#16341F",
+     "fs": 45,
+     "fs_l": 108,
+     "radius": 8,
+     "pos": {
+      "w": {
+       "p": "50% 22%",
+       "l": "50% 30%"
+      },
+      "m": {
+       "p": "50% 0",
+       "l": "50% 0",
+       "z": 1.16,
+       "o": "97% 58%"
+      }
+     }
+    }
+   },
+   "sec": {
+    "band": "duo",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "line",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false
+   },
+   "people": {
+    "hs": 40,
+    "layout": "stack",
+    "shape": "soft",
+    "pos": [
+     "52% 14%",
+     "66% 4%"
+    ],
+    "bg_pos": [
+     "50% 40%",
+     "60% 0"
+    ]
+   },
+   "demo": {
+    "nama": "Anindiya",
+    "wanita": "img/demo/w-daisy-sun.jpg",
+    "pria": "img/demo/m-grey-garden.jpg",
+    "galeri": [
+     "img/demo/w-daisy-sun.jpg",
+     "img/demo/m-grey-garden.jpg",
+     "img/demo/w-mum-mint.jpg",
+     "img/demo/g1.jpg",
+     "img/demo/c-hutan-pinus.jpg",
+     "img/demo/m-tux-garden.jpg"
+    ]
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Bodoni Moda",
+    "DM Sans"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#16341F"
+  }
+ },
+ {
+  "slug": "garden-vow",
+  "name": "Garden Vow",
+  "category": "Floral",
+  "description": "Dua foto dipisah garis miring tipis, nama bertulisan tangan di atas hijau taman.",
+  "sort": 132,
+  "tags": [
+   "foto",
+   "foto-mempelai",
+   "hijau",
+   "taman",
+   "krem",
+   "miring"
+  ],
+  "cover_path": "templates/garden-vow/cover.jpg",
+  "thumb_path": "templates/garden-vow/thumb.jpg",
+  "tile_path": null,
+  "bg_path": null,
+  "orn_path": null,
+  "corners": null,
+  "cover_m_path": "templates/garden-vow/cover-m.jpg",
+  "bg_m_path": null,
+  "orn_m_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#FBF5E3",
+    "alt": "#EBE9D3",
+    "surface": "#FEFCF8",
+    "text": "#2C4A2B",
+    "muted": "#51694C",
+    "primary": "#4B6B33",
+    "on_primary": "#FFFFFF",
+    "accent": "#4B6B33",
+    "line": "#C3C9AB"
+   },
+   "fonts": {
+    "heading": "Alex Brush",
+    "script": "Alex Brush",
+    "body": "Jost"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#FFFDF4",
+    "backdrop": "",
+    "shade": false,
+    "couple": {
+     "kind": "slant",
+     "bg": "#1C301A",
+     "btn": "#FBF5E3",
+     "btn_fg": "#2C4A2B",
+     "fs": 50,
+     "fs_l": 116,
+     "radius": 999,
+     "pos": {
+      "w": {
+       "p": "50% 0",
+       "l": "50% 10%",
+       "z": 1.1,
+       "o": "50% 0"
+      },
+      "m": {
+       "p": "50% 0",
+       "l": "50% 14%",
+       "z": 1.1,
+       "o": "50% 0"
+      }
+     },
+     "class": "cc-down",
+     "top": 70,
+     "strip": "#2C4A2B"
+    }
+   },
+   "sec": {
+    "band": "duo",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "line",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false
+   },
+   "people": {
+    "hs": 46,
+    "layout": "side",
+    "shape": "slant",
+    "pos": [
+     "50% 5%",
+     "50% 10%"
+    ],
+    "bg_pos": [
+     "50% 100%",
+     "60% 0"
+    ]
+   },
+   "demo": {
+    "nama": "Anindiya",
+    "wanita": "img/demo/w-aodai-green.jpg",
+    "pria": "img/demo/m-tux-garden.jpg",
+    "galeri": [
+     "img/demo/w-aodai-green.jpg",
+     "img/demo/m-tux-garden.jpg",
+     "img/demo/w-mum-mint.jpg",
+     "img/demo/g1.jpg",
+     "img/demo/c-hutan-pinus.jpg",
+     "img/demo/m-blazer-city.jpg"
+    ]
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Alex Brush",
+    "Jost"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#1C301A"
+  }
+ },
+ {
+  "slug": "blossom-letter",
+  "name": "Blossom Letter",
+  "category": "Ceria",
+  "description": "Foto mempelai wanita memenuhi layar, foto mempelai pria menjadi perangko dengan cap tanggal akad.",
+  "sort": 133,
+  "tags": [
+   "foto",
+   "foto-mempelai",
+   "pink",
+   "perangko",
+   "surat",
+   "bunga"
+  ],
+  "cover_path": "templates/blossom-letter/cover.jpg",
+  "thumb_path": "templates/blossom-letter/thumb.jpg",
+  "tile_path": null,
+  "bg_path": null,
+  "orn_path": null,
+  "corners": null,
+  "cover_m_path": "templates/blossom-letter/cover-m.jpg",
+  "bg_m_path": null,
+  "orn_m_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#F6D3DE",
+    "alt": "#EDC4D2",
+    "surface": "#FDF4F7",
+    "text": "#33402B",
+    "muted": "#565A4B",
+    "primary": "#8F2C59",
+    "on_primary": "#FFFFFF",
+    "accent": "#8F2C59",
+    "line": "#D59EB3"
+   },
+   "fonts": {
+    "heading": "Petit Formal Script",
+    "script": "Special Elite",
+    "body": "Jost"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#FFF6F8",
+    "backdrop": "",
+    "shade": false,
+    "couple": {
+     "kind": "stamp",
+     "bg": "#26351F",
+     "btn": "#FFDBE6",
+     "btn_fg": "#33402B",
+     "fs": 35,
+     "fs_l": 88,
+     "radius": 999,
+     "pos": {
+      "w": {
+       "p": "82% 50%",
+       "l": "60% 24%"
+      },
+      "m": {
+       "p": "50% 26%",
+       "z": 1.6,
+       "o": "50% 24%"
+      }
+     }
+    }
+   },
+   "sec": {
+    "band": "duo",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "line",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false
+   },
+   "people": {
+    "hs": 31,
+    "layout": "side",
+    "shape": "stamp",
+    "pos": [
+     "60% 26%",
+     "50% 14%"
+    ],
+    "bg_pos": [
+     "50% 40%",
+     "50% 60%"
+    ]
+   },
+   "demo": {
+    "nama": "Anindiya",
+    "wanita": "img/demo/w-pink-bouquet.jpg",
+    "pria": "img/demo/m-tux-garden.jpg",
+    "galeri": [
+     "img/demo/w-pink-bouquet.jpg",
+     "img/demo/m-tux-garden.jpg",
+     "img/demo/w-mum-mint.jpg",
+     "img/demo/g1.jpg",
+     "img/demo/c-hutan-pinus.jpg",
+     "img/demo/m-blazer-city.jpg"
+    ]
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Petit Formal Script",
+    "Jost"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#26351F"
+  }
+ },
+ {
+  "slug": "lily-letter",
+  "name": "Lily Letter",
+  "category": "Floral",
+  "description": "Foto mempelai wanita di antara bunga lily, foto mempelai pria menjadi perangko, huruf mesin tik.",
+  "sort": 134,
+  "tags": [
+   "foto",
+   "foto-mempelai",
+   "hijau",
+   "lily",
+   "perangko",
+   "vintage"
+  ],
+  "cover_path": "templates/lily-letter/cover.jpg",
+  "thumb_path": "templates/lily-letter/thumb.jpg",
+  "tile_path": null,
+  "bg_path": null,
+  "orn_path": null,
+  "corners": null,
+  "cover_m_path": "templates/lily-letter/cover-m.jpg",
+  "bg_m_path": null,
+  "orn_m_path": null,
+  "theme": {
+   "dark": false,
+   "colors": {
+    "bg": "#DCDFB6",
+    "alt": "#CFD3A8",
+    "surface": "#F6F7ED",
+    "text": "#2F3518",
+    "muted": "#4E5434",
+    "primary": "#4C5618",
+    "on_primary": "#FFFFFF",
+    "accent": "#4C5618",
+    "line": "#AEB383"
+   },
+   "fonts": {
+    "heading": "Monsieur La Doulaise",
+    "script": "Monsieur La Doulaise",
+    "body": "Special Elite"
+   },
+   "title": "heading",
+   "title_italic": false,
+   "card": "rounded",
+   "photo": "rounded",
+   "cover": {
+    "layout": "center",
+    "focus_x": 50,
+    "text_y": 50,
+    "overlay": "none",
+    "text_color": "#FDFAE8",
+    "backdrop": "",
+    "shade": false,
+    "couple": {
+     "kind": "stamp",
+     "bg": "#39401F",
+     "btn": "#FDFAE8",
+     "btn_fg": "#39401F",
+     "fs": 45,
+     "fs_l": 104,
+     "radius": 4,
+     "pos": {
+      "w": {
+       "p": "66% 50%",
+       "l": "60% 45%"
+      },
+      "m": {
+       "p": "44% 26%"
+      }
+     },
+     "class": "cc-mono"
+    }
+   },
+   "sec": {
+    "band": "duo",
+    "bands": [
+     "ayat",
+     "acara",
+     "terimakasih"
+    ],
+    "head": "classic",
+    "divider": "line",
+    "edge": "none",
+    "bg": "plain",
+    "alt_dark": false
+   },
+   "people": {
+    "hs": 44,
+    "layout": "side",
+    "shape": "stamp",
+    "pos": [
+     "66% 26%",
+     "43% 26%"
+    ],
+    "bg_pos": [
+     "50% 50%",
+     "20% 0"
+    ]
+   },
+   "demo": {
+    "nama": "Anindiya",
+    "wanita": "img/demo/w-lily-field.jpg",
+    "pria": "img/demo/m-sea-glasses.jpg",
+    "galeri": [
+     "img/demo/w-lily-field.jpg",
+     "img/demo/m-sea-glasses.jpg",
+     "img/demo/w-mum-mint.jpg",
+     "img/demo/g1.jpg",
+     "img/demo/c-hutan-pinus.jpg",
+     "img/demo/m-tux-garden.jpg"
+    ]
+   }
+  },
+  "detected": {
+   "palette": [],
+   "fonts": [
+    "Monsieur La Doulaise",
+    "Special Elite"
+   ],
+   "width": 1440,
+   "height": 900,
+   "cover_height": 900,
+   "ornaments": 0,
+   "center_color": "#39401F"
+  }
  }
 ]

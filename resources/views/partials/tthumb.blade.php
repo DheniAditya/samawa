@@ -8,6 +8,11 @@
     $akad = \App\Models\Order::demoAkad(); // tanggal & kota akad contoh, sama dengan demo undangan
     $bd = ($cv['backdrop'] ?? '') ?: ($left ? ($th['colors']['bg'] ?? '#fff') : 'transparent');
 @endphp
+@if($cc = \App\Support\CoupleCover::make($t))
+<div class="tcard-img tthumb is-couple">
+    @include('invite._couple', ['template' => $t, 'cc' => $cc, 'ccThumb' => true, 'ccNames' => $t->t('demo.nama', 'Anindya').' & Raka', 'ccAkad' => $akad, 'ccTitle' => 'The Wedding of'])
+</div>
+@else
 <div class="tcard-img tthumb {{ $left ? 'is-left' : '' }} {{ ($cv['overlay'] ?? '') === 'dark' ? 'is-darkov' : '' }}"
      style="--tc:{{ $cv['text_color'] ?? '#222' }};--tf:'{{ $font }}';--ta:{{ $th['colors']['accent'] ?? '#999' }};--tbd:{{ $bd }};--ty:{{ $live ? ($cv['m_text_y'] ?? 50) : ($left ? 74 : ($hasM ? ($cv['thumb_text_y'] ?? $cv['m_text_y'] ?? 50) : ($cv['text_y'] ?? 50))) }}%;--tst:{{ ($th['title_italic'] ?? false) ? 'italic' : 'normal' }};--tsf:'{{ $th['fonts']['script'] ?? 'cursive' }}';--tbf:'{{ $th['fonts']['body'] ?? 'sans-serif' }}'">
     @if($live)
@@ -18,3 +23,4 @@
     @endif
     <div class="tthumb-text" aria-hidden="true"><small>The Wedding of</small><b>Anindya</b><i>&amp;</i><b>Raka</b><span class="tthumb-akad"><em>{{ \App\Support\Fmt::date($akad['tanggal'], 'd m Y') }}</em>{{ $akad['kota'] }}</span></div>
 </div>
+@endif

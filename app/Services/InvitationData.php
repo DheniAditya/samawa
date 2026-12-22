@@ -28,6 +28,10 @@ class InvitationData
                 Rule::unique('orders', 'slug')->ignore($order->id), Rule::notIn(Order::reservedSlugs())],
             'photo_wanita' => 'nullable|image|max:8192',
             'photo_pria' => 'nullable|image|max:8192',
+            'photo_cover' => 'nullable|image|max:8192',
+            'data.cover.fokus.*.x' => 'nullable|integer|min:0|max:100',
+            'data.cover.fokus.*.y' => 'nullable|integer|min:0|max:100',
+            'data.cover.fokus.*.z' => 'nullable|integer|min:100|max:200',
             'galeri_new' => 'nullable|array',
             'galeri_new.*' => 'image|max:8192',
             'galeri_keep' => 'nullable|array',
@@ -53,6 +57,8 @@ class InvitationData
 
         // Foto mempelai
         $dir = 'orders/'.$order->code;
+        // desain berlatar foto mempelai menampilkan foto selayar penuh, jadi disimpan lebih besar
+        $size = $order->template?->couple() ? 1600 : 1000;
         foreach (['wanita', 'pria'] as $who) {
             $in['mempelai'][$who]['foto'] = $old['mempelai'][$who]['foto'] ?? null;
             if ($request->boolean("remove_photo_$who")) {
@@ -61,8 +67,19 @@ class InvitationData
             }
             if ($f = $request->file("photo_$who")) {
                 Uploads::delete($in['mempelai'][$who]['foto']);
-                $in['mempelai'][$who]['foto'] = Uploads::image($f, $dir, 1000);
+                $in['mempelai'][$who]['foto'] = Uploads::image($f, $dir, $size);
             }
+        }
+
+        // Foto berdua untuk cover (desain dengan satu foto)
+        $in['cover']['foto'] = $old['cover']['foto'] ?? null;
+        if ($request->boolean('remove_photo_cover')) {
+            Uploads::delete($in['cover']['foto']);
+            $in['cover']['foto'] = null;
+        }
+        if ($f = $request->file('photo_cover')) {
+            Uploads::delete($in['cover']['foto']);
+            $in['cover']['foto'] = Uploads::image($f, $dir, 2000);
         }
 
         // Galeri

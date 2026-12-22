@@ -1,4 +1,7 @@
 @use('App\Support\Fmt')
+@if(!empty($cc))
+@include('invite._couple', ['ccNames' => $order->coupleTitle(), 'ccAkad' => $order->akadEvent(), 'ccTitle' => $order->d('cover.judul', 'The Wedding of')])
+@else
 @php $live = $anim && $template->orn_path; @endphp
 @php $m = (bool) $template->cover_m_path; $liveM = $live && $template->orn_m_path; @endphp
 <section class="sec sec-cover" id="cover" style="--cover-img:url('{{ asset($template->cover_path) }}');@if($m)--cover-img-m:url('{{ asset($template->cover_m_path) }}');@endif">
@@ -37,3 +40,4 @@
         @endunless
     </div>
 </section>
+@endif
