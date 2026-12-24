@@ -66,17 +66,21 @@ Buka http://localhost:8000. Admin ada di http://localhost:8000/admin dengan logi
 
 Aturan lain (potongan aset, daftar section, kategori) ada di `config/shafwah.php`.
 
-## Deploy ke shared hosting (cPanel)
+## Deploy ke shared hosting (cPanel, tanpa SSH)
 
-1. Buat database MySQL, lalu isi `DB_CONNECTION=mysql`, `DB_HOST`, `DB_DATABASE`, `DB_USERNAME`, dan `DB_PASSWORD` di `.env`. Set `APP_ENV=production`, `APP_DEBUG=false`, dan `APP_URL`.
-2. Unggah proyek (tanpa folder `vendor` bila hosting punya Composer, lalu jalankan `composer install --no-dev`).
-3. Arahkan document root domain ke folder `public/`.
-4. Jalankan `php artisan migrate --seed --force`.
-5. Pastikan folder `storage/`, `bootstrap/cache/`, `public/uploads/`, dan `public/templates/` bisa ditulis.
-6. Tambahkan cron agar masa tayang berakhir otomatis:
-   `* * * * * cd /path/ke/samawa && php artisan schedule:run >> /dev/null 2>&1`
+Susunan di hosting: isi folder `public/` ditaruh di `public_html/`, sisanya (termasuk `vendor/` dan `.env`) di `~/shafwah/` di luar `public_html`. `public/index.php` mencari folder `shafwah` sendiri, jadi tidak ada kode yang perlu diedit.
 
-Unggahan klien disimpan di `public/uploads` (tidak perlu `storage:link`).
+1. Buat database MySQL di cPanel, lalu isi `.env` (contoh: `.env.hosting.example`): `DB_*`, `APP_URL`, `ADMIN_PASSWORD`.
+2. Pilih PHP 8.3 (minimal 8.2).
+3. Tanpa SSH, pasang lewat Cron Job setiap menit, lalu hapus cron-nya setelah log menampilkan `SELESAI`:
+   `/usr/local/bin/php /home/USER/shafwah/artisan shafwah:pasang >> /home/USER/shafwah/storage/logs/pasang.log 2>&1`
+   Perintah ini membuat `APP_KEY`, menjalankan migrate + db:seed, dan membuat folder unggahan. Aman terpanggil berulang.
+4. Cron tetap (tiap jam) supaya masa tayang berakhir otomatis:
+   `/usr/local/bin/php /home/USER/shafwah/artisan shafwah:expire > /dev/null 2>&1`
+
+Saat memperbarui, jangan menimpa `~/shafwah/.env`, `~/shafwah/storage`, dan `public_html/uploads`. Bila ada migrasi / desain baru, pasang lagi cron nomor 3 sebentar.
+
+Unggahan klien disimpan di `public_html/uploads` (tidak perlu `storage:link`).
 
 ## Nomor urut katalog
 

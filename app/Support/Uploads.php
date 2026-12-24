@@ -20,8 +20,7 @@ class Uploads
 
         $src = @imagecreatefromstring(file_get_contents($file->getRealPath()));
         if (! $src) {
-            $ext = strtolower($file->getClientOriginalExtension() ?: 'bin');
-            $name = Str::random(16).'.'.preg_replace('/[^a-z0-9]/', '', $ext);
+            $name = Str::random(16).'.'.self::ext($file);
             $file->move($abs, $name);
 
             return "$rel/$name";
@@ -44,11 +43,19 @@ class Uploads
     {
         $rel = 'uploads/'.trim($dir, '/');
         @mkdir(public_path($rel), 0775, true);
-        $ext = strtolower(preg_replace('/[^a-z0-9]/i', '', $file->getClientOriginalExtension() ?: 'bin'));
+        $ext = self::ext($file);
         $name = Str::random(16).'.'.$ext;
         $file->move(public_path($rel), $name);
 
         return "$rel/$name";
+    }
+
+    /** Ekstensi dari isi file, bukan dari nama kiriman pengguna, supaya file .php tidak pernah tersimpan di folder publik. */
+    private static function ext(UploadedFile $file): string
+    {
+        $ext = strtolower((string) $file->guessExtension());
+
+        return in_array($ext, ['jpg', 'jpeg', 'png', 'webp', 'gif', 'bmp', 'avif', 'pdf'], true) ? $ext : 'bin';
     }
 
     public static function delete(?string $path): void
