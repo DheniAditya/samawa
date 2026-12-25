@@ -59,7 +59,7 @@ Buka http://localhost:8000. Admin ada di http://localhost:8000/admin dengan logi
 | Kunci | Isi |
 |---|---|
 | `SHAFWAH_ADMIN_WA` | Nomor WA admin, format `62…` (bawaan 6285198215605) |
-| `SHAFWAH_INSTAGRAM` | Tautan Instagram di footer situs (bawaan https://www.instagram.com/samawa_invitation/) |
+| `SHAFWAH_INSTAGRAM` | Tautan Instagram di footer situs (bawaan https://www.instagram.com/shafwah.invitation/) |
 | `SHAFWAH_BANK_1`, `_NO`, `_NAME` | Rekening tujuan DP & pelunasan |
 | `SHAFWAH_DP_PERCENT` | Persen DP minimal (bawaan 25). Bila `.env` lama masih berisi `50`, ganti ke `25` lalu `php artisan config:clear` |
 | `APP_URL` | Domain, misalnya `https://shafwah.id` |

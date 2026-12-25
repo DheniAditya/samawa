@@ -12,7 +12,7 @@ return [
     'admin_wa' => $env('ADMIN_WA', '6285198215605'),
 
     // Akun Instagram shafwah (URL lengkap), tampil di footer situs. Kosongkan di .env untuk menyembunyikan.
-    'instagram' => $env('INSTAGRAM', 'https://www.instagram.com/samawa_invitation/'),
+    'instagram' => $env('INSTAGRAM', 'https://www.instagram.com/shafwah.invitation/'),
 
     // Lagu contoh (YouTube) khusus demo/pratinjau katalog. Undangan klien hanya memakai lagu yang diisi klien.
     'default_music' => $env('DEFAULT_MUSIC', 'https://youtu.be/C_xWWQd2zbY'),
