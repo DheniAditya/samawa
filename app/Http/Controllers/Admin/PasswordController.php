@@ -34,6 +34,10 @@ class PasswordController extends Controller
             return back()->withInput()->with('err', 'Email gagal dikirim. Periksa bagian MAIL_ di file .env, lalu coba lagi.');
         }
 
+        if (config('mail.default') === 'log') {
+            return back()->with('ok', 'Mode laptop (MAIL_MAILER=log): email TIDAK dikirim ke inbox. Kalau email itu terdaftar sebagai admin, tautannya ada di bagian paling bawah file storage/logs/laravel.log.');
+        }
+
         // Jawaban sama untuk email terdaftar maupun tidak, supaya email admin tidak bisa ditebak dari sini.
         return back()->with('ok', 'Kalau email itu terdaftar sebagai admin, tautan untuk membuat kata sandi baru sudah dikirim. Cek juga folder Spam. Belum masuk? Tunggu 1 menit sebelum meminta lagi.');
     }
