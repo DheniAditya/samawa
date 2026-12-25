@@ -80,6 +80,8 @@ Susunan di hosting: isi folder `public/` ditaruh di `public_html/`, sisanya (ter
 
 Saat memperbarui, jangan menimpa `~/shafwah/.env`, `~/shafwah/storage`, dan `public_html/uploads`. Bila ada migrasi / desain baru, pasang lagi cron nomor 3 sebentar.
 
+**Lupa kata sandi admin:** `/admin/lupa-sandi` mengirim tautan sekali pakai (60 menit) ke email admin; perlu `MAIL_*` di `.env`. `db:seed` tidak menimpa kata sandi yang sudah ada. Darurat tanpa email: isi `ADMIN_EMAIL` & `ADMIN_PASSWORD` di `.env`, lalu jalankan `php artisan shafwah:admin` sekali.
+
 Unggahan klien disimpan di `public_html/uploads` (tidak perlu `storage:link`).
 
 ## Nomor urut katalog

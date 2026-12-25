@@ -37,6 +37,12 @@ class Pasang extends Command
         if (app()->isProduction() && ($sandi === '' || str_starts_with($sandi, 'GANTI') || in_array($sandi, ['shafwah123', 'samawa123'], true))) {
             return $this->gagal('ADMIN_PASSWORD di file .env belum diganti.');
         }
+        if (app()->isProduction() && ! filter_var((string) env('ADMIN_EMAIL', ''), FILTER_VALIDATE_EMAIL)) {
+            return $this->gagal('ADMIN_EMAIL di file .env belum diisi alamat email yang benar.');
+        }
+        if (app()->isProduction() && str_contains((string) config('app.url'), 'GANTI')) {
+            return $this->gagal('APP_URL di file .env belum diganti.');
+        }
         try {
             DB::connection()->getPdo();
         } catch (Throwable $e) {

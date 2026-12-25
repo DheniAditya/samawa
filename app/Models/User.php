@@ -35,6 +35,11 @@ class User extends Authenticatable
         'remember_token',
     ];
 
+    public function sendPasswordResetNotification($token): void
+    {
+        $this->notify(new \App\Notifications\ResetSandiAdmin($token));
+    }
+
     /**
      * Get the attributes that should be cast.
      *

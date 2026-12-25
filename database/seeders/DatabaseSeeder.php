@@ -11,15 +11,18 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        // Akun admin lama (admin@samawa.com) ikut berganti email, bukan menjadi akun kedua
+        // Kata sandi dari .env hanya dipakai saat akun admin pertama kali dibuat, supaya sandi yang sudah
+        // diganti lewat "Lupa kata sandi" tidak tertimpa. Email mengikuti ADMIN_EMAIL bila adminnya satu.
         $email = env('ADMIN_EMAIL', 'admin@shafwah.id');
-        if (! User::where('email', $email)->exists()) {
-            User::where('email', 'admin@samawa.com')->update(['email' => $email]);
+        $admin = User::where('is_admin', true)->get();
+        if ($admin->isEmpty()) {
+            User::updateOrCreate(
+                ['email' => $email],
+                ['name' => 'Admin Shafwah', 'password' => env('ADMIN_PASSWORD', 'shafwah123'), 'is_admin' => true],
+            );
+        } elseif (env('ADMIN_EMAIL') && $admin->count() === 1 && ! User::where('email', $email)->exists()) {
+            $admin->first()->update(['email' => $email]);
         }
-        User::updateOrCreate(
-            ['email' => $email],
-            ['name' => 'Admin Shafwah', 'password' => env('ADMIN_PASSWORD', 'shafwah123'), 'is_admin' => true],
-        );
 
         $this->call(PackageSeeder::class);
 

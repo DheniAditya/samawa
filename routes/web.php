@@ -32,6 +32,10 @@ Route::prefix('admin')->name('admin.')->group(function () {
     Route::middleware('guest')->group(function () {
         Route::get('/login', [Admin\AuthController::class, 'show'])->name('login');
         Route::post('/login', [Admin\AuthController::class, 'login'])->middleware('throttle:6,1');
+        Route::get('/lupa-sandi', [Admin\PasswordController::class, 'request'])->name('password.request');
+        Route::post('/lupa-sandi', [Admin\PasswordController::class, 'email'])->middleware('throttle:5,10')->name('password.email');
+        Route::get('/sandi-baru/{token}', [Admin\PasswordController::class, 'edit'])->name('password.reset');
+        Route::post('/sandi-baru', [Admin\PasswordController::class, 'update'])->middleware('throttle:6,1')->name('password.update');
     });
     Route::middleware(['auth', 'admin'])->group(function () {
         Route::post('/logout', [Admin\AuthController::class, 'logout'])->name('logout');

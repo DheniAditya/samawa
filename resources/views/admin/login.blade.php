@@ -10,9 +10,10 @@
     <div style="background:var(--navy);border-radius:12px;padding:12px 14px">@include('partials.brand')</div>
     <h2 style="margin:6px 0 0">Masuk admin</h2>
     @include('partials.flash')
-    <div class="field"><label for="email">Email</label><input class="input" id="email" type="email" name="email" value="{{ old('email') }}" required autofocus></div>
-    <div class="field"><label for="pw">Kata sandi</label><input class="input" id="pw" type="password" name="password" required></div>
+    <div class="field"><label for="email">Email</label><input class="input" id="email" type="email" name="email" autocomplete="username" value="{{ old('email') }}" required autofocus></div>
+    <div class="field"><label for="pw">Kata sandi</label><input class="input" id="pw" type="password" name="password" autocomplete="current-password" required></div>
     <label class="check" style="border:0;padding:0"><input type="checkbox" name="remember" value="1"> Ingat saya</label>
     <button class="btn btn-primary btn-block" type="submit">Masuk</button>
+    <a href="{{ route('admin.password.request') }}" style="text-align:center;font-size:14px">Lupa kata sandi?</a>
 </form>
 </div></body></html>
