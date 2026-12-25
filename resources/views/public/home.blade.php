@@ -132,7 +132,7 @@
             @endforeach
             <div class="pkg pkg-custom">
                 <h3>Full Custom</h3>
-                <div class="pkg-price">{{ $pricing['base'] > 0 ? 'Mulai '.Order::rupiah($pricing['base']) : 'Start From Rp150rb' }}</div>
+                <div class="pkg-price">{{ $pricing['base'] > 0 ? 'Mulai '.Order::rupiah($pricing['base']) : 'Start From Rp100rb' }}</div>
                 <ul>
                     <li>Desain dibuat khusus dari contohmu</li>
                     <li>Semua section & fitur bisa dipilih</li>

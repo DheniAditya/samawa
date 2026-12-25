@@ -12,13 +12,13 @@ class PackageSeeder extends Seeder
         $base = ['backsong' => true, 'pdf' => true, 'rsvp' => false, 'rsvp_table' => false, 'animation' => false, 'video' => false];
 
         $rows = [
-            ['code' => 'bronze', 'name' => 'Bronze', 'price' => 100000, 'section_quota' => 8, 'revision_quota' => 3, 'active_days' => 30,
+            ['code' => 'bronze', 'name' => 'Bronze', 'price' => 50000, 'section_quota' => 8, 'revision_quota' => 3, 'active_days' => 30,
                 'features' => $base],
-            ['code' => 'silver', 'name' => 'Silver', 'price' => 150000, 'section_quota' => 10, 'revision_quota' => 6, 'active_days' => 60,
+            ['code' => 'silver', 'name' => 'Silver', 'price' => 100000, 'section_quota' => 10, 'revision_quota' => 6, 'active_days' => 60,
                 'features' => [...$base, 'rsvp' => true]],
-            ['code' => 'gold', 'name' => 'Gold', 'price' => 200000, 'section_quota' => null, 'revision_quota' => 10, 'active_days' => 90,
+            ['code' => 'gold', 'name' => 'Gold', 'price' => 150000, 'section_quota' => null, 'revision_quota' => 10, 'active_days' => 90,
                 'features' => [...$base, 'rsvp' => true, 'animation' => true]],
-            ['code' => 'platinum', 'name' => 'Platinum', 'price' => 300000, 'section_quota' => null, 'revision_quota' => 10, 'active_days' => 90,
+            ['code' => 'platinum', 'name' => 'Platinum', 'price' => 200000, 'section_quota' => null, 'revision_quota' => 10, 'active_days' => 90,
                 'features' => [...$base, 'rsvp' => true, 'rsvp_table' => true, 'animation' => true, 'video' => true]],
         ];
 

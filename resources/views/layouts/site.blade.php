@@ -5,13 +5,13 @@
 <link rel="icon" href="{{ asset('favicon.svg') }}?v=5" type="image/svg+xml"><link rel="alternate icon" href="{{ asset('favicon.ico') }}?v=3"><link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}?v=3">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>@yield('title', config('shafwah.brand').' · Jasa Undangan Digital')</title>
-<meta name="description" content="@yield('description', 'Undangan pernikahan digital siap pakai mulai Rp100rb. Pilih desain, isi data, revisi gratis, langsung dibagikan.')">
+<meta name="description" content="@yield('description', 'Undangan pernikahan digital siap pakai mulai Rp50rb. Pilih desain, isi data, revisi gratis, langsung dibagikan.')">
 @hasSection('noindex')<meta name="robots" content="noindex, nofollow">@endif
 <meta name="theme-color" content="#0B2246">
 <link rel="manifest" href="{{ asset('site.webmanifest') }}?v=3">
 <meta property="og:site_name" content="shafwah.id">
 <meta property="og:title" content="@yield('title', config('shafwah.brand').' · Jasa Undangan Digital')">
-<meta property="og:description" content="@yield('description', 'Undangan pernikahan digital siap pakai mulai Rp100rb. Pilih desain, isi data, revisi gratis, langsung dibagikan.')">
+<meta property="og:description" content="@yield('description', 'Undangan pernikahan digital siap pakai mulai Rp50rb. Pilih desain, isi data, revisi gratis, langsung dibagikan.')">
 <meta property="og:image" content="{{ asset('img/brand/og-image.png') }}?v=3">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
