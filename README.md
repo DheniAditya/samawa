@@ -1,6 +1,21 @@
-# shafwah.id — Jasa Undangan Digital
+# shafwah.id — Undangan Digital dan Jasa Website
 
-Website pemesanan undangan pernikahan digital, dibangun dengan Laravel 12 (PHP 8.2+). Tanpa build frontend (tanpa npm/Vite), jadi bisa dipasang di shared hosting.
+Website jasa undangan pernikahan digital, website sekolah, dan website perusahaan, dibangun dengan Laravel 12 (PHP 8.2+). Tanpa build frontend (tanpa npm/Vite), jadi bisa dipasang di shared hosting.
+
+## Alamat halaman
+
+| Alamat | Isi | File |
+|---|---|---|
+| `/` | Halaman depan: pilihan semua jasa | `resources/views/public/portal.blade.php`, `public/css/portal.css` |
+| `/invitation` | Jasa undangan digital (sebelumnya di `/`) | `resources/views/public/home.blade.php` |
+| `/buatwebsekolah` | Jasa website sekolah | `resources/views/jasa/sekolah.blade.php`, `public/jasa/sekolah/` |
+| `/buatwebperusahaan` | Jasa website perusahaan | `resources/views/jasa/perusahaan.blade.php`, `public/jasa/perusahaan/` |
+
+- Tautan undangan klien (`/nama-mempelai`), `/order/...`, `/desain/...`, dan `/admin` tidak berubah. Tautan lama `/#katalog`, `/#paket`, dan sejenisnya otomatis diteruskan ke `/invitation`.
+- **Harga, daftar desain, daftar halaman, dan akun Instagram** kedua jasa website diatur di `config/jasa.php`. Nomor WhatsApp dan persen DP ikut `.env` (`SHAFWAH_ADMIN_WA`, `SHAFWAH_DP_PERCENT`).
+- Menambah desain: simpan `judul-desain.webp` (1200×1500) dan `judul-desain-kecil.webp` (560×700) di `public/jasa/{sekolah,perusahaan}/desain/`, lalu tambah satu baris di `config/jasa.php`.
+- Pesanan kedua jasa website masuk lewat WhatsApp, belum tercatat di admin.
+- Jangan membuat folder `public/invitation`, `public/buatwebsekolah`, atau `public/buatwebperusahaan`: folder dengan nama yang sama akan menutupi halamannya.
 
 ## Fitur
 

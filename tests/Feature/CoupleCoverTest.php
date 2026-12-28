@@ -40,7 +40,7 @@ class CoupleCoverTest extends TestCase
 
     public function test_demo_and_catalogue_render(): void
     {
-        $this->get('/')->assertOk()->assertSee('cc-thumb', false);
+        $this->get('/invitation')->assertOk()->assertSee('cc-thumb', false);
         foreach (self::SLUGS as $s) {
             $this->get("/desain/$s/demo?paket=gold")->assertOk()->assertSee('couple-inv', false)->assertSee('id="openBtn"', false);
         }
