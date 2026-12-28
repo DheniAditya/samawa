@@ -184,7 +184,7 @@ p{margin:0 0 .7em}
 .summary dd{margin:0;text-align:right;font-weight:600}
 .summary .total{border-top:1px dashed var(--border);padding-top:8px;font-size:16px;color:var(--ink)}
 .dropzone{border:1.5px dashed var(--border);border-radius:12px;padding:16px;background:var(--soft);text-align:center}
-.page{padding:36px 0 72px}
+.page{padding:36px 20px 72px}
 .page-title{font-size:28px;letter-spacing:-.02em;margin-bottom:6px}
 .layout-2{display:grid;gap:20px}
 @media(min-width:960px){.layout-2{grid-template-columns:1fr 360px;align-items:start}.layout-2 .sticky{position:sticky;top:84px}}

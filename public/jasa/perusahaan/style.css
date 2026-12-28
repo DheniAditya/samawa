@@ -126,7 +126,9 @@ h1{max-width:900px;font-size:clamp(42px,5.8vw,78px);line-height:1.05;letter-spac
 .pilihan input,fieldset input{flex:none;width:20px;height:20px;margin:0;accent-color:#C25600}
 .jumlah{margin:22px 0 16px;display:flex;align-items:baseline;justify-content:space-between}
 .jumlah output{font-size:32px;font-weight:700;line-height:1;color:var(--biru)}
+.tombol.wa{background:#0A7A4F;color:#fff}
 .susun .tombol{width:100%}
+.susun .tombol+.tombol{margin-top:10px}
 
 /* Ajakan dan kaki */
 .ajakan{background:var(--jingga);color:#1F1003}

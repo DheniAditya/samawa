@@ -17,7 +17,7 @@ Website jasa undangan pernikahan digital, website sekolah, dan website perusahaa
 - Tautan undangan klien (`/nama-mempelai`), `/order/...`, `/desain/...`, dan `/admin` tidak berubah. Tautan lama `/#katalog`, `/#paket`, dan sejenisnya otomatis diteruskan ke `/invitation`.
 - **Harga, daftar desain, daftar halaman, dan akun Instagram** kedua jasa website diatur di `config/jasa.php`. Nomor WhatsApp dan persen DP ikut `.env` (`SHAFWAH_ADMIN_WA`, `SHAFWAH_DP_PERCENT`).
 - Menambah desain: simpan `judul-desain.webp` (1200×1500) dan `judul-desain-kecil.webp` (560×700) di `public/jasa/{sekolah,perusahaan}/desain/`, lalu tambah satu baris di `config/jasa.php`.
-- Pesanan kedua jasa website masuk lewat WhatsApp, belum tercatat di admin.
+- Kedua jasa website bisa dipesan via WhatsApp atau via website: `/website-{sekolah,perusahaan}/pesan` (desain siap pakai) dan `/website-{sekolah,perusahaan}/custom` (Full Custom). Pesanan via website masuk ke tabel `orders` (kolom `service`) dan ke admin bersama pesanan undangan, dengan tahap yang sama. Sebelum menandai *Preview siap*, admin mengisi **Link website** di Rincian pesanan. Masa tayang website 365 hari.
 - Jangan membuat folder `public/invitation`, `public/website-sekolah`, atau `public/website-perusahaan`: folder dengan nama yang sama akan menutupi halamannya.
 
 ## Fitur

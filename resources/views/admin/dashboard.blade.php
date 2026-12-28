@@ -12,7 +12,7 @@
     <div class="card">
         <div class="toolbar" style="justify-content:space-between"><h3 style="margin:0">Permintaan Full Custom</h3><a class="small" href="{{ route('admin.orders.custom') }}">Lihat semua</a></div>
         @forelse($customs as $o)
-            <p class="small" style="margin:10px 0 0"><a href="{{ route('admin.orders.show', $o) }}"><b>{{ $o->customer_name }}</b></a> · {{ $o->customer_wa }}<br><span class="muted">{{ \Illuminate\Support\Str::limit($o->custom_brief, 80) }}</span></p>
+            <p class="small" style="margin:10px 0 0"><a href="{{ route('admin.orders.show', $o) }}"><b>{{ $o->title() }}</b></a> · {{ $o->serviceLabel() }} · {{ $o->customer_wa }}<br><span class="muted">{{ \Illuminate\Support\Str::limit($o->custom_brief, 80) }}</span></p>
         @empty
             <p class="muted small" style="margin:10px 0 0">Belum ada permintaan baru.</p>
         @endforelse
@@ -20,7 +20,7 @@
     <div class="card">
         <h3>Masa tayang hampir habis</h3>
         @forelse($ending as $o)
-            <p class="small" style="margin:0 0 8px"><a href="{{ route('admin.orders.show', $o) }}">{{ $o->coupleTitle() }}</a><br><span class="muted">berakhir {{ $o->active_until->locale('id')->diffForHumans() }}</span></p>
+            <p class="small" style="margin:0 0 8px"><a href="{{ route('admin.orders.show', $o) }}">{{ $o->title() }}</a><br><span class="muted">berakhir {{ $o->active_until->locale('id')->diffForHumans() }}</span></p>
         @empty
             <p class="muted small">Tidak ada dalam 7 hari ke depan.</p>
         @endforelse

@@ -74,6 +74,50 @@ class Order extends Model
         return $this->hasOne(Review::class);
     }
 
+    // Jasa -----------------------------------------------------------------
+
+    /** Pesanan website (sekolah/perusahaan), bukan undangan. */
+    public function isWeb(): bool
+    {
+        return in_array($this->service, ['sekolah', 'perusahaan'], true);
+    }
+
+    /** Pengaturan jasa website di config/jasa.php. */
+    public function jasa(): array
+    {
+        return $this->isWeb() ? config('jasa.'.$this->service) : [];
+    }
+
+    public function serviceLabel(): string
+    {
+        return $this->isWeb() ? 'Website '.$this->service : 'Undangan';
+    }
+
+    public function title(): string
+    {
+        if ($this->isWeb()) {
+            return $this->org_name ?: $this->customer_name;
+        }
+
+        return $this->d('mempelai.wanita.panggilan') ? $this->coupleTitle() : $this->customer_name;
+    }
+
+    public function designName(): ?string
+    {
+        return $this->isWeb() ? $this->d('desain') : $this->template?->name;
+    }
+
+    public function packageName(): ?string
+    {
+        return $this->isWeb() ? $this->d('paket') : $this->package?->name;
+    }
+
+    /** 'Rp1.500.000' -> 1500000 */
+    public static function angka(string $rupiah): int
+    {
+        return (int) preg_replace('/\D/', '', $rupiah);
+    }
+
     // Harga ----------------------------------------------------------------
 
     public function subtotal(): int
@@ -115,7 +159,20 @@ class Order extends Model
 
     public function revisionQuota(): int
     {
-        return (int) ($this->package?->revision_quota ?? 0);
+        return $this->isWeb()
+            ? (int) data_get($this->jasa(), 'paket.'.$this->d('paket').'.revisi', 0)
+            : (int) ($this->package?->revision_quota ?? 0);
+    }
+
+    /** Website Full Custom tanpa paket: revisi sampai pas, tidak dibatasi kuota. */
+    public function revisionsUnlimited(): bool
+    {
+        return $this->isWeb() && ! $this->d('paket');
+    }
+
+    public function canRevise(): bool
+    {
+        return $this->revisionsUnlimited() || $this->revisionsLeft() > 0;
     }
 
     public function revisionsLeft(): int
@@ -191,12 +248,16 @@ class Order extends Model
 
     public function publicUrl(): ?string
     {
+        if ($this->isWeb()) {
+            return $this->site_url;
+        }
+
         return $this->slug ? route('invite.show', $this->slug) : null;
     }
 
-    public function previewUrl(): string
+    public function previewUrl(): ?string
     {
-        return route('invite.preview', $this->token);
+        return $this->isWeb() ? $this->site_url : route('invite.preview', $this->token);
     }
 
     public function clientUrl(): string
@@ -234,10 +295,12 @@ class Order extends Model
 
     public function publish(): void
     {
-        $this->ensureSlug();
+        if (! $this->isWeb()) {
+            $this->ensureSlug();
+        }
         $this->status = 'aktif';
         $this->published_at ??= now();
-        $days = (int) ($this->package?->active_days ?? 30);
+        $days = $this->isWeb() ? 365 : (int) ($this->package?->active_days ?? 30);
         $this->active_until ??= now()->addDays($days);
     }
 

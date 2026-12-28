@@ -141,7 +141,10 @@ h1{font:400 clamp(44px,5.2vw,68px)/1.06 var(--judul);text-wrap:balance}
 .pilihan input{width:20px;height:20px;margin:0;accent-color:var(--teal)}
 .jumlah{margin-top:22px;padding-top:20px;border-top:1px solid var(--garis);display:flex;align-items:baseline;justify-content:space-between}
 .jumlah output{font-size:30px;line-height:1;font-weight:700;letter-spacing:-.03em}
+.tombol.utama{background:var(--teal);color:#fff}
 .susun .tombol{margin-top:18px;background:var(--teal);color:#fff}
+.susun .tombol+.tombol{margin-top:10px}
+.susun .tombol.wa{background:var(--wa)}
 
 /* Kaki */
 footer{border-top:1px solid var(--garis);font-size:15px;color:var(--abu)}

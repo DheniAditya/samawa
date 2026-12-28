@@ -5,6 +5,7 @@ use App\Http\Controllers\ClientController;
 use App\Http\Controllers\InviteController;
 use App\Http\Controllers\JasaController;
 use App\Http\Controllers\SiteController;
+use App\Http\Controllers\WebOrderController;
 use Illuminate\Support\Facades\Route;
 
 // ---------- Publik ----------
@@ -21,6 +22,14 @@ Route::get('/pesan/{template}', [SiteController::class, 'orderCreate'])->name('o
 Route::post('/pesan/{template}', [SiteController::class, 'orderStore'])->middleware('throttle:10,1')->name('order.store');
 Route::get('/custom', [SiteController::class, 'customCreate'])->name('custom.create');
 Route::post('/custom', [SiteController::class, 'customStore'])->middleware('throttle:5,1')->name('custom.store');
+
+// Pesan website sekolah & perusahaan
+Route::prefix('website-{jasa}')->where(['jasa' => 'sekolah|perusahaan'])->name('web.')->group(function () {
+    Route::get('/pesan', [WebOrderController::class, 'create'])->name('order');
+    Route::post('/pesan', [WebOrderController::class, 'store'])->middleware('throttle:10,1')->name('order.store');
+    Route::get('/custom', [WebOrderController::class, 'customCreate'])->name('custom');
+    Route::post('/custom', [WebOrderController::class, 'customStore'])->middleware('throttle:5,1')->name('custom.store');
+});
 
 // ---------- Klien (tautan rahasia) ----------
 Route::prefix('order/{token}')->name('client.')->group(function () {

@@ -19,7 +19,7 @@ class ClientController extends Controller
     {
         $order = $this->order($token);
 
-        return response()->view('client.show', ['order' => $order])->header('X-Robots-Tag', 'noindex');
+        return response()->view($order->isWeb() ? 'client.web' : 'client.show', ['order' => $order])->header('X-Robots-Tag', 'noindex');
     }
 
     public function payment(Request $request, string $token)
@@ -46,6 +46,9 @@ class ClientController extends Controller
     {
         $order = $this->order($token);
         abort_unless($order->canEditData(), 403, 'Data bisa diisi setelah DP terverifikasi.');
+        if ($order->isWeb()) {
+            return view('client.web-data', ['order' => $order]);
+        }
 
         return view('client.data', ['order' => $order, 'action' => route('client.data.update', $token), 'back' => route('client.show', $token)]);
     }
@@ -54,12 +57,18 @@ class ClientController extends Controller
     {
         $order = $this->order($token);
         abort_unless($order->canEditData(), 403);
-        $svc->save($order, $request);
+        if ($order->isWeb()) {
+            WebOrderController::simpanMateri($order, $request);
+        } else {
+            $svc->save($order, $request);
+        }
 
         if ($request->input('next') === 'submit' && $order->status === 'pengisian_data') {
             $order->update(['status' => 'pengerjaan']);
 
-            return redirect()->route('client.show', $token)->with('ok', 'Data terkirim. Kami siapkan undanganmu dan kabari saat preview siap.');
+            return redirect()->route('client.show', $token)->with('ok', $order->isWeb()
+                ? 'Data terkirim. Kami kerjakan website Anda dan kabari saat preview siap.'
+                : 'Data terkirim. Kami siapkan undanganmu dan kabari saat preview siap.');
         }
 
         return back()->with('ok', 'Data tersimpan.');
@@ -70,7 +79,7 @@ class ClientController extends Controller
         $order = $this->order($token);
         abort_unless(in_array($order->status, ['preview', 'revisi', 'menunggu_pelunasan', 'aktif'], true), 403);
         $v = $request->validate(['body' => 'required|string|max:2000']);
-        if ($order->revisionsLeft() < 1) {
+        if (! $order->canRevise()) {
             return back()->with('err', 'Kuota revisi sudah habis. Hubungi admin bila masih ada yang perlu diubah.');
         }
         $order->revisions_used++;
@@ -89,7 +98,7 @@ class ClientController extends Controller
         abort_unless($order->status === 'preview', 403);
         $order->update(['status' => 'menunggu_pelunasan']);
 
-        return back()->with('ok', 'Terima kasih! Silakan lakukan pelunasan agar undangan bisa tayang.');
+        return back()->with('ok', 'Terima kasih! Silakan lakukan pelunasan agar '.($order->isWeb() ? 'website' : 'undangan').' bisa tayang.');
     }
 
     public function review(Request $request, string $token)
@@ -108,7 +117,7 @@ class ClientController extends Controller
     public function asset(Request $request, string $token)
     {
         $order = $this->order($token);
-        abort_unless($order->type === 'custom' && $order->status === 'menunggu_pelunasan' && ! $order->full_paid_at, 403);
+        abort_unless(! $order->isWeb() && $order->type === 'custom' && $order->status === 'menunggu_pelunasan' && ! $order->full_paid_at, 403);
         $order->update(['discount_asset' => $request->boolean('agree')]);
 
         return back()->with('ok', $order->discount_asset

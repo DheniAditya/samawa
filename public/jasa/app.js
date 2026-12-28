@@ -24,8 +24,10 @@
   // Pratinjau desain dan pilihan paket
   const dialog = $("#pratinjau");
   let desain = "";
+  const webPesan = $("#pesan-web").href;
   const perbaruiPesan = () => {
     const paket = $("input[name=paket]:checked").value;
+    $("#pesan-web").href = webPesan + "?" + new URLSearchParams({ desain, paket });
     $("#pesan").href = tautan(pesan.replace("{desain}", desain).replace("{paket}", paket));
   };
   kartu.forEach((k) =>
@@ -53,9 +55,11 @@
 
   // Full Custom: daftar halaman yang dicentang
   const susun = $("#susun");
+  const webCustom = $("#susun-web").href;
   const hitung = () => {
     const pilih = [...susun.querySelectorAll("input:checked")].map((i) => i.value);
     $("#jumlah").value = pilih.length;
+    $("#susun-web").href = webCustom + "?" + new URLSearchParams(pilih.map((h) => ["halaman[]", h]));
     $("#kirim-susun").href = tautan(custom + (pilih.length ? ` Halaman yang dibutuhkan: ${pilih.join(", ")}.` : ""));
   };
   susun.addEventListener("change", hitung);

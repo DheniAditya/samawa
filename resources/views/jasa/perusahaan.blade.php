@@ -77,7 +77,7 @@
 <ol class="langkah">
 <li><span class="no">1</span><h3>Pilih desain &amp; paket</h3><p>Pilih desain di katalog, lalu tentukan paket dan halaman yang dibutuhkan perusahaan.</p></li>
 <li><span class="no">2</span><h3>Order</h3><p>Pesan lewat website atau chat admin. Konsultasi gratis.</p><a class="tombol biru" href="{{ $tautan('Halo admin Shafwah, saya ingin konsultasi website perusahaan.') }}" target="_blank" rel="noopener">Chat Admin</a></li>
-<li><span class="no">3</span><h3>Bayar DP minimal {{ config('shafwah.dp_percent') }}%</h3><p>Kirim bukti pembayaran ke admin. Pengerjaan langsung dimulai.</p></li>
+<li><span class="no">3</span><h3>Bayar DP minimal {{ config('shafwah.dp_percent') }}%</h3><p>Unggah bukti pembayaran di halaman pesanan atau kirim ke admin.</p></li>
 <li><span class="no">4</span><h3>Kirim data lalu review</h3><p>Siapkan logo, profil, foto, dan daftar layanan. Lihat hasilnya, revisi jika perlu.</p></li>
 <li><span class="no">5</span><h3>Pelunasan &amp; tayang</h3><p>Setelah lunas, website online dan alamatnya siap dibagikan ke calon klien.</p></li>
 </ol>
@@ -169,12 +169,13 @@
 </div>
 <form id="susun" class="susun">
 <h3>Susun halaman website Anda</h3>
-<p>Centang yang dibutuhkan, lalu kirim daftarnya ke admin.</p>
+<p>Centang yang dibutuhkan, lalu pesan via website atau WhatsApp.</p>
 <div class="pilihan">
 @include('jasa._halaman')
 </div>
 <p class="jumlah"><span>Halaman terpilih</span><output id="jumlah">{{ $jasa['tercentang'] }}</output></p>
-<a id="kirim-susun" class="tombol jingga" href="{{ $tautan('Halo admin Shafwah, saya ingin konsultasi website perusahaan Full Custom.') }}" target="_blank" rel="noopener">Konsultasi</a>
+<a id="susun-web" class="tombol jingga" href="{{ route('web.custom', 'perusahaan') }}">Pesan via website</a>
+<a id="kirim-susun" class="tombol wa" href="{{ $tautan('Halo admin Shafwah, saya ingin konsultasi website perusahaan Full Custom.') }}" target="_blank" rel="noopener">Konsultasi via WhatsApp</a>
 </form>
 </div>
 </section>
@@ -205,11 +206,12 @@
 <legend>Pilih paket</legend>
 @include('jasa._paket')
 </fieldset>
-<a id="pesan" class="tombol jingga" href="#" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+<a id="pesan-web" class="tombol jingga" href="{{ route('web.order', 'perusahaan') }}">Pesan via website</a>
+<a id="pesan" class="tombol wa" href="#" target="_blank" rel="noopener">Pesan via WhatsApp</a>
 <button id="tutup" class="tombol muda" type="button">Kembali ke katalog</button>
 </div>
 </dialog>
 
-<script src="{{ asset('jasa/app.js') }}?v=1"></script>
+<script src="{{ asset('jasa/app.js') }}?v=2"></script>
 </body>
 </html>

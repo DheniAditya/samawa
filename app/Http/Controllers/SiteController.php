@@ -23,7 +23,7 @@ class SiteController extends Controller
             'pricing' => \App\Models\Setting::customPricing(),
             'packages' => Package::where('is_active', true)->orderBy('sort')->get(),
             'categories' => config('shafwah.categories'),
-            'reviews' => Review::where('is_published', true)->latest()->limit(6)->get(),
+            'reviews' => Review::where('is_published', true)->whereDoesntHave('order', fn ($q) => $q->where('service', '!=', 'undangan'))->latest()->limit(6)->get(),
         ]);
     }
 

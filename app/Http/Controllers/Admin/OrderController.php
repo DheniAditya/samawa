@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Admin;
 use App\Http\Controllers\ClientController;
 use App\Http\Controllers\Controller;
 use App\Http\Controllers\SiteController;
+use App\Http\Controllers\WebOrderController;
 use App\Models\Order;
 use App\Models\OrderRevision;
 use App\Models\Package;
@@ -12,6 +13,7 @@ use App\Models\Template;
 use App\Models\Wish;
 use App\Services\InvitationData;
 use Illuminate\Http\Request;
+use Illuminate\Validation\Rule;
 
 class OrderController extends Controller
 {
@@ -22,8 +24,11 @@ class OrderController extends Controller
         if ($s = $request->query('status')) {
             $q->where('status', $s);
         }
+        if (in_array($request->query('jasa'), ['undangan', 'sekolah', 'perusahaan'], true)) {
+            $q->where('service', $request->query('jasa'));
+        }
         if ($term = trim((string) $request->query('q'))) {
-            $q->where(fn ($w) => $w->where('code', 'like', "%$term%")->orWhere('customer_name', 'like', "%$term%")->orWhere('slug', 'like', "%$term%")->orWhere('customer_wa', 'like', "%$term%"));
+            $q->where(fn ($w) => $w->where('code', 'like', "%$term%")->orWhere('customer_name', 'like', "%$term%")->orWhere('org_name', 'like', "%$term%")->orWhere('slug', 'like', "%$term%")->orWhere('customer_wa', 'like', "%$term%"));
         }
 
         return view('admin.orders.index', [
@@ -53,7 +58,7 @@ class OrderController extends Controller
     {
         $order->load('template', 'package', 'revisions', 'review', 'rsvps');
 
-        return view('admin.orders.show', [
+        return view($order->isWeb() ? 'admin.orders.web' : 'admin.orders.show', [
             'order' => $order,
             'wishes' => $order->wishes()->limit(100)->get(),
             'packages' => Package::orderBy('sort')->get(),
@@ -61,8 +66,43 @@ class OrderController extends Controller
         ]);
     }
 
+    /** Rincian pesanan website sekolah / perusahaan. */
+    private function updateWeb(Request $request, Order $order)
+    {
+        $cfg = $order->jasa();
+        $v = $request->validate([
+            'org_name' => 'required|string|max:120',
+            'customer_name' => 'required|string|max:80',
+            'customer_wa' => 'required|string|max:20',
+            'customer_email' => 'nullable|email',
+            'desain' => ['nullable', Rule::in(array_keys($cfg['desain']))],
+            'paket' => ['nullable', Rule::in(array_keys($cfg['paket']))],
+            'halaman' => 'array',
+            'halaman.*' => Rule::in($cfg['halaman']),
+            'price' => 'required|integer|min:0',
+            'extra_fee' => 'required|integer|min:0',
+            'dp_amount' => 'required|integer|min:0',
+            'site_url' => 'nullable|url:http,https|max:300',
+            'admin_notes' => 'nullable|string|max:3000',
+            'active_until' => 'nullable|date',
+        ], ['site_url.url' => 'Link website harus diawali https://']);
+        $order->fill(collect($v)->except('desain', 'paket', 'halaman')->all());
+        $order->data = array_merge($order->data ?? [], [
+            'desain' => $v['desain'] ?? null,
+            'paket' => $v['paket'] ?? null,
+            // Admin boleh memberi halaman di luar kuota paket sesuai kesepakatan
+            'halaman' => array_values(array_intersect($cfg['halaman'], $v['halaman'] ?? [])),
+        ]);
+        $order->save();
+
+        return back()->with('ok', 'Pesanan diperbarui.');
+    }
+
     public function update(Request $request, Order $order)
     {
+        if ($order->isWeb()) {
+            return $this->updateWeb($request, $order);
+        }
         $v = $request->validate([
             'customer_name' => 'required|string|max:80',
             'customer_wa' => 'required|string|max:20',
@@ -94,17 +134,27 @@ class OrderController extends Controller
             'quote' => $this->quote($order),
             'verify_dp' => $this->verifyDp($order, (int) $request->input('dp_received', 0)),
             'start' => tap('Status: sedang dikerjakan.', fn () => $order->update(['status' => 'pengerjaan'])),
-            'preview' => tap('Preview ditandai siap. Kabari klien lewat WhatsApp.', fn () => $order->update(['status' => 'preview'])),
+            'preview' => $this->preview($order),
             'verify_full' => $this->verifyFull($order),
             'publish' => $this->publish($order),
             'extend' => $this->extend($order, (int) $request->input('days', 30)),
-            'finish' => tap('Undangan dipindah ke history.', fn () => $order->update(['status' => 'selesai'])),
+            'finish' => tap('Pesanan dipindah ke history.', fn () => $order->update(['status' => 'selesai'])),
             'cancel' => tap('Pesanan dibatalkan.', fn () => $order->update(['status' => 'batal'])),
             'reopen' => tap('Pesanan dibuka kembali.', fn () => $order->update(['status' => $order->full_paid_at ? 'aktif' : ($order->dp_paid_at ? 'pengerjaan' : 'menunggu_dp')])),
             default => null,
         };
 
         return back()->with($msg && ! str_starts_with($msg, '!') ? 'ok' : 'err', ltrim((string) ($msg ?? 'Aksi tidak dikenal.'), '!'));
+    }
+
+    private function preview(Order $order): string
+    {
+        if ($order->isWeb() && ! $order->site_url) {
+            return '!Isi Link website di Rincian pesanan dulu, supaya klien bisa membuka previewnya.';
+        }
+        $order->update(['status' => 'preview']);
+
+        return 'Preview ditandai siap. Kabari klien lewat WhatsApp.';
     }
 
     private function quote(Order $order): string
@@ -137,7 +187,12 @@ class OrderController extends Controller
     {
         $order->dp_paid_at ??= now();
         $order->full_paid_at = now();
-        if (! $order->template_id) {
+        if ($order->isWeb() && ! $order->site_url) {
+            $order->save();
+
+            return '!Pelunasan dicatat, tapi Link website belum diisi. Isi di Rincian pesanan lalu tayangkan.';
+        }
+        if (! $order->isWeb() && ! $order->template_id) {
             $order->save();
 
             return '!Pelunasan dicatat, tapi pesanan belum punya desain. Pilih desain lalu tayangkan.';
@@ -146,19 +201,22 @@ class OrderController extends Controller
         $order->publish();
         $order->save();
 
-        return 'Pelunasan terverifikasi. Undangan tayang di '.$order->publicUrl();
+        return 'Pelunasan terverifikasi. '.($order->isWeb() ? 'Website' : 'Undangan').' tayang di '.$order->publicUrl();
     }
 
     private function publish(Order $order): string
     {
-        if (! $order->template_id) {
+        if ($order->isWeb() && ! $order->site_url) {
+            return '!Isi Link website dulu.';
+        }
+        if (! $order->isWeb() && ! $order->template_id) {
             return '!Pilih desain dulu.';
         }
         $order->load('package');
         $order->publish();
         $order->save();
 
-        return 'Undangan tayang di '.$order->publicUrl();
+        return ($order->isWeb() ? 'Website' : 'Undangan').' tayang di '.$order->publicUrl();
     }
 
     private function extend(Order $order, int $days): string
@@ -210,14 +268,22 @@ class OrderController extends Controller
 
     public function dataEdit(Order $order)
     {
+        if ($order->isWeb()) {
+            return view('admin.orders.web-data', ['order' => $order]);
+        }
+
         return view('admin.orders.data', ['order' => $order, 'action' => route('admin.orders.data.update', $order), 'back' => route('admin.orders.show', $order), 'isAdmin' => true]);
     }
 
     public function dataUpdate(Request $request, Order $order, InvitationData $svc)
     {
-        $svc->save($order, $request);
+        if ($order->isWeb()) {
+            WebOrderController::simpanMateri($order, $request);
+        } else {
+            $svc->save($order, $request);
+        }
 
-        return back()->with('ok', 'Data undangan tersimpan.');
+        return back()->with('ok', 'Data tersimpan.');
     }
 
     public function revisionDone(Request $request, OrderRevision $revision)

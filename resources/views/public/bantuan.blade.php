@@ -50,7 +50,7 @@
             <p>Ya, gratis untuk tahun pertama: .sch.id untuk website sekolah dan .com untuk website perusahaan.</p>
         </details>
         <details>
-            <summary>Tautan halaman pesanan undangan hilang?</summary>
+            <summary>Tautan halaman pesanan hilang?</summary>
             <p>Chat admin dan sebutkan nama serta nomor WhatsApp yang dipakai saat memesan. Admin akan mengirim ulang tautannya.</p>
         </details>
     </section>

@@ -4,6 +4,12 @@
 <div class="main-head">
     <h1>{{ $title }}</h1>
     <form class="toolbar" method="get">
+        @if($view !== 'custom')
+        <select class="input" name="jasa" style="width:auto" aria-label="Jasa" onchange="this.form.submit()">
+            <option value="">Semua jasa</option>
+            @foreach(['undangan' => 'Undangan', 'sekolah' => 'Website sekolah', 'perusahaan' => 'Website perusahaan'] as $k => $l)<option value="{{ $k }}" @selected(request('jasa') === $k)>{{ $l }}</option>@endforeach
+        </select>
+        @endif
         @if(count($statuses) > 1)
             <select class="input" name="status" style="width:auto" onchange="this.form.submit()">
                 <option value="">Semua status</option>
@@ -15,7 +21,7 @@
     </form>
 </div>
 @if($view === 'custom')<p class="muted small">Permintaan Full Custom. Yang berstatus <b>Konsultasi</b> perlu dihubungi dan diberi penawaran harga. Atur harga kalkulator di <a href="{{ route('admin.settings.custom') }}">Harga Full Custom</a>.</p>@endif
-@if($view === 'active')<p class="muted small">Undangan yang sedang tayang. Buka detail untuk memproses revisi dari klien atau memperpanjang masa tayang.</p>@endif
+@if($view === 'active')<p class="muted small">Undangan dan website yang sedang tayang. Buka detail untuk memproses revisi dari klien atau memperpanjang masa tayang.</p>@endif
 @include('admin.orders._table')
 <div style="margin-top:16px">{{ $orders->links('admin._pager') }}</div>
 @endsection

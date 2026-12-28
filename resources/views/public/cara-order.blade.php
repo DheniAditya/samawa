@@ -35,12 +35,12 @@
         </div></li>
         <li><span class="no" aria-hidden="true">2</span><div>
             <h2>Order</h2>
-            <p>Undangan bisa dipesan via website atau WhatsApp. Website sekolah dan perusahaan dipesan via WhatsApp. Konsultasi gratis.</p>
+            <p>Semua layanan bisa dipesan via website atau WhatsApp. Konsultasi gratis.</p>
             <p class="pintasan"><a href="{{ $wa }}" target="_blank" rel="noopener">Chat admin</a></p>
         </div></li>
         <li><span class="no" aria-hidden="true">3</span><div>
             <h2>Bayar DP minimal {{ $dp }}%</h2>
-            <p>Kirim bukti pembayaran ke admin. Untuk undangan yang dipesan via website, unggah buktinya di halaman pesanan.</p>
+            <p>Unggah bukti pembayaran di halaman pesanan, atau kirim ke admin jika memesan via WhatsApp.</p>
         </div></li>
         <li><span class="no" aria-hidden="true">4</span><div>
             <h2>Kirim data lalu review</h2>
