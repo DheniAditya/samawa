@@ -42,13 +42,11 @@ class PesanWebsiteTest extends TestCase
         $this->get('/website-lain/pesan')->assertNotFound();
     }
 
-    public function test_perusahaan_domain_hosting_ditagih_terpisah(): void
+    public function test_harga_perusahaan_sudah_termasuk_domain_dan_hosting(): void
     {
-        $this->get('/website-perusahaan')->assertSee('Rp500.000')->assertDontSee('Gratis domain');
+        $this->get('/website-perusahaan')->assertSee('Rp900.000')->assertSee('Mulai tahun kedua Rp550.000 per tahun');
         $o = $this->pesan('perusahaan', ['desain' => 'Clean Blue and White', 'paket' => 'Bronze', 'halaman' => ['Beranda']]);
-        $this->assertSame([500000, 400000, 125000, 900000], [$o->price, $o->extra_fee, $o->dp_amount, $o->total()]);
-        $this->get("/order/{$o->token}")->assertOk()->assertSee('Domain + hosting tahun pertama')->assertSee('400.000');
-        $this->assertSame(0, (int) $this->pesan('sekolah', ['desain' => 'Bold Navy and Gold', 'paket' => 'Bronze', 'halaman' => ['Beranda']])->extra_fee);
+        $this->assertSame([900000, 225000, 900000], [$o->price, $o->dp_amount, $o->total()]);
     }
 
     public function test_alur_lengkap_sampai_tayang(): void

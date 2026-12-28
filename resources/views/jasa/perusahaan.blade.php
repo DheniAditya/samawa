@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-@include('jasa._kepala', ['judul' => 'Jasa Website Perusahaan Terima Beres', 'deskripsi' => 'Jasa pembuatan website perusahaan mulai '.$jasa['paket']['Bronze']['harga'].'. Pilih desain siap pakai atau pesan Full Custom, dibantu sampai domain .com dan hosting siap.', 'warna' => '#D6EEFC', 'folder' => 'jasa/perusahaan'])
+@include('jasa._kepala', ['judul' => 'Jasa Website Perusahaan Terima Beres', 'deskripsi' => 'Jasa pembuatan website perusahaan mulai '.$jasa['paket']['Bronze']['harga'].'. Pilih desain siap pakai atau pesan Full Custom, sudah termasuk domain .com dan hosting tahun pertama.', 'warna' => '#D6EEFC', 'folder' => 'jasa/perusahaan'])
 </head>
 <body data-wa="{{ $wa }}" data-pesan="Halo admin Shafwah, saya ingin memesan website perusahaan dengan desain {desain}, paket {paket}." data-custom="Halo admin Shafwah, saya ingin konsultasi website perusahaan Full Custom.">
 
@@ -28,7 +28,7 @@
 <main>
 <div class="wadah-atas bilah-luar">
 <div class="bilah">
-<div><span>Biaya pembuatan</span><b>Mulai {{ $jasa['paket']['Bronze']['harga'] }}</b></div>
+<div><span>Harga</span><b>Mulai {{ $jasa['paket']['Bronze']['harga'] }}</b></div>
 <div><span>Siap pakai</span><b>{{ count($jasa['desain']) }} desain</b></div>
 <div><span>Konsultasi</span><b>Gratis</b></div>
 <a class="tombol jingga" href="#katalog">Lihat katalog</a>
@@ -93,10 +93,10 @@
 <article>
 <header><h3>Bronze</h3></header>
 <p class="harga">{{ $jasa['paket']['Bronze']['harga'] }}</p>
-<p class="tahunan">+ {{ $jasa['paket']['Bronze']['tahunan'] }} per tahun untuk domain dan hosting</p>
+<p class="tahunan">Mulai tahun kedua {{ $jasa['paket']['Bronze']['tahunan'] }} per tahun</p>
 <ul>
 <li>Website static, 5 halaman pilihan</li>
-<li>Dibantu daftar domain .com</li>
+<li>Termasuk domain .com dan hosting tahun pertama</li>
 <li>Tampil rapi di HP dan laptop</li>
 <li>Tombol chat admin</li>
 <li>Ubah isi lewat admin kami</li>
@@ -108,7 +108,7 @@
 <article class="unggul">
 <header><h3>Gold</h3><span class="lencana">Disarankan</span></header>
 <p class="harga">{{ $jasa['paket']['Gold']['harga'] }}</p>
-<p class="tahunan">+ {{ $jasa['paket']['Gold']['tahunan'] }} per tahun untuk domain dan hosting</p>
+<p class="tahunan">Mulai tahun kedua {{ $jasa['paket']['Gold']['tahunan'] }} per tahun</p>
 <ul>
 <li>Semua fitur Bronze</li>
 <li>Satu akun admin untuk perusahaan</li>
@@ -122,7 +122,7 @@
 <article>
 <header><h3>Platinum</h3></header>
 <p class="harga">{{ $jasa['paket']['Platinum']['harga'] }}</p>
-<p class="tahunan">+ {{ $jasa['paket']['Platinum']['tahunan'] }} per tahun untuk domain dan hosting</p>
+<p class="tahunan">Mulai tahun kedua {{ $jasa['paket']['Platinum']['tahunan'] }} per tahun</p>
 <ul>
 <li>Semua fitur Gold</li>
 <li>Halaman rekrutmen</li>
@@ -137,21 +137,21 @@
 <article class="biru">
 <header><h3>Full Custom</h3></header>
 <p class="harga"><small>Mulai</small> {{ $jasa['custom'] }}</p>
-<p class="tahunan">Per halaman dan fitur, di luar domain dan hosting</p>
+<p class="tahunan">Dihitung per halaman dan fitur</p>
 <ul>
 <li>Desain dibuat khusus dari contoh Anda</li>
 <li>Semua halaman dan fitur bisa dipilih</li>
 <li>Warna dan logo mengikuti perusahaan</li>
-<li>Pendampingan domain .com</li>
+<li>Domain .com dan hosting tahun pertama</li>
 </ul>
 <a class="tombol putih" href="#full-custom">Gratis konsultasi</a>
 </article>
 
 </div>
 <div class="tanya">
-<div><h3>Apakah harga paket sudah termasuk domain dan hosting?</h3><p>Belum. Harga paket adalah biaya pembuatan, dibayar sekali. Domain dan hosting dibayar per tahun, pertama kali bersama pelunasan.</p></div>
-<div><h3>Perusahaan kami belum punya domain. Bisa dibantu?</h3><p>Bisa. Domain .com kami daftarkan untuk Anda. Selama menunggu, website sudah bisa tayang di alamat sementara.</p></div>
-<div><h3>Kami sudah punya domain sendiri. Bisa dipakai?</h3><p>Bisa. Website baru kami sambungkan ke domain Anda, dan biaya tahunannya kami sesuaikan.</p></div>
+<div><h3>Berapa biaya tahun berikutnya?</h3><p>Cukup biaya perpanjangan sesuai paket, mulai {{ $jasa['paket']['Bronze']['tahunan'] }} per tahun untuk domain dan hosting. Jika harga domain berubah, kami kabari sebelum jatuh tempo.</p></div>
+<div><h3>Perusahaan kami belum punya domain. Bisa dibantu?</h3><p>Bisa. Domain .com harga normal kami daftarkan untuk Anda, sudah termasuk harga paket. Selama menunggu, website sudah bisa tayang di alamat sementara.</p></div>
+<div><h3>Kami sudah punya domain sendiri. Bisa dipakai?</h3><p>Bisa. Website baru kami sambungkan ke domain yang sudah Anda miliki.</p></div>
 </div>
 </div>
 </section>
@@ -207,7 +207,7 @@
 <legend>Pilih paket</legend>
 @include('jasa._paket')
 </fieldset>
-<p>Belum termasuk domain dan hosting, mulai {{ $jasa['paket']['Bronze']['tahunan'] }} per tahun.</p>
+<p>Sudah termasuk domain .com dan hosting tahun pertama.</p>
 <a id="pesan-web" class="tombol jingga" href="{{ route('web.order', 'perusahaan') }}">Pesan via website</a>
 <a id="pesan" class="tombol wa" href="#" target="_blank" rel="noopener">Pesan via WhatsApp</a>
 <button id="tutup" class="tombol muda" type="button">Kembali ke katalog</button>

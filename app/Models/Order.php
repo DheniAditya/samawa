@@ -118,17 +118,6 @@ class Order extends Model
         return (int) preg_replace('/\D/', '', $rupiah);
     }
 
-    /** Website dengan domain + hosting terpisah: nama biaya tambahannya diperjelas untuk klien. */
-    public function labelBiayaTambahan(): string
-    {
-        if (empty($this->jasa()['terpisah'])) {
-            return 'Biaya tambahan';
-        }
-        $tahunan = self::angka((string) data_get($this->jasa(), 'paket.'.$this->d('paket').'.tahunan', ''));
-
-        return (int) $this->extra_fee === $tahunan ? 'Domain + hosting tahun pertama' : 'Domain, hosting, dan biaya tambahan';
-    }
-
     // Harga ----------------------------------------------------------------
 
     public function subtotal(): int

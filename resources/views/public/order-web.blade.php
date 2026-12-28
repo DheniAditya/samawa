@@ -47,8 +47,8 @@
                     <div class="pkg-pick" role="radiogroup" aria-label="Paket" style="margin-bottom:0">
                         @foreach($jasa['paket'] as $nama => $p)
                             <label class="pkg-opt">
-                                <input type="radio" name="paket" value="{{ $nama }}" data-price="{{ Order::angka($p['harga']) }}" data-tahunan="{{ $p['tahunan'] }}" data-quota="{{ $p['halaman'] ?? '' }}" @checked($pilihPaket === $nama)>
-                                <span style="flex:1"><b><span>{{ $nama }}</span><span>{{ $p['harga'] }}</span></b><small>{{ $p['halaman'] ? $p['halaman'].' halaman pilihan' : 'Semua halaman bisa dipilih' }} · {{ $p['revisi'] }}x revisi gratis · {{ empty($jasa['terpisah']) ? $p['tahunan'].' per tahun berikutnya' : 'domain + hosting '.$p['tahunan'].' per tahun' }}</small></span>
+                                <input type="radio" name="paket" value="{{ $nama }}" data-price="{{ Order::angka($p['harga']) }}" data-quota="{{ $p['halaman'] ?? '' }}" @checked($pilihPaket === $nama)>
+                                <span style="flex:1"><b><span>{{ $nama }}</span><span>{{ $p['harga'] }}</span></b><small>{{ $p['halaman'] ? $p['halaman'].' halaman pilihan' : 'Semua halaman bisa dipilih' }} · {{ $p['revisi'] }}x revisi gratis · {{ $p['tahunan'] }} per tahun berikutnya</small></span>
                             </label>
                         @endforeach
                     </div>
@@ -90,12 +90,11 @@
                     @else
                         <dt>Paket</dt><dd id="sumPaket">{{ $pilihPaket }}</dd>
                         <dt>Harga</dt><dd id="sumHarga"></dd>
-                        @if(! empty($jasa['terpisah']))<dt>Domain + hosting</dt><dd><span id="sumTahunan"></span> per tahun</dd>@endif
                         <dt>DP minimal {{ config('shafwah.dp_percent') }}%</dt><dd id="sumDp"></dd>
                     @endif
                 </dl></div>
                 <button class="btn btn-primary btn-block" type="submit" style="margin-top:16px">{{ $custom ? 'Kirim permintaan' : 'Buat pesanan' }}</button>
-                <p class="small muted" style="margin:10px 0 0">{{ $custom ? 'Konsultasi gratis. Admin menghubungi Anda lewat WhatsApp untuk menyepakati harga.' : (empty($jasa['terpisah']) ? '' : 'Domain dan hosting tahun pertama dibayar bersama pelunasan. ').'Setelah ini Anda mendapat halaman pesanan untuk membayar DP, mengirim data, dan melihat hasilnya.' }}</p>
+                <p class="small muted" style="margin:10px 0 0">{{ $custom ? 'Konsultasi gratis. Admin menghubungi Anda lewat WhatsApp untuk menyepakati harga.' : 'Setelah ini Anda mendapat halaman pesanan untuk membayar DP, mengirim data, dan melihat hasilnya.' }}</p>
                 <a class="btn btn-ghost btn-block" style="margin-top:14px" id="viaWa" target="_blank" rel="noopener" data-wa="{{ Fmt::waLink(config('shafwah.admin_wa')) }}" data-jasa="website {{ $jasa['sebutan'] }}" href="{{ Fmt::waLink(config('shafwah.admin_wa'), 'Halo admin Shafwah, saya ingin memesan website '.$jasa['sebutan'].($custom ? ' Full Custom.' : '.')) }}">Pesan via WhatsApp saja</a>
             </div>
         </aside>
@@ -133,7 +132,6 @@
     var o = desain.selectedOptions[0], harga = +p.dataset.price;
     document.getElementById('gambarDesain').src = o.dataset.gambar;
     isi('sumDesain', o.value); isi('sumPaket', p.value); isi('sumHarga', rp(harga));
-    if (document.getElementById('sumTahunan')) isi('sumTahunan', p.dataset.tahunan);
     isi('sumDp', rp(Math.round(harga * f.dataset.dp / 100 / 1000) * 1000));
     var wa = document.getElementById('viaWa');
     wa.href = wa.dataset.wa + '?text=' + encodeURIComponent('Halo admin Shafwah, saya ingin memesan ' + wa.dataset.jasa + ' dengan desain ' + o.value + ', paket ' + p.value + '.');

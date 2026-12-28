@@ -6,8 +6,7 @@
 // desain     : 'Judul Desain' => 'kata kunci pencarian'. Gambarnya di public/jasa/{sekolah|perusahaan}/desain/,
 //              nama file mengikuti judul: judul-desain.webp (1200x1500) dan judul-desain-kecil.webp (560x700).
 // paket      : harga pesanan via website dibaca dari sini. halaman = jumlah halaman yang bisa dipilih (null = semua), revisi = kuota revisi.
-// tahunan    : biaya domain + hosting per tahun. terpisah = true: ditagih sejak tahun pertama, di luar harga paket (masuk Biaya tambahan, dibayar saat pelunasan).
-//              Tanpa terpisah: tahun pertama sudah termasuk harga paket.
+// harga      : sudah termasuk domain + hosting tahun pertama. tahunan = perpanjangan per tahun mulai tahun kedua.
 // khusus     : halaman yang hanya tersedia di paket tertentu.
 // tercentang : jumlah halaman pertama yang langsung tercentang di "Susun halaman website Anda".
 
@@ -54,13 +53,12 @@ return [
         'nama' => 'Shafwah Website Perusahaan',
         'sebutan' => 'perusahaan',
         'instagram' => '',
-        'terpisah' => true,
         'paket' => [
-            'Bronze' => ['harga' => 'Rp500.000', 'tahunan' => 'Rp400.000', 'halaman' => 5, 'revisi' => 3],
-            'Gold' => ['harga' => 'Rp1.000.000', 'tahunan' => 'Rp650.000', 'halaman' => null, 'revisi' => 6],
-            'Platinum' => ['harga' => 'Rp1.750.000', 'tahunan' => 'Rp1.000.000', 'halaman' => null, 'revisi' => 10],
+            'Bronze' => ['harga' => 'Rp900.000', 'tahunan' => 'Rp550.000', 'halaman' => 5, 'revisi' => 3],
+            'Gold' => ['harga' => 'Rp1.650.000', 'tahunan' => 'Rp700.000', 'halaman' => null, 'revisi' => 6],
+            'Platinum' => ['harga' => 'Rp2.750.000', 'tahunan' => 'Rp1.000.000', 'halaman' => null, 'revisi' => 10],
         ],
-        'custom' => 'Rp750.000',
+        'custom' => 'Rp1.200.000',
         'desain' => [
             'Bold Red and Charcoal' => 'merah abu konstruksi kontraktor bangunan',
             'Clean Blue and White' => 'biru putih logistik ekspedisi kargo',
