@@ -2,7 +2,7 @@
 .portal{background:radial-gradient(1200px 500px at 80% 0,rgba(11,107,211,.45),transparent 60%),linear-gradient(180deg,var(--navy),var(--navy-2));color:#fff}
 .portal .container{padding-top:clamp(44px,6vw,76px);padding-bottom:clamp(56px,7vw,96px)}
 .portal h1{max-width:760px;color:#fff;font-size:clamp(34px,5vw,56px);letter-spacing:-.025em;line-height:1.08;text-wrap:balance}
-.portal .lead{margin:16px 0 0;max-width:560px;color:#CBD5E1;font-size:17px}
+.portal .lead{margin:16px 0 0;max-width:680px;color:#CBD5E1;font-size:17px}
 .layanan{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .kartu-layanan{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:#fff;color:var(--ink);text-decoration:none;box-shadow:0 24px 50px -24px rgba(0,0,0,.6);transition:transform .2s}
 .kartu-layanan:hover{transform:translateY(-5px)}
@@ -24,3 +24,48 @@
 .kartu-layanan:hover .lihat i{transform:translateX(4px)}
 @media(max-width:860px){.layanan{grid-template-columns:minmax(0,1fr);max-width:460px}.kartu-layanan .gambar{height:220px}}
 @media(prefers-reduced-motion:reduce){.kartu-layanan,.kartu-layanan *{transition:none!important}}
+.layanan{scroll-margin-top:84px}
+
+/* Navbar dua menu: tetap tampil di HP */
+.nav.nav-tetap{display:flex}
+@media(max-width:400px){.nav.nav-tetap{gap:16px}}
+
+/* Halaman Cara Order dan Bantuan */
+.kepala-info{color:#fff;background:var(--navy) 50% 35%/cover no-repeat}
+.kepala-order{background-image:linear-gradient(90deg,rgba(11,34,70,.94),rgba(11,34,70,.62)),url(../jasa/perusahaan/konsultasi.webp)}
+.kepala-bantuan{background-image:linear-gradient(90deg,rgba(11,34,70,.94),rgba(11,34,70,.62)),url(../jasa/perusahaan/resepsionis.webp)}
+.kepala-info .container{padding-top:clamp(44px,6vw,72px);padding-bottom:clamp(48px,6vw,76px)}
+.kepala-label{margin:0 0 10px;color:var(--sky);font-size:14px;font-weight:700}
+.kepala-info h1{max-width:560px;color:#fff;font-size:clamp(32px,4.6vw,48px);letter-spacing:-.025em;line-height:1.1;text-wrap:balance}
+.kepala-info .lead{margin:14px 0 0;color:#E2E8F0;font-size:17px}
+.info{display:grid;gap:28px;align-items:start;padding-top:44px;padding-bottom:64px}
+@media(min-width:900px){.info{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}.info-lebar{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}}
+.info h2{color:var(--navy);font-size:18px}
+.info p{margin:8px 0 0}
+.info-langkah{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.info-langkah li,.info-kartu,.info-tanya details{background:#fff;border:1px solid var(--line);border-radius:18px}
+.info-langkah li{display:flex;gap:16px;padding:22px}
+.info-langkah .no{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700}
+.info-langkah p{color:#475569}
+.info .pintasan{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pintasan a{padding:8px 12px;border-radius:8px;background:var(--sky-3);color:var(--sec-text);font-size:13px;font-weight:600;text-decoration:none}
+.pintasan a:hover{background:var(--sky-2)}
+.info-samping{display:grid;gap:14px}
+.info-kartu{padding:26px}
+.info-kartu h2{font-size:20px}
+.info-kartu p{color:#475569}
+.info-kartu .btn-block{margin-top:10px}
+.info-kartu p+.btn-block{margin-top:18px}
+.info-kartu.gelap{background:var(--navy);border-color:var(--navy)}
+.info-kartu.gelap h2{color:#fff}
+.info-kartu.gelap p{color:#CBD5E1}
+.info-tombol{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.tombol-wa{background:var(--green-dark);color:#fff}
+.tombol-wa:hover{background:#036149}
+.info-tanya{display:grid;gap:12px}
+.info-tanya summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;border-radius:18px;color:var(--navy);font-size:16px;font-weight:700;cursor:pointer;list-style:none}
+.info-tanya summary::-webkit-details-marker{display:none}
+.info-tanya summary::after{content:"";flex:none;width:9px;height:9px;margin-right:4px;border:solid var(--muted);border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg);transition:transform .2s}
+.info-tanya details[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.info-tanya details p{margin:0;padding:0 20px 20px;color:#475569}
+.info-tanya summary:focus-visible,.pintasan a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}

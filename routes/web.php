@@ -12,6 +12,8 @@ Route::get('/', [JasaController::class, 'portal'])->name('home');               
 Route::get('/invitation', [SiteController::class, 'home'])->name('undangan');      // jasa undangan digital
 Route::get('/website-sekolah', [JasaController::class, 'sekolah'])->name('jasa.sekolah');
 Route::get('/website-perusahaan', [JasaController::class, 'perusahaan'])->name('jasa.perusahaan');
+Route::get('/cara-order', [JasaController::class, 'caraOrder'])->name('cara-order');
+Route::get('/bantuan', [JasaController::class, 'bantuan'])->name('bantuan');
 Route::redirect('/buatwebsekolah', '/website-sekolah');        // alamat lama
 Route::redirect('/buatwebperusahaan', '/website-perusahaan');  // alamat lama
 Route::get('/desain/{template}/demo', [InviteController::class, 'demo'])->name('template.demo');

@@ -7,6 +7,8 @@ Website jasa undangan pernikahan digital, website sekolah, dan website perusahaa
 | Alamat | Isi | File |
 |---|---|---|
 | `/` | Halaman depan: pilihan semua jasa | `resources/views/public/portal.blade.php`, `public/css/portal.css` |
+| `/cara-order` | Cara Order: 5 langkah pemesanan semua jasa | `resources/views/public/cara-order.blade.php` |
+| `/bantuan` | Bantuan: tanya jawab dan kontak admin | `resources/views/public/bantuan.blade.php` |
 | `/invitation` | Shafwah Invitation, jasa undangan digital (sebelumnya di `/`) | `resources/views/public/home.blade.php` |
 | `/website-sekolah` | Shafwah Website Sekolah, jasa website sekolah | `resources/views/jasa/sekolah.blade.php`, `public/jasa/sekolah/` |
 | `/website-perusahaan` | Shafwah Website Perusahaan, jasa website perusahaan | `resources/views/jasa/perusahaan.blade.php`, `public/jasa/perusahaan/` |

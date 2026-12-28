@@ -24,7 +24,7 @@
 <header class="site-head">
     <div class="container">
         @include('partials.brand', ['merek' => trim(View::yieldContent('merek', config('shafwah.invitation')))])
-        <nav class="nav">
+        <nav class="nav @yield('nav_kelas')" aria-label="Menu utama">
             @section('nav')
             <a href="{{ route('undangan') }}#katalog">Katalog</a>
             <a href="{{ route('undangan') }}#cara-pesan">Cara Pesan</a>
@@ -37,11 +37,7 @@
 @yield('content')
 <footer class="site-foot">
     <div class="container">
-        <span>© {{ date('Y') }} shafwah.id<br><a href="{{ route('undangan') }}">{{ config('shafwah.invitation') }}</a> · <a href="{{ route('jasa.sekolah') }}">{{ config('jasa.sekolah.nama') }}</a> · <a href="{{ route('jasa.perusahaan') }}">{{ config('jasa.perusahaan.nama') }}</a><br>All photos by <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>
-        @if(config('shafwah.instagram'))
-        <br>Instagram: <a href="{{ config('shafwah.instagram') }}" target="_blank" rel="noopener">&#64;{{ basename(rtrim(config('shafwah.instagram'), '/')) }}</a>
-        @endif
-        </span>
+        <span>© {{ date('Y') }} shafwah.id<br>All photos by <a href="https://www.pexels.com/" target="_blank" rel="noopener">Pexels</a></span>
     </div>
 </footer>
 @unless(View::hasSection('noindex'))

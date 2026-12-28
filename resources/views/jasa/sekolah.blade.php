@@ -9,10 +9,6 @@
 
 <!-- Ikon yang dipakai berulang -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="logo" viewBox="3.83 6.63 56.34 56.34">
-<path fill="currentColor" d="M6.00 54.47L6.03 54.67L6.12 54.88L6.29 55.05L6.51 55.16L31.98 62.97L32.22 62.93L57.59 55.12L57.75 55.02L57.90 54.84L57.97 54.67L58.00 54.47L58.00 31.55L57.95 31.27L57.79 31.03L50.16 23.41L49.92 23.27L49.65 23.24L49.39 23.31L49.21 23.44L49.05 23.67L49.00 23.95L49.00 48.25L48.94 48.53L48.75 48.79L48.51 48.92L37.36 52.35L37.05 52.35L36.80 52.24L36.59 52.01L36.50 51.71L36.50 38.21L36.48 38.02L36.38 37.81L36.11 37.57L35.79 37.50L28.21 37.50L28.02 37.52L27.81 37.62L27.57 37.89L27.50 38.21L27.50 51.71L27.41 52.01L27.23 52.22L26.99 52.34L26.73 52.36L15.49 48.92L15.29 48.82L15.12 48.65L15.04 48.48L15.00 48.25L15.00 32.02L14.96 31.79L14.89 31.63L14.74 31.46L13.99 30.98L13.10 30.35L12.04 29.46L7.16 24.62L7.01 24.52L6.79 24.45L6.43 24.50L6.27 24.59L6.12 24.76L6.02 24.96L6.00 25.16Z"/>
-<path fill="var(--atap)" d="M14.05 26.41L14.70 27.01L15.39 27.56L16.11 28.07L16.89 28.54L17.65 28.94L18.49 29.30L19.85 29.77L20.71 29.98L21.61 30.14L22.49 30.23L23.37 30.27L24.25 30.25L25.13 30.17L26.26 29.98L27.12 29.78L27.96 29.51L29.32 28.95L30.36 28.40L31.14 27.90L32.30 27.01L33.05 26.31L42.36 17.00L42.85 16.57L43.38 16.22L44.14 15.87L44.75 15.71L45.58 15.63L46.46 15.71L47.07 15.87L47.83 16.22L48.36 16.57L48.85 17.00L56.80 24.95L56.95 25.07L57.12 25.14L57.48 25.14L57.69 25.05L57.86 24.89L57.96 24.69L58.00 24.51L57.98 13.54L57.91 13.37L57.79 13.21L55.14 10.57L54.38 9.87L53.24 8.99L52.49 8.52L51.69 8.08L50.92 7.72L50.07 7.38L49.22 7.12L48.11 6.86L47.20 6.72L45.77 6.63L44.89 6.65L43.97 6.72L42.81 6.92L41.39 7.30L40.56 7.60L39.78 7.95L38.97 8.37L38.24 8.81L37.26 9.52L36.06 10.57L26.74 19.89L26.22 20.35L25.47 20.82L24.64 21.12L23.77 21.26L22.89 21.23L22.31 21.11L21.53 20.82L21.02 20.52L20.52 20.14L7.20 6.84L7.05 6.72L6.84 6.64L6.65 6.63L6.43 6.68L6.24 6.80L6.12 6.94L6.02 7.14L6.00 7.34L6.00 18.06L6.05 18.34L6.21 18.58Z"/>
-</symbol>
 <symbol id="panah" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="centang" viewBox="0 0 24 24"><path d="M4 12.5l5.2 5.2L20 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="kelopak" viewBox="-260 -260 520 520" overflow="visible"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M0-40Q40-120 0-200Q-40-120 0-40zM0-200l26 50M0-200l-26 50"/><circle cy="-226" r="12"/></g></symbol>
@@ -22,7 +18,7 @@
 
 <header class="atas-situs">
 <div class="wadah">
-<a class="merek" href="#atas"><svg width="40" height="40" aria-hidden="true"><use href="#logo"/></svg><span>Shafwah <b>Website Sekolah</b></span></a>
+<a class="merek" href="#atas"><img src="{{ asset('img/brand/mark-white.svg') }}" width="42" height="44" alt=""><span>Shafwah <b>Website Sekolah</b></span></a>
 <nav aria-label="Menu utama">
 <a href="#katalog">Katalog</a>
 <a href="#cara-pesan">Cara Pesan</a>
@@ -205,7 +201,7 @@
 <footer>
 <div class="wadah">
 <div>
-<a class="merek" href="#atas"><svg width="36" height="36" aria-hidden="true"><use href="#logo"/></svg><span>Shafwah <b>Website Sekolah</b></span></a>
+<a class="merek" href="#atas"><img src="{{ asset('img/brand/mark.svg') }}" width="38" height="40" alt=""><span>Shafwah <b>Website Sekolah</b></span></a>
 <p>© {{ date('Y') }} {{ $jasa['nama'] }} · bagian dari <a href="{{ route('home') }}">shafwah.id</a> · All photos by Pexels</p>
 </div>
 @if($jasa['instagram'])

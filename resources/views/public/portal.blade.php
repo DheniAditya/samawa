@@ -7,17 +7,16 @@
 @section('gambar_bagikan', 'img/brand/og-portal.png')
 @section('wa_teks', 'Halo admin Shafwah, saya ingin konsultasi.')
 
+@section('nav_kelas', 'nav-tetap')
 @section('nav')
-<a href="{{ route('undangan') }}">Invitation</a>
-<a href="{{ route('jasa.sekolah') }}">Website Sekolah</a>
-<a href="{{ route('jasa.perusahaan') }}">Website Perusahaan</a>
+@include('partials.nav-portal')
 @endsection
 
 @push('head')
 @if($contoh)
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?{{ collect($contoh->theme['fonts'] ?? [])->values()->unique()->map(fn ($f) => 'family='.str_replace(' ', '+', $f).':ital@0;1')->implode('&') }}&display=swap">
 @endif
-<link rel="stylesheet" href="{{ asset('css/portal.css') }}?v=2">
+<link rel="stylesheet" href="{{ asset('css/portal.css') }}?v=3">
 <script>
 // Tautan lama shafwah.id/#katalog dan sejenisnya diteruskan ke halaman undangan.
 if (/^#(katalog|cara-pesan|paket|full-custom)$/.test(location.hash)) location.replace('/invitation' + location.hash);
@@ -27,9 +26,9 @@ if (/^#(katalog|cara-pesan|paket|full-custom)$/.test(location.hash)) location.re
 @section('content')
 <section class="portal">
     <div class="container">
-        <h1>Undangan dan Website Terima Beres</h1>
-        <p class="lead">Pilih layanan yang dibutuhkan. Semuanya punya desain siap pakai dan bisa Full Custom.</p>
-        <div class="layanan">
+        <h1>Buat Undangan digital, website sekolah dan perusahaan?</h1>
+        <p class="lead">Pilih puluhan template yang tersedia atau order sesuai konsep yang diinginkan.</p>
+        <div class="layanan" id="layanan">
             <a class="kartu-layanan" href="{{ route('undangan') }}">
                 <span class="gambar g-undangan" aria-hidden="true">
                     @if($contoh)<span class="phone">@include('partials.tthumb', ['t' => $contoh, 'live' => true])</span>@endif

@@ -22,6 +22,28 @@ class JasaController extends Controller
         ]);
     }
 
+    public function caraOrder()
+    {
+        return view('public.cara-order', $this->ringkasan());
+    }
+
+    public function bantuan()
+    {
+        return view('public.bantuan', $this->ringkasan());
+    }
+
+    /** Harga dan paket terkini untuk halaman Cara Order dan Bantuan. */
+    private function ringkasan(): array
+    {
+        return [
+            'paketUndangan' => Package::where('is_active', true)->orderBy('sort')->get(),
+            'sekolah' => config('jasa.sekolah'),
+            'perusahaan' => config('jasa.perusahaan'),
+            'dp' => config('shafwah.dp_percent'),
+            'wa' => Fmt::waLink(config('shafwah.admin_wa'), 'Halo admin Shafwah, saya butuh bantuan.'),
+        ];
+    }
+
     public function sekolah()
     {
         return $this->jasa('sekolah');

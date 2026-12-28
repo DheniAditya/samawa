@@ -41,8 +41,9 @@ a:hover>.ajakan svg,a:hover .isi .ajakan svg{transform:translateX(4px)}
 /* Kepala */
 .atas-situs{background:var(--malam);color:#fff}
 .atas-situs .wadah{padding-block:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 28px}
-.merek{--atap:var(--emas);display:flex;align-items:center;gap:12px;min-height:44px;font-weight:800;font-size:22px;letter-spacing:-.03em;text-decoration:none}
+.merek{display:flex;align-items:center;gap:12px;min-height:44px;font-weight:800;font-size:22px;letter-spacing:-.03em;text-decoration:none}
 .merek b{font-weight:800;color:var(--emas)}
+.merek img{flex:none;width:42px;height:auto}
 nav{display:flex;flex-wrap:wrap;gap:0 clamp(15px,1.8vw,26px);font-size:16px;font-weight:500}
 nav a{padding:10px 0;color:#EAF3F1;text-decoration:none}
 nav a:hover{color:var(--emas)}
@@ -145,9 +146,9 @@ h1{font:400 clamp(44px,5.2vw,68px)/1.06 var(--judul);text-wrap:balance}
 /* Kaki */
 footer{border-top:1px solid var(--garis);font-size:15px;color:var(--abu)}
 footer .wadah{padding-block:30px 96px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:8px 32px}
-footer .merek{--atap:#B8862B;margin-bottom:12px;color:var(--malam)}
-footer .merek svg{color:var(--teal)}
+footer .merek{margin-bottom:12px;color:var(--malam)}
 footer .merek b{color:#8A6410}
+footer .merek img{width:38px}
 .chat{position:fixed;right:22px;bottom:22px;z-index:5;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:99px;background:var(--wa);color:#fff;font-size:16px;font-weight:700;text-decoration:none;box-shadow:0 10px 26px rgba(6,60,40,.32)}
 
 /* Pratinjau desain */
