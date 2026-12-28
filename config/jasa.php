@@ -15,7 +15,7 @@ return [
     'sekolah' => [
         'nama' => 'Shafwah Website Sekolah',
         'sebutan' => 'sekolah',
-        'instagram' => 'buatwebsekolah', // kosongkan ('') untuk menyembunyikan
+        'instagram' => 'shafwah.invitation', // sementara ikut akun undangan; ganti di sini kalau akun layanan ini sudah ada, kosongkan ('') untuk menyembunyikan
         'paket' => [
             'Bronze' => ['harga' => 'Rp750.000', 'tahunan' => 'Rp300.000', 'halaman' => 5, 'revisi' => 3],
             'Gold' => ['harga' => 'Rp1.500.000', 'tahunan' => 'Rp500.000', 'halaman' => null, 'revisi' => 6],
@@ -57,7 +57,7 @@ return [
     'perusahaan' => [
         'nama' => 'Shafwah Website Perusahaan',
         'sebutan' => 'perusahaan',
-        'instagram' => '',
+        'instagram' => 'shafwah.invitation', // sementara, sama seperti di atas
         'paket' => [
             'Bronze' => ['harga' => 'Rp900.000', 'tahunan' => 'Rp550.000', 'halaman' => 5, 'revisi' => 3],
             'Gold' => ['harga' => 'Rp1.650.000', 'tahunan' => 'Rp700.000', 'halaman' => null, 'revisi' => 6],
