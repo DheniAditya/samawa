@@ -1,6 +1,6 @@
 <?php
 
-// Jasa website di shafwah.id: /buatwebsekolah dan /buatwebperusahaan.
+// Jasa website di shafwah.id: /website-sekolah dan /website-perusahaan.
 // Harga, daftar desain, dan daftar halaman diatur di sini. Setelah mengubahnya di hosting: php artisan config:clear
 //
 // desain     : 'Judul Desain' => 'kata kunci pencarian'. Gambarnya di public/jasa/{sekolah|perusahaan}/desain/,
@@ -10,7 +10,7 @@
 return [
 
     'sekolah' => [
-        'nama' => 'buatwebsekolah',
+        'nama' => 'Shafwah Website Sekolah',
         'instagram' => 'buatwebsekolah', // kosongkan ('') untuk menyembunyikan
         'paket' => [
             'Bronze' => ['harga' => 'Rp750.000', 'tahunan' => 'Rp300.000'],
@@ -35,7 +35,7 @@ return [
     ],
 
     'perusahaan' => [
-        'nama' => 'buatwebperusahaan',
+        'nama' => 'Shafwah Website Perusahaan',
         'instagram' => '',
         'paket' => [
             'Bronze' => ['harga' => 'Rp750.000', 'tahunan' => 'Rp300.000'],

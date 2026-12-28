@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 @include('jasa._kepala', ['judul' => 'Jasa Website Perusahaan Terima Beres', 'deskripsi' => 'Jasa pembuatan website perusahaan mulai '.$jasa['paket']['Bronze']['harga'].'. Pilih desain siap pakai atau pesan Full Custom, lengkap dengan domain .com dan halaman rekrutmen.', 'warna' => '#0F1F3D', 'folder' => 'jasa/perusahaan'])
 </head>
-<body data-wa="{{ $wa }}" data-pesan="Halo admin, saya ingin memesan website perusahaan dengan desain {desain}, paket {paket}." data-custom="Halo admin, saya ingin konsultasi website perusahaan Full Custom.">
+<body data-wa="{{ $wa }}" data-pesan="Halo admin Shafwah, saya ingin memesan website perusahaan dengan desain {desain}, paket {paket}." data-custom="Halo admin Shafwah, saya ingin konsultasi website perusahaan Full Custom.">
 
 <a class="lewati" href="#katalog">Langsung ke katalog</a>
 
@@ -20,7 +20,7 @@
 </div>
 <div class="hero-foto"><img src="{{ asset('jasa/perusahaan/gedung.webp') }}" width="1351" height="892" alt="Gedung kantor kaca dilihat dari bawah" fetchpriority="high"></div>
 <header>
-<a class="merek" href="#atas">@include('jasa._logo-perusahaan')<span>buatweb<b>perusahaan</b></span></a>
+<a class="merek" href="#atas"><img src="{{ asset('img/brand/mark-white-mono.svg') }}" width="42" height="44" alt=""><span>Shafwah <b>Website Perusahaan</b></span></a>
 <nav aria-label="Menu utama">
 <a href="#katalog">Katalog</a>
 <a href="#cara-pesan">Cara Pesan</a>
@@ -73,7 +73,7 @@
 <h2>Dari pilih desain sampai website tayang</h2>
 <ol class="langkah">
 <li><span class="no">1</span><h3>Pilih desain &amp; paket</h3><p>Pilih desain di katalog, lalu tentukan paket dan halaman yang dibutuhkan perusahaan.</p></li>
-<li><span class="no">2</span><h3>Order</h3><p>Pesan lewat website atau chat admin. Konsultasi gratis.</p><a class="tombol navy" href="{{ $tautan('Halo admin, saya ingin konsultasi website perusahaan.') }}" target="_blank" rel="noopener">Chat Admin</a></li>
+<li><span class="no">2</span><h3>Order</h3><p>Pesan lewat website atau chat admin. Konsultasi gratis.</p><a class="tombol navy" href="{{ $tautan('Halo admin Shafwah, saya ingin konsultasi website perusahaan.') }}" target="_blank" rel="noopener">Chat Admin</a></li>
 <li><span class="no">3</span><h3>Bayar DP minimal {{ config('shafwah.dp_percent') }}%</h3><p>Kirim bukti pembayaran ke admin. Pengerjaan langsung dimulai.</p></li>
 <li><span class="no">4</span><h3>Kirim data lalu review</h3><p>Siapkan logo, profil, foto, dan daftar layanan. Lihat hasilnya, revisi jika perlu.</p></li>
 <li><span class="no">5</span><h3>Pelunasan &amp; tayang</h3><p>Setelah lunas, website online dan alamatnya siap dibagikan ke calon klien.</p></li>
@@ -171,20 +171,20 @@
 @include('jasa._halaman')
 </div>
 <p class="jumlah"><span>Halaman terpilih</span><output id="jumlah">{{ $jasa['tercentang'] }}</output></p>
-<a id="kirim-susun" class="tombol perak" href="{{ $tautan('Halo admin, saya ingin konsultasi website perusahaan Full Custom.') }}" target="_blank" rel="noopener">Konsultasi</a>
+<a id="kirim-susun" class="tombol perak" href="{{ $tautan('Halo admin Shafwah, saya ingin konsultasi website perusahaan Full Custom.') }}" target="_blank" rel="noopener">Konsultasi</a>
 </form>
 </div>
 </section>
 
 <section class="ajakan">
-<div class="wadah"><span>Konsultasi gratis, kami pandu sampai jadi</span><a href="{{ $tautan('Halo admin, saya ingin konsultasi website perusahaan.') }}" target="_blank" rel="noopener">Chat Admin</a></div>
+<div class="wadah"><span>Konsultasi gratis, kami pandu sampai jadi</span><a href="{{ $tautan('Halo admin Shafwah, saya ingin konsultasi website perusahaan.') }}" target="_blank" rel="noopener">Chat Admin</a></div>
 </section>
 </main>
 
 <footer class="kaki">
 <div class="wadah">
-<a class="merek" href="#atas"><span>buatweb<b>perusahaan</b></span></a>
-<p>© {{ date('Y') }} buatwebperusahaan · bagian dari <a href="{{ route('home') }}">shafwah.id</a> · Foto: Pexels
+<a class="merek" href="#atas"><span>Shafwah <b>Website Perusahaan</b></span></a>
+<p>© {{ date('Y') }} {{ $jasa['nama'] }} · bagian dari <a href="{{ route('home') }}">shafwah.id</a> · Foto: Pexels
 @if($jasa['instagram'])
 <br>Instagram: <a href="https://www.instagram.com/{{ $jasa['instagram'] }}/" target="_blank" rel="noopener">&#64;{{ $jasa['instagram'] }}</a>
 @endif

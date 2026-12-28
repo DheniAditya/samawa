@@ -1,5 +1,5 @@
 @extends('layouts.site')
-@section('title', 'Full Custom · '.config('shafwah.brand'))
+@section('title', 'Full Custom · '.config('shafwah.invitation'))
 
 @section('content')
 <div class="container page">

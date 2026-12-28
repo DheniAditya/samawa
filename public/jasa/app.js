@@ -1,4 +1,4 @@
-// Dipakai bersama oleh /buatwebsekolah dan /buatwebperusahaan.
+// Dipakai bersama oleh /website-sekolah dan /website-perusahaan.
 // Nomor WhatsApp dan kalimat pesan dibaca dari atribut data-* di <body>.
 (() => {
   const $ = (s) => document.querySelector(s);

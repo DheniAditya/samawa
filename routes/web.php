@@ -10,8 +10,10 @@ use Illuminate\Support\Facades\Route;
 // ---------- Publik ----------
 Route::get('/', [JasaController::class, 'portal'])->name('home');                 // pilihan semua jasa
 Route::get('/invitation', [SiteController::class, 'home'])->name('undangan');      // jasa undangan digital
-Route::get('/buatwebsekolah', [JasaController::class, 'sekolah'])->name('jasa.sekolah');
-Route::get('/buatwebperusahaan', [JasaController::class, 'perusahaan'])->name('jasa.perusahaan');
+Route::get('/website-sekolah', [JasaController::class, 'sekolah'])->name('jasa.sekolah');
+Route::get('/website-perusahaan', [JasaController::class, 'perusahaan'])->name('jasa.perusahaan');
+Route::redirect('/buatwebsekolah', '/website-sekolah');        // alamat lama
+Route::redirect('/buatwebperusahaan', '/website-perusahaan');  // alamat lama
 Route::get('/desain/{template}/demo', [InviteController::class, 'demo'])->name('template.demo');
 Route::get('/pesan/{template}', [SiteController::class, 'orderCreate'])->name('order.create');
 Route::post('/pesan/{template}', [SiteController::class, 'orderStore'])->middleware('throttle:10,1')->name('order.store');

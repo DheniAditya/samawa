@@ -7,15 +7,16 @@ Website jasa undangan pernikahan digital, website sekolah, dan website perusahaa
 | Alamat | Isi | File |
 |---|---|---|
 | `/` | Halaman depan: pilihan semua jasa | `resources/views/public/portal.blade.php`, `public/css/portal.css` |
-| `/invitation` | Jasa undangan digital (sebelumnya di `/`) | `resources/views/public/home.blade.php` |
-| `/buatwebsekolah` | Jasa website sekolah | `resources/views/jasa/sekolah.blade.php`, `public/jasa/sekolah/` |
-| `/buatwebperusahaan` | Jasa website perusahaan | `resources/views/jasa/perusahaan.blade.php`, `public/jasa/perusahaan/` |
+| `/invitation` | Shafwah Invitation, jasa undangan digital (sebelumnya di `/`) | `resources/views/public/home.blade.php` |
+| `/website-sekolah` | Shafwah Website Sekolah, jasa website sekolah | `resources/views/jasa/sekolah.blade.php`, `public/jasa/sekolah/` |
+| `/website-perusahaan` | Shafwah Website Perusahaan, jasa website perusahaan | `resources/views/jasa/perusahaan.blade.php`, `public/jasa/perusahaan/` |
 
+- Alamat lama `/buatwebsekolah` dan `/buatwebperusahaan` dialihkan ke alamat barunya.
 - Tautan undangan klien (`/nama-mempelai`), `/order/...`, `/desain/...`, dan `/admin` tidak berubah. Tautan lama `/#katalog`, `/#paket`, dan sejenisnya otomatis diteruskan ke `/invitation`.
 - **Harga, daftar desain, daftar halaman, dan akun Instagram** kedua jasa website diatur di `config/jasa.php`. Nomor WhatsApp dan persen DP ikut `.env` (`SHAFWAH_ADMIN_WA`, `SHAFWAH_DP_PERCENT`).
 - Menambah desain: simpan `judul-desain.webp` (1200×1500) dan `judul-desain-kecil.webp` (560×700) di `public/jasa/{sekolah,perusahaan}/desain/`, lalu tambah satu baris di `config/jasa.php`.
 - Pesanan kedua jasa website masuk lewat WhatsApp, belum tercatat di admin.
-- Jangan membuat folder `public/invitation`, `public/buatwebsekolah`, atau `public/buatwebperusahaan`: folder dengan nama yang sama akan menutupi halamannya.
+- Jangan membuat folder `public/invitation`, `public/website-sekolah`, atau `public/website-perusahaan`: folder dengan nama yang sama akan menutupi halamannya.
 
 ## Fitur
 

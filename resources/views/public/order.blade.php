@@ -1,5 +1,5 @@
 @extends('layouts.site')
-@section('title', 'Pesan '.$template->name.' · '.config('shafwah.brand'))
+@section('title', 'Pesan '.$template->name.' · '.config('shafwah.invitation'))
 @section('noindex', '1')
 
 @push('head')<link rel="stylesheet" href="{{ $template->googleFontsUrl() }}">@endpush

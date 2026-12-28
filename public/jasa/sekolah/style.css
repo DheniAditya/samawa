@@ -1,4 +1,4 @@
-/* buatwebsekolah (/buatwebsekolah) */
+/* Shafwah Website Sekolah (/website-sekolah) */
 @font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(../font/figtree-400.woff2) format("woff2")}
 @font-face{font-family:Figtree;font-weight:500;font-display:swap;src:url(../font/figtree-500.woff2) format("woff2")}
 @font-face{font-family:Figtree;font-weight:600;font-display:swap;src:url(../font/figtree-600.woff2) format("woff2")}
@@ -167,6 +167,7 @@ fieldset input{width:18px;height:18px;margin:0;accent-color:var(--teal)}
 
 @media(max-width:1020px){.kisi{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){
+  .merek{font-size:clamp(18px,5.4vw,22px);white-space:nowrap}
   .kisi{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .kartu{gap:10px;border-radius:18px;padding:6px 6px 12px}
   .kartu span{font-size:17px}

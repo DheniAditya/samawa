@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 @include('jasa._kepala', ['judul' => 'Jasa Website Sekolah Terima Beres', 'deskripsi' => 'Jasa pembuatan website sekolah mulai '.$jasa['paket']['Bronze']['harga'].'. Pilih desain siap pakai atau pesan Full Custom, lengkap dengan domain .sch.id dan PSB online.', 'warna' => '#0B2B2E', 'folder' => 'jasa/sekolah'])
 </head>
-<body data-wa="{{ $wa }}" data-pesan="Halo admin, saya ingin memesan website sekolah dengan desain {desain}, paket {paket}." data-custom="Halo admin, saya ingin konsultasi website sekolah Full Custom.">
+<body data-wa="{{ $wa }}" data-pesan="Halo admin Shafwah, saya ingin memesan website sekolah dengan desain {desain}, paket {paket}." data-custom="Halo admin Shafwah, saya ingin konsultasi website sekolah Full Custom.">
 
 <!-- Ikon yang dipakai berulang -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -22,7 +22,7 @@
 
 <header class="atas-situs">
 <div class="wadah">
-<a class="merek" href="#atas"><svg width="40" height="40" aria-hidden="true"><use href="#logo"/></svg><span>buatweb<b>sekolah</b></span></a>
+<a class="merek" href="#atas"><svg width="40" height="40" aria-hidden="true"><use href="#logo"/></svg><span>Shafwah <b>Website Sekolah</b></span></a>
 <nav aria-label="Menu utama">
 <a href="#katalog">Katalog</a>
 <a href="#cara-pesan">Cara Pesan</a>
@@ -96,7 +96,7 @@
 <h2>Dari pilih desain sampai website tayang</h2>
 <ol class="langkah">
 <li><span class="no">1</span><h3>Pilih desain &amp; paket</h3><p>Pilih desain di katalog, lalu tentukan paket dan halaman yang dibutuhkan sekolah.</p></li>
-<li class="hijau"><span class="no">2</span><h3>Order</h3><p>Pesan lewat website atau chat admin. Konsultasi gratis.</p><a class="tombol wa" href="{{ $tautan('Halo admin, saya ingin konsultasi website sekolah.') }}" target="_blank" rel="noopener">Chat Admin</a></li>
+<li class="hijau"><span class="no">2</span><h3>Order</h3><p>Pesan lewat website atau chat admin. Konsultasi gratis.</p><a class="tombol wa" href="{{ $tautan('Halo admin Shafwah, saya ingin konsultasi website sekolah.') }}" target="_blank" rel="noopener">Chat Admin</a></li>
 <li><span class="no">3</span><h3>Bayar DP minimal {{ config('shafwah.dp_percent') }}%</h3><p>Kirim bukti pembayaran ke admin. Pengerjaan langsung dimulai.</p></li>
 <li><span class="no">4</span><h3>Kirim data lalu review</h3><p>Siapkan logo, profil, foto, dan daftar guru. Lihat hasilnya, revisi jika perlu.</p></li>
 <li><span class="no">5</span><h3>Pelunasan &amp; tayang</h3><p>Setelah lunas, website online dan alamatnya siap dibagikan ke wali murid.</p></li>
@@ -196,7 +196,7 @@
 @include('jasa._halaman')
 </div>
 <p class="jumlah"><span>Halaman terpilih</span><output id="jumlah">{{ $jasa['tercentang'] }}</output></p>
-<a id="kirim-susun" class="tombol penuh" href="{{ $tautan('Halo admin, saya ingin konsultasi website sekolah Full Custom.') }}" target="_blank" rel="noopener">Konsultasi</a>
+<a id="kirim-susun" class="tombol penuh" href="{{ $tautan('Halo admin Shafwah, saya ingin konsultasi website sekolah Full Custom.') }}" target="_blank" rel="noopener">Konsultasi</a>
 </form>
 </div>
 </section>
@@ -205,8 +205,8 @@
 <footer>
 <div class="wadah">
 <div>
-<a class="merek" href="#atas"><svg width="36" height="36" aria-hidden="true"><use href="#logo"/></svg><span>buatweb<b>sekolah</b></span></a>
-<p>© {{ date('Y') }} buatwebsekolah · bagian dari <a href="{{ route('home') }}">shafwah.id</a> · All photos by Pexels</p>
+<a class="merek" href="#atas"><svg width="36" height="36" aria-hidden="true"><use href="#logo"/></svg><span>Shafwah <b>Website Sekolah</b></span></a>
+<p>© {{ date('Y') }} {{ $jasa['nama'] }} · bagian dari <a href="{{ route('home') }}">shafwah.id</a> · All photos by Pexels</p>
 </div>
 @if($jasa['instagram'])
 <p>Instagram: <a href="https://www.instagram.com/{{ $jasa['instagram'] }}/" target="_blank" rel="noopener">&#64;{{ $jasa['instagram'] }}</a></p>
@@ -214,7 +214,7 @@
 </div>
 </footer>
 
-<a class="chat" href="{{ $tautan('Halo admin, saya ingin konsultasi website sekolah.') }}" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.4-4.2A8.5 8.5 0 1 1 8.6 19z"/><path d="M8.5 11h7M8.5 14h4.5"/></svg>Chat Admin</a>
+<a class="chat" href="{{ $tautan('Halo admin Shafwah, saya ingin konsultasi website sekolah.') }}" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.4-4.2A8.5 8.5 0 1 1 8.6 19z"/><path d="M8.5 11h7M8.5 14h4.5"/></svg>Chat Admin</a>
 
 <!-- Pratinjau desain, terbuka saat kartu katalog diklik -->
 <dialog id="pratinjau" aria-labelledby="pratinjau-judul">

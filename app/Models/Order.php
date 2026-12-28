@@ -223,7 +223,7 @@ class Order extends Model
 
     public static function reservedSlugs(): array
     {
-        return ['admin', 'login', 'logout', 'pesan', 'order', 'desain', 'custom', 'u', 'p', 'uploads', 'templates', 'css', 'js', 'img', 'storage', 'up', 'demo', 'invitation', 'undangan', 'jasa', 'buatwebsekolah', 'buatwebperusahaan'];
+        return ['admin', 'login', 'logout', 'pesan', 'order', 'desain', 'custom', 'u', 'p', 'uploads', 'templates', 'css', 'js', 'img', 'storage', 'up', 'demo', 'invitation', 'undangan', 'jasa', 'website-sekolah', 'website-perusahaan', 'buatwebsekolah', 'buatwebperusahaan'];
     }
 
     /** Undangan yang masa tayangnya habis dipindah ke history. */
