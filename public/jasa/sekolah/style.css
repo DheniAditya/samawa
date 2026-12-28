@@ -43,7 +43,8 @@ a:hover>.ajakan svg,a:hover .isi .ajakan svg{transform:translateX(4px)}
 .atas-situs .wadah{padding-block:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 28px}
 .merek{display:flex;align-items:center;gap:12px;min-height:44px;font-weight:800;font-size:22px;letter-spacing:-.03em;text-decoration:none}
 .merek b{font-weight:800;color:var(--emas)}
-.merek img{flex:none;width:42px;height:auto}
+.merek img{width:auto;height:52px;flex:none}
+footer .merek img{height:46px}
 nav{display:flex;flex-wrap:wrap;gap:0 clamp(15px,1.8vw,26px);font-size:16px;font-weight:500}
 nav a{padding:10px 0;color:#EAF3F1;text-decoration:none}
 nav a:hover{color:var(--emas)}

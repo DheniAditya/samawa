@@ -45,7 +45,7 @@ p{margin:0 0 .7em}
 .brand-mark{width:34px;height:auto;display:block;flex:none}
 .brand-word{white-space:nowrap}
 .brand .tld{color:#C9A25B;margin-left:-.06em}
-.brand .layanan{color:#C9A25B}
+.brand-layanan{height:45px;width:auto;display:block;flex:none}
 .nav{display:flex;gap:22px}
 .nav a{position:relative;color:#CBD5E1;text-decoration:none;font-size:14px;font-weight:500;padding:6px 0}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:#fff;transform:scaleX(0);transform-origin:center;transition:transform .25s ease}

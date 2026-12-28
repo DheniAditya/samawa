@@ -27,7 +27,7 @@
     <section class="info-tanya" aria-label="Pertanyaan yang sering muncul">
         <details open>
             <summary>Berapa harganya?</summary>
-            <p>@if($paketUndangan->isNotEmpty())Undangan digital mulai {{ $paketUndangan->first()->priceLabel() }}. @endif Website sekolah mulai {{ $sekolah['paket']['Bronze']['harga'] }} dan website perusahaan mulai {{ $perusahaan['paket']['Bronze']['harga'] }}, ditambah biaya tahunan mulai tahun kedua. Rinciannya ada di <a href="{{ route('undangan') }}#paket">paket undangan</a>, <a href="{{ route('jasa.sekolah') }}#paket">paket website sekolah</a>, dan <a href="{{ route('jasa.perusahaan') }}#paket">paket website perusahaan</a>.</p>
+            <p>@if($paketUndangan->isNotEmpty())Undangan digital mulai {{ $paketUndangan->first()->priceLabel() }}. @endif Website sekolah mulai {{ $sekolah['paket']['Bronze']['harga'] }} dan website perusahaan mulai {{ $perusahaan['paket']['Bronze']['harga'] }}, ditambah biaya tahunan (website sekolah mulai tahun kedua, website perusahaan mulai tahun pertama). Rinciannya ada di <a href="{{ route('undangan') }}#paket">paket undangan</a>, <a href="{{ route('jasa.sekolah') }}#paket">paket website sekolah</a>, dan <a href="{{ route('jasa.perusahaan') }}#paket">paket website perusahaan</a>.</p>
         </details>
         <details>
             <summary>Apakah harus langsung lunas?</summary>
@@ -47,7 +47,7 @@
         </details>
         <details>
             <summary>Apakah website sudah termasuk domain?</summary>
-            <p>Ya, gratis untuk tahun pertama: .sch.id untuk website sekolah dan .com untuk website perusahaan.</p>
+            <p>Website sekolah: ya, .sch.id gratis untuk tahun pertama. Website perusahaan: domain .com dan hosting dibayar terpisah per tahun, mulai {{ $perusahaan['paket']['Bronze']['tahunan'] }}.</p>
         </details>
         <details>
             <summary>Tautan halaman pesanan hilang?</summary>

@@ -47,6 +47,7 @@ class WebOrderController extends Controller
             'customer_email' => $v['customer_email'] ?? null,
             'data' => ['paket' => $v['paket'], 'desain' => $v['desain'], 'halaman' => self::halaman($jasa, $v['paket'], $v['halaman'])],
             'price' => $harga,
+            'extra_fee' => empty($cfg['terpisah']) ? 0 : Order::angka($cfg['paket'][$v['paket']]['tahunan']), // domain + hosting tahun pertama
             'dp_amount' => Order::computeDp($harga),
         ]);
 

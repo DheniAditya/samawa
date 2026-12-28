@@ -18,7 +18,7 @@
 
 <header class="atas-situs">
 <div class="wadah">
-<a class="merek" href="#atas"><img src="{{ asset('img/brand/mark-white.svg') }}" width="42" height="44" alt=""><span>Shafwah <b>Website Sekolah</b></span></a>
+<a class="merek" href="#atas"><img src="{{ asset('img/brand/layanan-website-sekolah-dark.svg') }}" width="248" height="52" alt="{{ $jasa['nama'] }}"></a>
 <nav aria-label="Menu utama">
 <a href="#katalog">Katalog</a>
 <a href="#cara-pesan">Cara Pesan</a>
@@ -202,7 +202,7 @@
 <footer>
 <div class="wadah">
 <div>
-<a class="merek" href="#atas"><img src="{{ asset('img/brand/mark.svg') }}" width="38" height="40" alt=""><span>Shafwah <b>Website Sekolah</b></span></a>
+<a class="merek" href="#atas"><img src="{{ asset('img/brand/layanan-website-sekolah.svg') }}" width="219" height="46" alt="{{ $jasa['nama'] }}"></a>
 <p>© {{ date('Y') }} {{ $jasa['nama'] }} · bagian dari <a href="{{ route('home') }}">shafwah.id</a> · All photos by Pexels</p>
 </div>
 @if($jasa['instagram'])

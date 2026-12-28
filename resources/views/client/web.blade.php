@@ -172,7 +172,7 @@
                     @if($order->packageName())<dt>Paket</dt><dd>{{ $order->packageName() }}</dd>@endif
                     @if($order->price)
                         <dt>Harga</dt><dd>{{ Order::rupiah($order->price) }}</dd>
-                        @if($order->extra_fee)<dt>Biaya tambahan</dt><dd>{{ Order::rupiah($order->extra_fee) }}</dd><dt>Total</dt><dd>{{ Order::rupiah($order->total()) }}</dd>@endif
+                        @if($order->extra_fee)<dt>{{ $order->labelBiayaTambahan() }}</dt><dd>{{ Order::rupiah($order->extra_fee) }}</dd><dt>Total</dt><dd>{{ Order::rupiah($order->total()) }}</dd>@endif
                         <dt>DP</dt><dd>{{ Order::rupiah($order->dp_amount) }} @if($order->dp_paid_at)<span class="badge green">lunas</span>@endif</dd>
                         <dt class="total">Sisa</dt><dd class="total">{{ Order::rupiah($order->remaining()) }}</dd>
                     @else

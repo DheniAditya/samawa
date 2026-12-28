@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-@include('jasa._kepala', ['judul' => 'Jasa Website Perusahaan Terima Beres', 'deskripsi' => 'Jasa pembuatan website perusahaan mulai '.$jasa['paket']['Bronze']['harga'].'. Pilih desain siap pakai atau pesan Full Custom, lengkap dengan domain .com dan halaman rekrutmen.', 'warna' => '#D6EEFC', 'folder' => 'jasa/perusahaan'])
+@include('jasa._kepala', ['judul' => 'Jasa Website Perusahaan Terima Beres', 'deskripsi' => 'Jasa pembuatan website perusahaan mulai '.$jasa['paket']['Bronze']['harga'].'. Pilih desain siap pakai atau pesan Full Custom, dibantu sampai domain .com dan hosting siap.', 'warna' => '#D6EEFC', 'folder' => 'jasa/perusahaan'])
 </head>
 <body data-wa="{{ $wa }}" data-pesan="Halo admin Shafwah, saya ingin memesan website perusahaan dengan desain {desain}, paket {paket}." data-custom="Halo admin Shafwah, saya ingin konsultasi website perusahaan Full Custom.">
 
@@ -11,7 +11,7 @@
 
 <div id="atas" class="hero">
 <header class="wadah-atas">
-<a class="merek" href="#atas"><img src="{{ asset('img/brand/mark.svg') }}" width="42" height="44" alt=""><span>Shafwah <b>Website Perusahaan</b></span></a>
+<a class="merek" href="#atas"><img src="{{ asset('img/brand/layanan-website-perusahaan.svg') }}" width="248" height="52" alt="{{ $jasa['nama'] }}"></a>
 <nav aria-label="Menu utama">
 <a href="#katalog">Katalog</a>
 <a href="#cara-pesan">Cara Pesan</a>
@@ -28,7 +28,7 @@
 <main>
 <div class="wadah-atas bilah-luar">
 <div class="bilah">
-<div><span>Harga</span><b>Mulai {{ $jasa['paket']['Bronze']['harga'] }}</b></div>
+<div><span>Biaya pembuatan</span><b>Mulai {{ $jasa['paket']['Bronze']['harga'] }}</b></div>
 <div><span>Siap pakai</span><b>{{ count($jasa['desain']) }} desain</b></div>
 <div><span>Konsultasi</span><b>Gratis</b></div>
 <a class="tombol jingga" href="#katalog">Lihat katalog</a>
@@ -93,10 +93,10 @@
 <article>
 <header><h3>Bronze</h3></header>
 <p class="harga">{{ $jasa['paket']['Bronze']['harga'] }}</p>
-<p class="tahunan">{{ $jasa['paket']['Bronze']['tahunan'] }} per tahun berikutnya</p>
+<p class="tahunan">+ {{ $jasa['paket']['Bronze']['tahunan'] }} per tahun untuk domain dan hosting</p>
 <ul>
 <li>Website static, 5 halaman pilihan</li>
-<li>Gratis domain .com tahun pertama</li>
+<li>Dibantu daftar domain .com</li>
 <li>Tampil rapi di HP dan laptop</li>
 <li>Tombol chat admin</li>
 <li>Ubah isi lewat admin kami</li>
@@ -108,7 +108,7 @@
 <article class="unggul">
 <header><h3>Gold</h3><span class="lencana">Disarankan</span></header>
 <p class="harga">{{ $jasa['paket']['Gold']['harga'] }}</p>
-<p class="tahunan">{{ $jasa['paket']['Gold']['tahunan'] }} per tahun berikutnya</p>
+<p class="tahunan">+ {{ $jasa['paket']['Gold']['tahunan'] }} per tahun untuk domain dan hosting</p>
 <ul>
 <li>Semua fitur Bronze</li>
 <li>Satu akun admin untuk perusahaan</li>
@@ -122,7 +122,7 @@
 <article>
 <header><h3>Platinum</h3></header>
 <p class="harga">{{ $jasa['paket']['Platinum']['harga'] }}</p>
-<p class="tahunan">{{ $jasa['paket']['Platinum']['tahunan'] }} per tahun berikutnya</p>
+<p class="tahunan">+ {{ $jasa['paket']['Platinum']['tahunan'] }} per tahun untuk domain dan hosting</p>
 <ul>
 <li>Semua fitur Gold</li>
 <li>Halaman rekrutmen</li>
@@ -137,7 +137,7 @@
 <article class="biru">
 <header><h3>Full Custom</h3></header>
 <p class="harga"><small>Mulai</small> {{ $jasa['custom'] }}</p>
-<p class="tahunan">Dihitung per halaman dan fitur</p>
+<p class="tahunan">Per halaman dan fitur, di luar domain dan hosting</p>
 <ul>
 <li>Desain dibuat khusus dari contoh Anda</li>
 <li>Semua halaman dan fitur bisa dipilih</li>
@@ -149,8 +149,9 @@
 
 </div>
 <div class="tanya">
+<div><h3>Apakah harga paket sudah termasuk domain dan hosting?</h3><p>Belum. Harga paket adalah biaya pembuatan, dibayar sekali. Domain dan hosting dibayar per tahun, pertama kali bersama pelunasan.</p></div>
 <div><h3>Perusahaan kami belum punya domain. Bisa dibantu?</h3><p>Bisa. Domain .com kami daftarkan untuk Anda. Selama menunggu, website sudah bisa tayang di alamat sementara.</p></div>
-<div><h3>Kami sudah punya domain sendiri. Bisa dipakai?</h3><p>Bisa. Website baru kami sambungkan ke domain yang sudah Anda miliki.</p></div>
+<div><h3>Kami sudah punya domain sendiri. Bisa dipakai?</h3><p>Bisa. Website baru kami sambungkan ke domain Anda, dan biaya tahunannya kami sesuaikan.</p></div>
 </div>
 </div>
 </section>
@@ -187,7 +188,7 @@
 
 <footer class="kaki">
 <div class="wadah">
-<a class="merek" href="#atas"><span>Shafwah <b>Website Perusahaan</b></span></a>
+<a class="merek" href="#atas"><img src="{{ asset('img/brand/layanan-website-perusahaan-dark.svg') }}" width="219" height="46" alt="{{ $jasa['nama'] }}"></a>
 <p>© {{ date('Y') }} {{ $jasa['nama'] }} · bagian dari <a href="{{ route('home') }}">shafwah.id</a> · Foto: Pexels
 @if($jasa['instagram'])
 <br>Instagram: <a href="https://www.instagram.com/{{ $jasa['instagram'] }}/" target="_blank" rel="noopener">&#64;{{ $jasa['instagram'] }}</a>
@@ -206,6 +207,7 @@
 <legend>Pilih paket</legend>
 @include('jasa._paket')
 </fieldset>
+<p>Belum termasuk domain dan hosting, mulai {{ $jasa['paket']['Bronze']['tahunan'] }} per tahun.</p>
 <a id="pesan-web" class="tombol jingga" href="{{ route('web.order', 'perusahaan') }}">Pesan via website</a>
 <a id="pesan" class="tombol wa" href="#" target="_blank" rel="noopener">Pesan via WhatsApp</a>
 <button id="tutup" class="tombol muda" type="button">Kembali ke katalog</button>
