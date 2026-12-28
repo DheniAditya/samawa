@@ -17,7 +17,7 @@
 @if($contoh)
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?{{ collect($contoh->theme['fonts'] ?? [])->values()->unique()->map(fn ($f) => 'family='.str_replace(' ', '+', $f).':ital@0;1')->implode('&') }}&display=swap">
 @endif
-<link rel="stylesheet" href="{{ asset('css/portal.css') }}?v=1">
+<link rel="stylesheet" href="{{ asset('css/portal.css') }}?v=2">
 <script>
 // Tautan lama shafwah.id/#katalog dan sejenisnya diteruskan ke halaman undangan.
 if (/^#(katalog|cara-pesan|paket|full-custom)$/.test(location.hash)) location.replace('/invitation' + location.hash);
@@ -51,7 +51,7 @@ if (/^#(katalog|cara-pesan|paket|full-custom)$/.test(location.hash)) location.re
                 </span>
             </a>
             <a class="kartu-layanan" href="{{ route('jasa.perusahaan') }}">
-                <span class="gambar g-perusahaan" aria-hidden="true"><img src="{{ asset('jasa/perusahaan/desain/formal-navy-and-silver-kecil.webp') }}" width="560" height="700" alt=""></span>
+                <span class="gambar g-perusahaan" aria-hidden="true"><img src="{{ asset('jasa/perusahaan/desain/sunny-sky-and-orange-kecil.webp') }}" width="560" height="700" alt=""></span>
                 <span class="isi">
                     <span class="nama">{{ $perusahaan['nama'] }}</span>
                     <span class="ket">Profil, layanan, portofolio, dan rekrutmen untuk meyakinkan calon klien.</span>

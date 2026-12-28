@@ -12,7 +12,7 @@
 .kartu-layanan:hover .gambar>img{transform:translateY(-8px)}
 .g-undangan{background:#DCE7DD}
 .g-sekolah{background:linear-gradient(150deg,#14585C,#EBCB74 160%)}
-.g-perusahaan{background:linear-gradient(150deg,#AEB8C7,#E6EAF0)}
+.g-perusahaan{background:linear-gradient(150deg,#F47B20,#FFC27A)}
 .g-undangan .phone{left:50%;top:26px;width:190px;transform:translateX(-50%);display:block;transition:transform .3s}
 .kartu-layanan:hover .phone{transform:translate(-50%,-8px)}
 .kartu-layanan .isi{flex:1;display:flex;flex-direction:column;padding:24px 24px 22px}

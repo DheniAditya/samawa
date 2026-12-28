@@ -3,24 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-@include('jasa._kepala', ['judul' => 'Jasa Website Perusahaan Terima Beres', 'deskripsi' => 'Jasa pembuatan website perusahaan mulai '.$jasa['paket']['Bronze']['harga'].'. Pilih desain siap pakai atau pesan Full Custom, lengkap dengan domain .com dan halaman rekrutmen.', 'warna' => '#0F1F3D', 'folder' => 'jasa/perusahaan'])
+@include('jasa._kepala', ['judul' => 'Jasa Website Perusahaan Terima Beres', 'deskripsi' => 'Jasa pembuatan website perusahaan mulai '.$jasa['paket']['Bronze']['harga'].'. Pilih desain siap pakai atau pesan Full Custom, lengkap dengan domain .com dan halaman rekrutmen.', 'warna' => '#D6EEFC', 'folder' => 'jasa/perusahaan'])
 </head>
 <body data-wa="{{ $wa }}" data-pesan="Halo admin Shafwah, saya ingin memesan website perusahaan dengan desain {desain}, paket {paket}." data-custom="Halo admin Shafwah, saya ingin konsultasi website perusahaan Full Custom.">
 
 <a class="lewati" href="#katalog">Langsung ke katalog</a>
 
 <div id="atas" class="hero">
-<div class="hero-teks">
-<h1>Website Perusahaan Terima Beres</h1>
-<p>Pilih desain siap pakai di bawah ini atau kreasikan desain perusahaan Anda sendiri. Kami pandu sampai jadi.</p>
-<div class="tombol-baris">
-<a class="tombol perak" href="#katalog">Lihat katalog</a>
-<a class="tombol garis" href="#full-custom">Full Custom</a>
-</div>
-</div>
-<div class="hero-foto"><img src="{{ asset('jasa/perusahaan/gedung.webp') }}" width="1351" height="892" alt="Gedung kantor kaca dilihat dari bawah" fetchpriority="high"></div>
-<header>
-<a class="merek" href="#atas"><img src="{{ asset('img/brand/mark-white-mono.svg') }}" width="42" height="44" alt=""><span>Shafwah <b>Website Perusahaan</b></span></a>
+<header class="wadah-atas">
+<a class="merek" href="#atas"><img src="{{ asset('img/brand/mark.svg') }}" width="42" height="44" alt=""><span>Shafwah <b>Website Perusahaan</b></span></a>
 <nav aria-label="Menu utama">
 <a href="#katalog">Katalog</a>
 <a href="#cara-pesan">Cara Pesan</a>
@@ -28,17 +19,29 @@
 <a href="#full-custom">Full Custom</a>
 </nav>
 </header>
+<div class="wadah-atas hero-teks">
+<h1>Website perusahaan terima beres</h1>
+<p>Pilih desain siap pakai atau kreasikan desain perusahaan Anda sendiri. Kami pandu sampai jadi.</p>
+</div>
 </div>
 
 <main>
-<section class="kabut">
+<div class="wadah-atas bilah-luar">
+<div class="bilah">
+<div><span>Harga</span><b>Mulai {{ $jasa['paket']['Bronze']['harga'] }}</b></div>
+<div><span>Siap pakai</span><b>{{ count($jasa['desain']) }} desain</b></div>
+<div><span>Konsultasi</span><b>Gratis</b></div>
+<a class="tombol jingga" href="#katalog">Lihat katalog</a>
+</div>
+</div>
+
+<section>
 <div class="wadah mulai">
-<img src="{{ asset('jasa/perusahaan/konsultasi.webp') }}" width="1351" height="892" loading="lazy" alt="Konsultasi di meja kerja">
-<div>
-<h2>Mulai dari mana?</h2>
-<a href="#katalog"><span><b>Desain siap pakai</b><span>{{ count($jasa['desain']) }} desain, mulai dari {{ $jasa['paket']['Bronze']['harga'] }}</span></span><i aria-hidden="true">→</i></a>
-<a href="#full-custom"><span><b>Full Custom</b><span>Kreasikan ide Anda, konsultasi hingga jadi</span></span><i aria-hidden="true">→</i></a>
-<a href="#cara-pesan"><span><b>Cara pesan</b><span>Lima langkah sampai website tayang</span></span><i aria-hidden="true">→</i></a>
+<h2>Mau mulai dari mana?</h2>
+<div class="tiga">
+<a href="#katalog"><img src="{{ asset('jasa/perusahaan/gedung.webp') }}" width="1351" height="892" loading="lazy" alt="Gedung kantor kaca"><b>Desain siap pakai</b><span>Pilih dari katalog, ganti dengan data perusahaan Anda</span></a>
+<a href="#full-custom"><img src="{{ asset('jasa/perusahaan/konsultasi.webp') }}" width="1351" height="892" loading="lazy" alt="Konsultasi di meja kerja"><b>Full Custom</b><span>Kreasikan ide Anda, konsultasi hingga jadi</span></a>
+<a href="#cara-pesan"><img src="{{ asset('jasa/perusahaan/resepsionis.webp') }}" width="1351" height="892" loading="lazy" alt="Petugas melayani tamu perusahaan"><b>Dibantu admin kami</b><span>Lima langkah dari pesan sampai website tayang</span></a>
 </div>
 </div>
 </section>
@@ -59,7 +62,7 @@
 <span>Kirim contoh website yang Anda suka lewat chat admin, konsultasi hingga jadi.</span>
 <b>Order sekarang →</b>
 </span>
-<svg viewBox="0 0 560 150" aria-hidden="true"><path d="M30 150V20A12 12 0 0 1 42 8H280v142z" fill="none" stroke="#AEB8C7" stroke-width="1.6" stroke-dasharray="6 5"/><path d="M280 8h238a12 12 0 0 1 12 12v130H280z" fill="#33496F"/><path d="M280 8h238a12 12 0 0 1 12 12v12H280z" fill="#E6EAF0"/><g fill="none" stroke="#AEB8C7" stroke-width="1.6" stroke-dasharray="6 5"><path d="M30 32h250M280 60H90v18h190M280 90H130v10h150M280 114h-70v26h70"/></g><path d="M280 60h190v18H280zM280 90h150v10H280z" fill="#FFFFFF"/><path d="M280 114h70v26h-70z" fill="#E6EAF0"/><path d="M280 0v150" stroke="#FFFFFF" stroke-width="2"/></svg>
+<svg viewBox="0 0 560 150" aria-hidden="true"><path d="M30 150V20A12 12 0 0 1 42 8H280v142z" fill="none" stroke="#3F86AD" stroke-width="1.6" stroke-dasharray="6 5"/><path d="M280 8h238a12 12 0 0 1 12 12v130H280z" fill="#FFFFFF"/><path d="M280 8h238a12 12 0 0 1 12 12v12H280z" fill="#0B2E44"/><g fill="none" stroke="#3F86AD" stroke-width="1.6" stroke-dasharray="6 5"><path d="M30 32h250M280 60H90v18h190M280 90H130v10h150M280 114h-70v26h70"/></g><path d="M280 60h190v18H280zM280 90h150v10H280z" fill="#BFE3F8"/><path d="M280 114h70v26h-70z" fill="#F47B20"/><path d="M280 0v150" stroke="#0B2E44" stroke-width="2"/></svg>
 </a>
 @include('jasa._kartu', ['folder' => 'jasa/perusahaan'])
 </div>
@@ -67,13 +70,13 @@
 </div>
 </section>
 
-<section id="cara-pesan" class="kabut">
+<section id="cara-pesan" class="langit">
 <div class="wadah">
 <p class="label">Cara pesan</p>
 <h2>Dari pilih desain sampai website tayang</h2>
 <ol class="langkah">
 <li><span class="no">1</span><h3>Pilih desain &amp; paket</h3><p>Pilih desain di katalog, lalu tentukan paket dan halaman yang dibutuhkan perusahaan.</p></li>
-<li><span class="no">2</span><h3>Order</h3><p>Pesan lewat website atau chat admin. Konsultasi gratis.</p><a class="tombol navy" href="{{ $tautan('Halo admin Shafwah, saya ingin konsultasi website perusahaan.') }}" target="_blank" rel="noopener">Chat Admin</a></li>
+<li><span class="no">2</span><h3>Order</h3><p>Pesan lewat website atau chat admin. Konsultasi gratis.</p><a class="tombol biru" href="{{ $tautan('Halo admin Shafwah, saya ingin konsultasi website perusahaan.') }}" target="_blank" rel="noopener">Chat Admin</a></li>
 <li><span class="no">3</span><h3>Bayar DP minimal {{ config('shafwah.dp_percent') }}%</h3><p>Kirim bukti pembayaran ke admin. Pengerjaan langsung dimulai.</p></li>
 <li><span class="no">4</span><h3>Kirim data lalu review</h3><p>Siapkan logo, profil, foto, dan daftar layanan. Lihat hasilnya, revisi jika perlu.</p></li>
 <li><span class="no">5</span><h3>Pelunasan &amp; tayang</h3><p>Setelah lunas, website online dan alamatnya siap dibagikan ke calon klien.</p></li>
@@ -99,7 +102,7 @@
 <li>Ubah isi lewat admin kami</li>
 <li>3x revisi gratis</li>
 </ul>
-<a class="tombol garis" href="#katalog" data-paket="Bronze">Pilih desain</a>
+<a class="tombol muda" href="#katalog" data-paket="Bronze">Pilih desain</a>
 </article>
 
 <article class="unggul">
@@ -113,7 +116,7 @@
 <li>Semua halaman bisa dipilih</li>
 <li>6x revisi gratis</li>
 </ul>
-<a class="tombol perak" href="#katalog" data-paket="Gold">Pilih desain</a>
+<a class="tombol jingga" href="#katalog" data-paket="Gold">Pilih desain</a>
 </article>
 
 <article>
@@ -128,10 +131,10 @@
 <li>Pengumuman hasil seleksi</li>
 <li>10x revisi gratis</li>
 </ul>
-<a class="tombol garis" href="#katalog" data-paket="Platinum">Pilih desain</a>
+<a class="tombol muda" href="#katalog" data-paket="Platinum">Pilih desain</a>
 </article>
 
-<article class="perak">
+<article class="biru">
 <header><h3>Full Custom</h3></header>
 <p class="harga"><small>Mulai</small> {{ $jasa['custom'] }}</p>
 <p class="tahunan">Dihitung per halaman dan fitur</p>
@@ -141,7 +144,7 @@
 <li>Warna dan logo mengikuti perusahaan</li>
 <li>Pendampingan domain .com</li>
 </ul>
-<a class="tombol navy" href="#full-custom">Gratis konsultasi</a>
+<a class="tombol putih" href="#full-custom">Gratis konsultasi</a>
 </article>
 
 </div>
@@ -152,7 +155,7 @@
 </div>
 </section>
 
-<section id="full-custom" class="kabut">
+<section id="full-custom" class="langit">
 <div class="wadah dua-kolom">
 <div>
 <p class="label">Full Custom</p>
@@ -171,7 +174,7 @@
 @include('jasa._halaman')
 </div>
 <p class="jumlah"><span>Halaman terpilih</span><output id="jumlah">{{ $jasa['tercentang'] }}</output></p>
-<a id="kirim-susun" class="tombol perak" href="{{ $tautan('Halo admin Shafwah, saya ingin konsultasi website perusahaan Full Custom.') }}" target="_blank" rel="noopener">Konsultasi</a>
+<a id="kirim-susun" class="tombol jingga" href="{{ $tautan('Halo admin Shafwah, saya ingin konsultasi website perusahaan Full Custom.') }}" target="_blank" rel="noopener">Konsultasi</a>
 </form>
 </div>
 </section>
@@ -202,8 +205,8 @@
 <legend>Pilih paket</legend>
 @include('jasa._paket')
 </fieldset>
-<a id="pesan" class="tombol navy" href="#" target="_blank" rel="noopener">Pesan via WhatsApp</a>
-<button id="tutup" class="tombol garis" type="button">Kembali ke katalog</button>
+<a id="pesan" class="tombol jingga" href="#" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+<button id="tutup" class="tombol muda" type="button">Kembali ke katalog</button>
 </div>
 </dialog>
 
