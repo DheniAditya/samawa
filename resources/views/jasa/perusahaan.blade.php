@@ -21,7 +21,7 @@
 </header>
 <div class="wadah-atas hero-teks">
 <h1>Website perusahaan terima beres</h1>
-<p>Pilih desain siap pakai atau kreasikan desain perusahaan Anda sendiri. Kami pandu sampai jadi.</p>
+<p>Pilih desain siap pakai pada katalog atau kreasikan desain perusahaan Anda sendiri. Kami pandu sampai jadi.</p>
 </div>
 </div>
 

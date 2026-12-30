@@ -26,8 +26,8 @@ if (/^#(katalog|cara-pesan|paket|full-custom)$/.test(location.hash)) location.re
 @section('content')
 <section class="portal">
     <div class="container">
-        <h1>Buat Undangan digital, website sekolah dan perusahaan?</h1>
-        <p class="lead">Pilih puluhan template yang tersedia atau order sesuai konsep yang diinginkan.</p>
+        <h1>Buat undangan digital, website sekolah dan perusahaan?</h1>
+        <p class="lead">Pilih puluhan template yang tersedia atau order full custom sesuai konsep yang diinginkan.</p>
         <div class="layanan" id="layanan">
             <a class="kartu-layanan" href="{{ route('undangan') }}">
                 <span class="gambar g-undangan" aria-hidden="true">
