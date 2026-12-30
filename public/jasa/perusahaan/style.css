@@ -147,6 +147,7 @@ dialog[open]{display:grid;grid-template-columns:minmax(0,1fr) 340px}
 dialog::backdrop{background:rgba(11,46,68,.8)}
 dialog .gambar{overflow-y:auto;background:var(--langit)}
 dialog .gambar img{width:100%;height:auto}
+#demo{position:sticky;bottom:18px;display:block;width:max-content;margin:-66px auto 18px;padding:14px 26px;border-radius:99px;background:#14181C;color:#fff;font-size:17px;font-weight:700;line-height:20px;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35)}
 dialog .panel{padding:32px 28px;overflow-y:auto;display:flex;flex-direction:column;gap:14px}
 dialog h2{font-size:29px;line-height:1.15}
 dialog .panel>p{font-size:15px;color:var(--redup)}

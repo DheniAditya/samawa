@@ -1,0 +1,908 @@
+{
+ "sekolah": {
+  "fresh-teal-and-yellow": {
+   "nama": "Fresh Teal and Yellow",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "'Plus Jakarta Sans',sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#0B1230"
+  },
+  "playful-teal-and-orange": {
+   "nama": "Playful Teal and Orange",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "'Plus Jakarta Sans',sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#0B2230"
+  },
+  "bold-navy-and-gold": {
+   "nama": "Bold Navy and Gold",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "'Plus Jakarta Sans',sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#14204A"
+  },
+  "cheerful-blue-and-orange": {
+   "nama": "Cheerful Blue and Orange",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap"
+   ],
+   "huruf": "Nunito,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#13235E"
+  },
+  "classic-navy-and-amber": {
+   "nama": "Classic Navy and Amber",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Figtree:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "Figtree,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#13284B"
+  },
+  "formal-blue-and-yellow": {
+   "nama": "Formal Blue and Yellow",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "Figtree,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#14162B"
+  },
+  "soft-blue-and-lemon": {
+   "nama": "Soft Blue and Lemon",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "'Plus Jakarta Sans',sans-serif",
+   "latar": "#F3F7FE",
+   "tinta": "#14264F"
+  },
+  "modern-purple-and-blue": {
+   "nama": "Modern Purple and Blue",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "'Plus Jakarta Sans',sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#1A1230"
+  },
+  "casual-gold-and-teal": {
+   "nama": "Casual Gold and Teal",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "Figtree,sans-serif",
+   "latar": "#FBF7EC",
+   "tinta": "#13353A"
+  },
+  "industrial-black-and-orange": {
+   "nama": "Industrial Black and Orange",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700;800;900&display=swap"
+   ],
+   "huruf": "Barlow,sans-serif",
+   "latar": "#17181C",
+   "tinta": "#FFFFFF"
+  },
+  "sunny-yellow-and-black": {
+   "nama": "Sunny Yellow and Black",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Bowlby+One&family=Work+Sans:wght@400;500;600;700&display=swap"
+   ],
+   "huruf": "'Work Sans',sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#17130A"
+  },
+  "warm-ochre-and-maroon": {
+   "nama": "Warm Ochre and Maroon",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800;900&display=swap"
+   ],
+   "huruf": "Archivo,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#3A0E14"
+  },
+  "royal-blue-and-ice": {
+   "nama": "Royal Blue and Ice",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "'Plus Jakarta Sans',sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#0B1F66"
+  },
+  "retro-cream-and-maroon": {
+   "nama": "Retro Cream and Maroon",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Anton&family=Libre+Franklin:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "'Libre Franklin',sans-serif",
+   "latar": "#FBF1DC",
+   "tinta": "#2A1512"
+  },
+  "happy-aqua-and-apricot": {
+   "nama": "Happy Aqua and Apricot",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800;900&display=swap"
+   ],
+   "huruf": "Nunito,sans-serif",
+   "latar": "#FFF6EA",
+   "tinta": "#07424D"
+  },
+  "playful-cobalt-and-yellow": {
+   "nama": "Playful Cobalt and Yellow",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "Rubik,sans-serif",
+   "latar": "#F6F1E3",
+   "tinta": "#0A1C78"
+  },
+  "dreamy-mint-and-coral": {
+   "nama": "Dreamy Mint and Coral",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Quicksand:wght@500;600;700&display=swap"
+   ],
+   "huruf": "Quicksand,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#1D3F5C"
+  },
+  "organic-cream-and-olive": {
+   "nama": "Organic Cream and Olive",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;700&display=swap"
+   ],
+   "huruf": "Comfortaa,sans-serif",
+   "latar": "#FAF3E3",
+   "tinta": "#3D3F18"
+  },
+  "artsy-ink-and-crimson": {
+   "nama": "Artsy Ink and Crimson",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@800;900&family=Work+Sans:wght@400;500;600;700&display=swap"
+   ],
+   "huruf": "'Work Sans',sans-serif",
+   "latar": "#F8F3E7",
+   "tinta": "#16141C"
+  },
+  "radiant-dusk-and-navy": {
+   "nama": "Radiant Dusk and Navy",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Rubik:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "Rubik,sans-serif",
+   "latar": "#FFF4E6",
+   "tinta": "#14215E"
+  },
+  "elegant-emerald-and-gold": {
+   "nama": "Elegant Emerald and Gold",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+   ],
+   "huruf": "Montserrat,sans-serif",
+   "latar": "#0E4A47",
+   "tinta": "#FFFFFF"
+  },
+  "trusted-blue-and-ochre": {
+   "nama": "Trusted Blue and Ochre",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700;800&family=Roboto:wght@300;400;500;700;900&display=swap"
+   ],
+   "huruf": "Roboto,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#15304A"
+  },
+  "natural-green-and-lime": {
+   "nama": "Natural Green and Lime",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&family=Kaushan+Script&display=swap"
+   ],
+   "huruf": "Barlow,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#17332A"
+  },
+  "dynamic-navy-and-yellow": {
+   "nama": "Dynamic Navy and Yellow",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "'Plus Jakarta Sans',sans-serif",
+   "latar": "#FFF9EA",
+   "tinta": "#10214F"
+  },
+  "vibrant-orange-and-white": {
+   "nama": "Vibrant Orange and White",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "guru": "Guru",
+    "berita": "Berita",
+    "galeri": "Galeri",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap"
+   ],
+   "huruf": "Onest,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#231A16"
+  }
+ },
+ "perusahaan": {
+  "bold-red-and-charcoal": {
+   "nama": "Bold Red and Charcoal",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Figtree:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "Figtree,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#1F2226"
+  },
+  "clean-blue-and-white": {
+   "nama": "Clean Blue and White",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "'Plus Jakarta Sans',sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#0A1F4D"
+  },
+  "elegant-green-and-brass": {
+   "nama": "Elegant Green and Brass",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "Figtree,sans-serif",
+   "latar": "#F1F3EC",
+   "tinta": "#12291F"
+  },
+  "fresh-leaf-and-lime": {
+   "nama": "Fresh Leaf and Lime",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "'Bricolage Grotesque',sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#17351C"
+  },
+  "formal-navy-and-silver": {
+   "nama": "Formal Navy and Silver",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Figtree:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "Figtree,sans-serif",
+   "latar": "#F3F5F8",
+   "tinta": "#0F1F3D"
+  },
+  "warm-chili-and-butter": {
+   "nama": "Warm Chili and Butter",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "Outfit,sans-serif",
+   "latar": "#FFF3D1",
+   "tinta": "#4A120C"
+  },
+  "modern-violet-and-mint": {
+   "nama": "Modern Violet and Mint",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap"
+   ],
+   "huruf": "Sora,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#20104F"
+  },
+  "calm-aqua-and-coral": {
+   "nama": "Calm Aqua and Coral",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap"
+   ],
+   "huruf": "'Nunito Sans',sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#0B3B3F"
+  },
+  "industrial-steel-and-yellow": {
+   "nama": "Industrial Steel and Yellow",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap"
+   ],
+   "huruf": "Archivo,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#1E252B"
+  },
+  "sunny-sky-and-orange": {
+   "nama": "Sunny Sky and Orange",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+   ],
+   "huruf": "Poppins,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#0C3B55"
+  },
+  "vivid-sunset-and-cobalt": {
+   "nama": "Vivid Sunset and Cobalt",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Rubik:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "Rubik,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#10176F"
+  },
+  "bold-mustard-and-rust": {
+   "nama": "Bold Mustard and Rust",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800;900&display=swap"
+   ],
+   "huruf": "Archivo,sans-serif",
+   "latar": "#FFF3DA",
+   "tinta": "#3B0F06"
+  },
+  "deep-blue-and-white": {
+   "nama": "Deep Blue and White",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "Manrope,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#0A1F5C"
+  },
+  "vintage-cream-and-red": {
+   "nama": "Vintage Cream and Red",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Anton&family=Libre+Franklin:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "'Libre Franklin',sans-serif",
+   "latar": "#F1E6CF",
+   "tinta": "#1E1B17"
+  },
+  "zesty-teal-and-peach": {
+   "nama": "Zesty Teal and Peach",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@900&family=Nunito:wght@400;600;700;800;900&display=swap"
+   ],
+   "huruf": "Nunito,sans-serif",
+   "latar": "#FFD3B4",
+   "tinta": "#3A1D07"
+  },
+  "lively-indigo-and-lemon": {
+   "nama": "Lively Indigo and Lemon",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "Rubik,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#17105E"
+  },
+  "gentle-mint-and-berry": {
+   "nama": "Gentle Mint and Berry",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Quicksand:wght@500;600;700&display=swap"
+   ],
+   "huruf": "Quicksand,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#4A1430"
+  },
+  "fresh-ivory-and-sage": {
+   "nama": "Fresh Ivory and Sage",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;700&display=swap"
+   ],
+   "huruf": "Comfortaa,sans-serif",
+   "latar": "#FBF7EC",
+   "tinta": "#2F3B20"
+  },
+  "creative-ink-and-scarlet": {
+   "nama": "Creative Ink and Scarlet",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@800;900&family=Work+Sans:wght@400;500;600;700&display=swap"
+   ],
+   "huruf": "'Work Sans',sans-serif",
+   "latar": "#F8F3E7",
+   "tinta": "#16141C"
+  },
+  "cheerful-yellow-and-walnut": {
+   "nama": "Cheerful Yellow and Walnut",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Bowlby+One&family=Work+Sans:wght@400;500;600;700&display=swap"
+   ],
+   "huruf": "'Work Sans',sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#2B1709"
+  },
+  "precise-white-and-ruby": {
+   "nama": "Precise White and Ruby",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600;700&display=swap"
+   ],
+   "huruf": "'Noto Sans',sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#1B1D21"
+  },
+  "wholesome-blue-and-wheat": {
+   "nama": "Wholesome Blue and Wheat",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap"
+   ],
+   "huruf": "'Open Sans',sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#10284F"
+  },
+  "solid-onyx-and-crimson": {
+   "nama": "Solid Onyx and Crimson",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&display=swap"
+   ],
+   "huruf": "Barlow,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#141416"
+  },
+  "bright-cobalt-and-lime": {
+   "nama": "Bright Cobalt and Lime",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+   ],
+   "huruf": "'Plus Jakarta Sans',sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#0B1F4D"
+  },
+  "smart-tangerine-and-green": {
+   "nama": "Smart Tangerine and Green",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+   ],
+   "huruf": "Poppins,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#12151A"
+  },
+  "practical-red-and-white": {
+   "nama": "Practical Red and White",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap"
+   ],
+   "huruf": "Roboto,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#17191C"
+  },
+  "swift-azure-and-green": {
+   "nama": "Swift Azure and Green",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&display=swap"
+   ],
+   "huruf": "Barlow,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#0B2233"
+  },
+  "sturdy-yellow-and-ice": {
+   "nama": "Sturdy Yellow and Ice",
+   "halaman": {
+    "beranda": "Beranda",
+    "profil": "Profil",
+    "layanan": "Layanan",
+    "portofolio": "Portofolio",
+    "berita": "Berita",
+    "kontak": "Kontak"
+   },
+   "font": [
+    "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap"
+   ],
+   "huruf": "Roboto,sans-serif",
+   "latar": "#FFFFFF",
+   "tinta": "#17191B"
+  }
+ }
+}

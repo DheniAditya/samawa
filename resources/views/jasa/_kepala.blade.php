@@ -12,4 +12,4 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{{ asset($folder.'/ikon.svg') }}?v=2" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ asset($folder.'/ikon-180.png') }}?v=2">
-<link rel="stylesheet" href="{{ asset($folder.'/style.css') }}?v=7">
+<link rel="stylesheet" href="{{ asset($folder.'/style.css') }}?v=8">

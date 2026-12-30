@@ -199,7 +199,7 @@
 
 <!-- Pratinjau desain, terbuka saat kartu katalog diklik -->
 <dialog id="pratinjau" aria-labelledby="pratinjau-judul">
-<div class="gambar" tabindex="0" aria-label="Gambar desain"><img id="pratinjau-gambar" width="1200" height="1500" alt=""></div>
+<div class="gambar" tabindex="0" aria-label="Gambar desain"><img id="pratinjau-gambar" width="1200" height="1500" alt=""><a id="demo" href="#" target="_blank">Lihat demo lengkap</a></div>
 <div class="panel">
 <h2 id="pratinjau-judul"></h2>
 <p>Nama, warna, logo, dan foto diganti dengan milik perusahaan Anda.</p>
@@ -214,6 +214,6 @@
 </div>
 </dialog>
 
-<script src="{{ asset('jasa/app.js') }}?v=2"></script>
+<script src="{{ asset('jasa/app.js') }}?v=3"></script>
 </body>
 </html>

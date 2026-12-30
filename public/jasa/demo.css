@@ -1,0 +1,24 @@
+/* Demo desain: susunan laptop digambar pada lebar 1200, susunan HP pada lebar 390, lalu dibesarkan sesuai layar (--skala dari demo.js). */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;padding-bottom:60px;background:var(--latar);color:var(--tinta);font-family:var(--huruf)}
+main{overflow-x:clip}
+.laptop,.hp{zoom:var(--skala,1);margin:0 auto}
+.laptop{width:1200px}
+.hp{width:390px;display:none}
+@media (max-width:759px){.laptop{display:none}.hp{display:block}}
+main a,main button{cursor:pointer}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+#menu{margin:0;width:100%;max-width:none;height:100dvh;max-height:none;box-sizing:border-box;padding:18px 24px;border:0;background:var(--latar);color:var(--tinta);font-family:var(--huruf)}
+#menu .tutup{display:block;margin-left:auto;width:48px;height:48px;border:0;background:none;color:inherit;font-size:38px;line-height:1;cursor:pointer}
+#menu nav{display:grid;margin-top:12px}
+#menu a{padding:17px 4px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);color:inherit;font-size:23px;font-weight:700;text-decoration:none}
+#menu a[aria-current]{text-decoration:underline;text-underline-offset:7px}
+
+.pita,#kabar{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px}
+.pita{position:fixed;inset:auto 0 0;z-index:50;box-sizing:border-box;height:60px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;background:#14181C;color:#fff}
+.pita a{color:#fff;text-decoration:none;white-space:nowrap;padding:11px 4px}
+.pita span{opacity:.85;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pita .pesan{padding:10px 18px;border-radius:99px;background:#fff;color:#14181C;font-weight:700}
+@media (max-width:560px){.pita span{display:none}}
+#kabar{position:fixed;left:50%;bottom:76px;z-index:51;translate:-50%;box-sizing:border-box;width:max-content;max-width:calc(100vw - 32px);padding:14px 20px;border-radius:14px;background:#14181C;color:#fff;box-shadow:0 8px 30px rgba(0,0,0,.3)}

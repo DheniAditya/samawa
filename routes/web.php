@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Admin;
 use App\Http\Controllers\ClientController;
+use App\Http\Controllers\DemoController;
 use App\Http\Controllers\InviteController;
 use App\Http\Controllers\JasaController;
 use App\Http\Controllers\SiteController;
@@ -25,6 +26,7 @@ Route::post('/custom', [SiteController::class, 'customStore'])->middleware('thro
 
 // Pesan website sekolah & perusahaan
 Route::prefix('website-{jasa}')->where(['jasa' => 'sekolah|perusahaan'])->name('web.')->group(function () {
+    Route::get('/desain/{desain}/{halaman?}', [DemoController::class, 'show'])->name('demo');
     Route::get('/pesan', [WebOrderController::class, 'create'])->name('order');
     Route::post('/pesan', [WebOrderController::class, 'store'])->middleware('throttle:10,1')->name('order.store');
     Route::get('/custom', [WebOrderController::class, 'customCreate'])->name('custom');

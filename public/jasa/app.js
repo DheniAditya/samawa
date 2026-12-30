@@ -37,6 +37,7 @@
       const g = $("#pratinjau-gambar");
       g.src = k.dataset.gambar;
       g.alt = "Contoh website desain " + desain;
+      $("#demo").href = k.dataset.demo;
       perbaruiPesan();
       dialog.showModal();
       dialog.querySelector(".gambar").scrollTop = 0;
