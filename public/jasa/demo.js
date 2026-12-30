@@ -12,6 +12,23 @@
     ukur();
     const menu = document.querySelector("#menu");
     const kabar = document.querySelector("#kabar");
+
+    // Video latar: hanya susunan yang tampil yang dimuat dan diputar
+    const jedaVideo = document.querySelector("#jeda");
+    const video = [...document.querySelectorAll("video.latar")];
+    let putar = !matchMedia("(prefers-reduced-motion: reduce)").matches && !navigator.connection?.saveData;
+    const aturVideo = () => {
+      video.forEach((v) => (putar && v.getClientRects().length ? v.play().catch(() => {}) : v.pause()));
+      if (!jedaVideo) return;
+      jedaVideo.textContent = putar ? "\u275A\u275A" : "\u25B6";
+      jedaVideo.setAttribute("aria-label", putar ? "Jeda video" : "Putar video");
+    };
+    aturVideo();
+    addEventListener("resize", aturVideo);
+    jedaVideo?.addEventListener("click", () => {
+      putar = !putar;
+      aturVideo();
+    });
     let jeda;
     menu.querySelector(".tutup").addEventListener("click", () => menu.close());
     document.querySelector("main").addEventListener("click", (e) => {

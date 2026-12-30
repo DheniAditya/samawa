@@ -10,9 +10,9 @@
 @foreach($info['font'] as $f)
 <link rel="stylesheet" href="{{ $f }}">
 @endforeach
-<link rel="stylesheet" href="{{ asset('jasa/demo.css') }}?v=1">
+<link rel="stylesheet" href="{{ asset('jasa/demo.css') }}?v=2">
 <style>:root{--huruf:{!! $info['huruf'] !!};--latar:{{ $info['latar'] }};--tinta:{{ $info['tinta'] }}}</style>
-<script src="{{ asset('jasa/demo.js') }}?v=1"></script>
+<script src="{{ asset('jasa/demo.js') }}?v=2"></script>
 </head>
 <body>
 <main>
@@ -33,6 +33,9 @@
 <aside class="pita" aria-label="Contoh desain">
 <a href="{{ route('jasa.'.$jasa) }}#katalog">&larr; Katalog</a>
 <span>{{ $info['nama'] }}</span>
+@if(str_contains($isi, '<video'))
+<button id="jeda" type="button" aria-label="Jeda video">&#10074;&#10074;</button>
+@endif
 <a class="pesan" href="{{ route('web.order', ['jasa' => $jasa, 'desain' => $info['nama']]) }}">Pesan desain ini</a>
 </aside>
 </body>

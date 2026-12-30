@@ -66,7 +66,7 @@ class JasaTest extends TestCase
                 foreach (array_keys($info[$kode][$slug]['halaman']) as $halaman) {
                     $isi = $this->get("$alamat/$halaman")->assertOk()->getContent();
                     $this->assertDoesNotMatchRegularExpression('/@[UF]@|@@\w/', $isi);
-                    preg_match_all('#/(jasa/foto/\w+\.webp)#', $isi, $foto);
+                    preg_match_all('#/(jasa/foto/[\w-]+\.webp)#', $isi, $foto);
                     foreach (array_unique($foto[1]) as $f) {
                         $this->assertFileExists(public_path($f));
                     }

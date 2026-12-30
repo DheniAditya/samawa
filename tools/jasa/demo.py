@@ -7,8 +7,17 @@ Tiap berkas berisi dua susunan: laptop (lebar 1200) dan HP (lebar 390).
 """
 import html,json,os,re,shutil
 from tema import DI
+from video import VIDEO
 from bangun import T,URUT,data,font,halaman,judul
 AKAR=os.path.join(DI,'..','..'); KELUAR=os.path.join(AKAR,'resources','jasa','demo'); FOTO=os.path.join(AKAR,'public','jasa','foto')
+
+def pasang_video(isi,v,hp):
+    m=re.search(r'<img [^>]*>',isi); gaya=re.search(r'style="([^"]*)"',m[0])[1]
+    pos=v['posisi_hp' if hp else 'posisi']
+    if pos: gaya=re.sub(r';?object-position:[^;]*','',gaya)+';object-position:'+pos
+    baru=f'<video class="latar" muted loop playsinline preload="none" poster="@F@/video-{v["id"]}.webp" aria-label="{v["ket"]}" style="{gaya}">'+''.join(f'<source src="{b}" type="video/mp4">' for b in v['berkas'])+'</video>'
+    if v['tutup'] and not hp: baru+=f'<div aria-hidden="true" style="{gaya.rstrip(chr(59))};background:{v["tutup"]}"></div>'
+    return isi[:m.start()]+baru+isi[m.end():]
 
 def rapikan(isi,hp):
     isi=re.sub(r'@@(\w+)@@',r'@F@/\1.webp',isi)
@@ -26,9 +35,13 @@ def utama():
         for i,slug in enumerate(URUT[jasa]):
             hal=data(slug,jasa,i)['hal']; os.makedirs(os.path.join(KELUAR,jasa,slug))
             for kode,_ in hal:
-                isi=''.join(f'<div class="{k}">{rapikan(halaman(slug,jasa,i,kode,hp)[0],hp)}</div>\n' for k,hp in (('laptop',False),('hp',True)))
+                isi=''
+                for k,hp in (('laptop',False),('hp',True)):
+                    h=halaman(slug,jasa,i,kode,hp)[0]
+                    if kode=='beranda' and slug in VIDEO: h=pasang_video(h,VIDEO[slug],hp)
+                    isi+=f'<div class="{k}">{rapikan(h,hp)}</div>\n'
                 assert '.dc.html' not in isi and '@@' not in isi,(slug,kode)
-                for f in set(re.findall(r'@F@/(\w+\.webp)',isi)): assert os.path.exists(os.path.join(FOTO,f)),(slug,f)
+                for f in set(re.findall(r'@F@/([\w-]+\.webp)',isi)): assert os.path.exists(os.path.join(FOTO,f)),(slug,f)
                 open(os.path.join(KELUAR,jasa,slug,kode+'.html'),'w').write(isi); n+=1
             t=T[slug]
             info[jasa][slug]=dict(nama=judul(slug),halaman=dict(hal),font=[html.unescape(u) for u in re.findall(r'href="([^"]+)"',font(t))],huruf=t['b'],latar=t['bg'],tinta=t['ink'])
