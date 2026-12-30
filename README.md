@@ -19,6 +19,7 @@ Website jasa undangan pernikahan digital, website sekolah, dan website perusahaa
 - Menambah desain: simpan `judul-desain.webp` (1200×1500) dan `judul-desain-kecil.webp` (560×700) di `public/jasa/{sekolah,perusahaan}/desain/`, lalu tambah satu baris di `config/jasa.php`.
 - Kedua jasa website bisa dipesan via WhatsApp atau via website: `/website-{sekolah,perusahaan}/pesan` (desain siap pakai) dan `/website-{sekolah,perusahaan}/custom` (Full Custom). Pesanan via website masuk ke tabel `orders` (kolom `service`) dan ke admin bersama pesanan undangan, dengan tahap yang sama. Sebelum menandai *Preview siap*, admin mengisi **Link website** di Rincian pesanan. Masa tayang website 365 hari.
 - Jangan membuat folder `public/invitation`, `public/website-sekolah`, atau `public/website-perusahaan`: folder dengan nama yang sama akan menutupi halamannya.
+- Demo lengkap tiap desain website ada di `/website-{sekolah,perusahaan}/desain/{desain}/{halaman}`. Halamannya (`resources/jasa/demo/`) dihasilkan oleh `python3 tools/jasa/demo.py`; ubah isi atau gayanya di `tools/jasa/`, lalu jalankan ulang. Fotonya di `public/jasa/foto/`.
 
 ## Fitur
 
